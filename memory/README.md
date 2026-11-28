@@ -25,9 +25,9 @@ and the open threads worth coming back to.
    save it outside the repo (for example `/tmp/entry.json`), then run
    `python3 tools/memory.py embed <slug> /tmp/entry.json <edition.html>`. It
    validates the entry, refuses a bad one with a reason, and writes it into
-   the page as a hidden JSON block. Publish that page. Do not commit or push:
-   scheduled runs cannot write to the repo, and the publisher records the
-   entry from the page (see PUBLISHING.md).
+   the page as a hidden JSON block. Publish that page, then file it with
+   `tools/publish.py`, which records the entry from the page, and commit and
+   push (see PUBLISHING.md).
 
 ## The freshness rules
 

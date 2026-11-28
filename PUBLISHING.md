@@ -45,14 +45,8 @@ loadfactor/...              markfaizi.dev/loadfactor        same shape
 ## Publishing an edition
 
 Three recurring tasks write here — Signal (Mon & Thu), The Kabul Ledger
-(Sundays), Load Factor (1st & 15th). Publishing happens in two halves.
-
-### Half one: the scheduled run (cannot push)
-
-A scheduled run is unattended, and an unattended session is not allowed to
-modify a shared resource: `git push` is refused with *"Modify Shared
-Resources"*. That is a deliberate safety rule, not a fault to work around. A
-run can clone and read this repo, so it:
+(Sundays), Load Factor (1st & 15th). Each scheduled run publishes its own
+edition, end to end:
 
 1. clones the repo (`git clone https://github.com/peacepicture/signal`) and
    reads its memory: `python3 tools/memory.py brief <slug>`
@@ -60,26 +54,28 @@ run can clone and read this repo, so it:
    `python3 tools/memory.py check <slug> <file>`
 3. embeds its memory entry in the page:
    `python3 tools/memory.py embed <slug> /tmp/entry.json <file>`
-4. publishes the page as an artifact titled "<Publication> — D Month", and
-   emails it, linking the **dated permalink**
-5. never commits or pushes
+4. publishes the page as an artifact titled "<Publication> — D Month"
+5. files it on the site:
 
-### Half two: the publisher (can push)
+       git pull --ff-only origin main
+       python3 tools/publish.py <slug> <YYYY-MM-DD> <file>
+       git add <slug>/<YYYY-MM-DD>.html memory/<slug>.json
+       git commit -m "Publish <Publication> — D Month YYYY"
+       git push origin main
 
-A session that has push access (the one the site was built in) wakes shortly
-after each run. For every edition artifact not yet on the site it downloads the
-page and runs:
+   `publish.py` checks the page is complete and self-contained, writes
+   `<slug>/<date>.html`, records the embedded memory entry and runs
+   `build.py`. Commit exactly those two files and nothing else, straight to
+   `main`. Never force-push, amend or rewrite history. If the push is
+   rejected because `main` moved, `git pull --rebase origin main` once and
+   push again.
+6. emails it, linking the **dated permalink**
 
-    python3 tools/publish.py <slug> <YYYY-MM-DD> <downloaded.html>
-
-which checks the page is complete, writes `<slug>/<date>.html`, records the
-embedded memory entry, and runs `build.py`. Then it commits the edition and
-`memory/<slug>.json` and pushes. Cloudflare builds and deploys in about a
-minute.
-
-Each publication's next run needs the previous edition in memory, and the
-publisher runs within hours while the next edition is at least three days away,
-so memory is always current by the time it is read.
+Cloudflare builds and deploys in about a minute. If the push is refused
+outright (no push access in that session), the run says so in its report and
+email, and the edition must be filed by hand from the artifact with the same
+commands. The weekly watchdog checks what the site actually serves and reports
+any edition that went out by email but never reached the site.
 
 ### Why only two files per edition
 
@@ -124,7 +120,7 @@ what WhatsApp, iMessage, Slack, LinkedIn and X read when someone pastes a link:
 - **Canonical URL** is the dated permalink, also on `/signal/index.html`, so
   search engines treat the front-page copy and the permalink as one page.
 
-A scheduled run saves the edition exactly as published and then runs
+`publish.py` saves the edition exactly as published and then runs
 `build.py`, which adds the block. That is expected.
 
 To change the CV's title or description, edit `SITE` in `build.py`, not the
@@ -136,9 +132,9 @@ Adding a publication means adding one entry to `SECTIONS` in `build.py`.
 
 ## Deployment
 
-Pushing to `main` triggers `.github/workflows/azure-static-web-apps-*.yml`. It
-checks out the repo, runs `python3 build.py`, and uploads the result. Deploys
-queue rather than race, so an older one can never land after a newer one. A push is live in roughly two to three minutes.
+Pushing to `main` starts a Cloudflare Workers build: `python3 build.py`, then
+`npx wrangler deploy` (see the top of this file). A push is live in about a
+minute.
 `cache-control` is 300 seconds, so a new edition appears within five minutes
 even to a reader who just looked.
 
