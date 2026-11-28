@@ -959,31 +959,274 @@
     "topic": "What a thirty-year resource contract pays this year: why a contract announcement is a spending promise and not a payment ($275m over 30 years is about $9m a year, roughly twenty cents per Afghan); what a royalty is (a slice of output, not of profit, so the state is paid whether or not the company prospers) and why the reported 75% gas share plus 15% royalty on Jangal-e-Kalan are shares of something that does not exist yet; the five thresholds between signature and treasury — capital actually spent, output produced, output measured by someone the state trusts, a buyer who pays in money through a visible channel, and a collector who banks the state's share — and that missing one makes the other four worthless; coal as the worked example, the one mineral that reliably earned hard currency at $9.9m in June 2025 alone and whose export earnings were zero in every month from November 2025 to June 2026 once Pakistan shut its crossings, failing at threshold four rather than at geology; where mining sits in the accounts, which is nowhere — the World Bank's revenue tables carry tax, customs and non-tax only, the named non-tax drivers being road and transport tolls, passport and administrative fees, overflight charges and railway and telecom receipts, and the last ministry collection figure is AFN 13.2bn from August 2022 against AFN 227.8bn of total state revenue in ten months of FY2025; the announcement record (2023 seven contracts $6.5bn, Nov 2024 three $1.2bn, Jan 2025 nine ~$2.9bn, and eighteen small 2025 contracts worth ~$24m, the small ones being the ones that became holes in the ground), with AAN's judgement that the real impact and timeline 'are however difficult to ascertain' and the Aynak and Hajigak precedent; measurement as the deepest problem, the last national mineral survey having been Soviet in 1977; and the conclusion that Afghan revenue grows from fees on movement and paperwork — non-tax up 29% while customs fell 24.7% with the border shut — rather than from rocks"
    },
    "url": "https://markfaizi.dev/kabulledger/2026-11-08"
+  },
+  {
+   "date": "2026-11-15",
+   "title": "Kabul Ledger — 15 November",
+   "lede": "Kabul spent the week selling itself. A firewood seller in the same city has moved a quarter of last year's stock.",
+   "lead_theme": "state-budget",
+   "sections": [
+    "The Week",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "special-economic-zones",
+     "theme": "state-budget",
+     "kind": "new",
+     "headline": "Seven zones, and nothing in them yet",
+     "gist": "Baradar approved an action plan on Wed 11 Nov, under a decree from the supreme leader, for special economic zones in Kabul, Balkh, Nangarhar, Kandahar, Herat, Paktia and Kunduz. Ministry of Industry and Commerce tasked with finding land, setting each zone's activities and building infrastructure. No acreage, no tax or customs incentive, no land terms, no money published. Stated aim: attract investment and reach 'a relative balance between exports and imports'. Separately an economic commission approved a foreign investment policy on 9 Nov (Afghan Islamic Press) whose text is unpublished/paywalled, so investor protections unknown. Precedent: a 2022 plan to convert former foreign military bases into SEZs produced nothing."
+    },
+    {
+     "slug": "russia-trade-mission",
+     "theme": "trade-transit",
+     "kind": "new",
+     "headline": "Russia brings seventy businessmen and fifteen memoranda",
+     "gist": "Russian deputy PM Alexei Overchuk arrived in Kabul Thu 12 Nov with 70+ business representatives, met PM Hassan Akhund, Baradar and Muttaqi. 15 private-sector memoranda worth $103m signed, reported 13 Nov by Pajhwok and Ariana and confirmed by spokesman Hamdullah Fitrat; one Iranian outlet said $130m, so the lower figure stands. Content: medicines, wheat, flour, cooking oil into Afghanistan; fresh fruit, mainly pomegranates, out. Overchuk raised Russian chemical fertiliser and fertiliser plants on Afghan soil; Baradar sought investment in agriculture, mining, roads, rail, factories and a Russian-built SEZ; Dmitry Antonov of Russia's Afghanistan business council said Kabul invited Russian firms to build oil refineries. Overchuk estimated two-way trade above $349m in the first eight months of 2026, more than double a year earlier — his figure, no independent series found. $103m is about a sixth of Afghanistan's $598.5m of exports in the first half of 1405. Russia is the only state to have formally recognised the government (July 2025)."
+    },
+    {
+     "slug": "winter-fuel-demand",
+     "theme": "prices-livelihoods",
+     "kind": "new",
+     "headline": "The firewood nobody bought",
+     "gist": "A kharwar (560 kg) of good firewood in Kabul costs about 13,000 AFN this autumn (Xinhua, 20 Oct) against 10,500-11,000 a year earlier (Amu, Nov 2025). Seller Gul Rahman had sold 700-800 kharwar by this point last year, barely 200 this year — volumes down roughly three quarters. Street vendor Ghayour, earning up to 220 AFN a day, bought four sacks of coal for 5,000 AFN last year and none this year; Najmudin cut from 1.5 kharwar to 1. Demand destruction, not scarcity. Kabul week to 14 Nov (Pajhwok): Indian rice 24 kg 2,500 to 2,600 AFN, Indian sugar 49 kg 2,600 to 2,630, Kazakh flour flat at 1,600 wholesale / 1,650 retail, diesel 85 to 86 AFN/litre, petrol 85 down to 81, LPG 60 AFN/kg; dealer dollar 65.15 to 65.40, DAB rate 65.54 on 14 Nov; gold fell sharply."
+    },
+    {
+     "slug": "un-aid-funding",
+     "theme": "aid",
+     "kind": "followup",
+     "headline": "The appeal is a third full",
+     "gist": "OCHA's Asia-Pacific regional humanitarian overview dated 11 Nov puts Afghanistan's 2026 appeal at $560.7m of $1.71bn, 32.7% funded, a $1.15bn shortfall — against $512.9m to 31 August reported two weeks earlier, so about $48m added in ten weeks of reporting. Bruno Lemarquis, UN deputy special representative, told the Security Council on 6 Nov that funding has fallen from $2bn in 2023 to about $570m in 2026, and that 700+ health facilities (40% of primary healthcare centres) closed across 2025-26. Two 2026 figures coexist: $560.7m (OCHA 11 Nov) and about $570m (Lemarquis, 6 Nov); both printed. Afghanistan is the worst funded of seven major Asia-Pacific appeals (regional average 46.1%; Rohingya response 68.8%). Lemarquis signalled 2027: fewer people counted in need, severity up about 30%."
+    }
+   ],
+   "visuals": [
+    "Kabul's week indexed to last week = 100: six prices as slope lines from a single shared origin point, rises in ochre and the one fall in lapis, each line directly labelled with its percentage",
+    "the winter gap: schematic twelve-month calendar of the solar year with days-of-work-available and cash-the-house-must-find crossing in November, the gap between them shaded, and the three bridges across it boxed beneath"
+   ],
+   "watch": [
+    {
+     "text": "A parcel list for the seven special economic zones: published land parcels, named incentives and a timetable from the Ministry of Industry and Commerce, plus the full text of the 9 November foreign investment policy",
+     "due": "2026-12-13"
+    },
+    {
+     "text": "Whether a Russian memorandum becomes a cargo: a wheat or flour consignment arriving, a pomegranate consignment leaving, and above all a named payment channel (rouble settlement or a correspondent bank). Also the Afghanistan-Iran joint economic commission the finance minister was preparing in Tehran, and the 24-hour customs he pressed for",
+     "due": "2026-12-06"
+    },
+    {
+     "text": "The size and shape of the 2027 humanitarian appeal, normally published around the turn of the year: fewer people counted in need but needs about 30% more severe would make the response triage",
+     "due": "2027-01-10"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "special-economic-zones",
+     "question": "Does the Ministry of Industry and Commerce ever publish land parcels, incentives or a timetable for the seven zones, and is the 9 November foreign investment policy published in full? Does any zone see ground broken, and does the 2022 precedent of converting military bases repeat as another unbuilt announcement?",
+     "next_check": "2026-12-13"
+    },
+    {
+     "slug": "russia-trade-mission",
+     "question": "Do any of the 15 memoranda worth $103m become shipments, and is a payment channel with Russia ever named? Can the $349m eight-month trade figure be corroborated by a source other than Overchuk? Do the fertiliser plants, oil refineries or a Russian-built economic zone get past invitation?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "winter-fuel-demand",
+     "question": "Do firewood and coal volumes stay collapsed through the cold months, and does the kharwar price fall as sellers chase absent buyers? One unverified outlet reported a drop of up to 3,000 afghanis a kharwar; a readable second source would settle it. Watch for cold-weather mortality or displacement reporting that follows unheated households.",
+     "next_check": "2026-12-13"
+    },
+    {
+     "slug": "un-aid-funding",
+     "question": "Where does 2026 close against the $1.71bn ask, and what does the 2027 plan request? Does the $560.7m / $570m discrepancy resolve into one audited figure, and do any of the 700 closed health facilities reopen?",
+     "next_check": "2027-01-10"
+    }
+   ],
+   "threads_closed": [
+    "china-rail-freight",
+    "casa-1000",
+    "kabul-water"
+   ],
+   "explainer": {
+    "area": "earn-and-spend",
+    "topic": "Why winter is a cash-flow problem: the seasonal shape of a labouring household's budget — 295 AFN a day times two days found a week is about 2,560 AFN a month (our arithmetic), roughly half WFP's 5,437 AFN food basket, 94% of it in Baghlan and 17% in Nuristan; why the two biggest outlays (a kharwar of firewood at 13,000 AFN, about five months of wage income, and the winter flour stock) land in the same weeks that construction stops, harvest labour ends and passes close, with returnees lengthening the queue; and the three bridges across the gap — selling livestock (a one-year-old ewe bought 260 kg of flour in October, 12% less than a year before), shopkeeper credit that nobody measures, and eating less and burning worse. Closes on why cash transfers are basket-indexed and winter-timed, and why a stable afghani and mild 7.5% inflation do not help when the binding constraint is days of work."
+   },
+   "url": "https://markfaizi.dev/kabulledger/2026-11-15"
+  },
+  {
+   "date": "2026-11-22",
+   "title": "Kabul Ledger — 22 November",
+   "lede": "Afghanistan produced about $342 for each person living in it this year. That figure has now fallen three years running — while the economy itself grew.",
+   "lead_theme": "prices-livelihoods",
+   "sections": [
+    "The Week",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "world-bank-adu",
+     "theme": "prices-livelihoods",
+     "kind": "new",
+     "headline": "Output per Afghan falls for a third year",
+     "gist": "World Bank Afghanistan Development Update, released 17 Nov 2026 (full PDF: Fall-ADU-November-2026-Full-Final.pdf), fiscal-year basis, FY runs 21 March. Real GDP +3.0% FY2026 (est), 3.3% FY2027, 3.5% FY2028; one point below the Spring projection of 4.0%. Agriculture +8.0% contributing 2.6pp, 'almost 90 percent of total growth'; industry +1.1pp mostly construction; services -1.5% taking away 0.7pp; without the harvest rebound growth would have been about 0.4%. Private investment about -15%, real exports -22%, private consumption +3.0% (from 9.1%). Nominal GDP $23.08bn; real GDP 17,246m constant-2015$. Real GDP per capita $342.1, -3.3%, third consecutive fall, nearly 39% below 2019, 9.4% below FY2022; FY2027 +0.6%, FY2028 +0.8% leaving it ~7% below FY2024. Population +6.6% to 50.4m from 47.3m (FY2024 42.6m — an unexplained 11% jump in FY2025); +24% since 2022; more than 6m returned from Iran and Pakistan since 2024, about 1m April-September 2026. Inflation projected 7.0% average FY2026 against 3.6% FY2025; Sept y/y food +8.5%, non-food +7.4%. AFN averaged 65.0/USD FY2026. Labour: September casual workers found 14% fewer days, a week's earnings bought 27% less wheat flour, purchasing power fell in 31 of 34 provinces; agriculture 46% of employment. Current account deficit 34.2% of GDP (~$7.9bn). Remittances 14.1% of GDP projected (~$3.3bn) from 15.7% and 17.8%. Downside FY2027: ~0.5% on harvest failure, ~1.2% on corridor disruption; main upside is a Pakistan border reopening. Bank disclaims accuracy of the data."
+    },
+    {
+     "slug": "state-revenue",
+     "theme": "state-budget",
+     "kind": "new",
+     "headline": "Where the treasury found its money with the border shut",
+     "gist": "World Bank fiscal chapter: domestic revenue +10.2% in H1 FY2026 (fiscal year began 21 March 2026), with inland taxes and non-tax revenue offsetting customs duties down 16.9%. Revenue 19.3% of GDP FY2026 (19.2% FY2024, 20.3% FY2025, projected 20.3% FY2027, 21.3% FY2028), above the regional median. Domestically financed capital expenditure about 1.3% of GDP, 'less than half the regional median'. Total expenditure 31.5% of GDP, current 20.1%. ITA fiscal balance including off-budget -2.1% of GDP FY2026 against -0.2% FY2025. External grants 16.1% FY2024, 13.3% FY2025, 10.1% FY2026, 8.4% FY2027, 7.1% FY2028. Quoted verbatim: 'With no access to borrowing and off-budget grants falling to about 10 percent of GDP, any deficit must be closed within the year from cash balances or spending cuts.' Policy this month: 9 Nov the Economic Commission under Baradar approved a new foreign investment policy and a proposal letting commercial importers pay fixed taxes at customs offices, both sent to the Taliban leader (Ariana News, Pajhwok, 9 Nov); 11 Nov Baradar approved an action plan for special economic zones in Kabul, Balkh, Nangarhar, Kandahar, Herat, Paktia and Kunduz, commerce ministry to find land (DID Press, 12 Nov). No text, rates, timetable or figures published for any of it. Unverified detail not used: AFN component figures for tax 56.8bn, customs 28.6bn, non-tax 57.2bn, total 143.5bn."
+    },
+    {
+     "slug": "water-security",
+     "theme": "water-climate",
+     "kind": "new",
+     "headline": "Afghanistan is spending water it cannot put back",
+     "gist": "Special focus chapter 'Water for Recovery and Sustainability' in the November 2026 Development Update. About 4.9 billion cubic metres of freshwater reserves lost annually since 2003, declines recorded in all 34 provinces; satellite gravimetry (GRACE/GRACE-FO), not ground measurement. Kabul groundwater extracted at nearly four times natural recharge; more than 120,000 unregulated boreholes taking about 127 million cubic metres a year (KabulNow). Agriculture more than 95% of withdrawals, 33% of GDP, 46% of employment. Drought cut annual GDP per capita growth by 0.23 percentage points on average 1994-2024. In 2024, 31% had safely managed drinking water, 11% practised open defecation, nearly half of households lacked basic handwashing with soap. ODA for water supply and sanitation fell from $129m in 2011 to $26m in 2024, about -80%. Framing 'water for people, water for food, water for the planet'; recommendations include restoring WASH services, canal and karez rehabilitation, aquifer protection, clarifying who owns groundwater policy, and working through mirabs. Figures 41, 43 and 48 and Table 2 (cost of WASH-attributable disease) were not read and remain unquoted."
+    },
+    {
+     "slug": "hunger-figures",
+     "theme": "aid",
+     "kind": "followup",
+     "headline": "Two forecasts of this winter's hunger, ten million apart",
+     "gist": "The IPC and FEWS NET now differ by roughly a factor of two and the World Bank has sided with the IPC. IPC (13 Oct analysis): 15.9m Phase 3+ Sept-Oct 2026 (32%), projected 19.2m (38%) Nov 2026-Apr 2027 including about 5m in Phase 4. FEWS NET Food Security Outlook October 2026-May 2027, information as of 23 Oct, expects people needing food assistance to peak at 9.0-9.99m between February and April and classifies NO Afghan area above Phase 3, current or projected; it does not cite the IPC figures. FEWS NET published nothing in November. Not identical metrics, but the absence of any Phase 4 area is a real severity difference. World Bank on 17 Nov used the IPC numbers. WFP emergency page: 19.2m (about 40%), ~5m emergency, reaching about 2m a month against 4m last winter, $540m needed through January. Money: 17 Nov Tom Fletcher released $18m from CERF for about 824,000 people across seven projects, part of a $48m package with $30m from the Afghanistan Humanitarian Fund; Bruno Lemarquis quoted. 2026 appeal $1.7bn for 17.5m people reported at 33.88% funded (KabulNow), with 8am giving 32% ($550m by October) and Khaama about 21% as recorded 13 Nov; none carries a checkable as-of date. Also 21 Nov: ANDMA and ACTED signed a $3,166,573 cash agreement for Daikundi, Badakhshan and nationwide caseloads."
+    }
+   ],
+   "visuals": [
+    "population, real economy and real output per person indexed to FY2020 = 100 across nine fiscal years, three-line index chart with direct end labels and a projection divider",
+    "the per-head fraction drawn as a fraction: output on top, people underneath, with returns from Iran and Pakistan feeding the denominator as both a share and a worker, and the three competing population estimates annotated beside it",
+    "contributions to 2026 growth in percentage points, diverging horizontal bars with services negative and a total rule beneath"
+   ],
+   "watch": [
+    {
+     "text": "Whether Islam Qala actually runs 24 hours. On 18 November Afghanistan and Iran agreed to link their customs systems, open Islam Qala round the clock from the following Saturday, raise vehicle movements and abolish lorry entry fees; on 15 November the finance minister agreed in Tehran to expand Abu Nasr Farahi, Dogharoon, Mahirud and Milak. Iranian transit was about $86m in September against roughly $125m a month before February. An implemented agreement shows up in the monthly transit numbers",
+     "due": "2027-01-10"
+    },
+    {
+     "text": "Which hunger forecast proves right. The lean season runs to April and the first readings land in December and January. Watch the WFP market reports underneath the forecasts: days of work found per week (1.9 in early November) and the kilos of flour a day's wage buys (9.6). Falling days favour the IPC's 19.2m; steady work and cheap wheat favour FEWS NET's 9-10m",
+     "due": "2027-01-31"
+    },
+    {
+     "text": "Whether the foreign investment policy and the fixed-tax-at-customs proposal of 9 November come back signed from Kandahar, whether the seven special economic zones get land identified, and whether letting importers pay a set sum at customs stops customs receipts falling",
+     "due": "2027-01-17"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "world-bank-adu",
+     "question": "Does output per person actually turn positive in FY2027 as projected (+0.6%), and does anyone explain the population series jumping from 42.6m to 47.3m in a single year? Watch for the Spring 2027 Development Update and the next Afghanistan Economic Monitor; the latest Monitor is still 30 September 2026",
+     "next_check": "2027-01-24"
+    },
+    {
+     "slug": "state-revenue",
+     "question": "Do customs duties keep falling from -16.9%, does total domestic revenue hold its 10.2% growth into the second half of the fiscal year, and is any text published for the foreign investment policy, the fixed-tax-at-customs scheme or the seven special economic zones? The state cannot borrow, so a grant shortfall has to appear as a spending cut within the year",
+     "next_check": "2027-01-17"
+    },
+    {
+     "slug": "water-security",
+     "question": "Does any metering, licensing or managed-recharge scheme start in Kabul, where 120,000-plus unregulated boreholes pump at four times recharge? Does water and sanitation aid recover from $26m, and does the winter snowpack change the 4.9bn cubic metre annual drawdown? Also unresolved from the earlier Kabul water thread: the Panjshir pipeline past survey stage, and whether Shahtoot restarts",
+     "next_check": "2027-01-10"
+    },
+    {
+     "slug": "hunger-figures",
+     "question": "Does the IPC's 19.2m or FEWS NET's 9-10m prove closer once December and January market data land? Does FEWS NET publish a November or December update and does it ever address the gap? Does the 2026 appeal, around a third funded, move before the worst of the winter, and is a 2027 appeal published?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "iran-trade-mission",
+     "question": "Still no banking mechanism behind the 28 private-sector MoUs of 10 October worth $451.8m. Two ministerial meetings in Tehran this month (15 and 18 November) produced customs-integration and round-the-clock-crossing commitments but no payment channel. Does a correspondent relationship, joint bank or rial-afghani window appear?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "russia-trade",
+     "question": "Fifteen memorandums worth $103m were signed in Kabul on 12 November during a visit by Russian Deputy PM Alexei Overchuk with about 70 business representatives: Russian medicines, wheat, flour and cooking oil in, Afghan pomegranates out, plus an energy MoU with no financial detail. Bilateral trade was over $349m in the first eight months of 2026 per Overchuk. No company named, no timetable, no payment mechanism. Does any of it become a shipment? Note Inteco's May 2025 oil agreement has never been confirmed as drilling",
+     "next_check": "2027-01-10"
+    },
+    {
+     "slug": "opium-economy",
+     "question": "UNODC has still published no satellite dates, coordinates or error margins, and the interior ministry no eradication data, four weeks after the 29 October survey put poppy at 43,300 ha. Does the 2027 planting season expand, and does $500/kg hold?",
+     "next_check": "2026-12-06"
+    },
+    {
+     "slug": "pakistan-detentions",
+     "question": "Reconcile the series before using them. UNHCR-IOM Pakistan Flash Update #119 (16 Nov, covering to 7 Nov) gives 796 arrests in 1-7 November, 809 deportations within 4,662 returns, and 2,758,958 cumulative returns since 15 Sept 2023. The UNHCR portal as of 7 Nov gives 1,409,580 returns in 2026 and 637,570 deportations (Iran 564,800, Pakistan 71,300) — but a joint update through 17 October gave 85,821 Pakistan deportations, a higher number for an earlier date. Different counts, do not blend",
+     "next_check": "2026-12-13"
+    },
+    {
+     "slug": "winter-harvest-weather",
+     "question": "FEWS NET still expects above-average precipitation and an above-average winter wheat area; the 2026 harvest came in at 5.15m tonnes, +13.4%. Does the rain arrive, does planting happen, and the Bank now flags post-escalation fertiliser prices as a significant risk for 2027",
+     "next_check": "2026-12-13"
+    },
+    {
+     "slug": "iran-deportations",
+     "question": "Monthly returnee and deportation counts. IOM flow monitoring for 25 Oct-7 Nov recorded 95,489 movements into Afghanistan (Iran 68%, Pakistan 32%) against 44,899 out; Islam Qala 40.5%, Milak 25.7%, Spin Boldak 17.6%. IOM warns these are movements, not unique people. Does the pace keep easing through winter, and does the Bank's 'more than 6m since 2024' reconcile with the agencies' series?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "banking-isolation",
+     "question": "Does any Afghan bank regain a correspondent relationship, does the Asia/Pacific Group on Money Laundering restore Afghanistan's active status, and does the $4.2bn Swiss trust move? One outlet now reports the state-owned National Bank of Pakistan as the last Pakistani bank in the country. Afghan and Indian traders signed $250m of agreements in New Delhi on 20 November including arrangements with several private Afghan banks — worth checking what those arrangements actually are",
+     "next_check": "2027-01-31"
+    },
+    {
+     "slug": "azizi-energy",
+     "question": "Three weeks on, still no contract text, no second source for the 75% state share and 15% royalty, no construction and no commissioned megawatt. Does the $275m appear as capital spending? Note Xinhua and Amu both carried the 4 November signing without the revenue-share figures, and Amu says the ministry summary did not specify the state's share",
+     "next_check": "2027-02-07"
+    },
+    {
+     "slug": "ghazni-industry",
+     "question": "Do Afghan manufacturers get the electricity, industrial land and import tariffs they asked for? The seven special economic zones approved on 11 November are the new test alongside the Shorandam cement plant's later phases",
+     "next_check": "2027-01-17"
+    },
+    {
+     "slug": "mining-pipeline",
+     "question": "Of about 350 active contracts and 44 large-scale projects, which ones pay? No Delta International Energy field work reported in Herat or Badghis. Minerals earned $32.1m of six-month exports. Baradar invited Russian firms into mining on 12 November without naming a deposit, and the commerce minister was in Tanzania 19-21 November meeting Kenya's mining minister with nothing signed",
+     "next_check": "2027-02-15"
+    },
+    {
+     "slug": "trade-balance",
+     "question": "The Bank puts April-September exports down 15.1% and imports up 2.2%, with 97% of imports now arriving via Central Asia and Iran and fresh fruit and vegetables losing almost 90% of volume. Does any export line other than fruit, medicinal plants and pine nuts grow, and does the state publish matching customs revenue?",
+     "next_check": "2026-12-20"
+    }
+   ],
+   "threads_closed": [
+    "casa-1000",
+    "china-rail-freight",
+    "kabul-water",
+    "bank-alfalah-exit",
+    "un-aid-funding"
+   ],
+   "explainer": {
+    "area": "earn-and-spend",
+    "topic": "The denominator: what GDP is and why it is held at fixed 2015 prices; what output per person is and what it is not (production spread on paper, not income, and nobody receives the $342); the division itself, 1.030 over 1.066 giving a 3.4% fall so an economy can grow while every share shrinks; why the denominator grew 6.6% — not births but more than 6m returns from Iran and Pakistan since 2024, taking the Bank's series from 42.6m to 47.3m to 50.4m; what a returning worker does to a household, counted once as a share and once in a labour market offering 1.9 days of work a week, about 300 afghanis a day buying 9.6 kg of the cheapest flour against a 1,650-afghani 49 kg sack in Kabul, with the Tehran remittance stopped and remittances down from 17.8% to a projected 14.1% of GDP; why the growth itself does not hire, agriculture giving 2.6 of the 3.0 points while services shrank 0.7 and agriculture employs 46% of Afghans by the day; and the honest part — no census since 1979, the Bank's own series jumping 42.6m to 47.3m in one year, the agriculture ministry assuming 37.2m and the IPC about 50.5m, so swapping denominators moves output per head by more than a third and the $342 is a marker rather than a measurement, while the three-year direction is reliable because the method is constant"
+   },
+   "url": "https://markfaizi.dev/kabulledger/2026-11-22"
   }
  ],
  "threads": [
   {
    "slug": "azizi-energy",
-   "question": "Does any Azizi project in Afghanistan generate a commissioned megawatt or produce gas? Is the 75% gas share and 15% royalty confirmed by a second source or a published contract? Does the $275m appear as actual capital spending rather than a 30-year pledge?",
+   "question": "Three weeks on, still no contract text, no second source for the 75% state share and 15% royalty, no construction and no commissioned megawatt. Does the $275m appear as capital spending? Note Xinhua and Amu both carried the 4 November signing without the revenue-share figures, and Amu says the ministry summary did not specify the state's share",
    "status": "open",
    "opened": "2026-11-08",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-22",
    "next_check": "2027-02-07"
   },
   {
    "slug": "bank-alfalah-exit",
    "question": "Does Ghazanfar Bank's purchase of Bank Alfalah's Kabul and Herat book change anything Afghan savers or borrowers can use? Is any foreign-parented bank still operating in Afghanistan, and is a sale price or a reason ever disclosed?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-08",
    "last_seen": "2026-11-08",
-   "next_check": "2026-12-13"
+   "next_check": "2026-12-13",
+   "closed": "2026-11-22"
   },
   {
    "slug": "banking-isolation",
-   "question": "Does any Afghan bank regain a correspondent relationship, does the Asia/Pacific Group on Money Laundering restore Afghanistan's active status, and does the $4.2bn Swiss trust move? Bank Alfalah's exit on 5 November removes one of the few foreign-parented institutions inside the system. Baseline: banking assets $3.5bn Dec 2025, private credit 2.5% of GDP, banks financing 0.28% of firm investment",
+   "question": "Does any Afghan bank regain a correspondent relationship, does the Asia/Pacific Group on Money Laundering restore Afghanistan's active status, and does the $4.2bn Swiss trust move? One outlet now reports the state-owned National Bank of Pakistan as the last Pakistani bank in the country. Afghan and Indian traders signed $250m of agreements in New Delhi on 20 November including arrangements with several private Afghan banks — worth checking what those arrangements actually are",
    "status": "open",
    "opened": "2026-11-01",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-22",
    "next_check": "2027-01-31"
   },
   {
@@ -998,18 +1241,20 @@
   {
    "slug": "casa-1000",
    "question": "Is a wheeling-fee payment mechanism with Pakistan ever published, is the 70% v 75% progress gap explained, and does the Afghan section hold its March 2028 date?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-18",
    "last_seen": "2026-11-08",
-   "next_check": "2027-01-31"
+   "next_check": "2027-01-31",
+   "closed": "2026-11-22"
   },
   {
    "slug": "china-rail-freight",
    "question": "Did the Shandong train reach Hairatan around 10 November, does a regular service emerge, is a freight rate published, and do Afghan goods travel back east?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-25",
    "last_seen": "2026-11-08",
-   "next_check": "2026-11-22"
+   "next_check": "2026-11-22",
+   "closed": "2026-11-22"
   },
   {
    "slug": "climate-finance",
@@ -1031,10 +1276,10 @@
   },
   {
    "slug": "ghazni-industry",
-   "question": "Do Afghan manufacturers get the electricity, industrial land and import tariffs they asked for, and does domestic industry show up anywhere in the trade or revenue figures? Watch the Shorandam cement plant's later phases as the test case",
+   "question": "Do Afghan manufacturers get the electricity, industrial land and import tariffs they asked for? The seven special economic zones approved on 11 November are the new test alongside the Shorandam cement plant's later phases",
    "status": "open",
    "opened": "2026-11-08",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-22",
    "next_check": "2027-01-17"
   },
   {
@@ -1048,35 +1293,36 @@
   },
   {
    "slug": "hunger-figures",
-   "question": "Does the 19.2m / 5m winter projection hold? UNICEF repeated the 19.2m figure on 4 November. Does FEWS NET, whose September-January key message update is milder (Crisis in Daykundi, Faryab, Ghor, Badakhshan, Nimroz, Kunar plus urban centres, above-average precipitation and crop production), converge with the IPC?",
+   "question": "Does the IPC's 19.2m or FEWS NET's 9-10m prove closer once December and January market data land? Does FEWS NET publish a November or December update and does it ever address the gap? Does the 2026 appeal, around a third funded, move before the worst of the winter, and is a 2027 appeal published?",
    "status": "open",
    "opened": "2026-10-04",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-11-22"
+   "last_seen": "2026-11-22",
+   "next_check": "2026-12-20"
   },
   {
    "slug": "iran-deportations",
-   "question": "Monthly returnee and deportation counts from Iran and Pakistan. Latest: 1,366,140 total returns to Afghanistan in 2026 and 619,030 deportations to 24 October (UNHCR/IOM), of which Iran 547,100 (88.4%) and Pakistan 70,500; UNHCR's Returns Emergency Response #57 of 6 November puts Pakistan returns at 724,600 to 31 October with 71,300 deportations and 202,800 UNHCR-assisted. Does the pace keep easing through winter?",
+   "question": "Monthly returnee and deportation counts. IOM flow monitoring for 25 Oct-7 Nov recorded 95,489 movements into Afghanistan (Iran 68%, Pakistan 32%) against 44,899 out; Islam Qala 40.5%, Milak 25.7%, Spin Boldak 17.6%. IOM warns these are movements, not unique people. Does the pace keep easing through winter, and does the Bank's 'more than 6m since 2024' reconcile with the agencies' series?",
    "status": "open",
    "opened": "2026-09-27",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-12-06"
+   "last_seen": "2026-11-22",
+   "next_check": "2026-12-20"
   },
   {
    "slug": "iran-trade-mission",
-   "question": "28 private-sector MoUs worth $451.8m signed 10 October, still no banking mechanism. A Kandahar delegation under Kamaluddin Tawhid met Iranian counterpart Mahmoud Seyadat on 8 November raising foreign-exchange obligations, driver visas and freight movement through Iran. Does a correspondent relationship, joint bank or rial-afghani window appear, and do Islam Qala and Nimroz run around the clock?",
+   "question": "Still no banking mechanism behind the 28 private-sector MoUs of 10 October worth $451.8m. Two ministerial meetings in Tehran this month (15 and 18 November) produced customs-integration and round-the-clock-crossing commitments but no payment channel. Does a correspondent relationship, joint bank or rial-afghani window appear?",
    "status": "open",
    "opened": "2026-10-11",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-12-06"
+   "last_seen": "2026-11-22",
+   "next_check": "2026-12-20"
   },
   {
    "slug": "kabul-water",
    "question": "Does the Panjshir pipeline move past survey stage, does Shahtoot restart, and what does the winter recharge do to the water table?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-11",
    "last_seen": "2026-11-08",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-11-22"
   },
   {
    "slug": "kazakh-grain",
@@ -1098,19 +1344,19 @@
   },
   {
    "slug": "mining-pipeline",
-   "question": "Of about 350 active contracts and 44 large-scale projects, which ones actually pay? No Delta International Energy field work has been reported in Herat or Badghis a week on. Watch for named counterparties on the four exhibition MoUs, and whether minerals exceed the $32.1m of six-month exports. Note for any future explainer: mining has no line of its own in the World Bank's revenue tables, and the last published ministry collection figure is AFN 13.2bn from August 2022",
+   "question": "Of about 350 active contracts and 44 large-scale projects, which ones pay? No Delta International Energy field work reported in Herat or Badghis. Minerals earned $32.1m of six-month exports. Baradar invited Russian firms into mining on 12 November without naming a deposit, and the commerce minister was in Tanzania 19-21 November meeting Kenya's mining minister with nothing signed",
    "status": "open",
    "opened": "2026-11-01",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-22",
    "next_check": "2027-02-15"
   },
   {
    "slug": "opium-economy",
-   "question": "Still unanswered a week on: UNODC has published no satellite dates, coordinates or error margins, and the interior ministry no eradication data. Does the 2027 planting season, decided this month, expand on 43,300 hectares, and does the $500/kg price hold?",
+   "question": "UNODC has still published no satellite dates, coordinates or error margins, and the interior ministry no eradication data, four weeks after the 29 October survey put poppy at 43,300 ha. Does the 2027 planting season expand, and does $500/kg hold?",
    "status": "open",
    "opened": "2026-11-01",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-11-29"
+   "last_seen": "2026-11-22",
+   "next_check": "2026-12-06"
   },
   {
    "slug": "pakistan-border-closure",
@@ -1123,11 +1369,11 @@
   },
   {
    "slug": "pakistan-detentions",
-   "question": "Do arrests in Pakistan keep easing? UNHCR's #57 prints a cumulative arrest and detention figure near 139,311 as of 31 October, against 86,644 to 17 October — the jump is unexplained and the breakdown unclear, so the series needs reconciling before use",
+   "question": "Reconcile the series before using them. UNHCR-IOM Pakistan Flash Update #119 (16 Nov, covering to 7 Nov) gives 796 arrests in 1-7 November, 809 deportations within 4,662 returns, and 2,758,958 cumulative returns since 15 Sept 2023. The UNHCR portal as of 7 Nov gives 1,409,580 returns in 2026 and 637,570 deportations (Iran 564,800, Pakistan 71,300) — but a joint update through 17 October gave 85,821 Pakistan deportations, a higher number for an earlier date. Different counts, do not blend",
    "status": "open",
    "opened": "2026-10-25",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-11-29"
+   "last_seen": "2026-11-22",
+   "next_check": "2026-12-13"
   },
   {
    "slug": "pine-nuts",
@@ -1149,19 +1395,42 @@
   },
   {
    "slug": "russia-trade",
-   "question": "Moscow's envoy said on 17 October that trade doubled in the first half of 2026, against the +150% seven-month figure reported on 7 October. Do the Russian and Afghan figures converge, and does 2026 land near $815m?",
-   "status": "closed",
+   "question": "Fifteen memorandums worth $103m were signed in Kabul on 12 November during a visit by Russian Deputy PM Alexei Overchuk with about 70 business representatives: Russian medicines, wheat, flour and cooking oil in, Afghan pomegranates out, plus an energy MoU with no financial detail. Bilateral trade was over $349m in the first eight months of 2026 per Overchuk. No company named, no timetable, no payment mechanism. Does any of it become a shipment? Note Inteco's May 2025 oil agreement has never been confirmed as drilling",
+   "status": "open",
    "opened": "2026-10-11",
-   "last_seen": "2026-10-18",
-   "next_check": "2027-02-15",
-   "closed": "2026-11-01"
+   "last_seen": "2026-11-22",
+   "next_check": "2027-01-10"
+  },
+  {
+   "slug": "russia-trade-mission",
+   "question": "Do any of the 15 memoranda worth $103m become shipments, and is a payment channel with Russia ever named? Can the $349m eight-month trade figure be corroborated by a source other than Overchuk? Do the fertiliser plants, oil refineries or a Russian-built economic zone get past invitation?",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2026-12-20"
+  },
+  {
+   "slug": "special-economic-zones",
+   "question": "Does the Ministry of Industry and Commerce ever publish land parcels, incentives or a timetable for the seven zones, and is the 9 November foreign investment policy published in full? Does any zone see ground broken, and does the 2022 precedent of converting military bases repeat as another unbuilt announcement?",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2026-12-13"
+  },
+  {
+   "slug": "state-revenue",
+   "question": "Do customs duties keep falling from -16.9%, does total domestic revenue hold its 10.2% growth into the second half of the fiscal year, and is any text published for the foreign investment policy, the fixed-tax-at-customs scheme or the seven special economic zones? The state cannot borrow, so a grant shortfall has to appear as a spending cut within the year",
+   "status": "open",
+   "opened": "2026-11-22",
+   "last_seen": "2026-11-22",
+   "next_check": "2027-01-17"
   },
   {
    "slug": "trade-balance",
-   "question": "Do exports keep falling below the $598.5m half-year figure, does the state publish matching customs revenue, and does any export line other than fruit and medicinal plants grow? Pine nuts at $72m over seven months are the first candidate",
+   "question": "The Bank puts April-September exports down 15.1% and imports up 2.2%, with 97% of imports now arriving via Central Asia and Iran and fresh fruit and vegetables losing almost 90% of volume. Does any export line other than fruit, medicinal plants and pine nuts grow, and does the state publish matching customs revenue?",
    "status": "open",
    "opened": "2026-11-01",
-   "last_seen": "2026-11-08",
+   "last_seen": "2026-11-22",
    "next_check": "2026-12-20"
   },
   {
@@ -1175,19 +1444,44 @@
   },
   {
    "slug": "un-aid-funding",
-   "question": "OCHA's monitoring report to 31 August, reported 3 November, shows $512.9m against $1.71bn (70% unfunded), 9.3m of 17.5m targeted reached, shelter at 6% of $160.3m and WASH at 12%, while OCHA's own country page displays about 9% coverage and a $1.6bn gap. Which figure is right, does either carry an as-of date, and does lean-season funding move before the winter bites?",
-   "status": "open",
+   "question": "Where does 2026 close against the $1.71bn ask, and what does the 2027 plan request? Does the $560.7m / $570m discrepancy resolve into one audited figure, and do any of the 700 closed health facilities reopen?",
+   "status": "closed",
    "opened": "2026-09-27",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-12-06"
+   "last_seen": "2026-11-15",
+   "next_check": "2027-01-10",
+   "closed": "2026-11-22"
+  },
+  {
+   "slug": "water-security",
+   "question": "Does any metering, licensing or managed-recharge scheme start in Kabul, where 120,000-plus unregulated boreholes pump at four times recharge? Does water and sanitation aid recover from $26m, and does the winter snowpack change the 4.9bn cubic metre annual drawdown? Also unresolved from the earlier Kabul water thread: the Panjshir pipeline past survey stage, and whether Shahtoot restarts",
+   "status": "open",
+   "opened": "2026-11-22",
+   "last_seen": "2026-11-22",
+   "next_check": "2027-01-10"
+  },
+  {
+   "slug": "winter-fuel-demand",
+   "question": "Do firewood and coal volumes stay collapsed through the cold months, and does the kharwar price fall as sellers chase absent buyers? One unverified outlet reported a drop of up to 3,000 afghanis a kharwar; a readable second source would settle it. Watch for cold-weather mortality or displacement reporting that follows unheated households.",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2026-12-13"
   },
   {
    "slug": "winter-harvest-weather",
-   "question": "FEWS NET still expects above-average precipitation and an above-average winter wheat area. Does the rain arrive, and does planting happen with urea up 23%?",
+   "question": "FEWS NET still expects above-average precipitation and an above-average winter wheat area; the 2026 harvest came in at 5.15m tonnes, +13.4%. Does the rain arrive, does planting happen, and the Bank now flags post-escalation fertiliser prices as a significant risk for 2027",
    "status": "open",
    "opened": "2026-09-27",
-   "last_seen": "2026-11-08",
-   "next_check": "2026-11-29"
+   "last_seen": "2026-11-22",
+   "next_check": "2026-12-13"
+  },
+  {
+   "slug": "world-bank-adu",
+   "question": "Does output per person actually turn positive in FY2027 as projected (+0.6%), and does anyone explain the population series jumping from 42.6m to 47.3m in a single year? Watch for the Spring 2027 Development Update and the next Afghanistan Economic Monitor; the latest Monitor is still 30 September 2026",
+   "status": "open",
+   "opened": "2026-11-22",
+   "last_seen": "2026-11-22",
+   "next_check": "2027-01-24"
   }
  ]
 }

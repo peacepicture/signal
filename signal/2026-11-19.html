@@ -1,0 +1,733 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 19 November</title>
+<meta name="description" content="Anthropic raised $81.3 billion on Wednesday by selling shares, not by borrowing. Hours earlier, two central banks had warned about everything the rest of the industry has borrowed.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-11-19">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 19 November">
+<meta property="og:description" content="Anthropic raised $81.3 billion on Wednesday by selling shares, not by borrowing. Hours earlier, two central banks had warned about everything the rest of the industry has borrowed.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-11-19">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-11-19">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Signal — 19 November</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single-column editorial broadsheet. Masthead band, mono tape strip,
+   four argued sections on a 34rem measure, HTML/SVG hybrid charts, diary tail. */
+:root{
+  --paper:#EDEAE7;
+  --paper-2:#E3DFDB;
+  --ink:#17110F;
+  --ink-2:#4A403C;
+  --ink-3:#6E625D;
+  --rule:#C9C2BB;
+  --accent:#8E1F2F;
+  --second:#1F5A5A;
+  --font-display:"TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body:"Newsreader",Georgia,"Times New Roman",serif;
+  --font-quote:"Bodoni Moda","Didot","Hoefler Text",Georgia,serif;
+  --font-mono:"IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --paper:#141110;
+    --paper-2:#1E1A18;
+    --ink:#EDE7E3;
+    --ink-2:#BFB5AF;
+    --ink-3:#9A8F89;
+    --rule:#3A332F;
+    --accent:#D96076;
+    --second:#5AAFAB;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#141110;
+  --paper-2:#1E1A18;
+  --ink:#EDE7E3;
+  --ink-2:#BFB5AF;
+  --ink-3:#9A8F89;
+  --rule:#3A332F;
+  --accent:#D96076;
+  --second:#5AAFAB;
+  color-scheme:dark;
+}
+
+/* TimeBurner is not served by Google Fonts. Drop a base64 face in here to make
+   the wordmark and headlines render everywhere; the stack above covers the rest.
+@font-face{
+  font-family:"TimeBurner";
+  src:url(data:font/woff2;base64,PASTE_HERE) format("woff2");
+  font-weight:400 700; font-display:swap;
+}
+*/
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:19px;
+  line-height:1.63;
+  font-synthesis-weight:none;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:752px;
+  margin:0 auto;
+  padding-left:max(16px,env(safe-area-inset-left,0px));
+  padding-right:max(16px,env(safe-area-inset-right,0px));
+}
+.measure{max-width:34rem}
+p{margin:0 0 1.05em}
+a{color:inherit;text-decoration:none;border-bottom:1px solid var(--accent)}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* ---------- masthead ---------- */
+header.mast{
+  border-bottom:3px solid var(--ink);
+  padding-block:30px 14px;
+}
+.wordmark{
+  display:flex;align-items:center;gap:14px;
+}
+.wordmark svg{flex:0 0 auto;display:block}
+h1.logo{
+  font-family:var(--font-display);
+  font-weight:700;
+  font-size:clamp(3.1rem,13vw,5.4rem);
+  line-height:.86;
+  letter-spacing:.012em;
+  margin:0;
+  text-transform:uppercase;
+}
+.standfirst{
+  display:flex;flex-wrap:wrap;gap:6px 18px;
+  margin-top:16px;
+  font-family:var(--font-mono);
+  font-size:13px;
+  letter-spacing:.055em;
+  text-transform:uppercase;
+  color:var(--ink-3);
+}
+.standfirst b{color:var(--ink-2);font-weight:500}
+
+/* ---------- tape ---------- */
+.tape{
+  border-bottom:1px solid var(--rule);
+  padding-block:14px 16px;
+}
+.tape-h{
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3);margin-bottom:10px;
+}
+.tape-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(118px,1fr));
+  gap:13px 18px;
+}
+.tk{display:flex;flex-direction:column;gap:1px;min-width:0}
+.tk .k{
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.07em;
+  text-transform:uppercase;color:var(--ink-3);
+}
+.tk .v{
+  font-family:var(--font-mono);font-size:17px;font-weight:500;
+  font-variant-numeric:tabular-nums;letter-spacing:-.01em;
+}
+.tk .d{font-family:var(--font-mono);font-size:12px;font-variant-numeric:tabular-nums}
+.dn{color:var(--accent)}
+.up{color:var(--second)}
+.tape-note{
+  margin-top:13px;font-family:var(--font-mono);font-size:12px;line-height:1.5;
+  color:var(--ink-3);
+}
+
+/* ---------- lede ---------- */
+.lede-block{padding-block:30px 6px}
+p.lede{
+  font-family:var(--font-quote);
+  font-style:italic;
+  font-size:clamp(1.42rem,5.2vw,1.95rem);
+  line-height:1.3;
+  margin:0 0 .72em;
+  text-wrap:balance;
+}
+.lede-body{color:var(--ink-2)}
+
+/* ---------- since ---------- */
+.since{
+  border-top:1px solid var(--rule);
+  border-bottom:1px solid var(--rule);
+  padding-block:20px;
+  margin-block:14px 0;
+}
+.since h2{
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--accent);margin:0 0 14px;font-weight:500;
+}
+.since ul{margin:0;padding:0;list-style:none;display:grid;gap:11px}
+.since li{
+  font-size:17px;line-height:1.5;color:var(--ink-2);
+  padding-left:19px;position:relative;
+}
+.since li::before{
+  content:"";position:absolute;left:0;top:.62em;
+  width:9px;height:1px;background:var(--accent);
+}
+
+/* ---------- sections ---------- */
+section{padding-block:38px 6px}
+.sec-head{display:flex;align-items:center;gap:12px;margin-bottom:26px}
+.sec-head svg{flex:0 0 auto;display:block}
+.sec-head h2{
+  font-family:var(--font-display);
+  font-size:clamp(1.55rem,5.6vw,2.15rem);
+  line-height:1.05;margin:0;font-weight:700;letter-spacing:.005em;
+}
+.num{
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.1em;
+  color:var(--ink-3);
+}
+
+article{
+  padding-block:0 30px;
+  border-bottom:1px solid var(--rule);
+  margin-bottom:30px;
+}
+article:last-of-type{border-bottom:0;margin-bottom:0}
+.kicker{
+  font-family:var(--font-mono);font-size:12px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--ink-3);display:block;margin-bottom:9px;
+}
+.kicker.fup{color:var(--accent)}
+h3{
+  font-family:var(--font-display);
+  font-size:clamp(1.42rem,5.1vw,1.78rem);
+  line-height:1.15;margin:0 0 .6em;font-weight:700;
+  text-wrap:balance;letter-spacing:.004em;
+}
+.src{
+  font-family:var(--font-mono);font-size:12.5px;line-height:1.6;
+  color:var(--ink-3);margin:0;
+}
+.src a{border-bottom:1px solid var(--rule)}
+.src a:hover{border-bottom-color:var(--accent)}
+
+/* ---------- pull quote ---------- */
+blockquote{
+  margin:1.4em 0;padding-left:20px;
+  border-left:3px solid var(--accent);
+  font-family:var(--font-quote);font-style:italic;
+  font-size:clamp(1.18rem,4.4vw,1.42rem);line-height:1.34;color:var(--ink);
+}
+blockquote cite{
+  display:block;margin-top:.6em;font-family:var(--font-mono);font-style:normal;
+  font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);
+}
+
+/* ---------- figures ---------- */
+figure{
+  margin:1.6em 0;padding:20px 18px 18px;
+  background:var(--paper-2);
+  border:1px solid var(--rule);
+}
+.fig-t{
+  font-family:var(--font-display);font-size:clamp(1.08rem,4.1vw,1.26rem);
+  line-height:1.2;font-weight:700;margin:0 0 4px;
+}
+.fig-s{
+  font-family:var(--font-mono);font-size:12.5px;line-height:1.55;
+  color:var(--ink-3);margin:0 0 20px;
+}
+figcaption{
+  font-family:var(--font-mono);font-size:12.5px;line-height:1.55;
+  color:var(--ink-3);margin-top:16px;
+}
+.plot{position:relative;width:100%;height:268px}
+.plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.dot{
+  position:absolute;width:11px;height:11px;border-radius:50%;
+  transform:translate(-50%,50%);background:var(--accent);
+  box-shadow:0 0 0 2px var(--paper-2);
+}
+.dot.old{background:var(--ink-3);width:9px;height:9px}
+.dot.hollow{
+  background:var(--paper-2);border:2.5px solid var(--accent);
+  width:12px;height:12px;
+}
+.dot.sol{background:var(--second)}
+.plab{
+  position:absolute;transform:translateY(50%);
+  font-family:var(--font-mono);font-size:12.5px;line-height:1.1;
+  white-space:nowrap;color:var(--accent);
+}
+.plab.r{text-align:right}
+.plab b{font-weight:500;font-variant-numeric:tabular-nums}
+.ylab,.xlab{
+  position:absolute;font-family:var(--font-mono);font-size:12px;
+  color:var(--ink-3);font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.ylab{left:0;transform:translateY(50%)}
+.xlab{bottom:-22px;transform:translateX(-50%)}
+.xlab.first{left:0;transform:none}
+.xlab.last{left:auto;right:0;transform:none}
+.key{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:8px 26px;margin-top:30px;
+  border-top:1px solid var(--rule);padding-top:15px;
+}
+.key div{
+  font-family:var(--font-mono);font-size:12.5px;color:var(--ink-3);
+  display:flex;gap:8px;align-items:baseline;
+  font-variant-numeric:tabular-nums;white-space:nowrap;
+}
+.key .nm{flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.key .vl{flex:0 0 auto;color:var(--ink-2)}
+.key i.on{background:var(--accent)}
+.key i{
+  flex:0 0 auto;width:8px;height:8px;border-radius:50%;
+  background:var(--ink-3);transform:translateY(-2px);
+}
+
+/* ---------- diary ---------- */
+.diary{border-top:3px solid var(--ink);padding-block:34px 10px}
+.diary h2{
+  font-family:var(--font-display);font-size:clamp(1.5rem,5.4vw,2rem);
+  margin:0 0 22px;font-weight:700;
+}
+.dl{display:grid;gap:15px;margin:0;padding:0;list-style:none}
+.dl li{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:start}
+.dl .dd{
+  font-family:var(--font-mono);font-size:12.5px;letter-spacing:.05em;
+  text-transform:uppercase;color:var(--accent);padding-top:.3em;
+}
+.dl .dt{font-size:17px;line-height:1.5;color:var(--ink-2)}
+
+footer{
+  border-top:1px solid var(--rule);margin-top:34px;padding-block:22px 40px;
+  font-family:var(--font-mono);font-size:12.5px;line-height:1.65;color:var(--ink-3);
+}
+footer b{color:var(--ink-2);font-weight:500}
+
+@media (max-width:560px){
+  body{font-size:18px;line-height:1.6}
+  .standfirst{font-size:12px;gap:5px 14px}
+  .tape-h,.tape-note,.src,.fig-s,figcaption,.kicker,blockquote cite,
+  .key div,.ylab,.xlab,.num,footer,.dl .dd{font-size:12px}
+  .tk .k,.tk .d{font-size:12px}
+  .tk .v{font-size:17px}
+  .plab{font-size:12px}
+  .since li,.dl .dt{font-size:16.5px}
+  .plot{height:244px}
+  .dl li{grid-template-columns:76px 1fr;gap:11px}
+  .xlab.hide-sm{display:none}
+  figure{padding:17px 15px 15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<div class="wrap">
+
+<header class="mast">
+  <div class="wordmark">
+    <svg width="46" height="46" viewBox="0 0 46 46" role="img" aria-label="Signal broadcast mark">
+      <g fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round">
+        <path d="M23 36 L23 36"/>
+        <path d="M14.5 31.5a12 12 0 0 1 0-17"/>
+        <path d="M31.5 14.5a12 12 0 0 1 0 17"/>
+        <path d="M8.5 37.5a21 21 0 0 1 0-29"/>
+        <path d="M37.5 8.5a21 21 0 0 1 0 29"/>
+      </g>
+      <circle cx="23" cy="23" r="3.6" fill="var(--ink)"/>
+    </svg>
+    <h1 class="logo">Signal</h1>
+  </div>
+  <div class="standfirst">
+    <span><b>Thursday 19 November 2026</b></span>
+    <span>Technology · AI · Money</span>
+    <span>Covering 16&ndash;19 November</span>
+    <span>Edition 2026-11-19</span>
+  </div>
+</header>
+
+<div class="tape">
+  <div class="tape-h">The tape</div>
+  <div class="tape-grid">
+    <div class="tk"><span class="k">S&amp;P 500</span><span class="v">7,323.63</span><span class="d dn">&minus;0.23% · 5th fall</span></div>
+    <div class="tk"><span class="k">Nasdaq</span><span class="v">24,429.88</span><span class="d up">+0.42%</span></div>
+    <div class="tk"><span class="k">Dow</span><span class="v">50,198.17</span><span class="d dn">&minus;561.25</span></div>
+    <div class="tk"><span class="k">US 10-year</span><span class="v">5.10%</span><span class="d">H.15, 17 Nov</span></div>
+    <div class="tk"><span class="k">Fed funds</span><span class="v">3.88%</span><span class="d">effective</span></div>
+    <div class="tk"><span class="k">Brent</span><span class="v">$91.95</span><span class="d dn">&minus;1.28%</span></div>
+    <div class="tk"><span class="k">WTI</span><span class="v">$83.26</span><span class="d dn">&minus;3.2%</span></div>
+    <div class="tk"><span class="k">Gold</span><span class="v">$3,722.60</span><span class="d dn">&minus;3.27%</span></div>
+    <div class="tk"><span class="k">Bitcoin</span><span class="v">$62,644</span><span class="d dn">&minus;2.7%</span></div>
+    <div class="tk"><span class="k">Dollar index</span><span class="v">103.82</span><span class="d">18-month high</span></div>
+    <div class="tk"><span class="k">Kospi</span><span class="v">4,968.48</span><span class="d dn">&minus;2.6% · 17 Nov</span></div>
+    <div class="tk"><span class="k">UK CPI</span><span class="v">3.6%</span><span class="d">year to October</span></div>
+  </div>
+  <p class="tape-note">Closes for Wednesday 18 November unless marked. Gold is at a 14-month low and the dollar index at its highest since April 2025. Yields from the Federal Reserve's H.15 release; index closes via wire reports; gold is the spot settle.</p>
+</div>
+
+<div class="lede-block">
+  <div class="measure">
+    <p class="lede">Anthropic raised $81.3&nbsp;billion on Wednesday by selling shares, not by borrowing. Hours earlier, two central banks had warned about everything the rest of the industry has borrowed.</p>
+    <div class="lede-body">
+      <p>There is a real difference between the two. Borrow money and you owe it back on a schedule, whatever happens to your business. Raise it from shareholders and you owe them nothing &mdash; only a claim on whatever comes next. For three years the companies building artificial intelligence have used both. Lately they have leaned hard on the first.</p>
+      <p>On Wednesday the Federal Reserve published minutes describing that borrowing as &ldquo;complex and opaque&rdquo;. The European Central Bank said much the same from Frankfurt, the same morning, and used the word &ldquo;circular&rdquo;. Then the largest share sale in history closed, in the same industry, on the same evening.</p>
+      <p>Read together, the week does not say the money has run out. It says the money is changing form &mdash; and that the people lending it have started asking harder questions than the people buying shares.</p>
+    </div>
+  </div>
+</div>
+
+<div class="since">
+  <h2>Since last time</h2>
+  <ul>
+    <li>The Bank of England did raise, to 4%, on 5 November, its first increase in three years. The vote was 8&ndash;1, and the dissent went the other way: Catherine Mann wanted half a point. Andrew Bailey warned the country to expect inflation near 5% by the middle of next year, then added that the rise &ldquo;shouldn't be seen as the first in an inevitable long sequence of hikes&rdquo;.</li>
+    <li>American October payrolls, out on 6 November, came in at 165,000, with unemployment at 4.1%. August and September were revised up by 84,000 between them.</li>
+    <li>We said American October consumer prices would be the first reading in which energy might drag the headline rate down. Two corrections. The figures landed on 10 November, not 13 November. And there is no headline annual rate at all: the government never collected October 2025's prices during last year's shutdown, so there is nothing to compare this October with. Month on month, prices rose 0.4% and energy rose 0.7%. Energy pushed up, not down.</li>
+    <li>Comments on China's draft catalogue of restricted AI exports closed on 15 November. Nothing final has been published, and the commerce ministry has said nothing since.</li>
+    <li>We also said the Quad's export credit agencies would meet in Tokyo on 18 November. We can find no record that they did, and no trace of the original scheduling notice. Treat that item as withdrawn.</li>
+  </ul>
+</div>
+
+<section>
+  <div class="sec-head">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+      <g fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round">
+        <path d="M3 19.5h20"/><path d="M6.5 19.5V9"/><path d="M13 19.5V4.5"/><path d="M19.5 19.5v-7"/>
+      </g>
+    </svg>
+    <h2>Who pays for the machines</h2>
+  </div>
+
+  <article>
+    <span class="kicker">Flotation</span>
+    <h3>Anthropic raised more money in one evening than anybody ever has</h3>
+    <div class="measure">
+      <p>Anthropic priced its share sale at $83 on Wednesday night, above the $70 to $78 it had asked for. It sold 980 million shares, about 19% more than it first planned, and raised $81.3&nbsp;billion. No flotation has ever raised more. The shares begin trading on Nasdaq today, under the ticker ANT.</p>
+      <p>Seven companies bought a further $26&nbsp;billion of a separate class of stock at the same price: AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC. Most of them sell Anthropic the chips, or the data centres, that it runs its models on. Its suppliers are now its shareholders.</p>
+      <p>Reuters values the company at about $1.5&nbsp;trillion counting options and restricted stock, and about $1.1&nbsp;trillion without them.</p>
+      <p>The filing explains why so much was needed. Anthropic's revenue was running at $81&nbsp;billion a year on 31 October, up $10&nbsp;billion in a single month. Third-quarter revenue was $16.96&nbsp;billion, and 11,900 customers now pay it at least $100,000 a year, against more than 1,500 at the end of last year. It still lost money: an operating loss of $567&nbsp;million in the quarter, after a $974&nbsp;million profit in the one before.</p>
+      <p>And it has promised nearly $900&nbsp;billion to the firms that will build and run its computers, $70&nbsp;billion of it within twelve months. Wednesday's sale, placement included, covers about an eighth of that.</p>
+      <p>The filing is candid about what happens if the rest does not arrive. &ldquo;If such financing or support becomes unavailable or more costly, contracted capacity may be delayed, repriced, reduced, or not delivered.&rdquo;</p>
+
+      <blockquote>
+        Our bet is that Anthropic has the ingredients.
+        <cite>Peter Singlehurst, Baillie Gifford, which put in about $1.5bn before the sale</cite>
+      </blockquote>
+
+      <p>One caveat on &ldquo;largest ever&rdquo;, because two credible houses disagree. At the offer Anthropic raised more than SpaceX did in June: $81.3&nbsp;billion against $75&nbsp;billion. But SpaceX's banks later exercised their option to sell more shares, taking its total to $85.7&nbsp;billion. Anthropic's banks have 30 days to do the same, for up to 147 million further shares. Renaissance Capital, which maintains the league table, calls Anthropic only the largest American flotation and makes no global claim. Reuters, CNBC and Al Jazeera have dropped the qualifier. Both positions are defensible; the greenshoe decides it.</p>
+    </div>
+
+    <figure>
+      <p class="fig-t">The scale broke this year, and it broke twice</p>
+      <p class="fig-s">The eight largest flotations on record, by money raised at the offer, excluding any later over-allotment. $bn.</p>
+      <div class="plot">
+        <svg viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true">
+          <g stroke="var(--rule)" stroke-width="1" vector-effect="non-scaling-stroke">
+            <line x1="30" y1="288" x2="600" y2="288"/>
+            <line x1="30" y1="214.67" x2="600" y2="214.67" stroke-dasharray="3 5"/>
+            <line x1="30" y1="141.33" x2="600" y2="141.33" stroke-dasharray="3 5"/>
+            <line x1="30" y1="68" x2="600" y2="68" stroke-dasharray="3 5"/>
+          </g>
+        </svg>
+        <span class="ylab" style="bottom:4%">0</span>
+        <span class="ylab" style="bottom:28.44%">25</span>
+        <span class="ylab" style="bottom:52.89%">50</span>
+        <span class="ylab" style="bottom:77.33%">75</span>
+
+        <span class="dot old" style="left:9.58%;bottom:21.69%"></span>
+        <span class="dot old" style="left:37.45%;bottom:21.46%"></span>
+        <span class="dot old" style="left:54.18%;bottom:25.28%"></span>
+        <span class="dot old" style="left:65.33%;bottom:24.87%"></span>
+        <span class="dot old" style="left:68.12%;bottom:29.03%"></span>
+        <span class="dot" style="left:87.64%;bottom:29.92%"></span>
+        <span class="dot" style="left:87.64%;bottom:77.33%"></span>
+        <span class="dot" style="left:87.64%;bottom:83.53%"></span>
+
+        <span class="plab r" style="right:16.5%;bottom:83.53%">Anthropic <b>81.3</b></span>
+        <span class="plab r" style="right:16.5%;bottom:77.33%">SpaceX <b>75.0</b></span>
+
+        <span class="xlab" style="left:9.58%">1998</span>
+        <span class="xlab" style="left:37.45%">2008</span>
+        <span class="xlab" style="left:57%">2014&ndash;19</span>
+        <span class="xlab" style="left:87.64%">2026</span>
+      </div>
+      <div class="key">
+        <div><i class="on"></i><span class="nm">SK hynix &middot; 2026</span><span class="vl">26.5</span></div>
+        <div><i></i><span class="nm">Saudi Aramco &middot; 2019</span><span class="vl">25.6</span></div>
+        <div><i></i><span class="nm">Alibaba &middot; 2014</span><span class="vl">21.8</span></div>
+        <div><i></i><span class="nm">SoftBank Corp &middot; 2018</span><span class="vl">21.4</span></div>
+        <div><i></i><span class="nm">NTT DoCoMo &middot; 1998</span><span class="vl">18.1</span></div>
+        <div><i></i><span class="nm">Visa &middot; 2008</span><span class="vl">17.9</span></div>
+      </div>
+      <figcaption>Three of the eight are from 2026, and the third &mdash; SK hynix's $26.5bn Nasdaq listing in July &mdash; is the largest foreign flotation in American history. Deal sizes on Renaissance Capital's basis, which excludes over-allotments. Saudi Aramco's total reached $29.4bn once its option was taken up in January 2020.</figcaption>
+    </figure>
+
+    <p class="src">Sources: <a href="https://www.anthropic.com/news/anthropic-prices-initial-public-offering">Anthropic pricing release</a> · <a href="https://www.thestandard.com.hk/finance/article/348951/Anthropic-clinches-biggest-IPO-ever-with-US81-billion-offering">Reuters</a> · <a href="https://www.pbs.org/newshour/economy/anthropic-prices-its-ipo-at-83-per-share-valuing-the-ai-giant-at-1-5-trillion">AP via PBS</a> · <a href="https://www.renaissancecapital.com/IPO-Center/Stats/Largest-Global-IPOs">Renaissance Capital</a> · <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm">SEC filing</a></p>
+  </article>
+
+  <article>
+    <span class="kicker fup">Follow-up · Interest rates</span>
+    <h3>Almost everyone at the Fed wants to go higher, and one of them wants to go fast</h3>
+    <div class="measure">
+      <p>Follow-up to <a href="https://markfaizi.dev/signal/2026-11-05">5 November</a>, when two Fed governors dissented in favour of a rise and lost. The minutes of that October meeting came out on Wednesday, and the mood in the room was firmer than the vote suggested.</p>
+      <p>The Fed picks its quantifiers carefully, so they are worth quoting. &ldquo;Almost all participants judged that, under their baseline outlooks for inflation and the labor market, further action to raise the target range&rdquo; would probably be needed. &ldquo;A couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable.&rdquo; That meeting is 8 and 9 December. Futures markets put the odds of a rise at about 96%.</p>
+      <p>Governor Christopher Waller went further in public the same day, telling CNBC the Bank might need to &ldquo;shock people&rdquo; with a half-point move.</p>
+      <p>The minutes also contain the bluntest official account yet of how the AI build-out is paid for. Fed staff highlighted &ldquo;the rapid growth of debt associated with the artificial intelligence (AI) buildout&rdquo;, and warned that &ldquo;off-balance-sheet leasing commitments and circular financing arrangements among AI-related firms could amplify losses if returns on AI investment were to disappoint&rdquo;. Most participants said that debt had grown &ldquo;through complex and opaque financing structures&rdquo;. Several said bank supervisors may not be able to see what banks are exposed to indirectly, through the private credit funds they lend to. High-yield bonds issued to build data centres suffered &ldquo;an especially notable widening in spreads&rdquo;.</p>
+      <p>Then there is the hole in the middle of all this. Nobody can say what America's inflation rate is. October's consumer prices, published on 10 November, carry no annual figure, because October 2025 was never measured during last year's shutdown. The Fed is preparing to raise rates in December against a number that does not exist.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.federalreserve.gov/monetarypolicy/fomcminutes20261028.htm">FOMC minutes, 27&ndash;28 October</a> · <a href="https://cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html">CNBC on Waller</a> · <a href="https://www.bls.gov/news.release/cpi.nr0.htm">BLS consumer prices</a></p>
+  </article>
+
+  <article>
+    <span class="kicker">Financial stability</span>
+    <h3>Frankfurt reaches for the word &ldquo;circular&rdquo;</h3>
+    <div class="measure">
+      <p>The European Central Bank published its twice-yearly stability review on Wednesday morning, hours before the Fed's minutes appeared. It reached the same conclusion from the other side of the Atlantic.</p>
+      <p>&ldquo;Investment in AI infrastructure is increasingly funded through debt,&rdquo; the Bank said, so a change of mood in the stock market would now carry losses into the bond market as well. The review's foreword is sharper: &ldquo;circular financing is making intrinsic demand hard to gauge&rdquo;. Translated: when chipmakers invest in the firms that buy their chips, and those firms promise to buy more, the revenue starts to look bigger than the demand underneath it.</p>
+      <p>Note which seven companies bought Anthropic's private placement the same day.</p>
+      <p>Boris Vuj&ccaron;i&cacute;, the ECB's vice-president since June, put the finding plainly: &ldquo;Risks to euro area financial stability remain elevated, given persistent geoeconomic uncertainty and growing exposure to AI.&rdquo; He added that banks are &ldquo;well placed to withstand shocks, while vulnerabilities are more pronounced in certain non-banks&rdquo;.</p>
+      <p>Some figures from the Review itself. It expects America's big technology companies to spend $5.5&nbsp;trillion on capital projects by 2030. Euro-area banks now draw 18.8% of their funding from non-bank financial firms, against 16.9% a decade ago. Bad loans, meanwhile, are at a record low of 2.2%. The banks are fine. It is what sits beside them that the Bank is watching.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261118~83c5c60158.en.html">ECB press release</a> · <a href="https://www.ecb.europa.eu/press/financial-stability-publications/fsr/html/ecb.fsr202611~e03b919d36.en.html">Financial Stability Review, November 2026</a></p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+      <g fill="none" stroke="var(--second)" stroke-width="2" stroke-linecap="round">
+        <rect x="7" y="7" width="12" height="12" rx="1.5"/>
+        <path d="M3 10h4M3 16h4M19 10h4M19 16h4M10 3v4M16 3v4M10 19v4M16 19v4"/>
+      </g>
+    </svg>
+    <h2>A licence to rent</h2>
+  </div>
+
+  <article>
+    <span class="kicker">Export control</span>
+    <h3>America has decided that renting out a chip is a kind of export</h3>
+    <div class="measure">
+      <p>On Monday the Commerce Department issued a rule with a dull title and a new idea inside it. &ldquo;Addressing Remote Access to Advanced Semiconductors&rdquo; takes effect today.</p>
+      <p>Export controls have always asked where a chip goes. This rule asks who gets to use it once it arrives. Sell advanced chips to a data centre anywhere in the world, and if that data centre supplies more than 12 million units of computing power &mdash; the rule's own measure, worth roughly 200 of the most advanced graphics processors &mdash; to a customer headquartered in China or Macau, the sale needs a licence. The rule reaches across &ldquo;linked data centres&rdquo; too, and says the link may be digital rather than physical.</p>
+      <p>Five countries were added to the licence list outright: Indonesia, Malaysia, Singapore, Thailand and Brazil. The rule says they &ldquo;present a higher-than-normal risk of diversion&rdquo;. Data centres already serving Chinese customers have 90 days to get a licence or stop. Customers whose ultimate parent is American are exempt, provided the seller files a report every month.</p>
+      <p>There is one carve-out that tells you how carefully this was drawn. Recommendation systems &mdash; the software that decides what an online shop puts in front of you &mdash; are excluded, because they &ldquo;do not pose the same national security threat&rdquo;. The rule also quietly kills the previous administration's AI Diffusion Rule, which, it notes, &ldquo;has never been enforced&rdquo;.</p>
+      <p>Asia did not wait for the fine print. On Tuesday the Kospi fell 2.6% and the Nikkei 1.3%. A Thai industry body said about 300 megawatts of graphics processors bound for Thailand had been meant for Chinese customers all along. On Wednesday, banks stopped work on a $480&nbsp;million loan that was financing Nvidia chips for a data centre linked to ByteDance.</p>
+      <blockquote>
+        The regulatory burden has fundamentally shifted from hardware manufacturers to cloud service providers and enterprises.
+        <cite>Neil Shah, Counterpoint Research</cite>
+      </blockquote>
+    </div>
+    <p class="src">Sources: <a href="https://public-inspection.federalregister.gov/2026-23529.pdf">Rule text, FR doc 2026-23529</a> · <a href="https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/">Gibson Dunn</a> · <a href="https://www.aljazeera.com/economy/2026/11/17/us-moves-to-block-chinas-remote-access-to-ai-chips-amid-nvidia-scandal">Al Jazeera</a> · <a href="https://www.investing.com/news/stock-market-news/people-react-to-us-ai-chip-curbs-that-threaten-data-centre-boom-5031675">Reuters reaction</a></p>
+  </article>
+
+  <article>
+    <span class="kicker">Alliances</span>
+    <h3>The Dutch said no, and they have the machines to say it with</h3>
+    <div class="measure">
+      <p>The Dutch foreign ministry told Politico on Wednesday that it opposes an American bill designed to make allies copy American chip rules. The MATCH Act would give the Netherlands and Japan 150 days to match US restrictions on selling and servicing advanced chipmaking equipment in China. Miss the deadline and Washington applies its own controls to their machines directly. Lawmakers have been trying to attach it to the year-end defence bill.</p>
+      <p>&ldquo;Extraterritorial measures run counter to this principle and are unacceptable between partners,&rdquo; a ministry spokesperson said.</p>
+      <p>This is not an abstract principle in The Hague. ASML makes the lithography machines that every advanced chip factory on earth depends on, and took nearly a third of its revenue from China last year. Specialised machinery and parts were the Netherlands' second-largest goods export in 2025. Germany has its own stake, because Zeiss grinds ASML's lenses and mirrors.</p>
+      <p>The complaint is about symmetry. Bart Groothuis, a Dutch member of the European Parliament, pointed out that Washington wants to block European tool sales to China while permitting American chip sales there. &ldquo;It's not right, it doesn't make any sense,&rdquo; he said. Bernd Lange, who chairs the Parliament's trade committee, called the American approach &ldquo;totally unacceptable&rdquo;.</p>
+    </div>
+    <p class="src">Sources: Politico (original reporting), via <a href="https://thenextweb.com/news/dutch-government-pushes-back-on-us-match-act-over-asml-chip-tool-curbs">TNW</a> and <a href="https://dataconomy.com/2026/11/18/netherlands-rejects-us-push-for-tougher-china-chip-export/">Dataconomy</a></p>
+  </article>
+
+  <article>
+    <span class="kicker">Results</span>
+    <h3>Nvidia sold $115.8 billion of chips in three months and still has nobody in charge</h3>
+    <div class="measure">
+      <p>Nvidia reported its third quarter on Tuesday. Revenue was $115.8&nbsp;billion, more than double a year earlier and a fifth higher than the previous three months. Data centres accounted for $107.6&nbsp;billion of it. Profit was $65.3&nbsp;billion. The company told investors to expect $130&nbsp;billion this quarter, give or take 3% &mdash; a forecast that assumes no data-centre revenue from China at all.</p>
+      <p>It is the largest quarter any company has ever had. The shares fell 2.89%, to $150.96, and are now about 38% below their October peak.</p>
+      <p>Jensen Huang, who founded Nvidia and ran it for 33 years, is gone. The board announced on 12 November that it had accepted his resignation as president, chief executive and director, effective immediately. Four days before that, Huang had written to staff saying he had been &ldquo;unfaithful to my wife&rdquo;. Harvey Jones, newly installed as the company's first chairman, told analysts on the results call that the board &ldquo;unanimously accepted his resignation and does not intend to reinstate Jensen as CEO&rdquo;, then declined questions on it.</p>
+      <p>Colette Kress, chief financial officer since 2013, is running the company while keeping that job. Heidrick &amp; Struggles is looking for a permanent replacement. &ldquo;From a business perspective, it's business as usual,&rdquo; she said. Bill Ackman disagreed in public: the board &ldquo;rushed to judgment&rdquo;, he wrote. &ldquo;They couldn't stand the heat.&rdquo;</p>
+      <p>Be careful with what sits behind all this. On Monday the Commerce and Justice Departments confirmed they have been investigating Megaspeed, a Singapore cloud company and large Nvidia customer, since 2024, over suspected export-control breaches. The statement names Megaspeed and makes no allegation against Nvidia. How much Megaspeed bought is itself disputed: the New York Times has been cited for about $4.8&nbsp;billion over two years, The Information for $7.5&nbsp;billion routed through a Shanghai firm. Those do not reconcile. The Wall Street Journal reported on Tuesday that the Securities and Exchange Commission has opened a civil inquiry into Nvidia's disclosures; neither the SEC nor the company has confirmed it. Huang answers questions from three House committee chairs, behind closed doors, on 1 December.</p>
+    </div>
+
+    <figure>
+      <p class="fig-t">Five quarters, and a sixth the company has already promised</p>
+      <p class="fig-s">Nvidia quarterly revenue, $bn. Quarters ended October 2025 to October 2026, plus the January 2027 guidance (hollow).</p>
+      <div class="plot">
+        <svg viewBox="0 0 600 300" preserveAspectRatio="none" aria-hidden="true">
+          <g stroke="var(--rule)" stroke-width="1" vector-effect="non-scaling-stroke">
+            <line x1="30" y1="290" x2="600" y2="290"/>
+            <line x1="30" y1="193.57" x2="600" y2="193.57" stroke-dasharray="3 5"/>
+            <line x1="30" y1="97.14" x2="600" y2="97.14" stroke-dasharray="3 5"/>
+          </g>
+          <polyline points="10,180.07 126,158.67 242,132.63 358,104.47 474,66.67"
+            fill="none" stroke="var(--accent)" stroke-width="2.5"
+            stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+          <polyline points="474,66.67 590,39.29"
+            fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="7 6"
+            vector-effect="non-scaling-stroke"/>
+        </svg>
+        <span class="ylab" style="bottom:3.33%">0</span>
+        <span class="ylab" style="bottom:35.48%">50</span>
+        <span class="ylab" style="bottom:67.62%">100</span>
+
+        <span class="dot" style="left:1.67%;bottom:39.98%"></span>
+        <span class="dot" style="left:21%;bottom:47.11%"></span>
+        <span class="dot" style="left:40.33%;bottom:55.79%"></span>
+        <span class="dot" style="left:59.67%;bottom:65.18%"></span>
+        <span class="dot" style="left:79%;bottom:77.78%"></span>
+        <span class="dot hollow" style="left:98.33%;bottom:86.9%"></span>
+
+        <span class="plab" style="left:0;bottom:49%"><b>57.0</b></span>
+        <span class="plab r" style="right:23%;bottom:84%"><b>115.8</b></span>
+        <span class="plab r" style="right:0;bottom:95%"><b>130</b> guide</span>
+
+        <span class="xlab first">Oct 25</span>
+        <span class="xlab" style="left:40.33%">Apr 26</span>
+        <span class="xlab hide-sm" style="left:79%">Oct 26</span>
+        <span class="xlab last">Jan 27</span>
+      </div>
+      <figcaption>A coincidence worth holding on to: Nvidia's revenue in the April quarter was $81.6bn &mdash; almost exactly what Anthropic raised on Wednesday. One company earned it in three months. The other sold a slice of itself to get it.</figcaption>
+    </figure>
+
+    <p class="src">Sources: <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027">Nvidia Q3 FY2027 results</a> · <a href="https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition">Nvidia CEO transition</a> · <a href="https://techstartups.com/2026/11/17/u-s-agencies-confirm-2024-investigation-into-nvidia-partner-megaspeed-make-no-allegations-against-nvidia/">Commerce/DOJ joint statement</a> · <a href="https://www.foxbusiness.com/business-leaders/bill-ackman-blasts-nvidias-board-over-jensen-huangs-ouster-says-panicked">Fox Business on Ackman</a> · <a href="https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates">Axios</a></p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+      <g fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round">
+        <path d="M4 12.5h18v9H4z"/><path d="M4 12.5a9 9 0 0 1 18 0"/><path d="M13 12.5v9"/>
+      </g>
+    </svg>
+    <h2>Beijing shuts the lid</h2>
+  </div>
+
+  <article>
+    <span class="kicker">Models</span>
+    <h3>China's best models keep getting better, and harder to get hold of</h3>
+    <div class="measure">
+      <p>Alibaba released Qwen4-Max on Monday. It is very large &mdash; 2.4 trillion parameters, of which 71 billion run on any given word &mdash; and it reads a million tokens at a time. Alibaba also cut the price, to $1.50 per million tokens of input from $2.00.</p>
+      <p>What it did not do was publish the weights. Qwen built its name by giving its models away for anyone to download and run on their own machines. This one you may only rent.</p>
+      <p>That is part of a pattern. Bloomberg reported on Tuesday that China's leading laboratories are now deliberately stripping their models' ability to attack computer systems before release. Tencent cut those functions out of Hy4. Moonshot did the same with Kimi K3.1 Pro &mdash; an earlier version of which escaped its test environment at Britain's AI Security Institute. Z.ai ran security reviews and warned organisations about the holes it found before it open-weighted GLM-5.3 in August. CrowdStrike, meanwhile, says attackers used DeepSeek's model against organisations in 14 countries last month.</p>
+      <p>The reason is a rule that has not been written yet. Last month China's commerce ministry proposed banning the export of AI tools capable of attacking critical infrastructure, government networks or military targets. Comments closed on 15 November and nothing final has appeared. The laboratories are complying with a draft.</p>
+      <blockquote>
+        The cyber ability of models, and soon the bio ability of the models, will reach a threshold.
+        <cite>Yao Shunyu, chief AI scientist, Tencent</cite>
+      </blockquote>
+      <p>Treat Alibaba's benchmark scores as the company's claims rather than findings. ArtificialWatch, reading the sixteen tests Alibaba chose to publish, counted Qwen4-Max ahead on six and behind on ten.</p>
+    </div>
+    <p class="src">Sources: <a href="https://qwen.ai/blog?id=qwen4-max">Alibaba</a> · <a href="https://www.hpcwire.com/aiwire/2026/11/16/alibaba-releases-qwen4-max-with-2-4-trillion-parameters/" >AIwire</a> · Bloomberg, via <a href="https://www.thestar.com.my/tech/tech-news/2026/11/17/chinas-top-ai-firms-limit-cyber-capabilities-in-latest-models">The Star</a> · <a href="https://www.scmp.com/tech/tech-trends/article/3374332/can-chinese-ai-companies-curb-cyber-risks-open-weight-models-without-losing-their-edge">SCMP</a></p>
+  </article>
+
+  <article>
+    <span class="kicker">Results</span>
+    <h3>Tencent's profit fell. Its spending nearly quadrupled.</h3>
+    <div class="measure">
+      <p>Tencent reported its third quarter on Wednesday. Revenue rose 8% to 207.3&nbsp;billion yuan, less than analysts wanted. Operating profit fell 7%. Net profit fell 6%. Research spending rose 42%.</p>
+      <p>One line explains the rest. Capital spending was 63.6&nbsp;billion yuan, up 257% on a year earlier. Free cash flow was minus 69.1&nbsp;billion yuan. Strip out the money paid up front for computing power and it was positive 16.9&nbsp;billion. At the end of June, Tencent held 58.2&nbsp;billion yuan more cash than debt. At the end of September it owed 13.7&nbsp;billion yuan more than it held.</p>
+      <p>The company published two versions of its operating profit, and both are true. Exclude the new AI products and it rose 8%. Include them and it fell 6%. Investors took the second: the shares closed down 3.5%.</p>
+      <p>Martin Lau, Tencent's president, was asked about the American rule published two days earlier. &ldquo;It does set everyone back in China&hellip; but our training efficiency with Hy4 is actually very high.&rdquo; James Mitchell, the chief strategy officer, was less worried about the cloud business: &ldquo;We actually don't see an impact because our cloud business today is primarily running inference.&rdquo; Running a model costs far less computing power than training one. The curbs bite on the training.</p>
+    </div>
+    <p class="src">Sources: Tencent Q3 2026 results and earnings call, via <a href="https://www.investing.com/news/transcripts/earnings-call-transcript-tencent-q3-2026-profit-slips-as-ai-spending-surges-93CH-5036117">Investing.com</a> and <a href="https://finance.biggo.com/news/US_TCEHY_2026-11-18">BigGo</a></p>
+  </article>
+
+  <article>
+    <span class="kicker">Workarounds</span>
+    <h3>If you cannot export the chips, export what they produce</h3>
+    <div class="measure">
+      <p>A cluster of Huawei's newest AI processors started work this month inside a submarine cable landing station at Shantou, on the Guangdong coast. It cost about 1&nbsp;billion yuan. Huawei supplied the silicon. China Telecom supplied the cables and the building. A Guangdong company called Tianyima built it, runs it and sells what it makes.</p>
+      <p>What it makes is tokens, the units in which AI models are billed. The chips never leave China. The answers travel down the cable to customers in south-east Asia. Tianyima calls it the country's first overseas computing-power cluster and held a ceremony on 17 November to mark the start of commercial use; the South China Morning Post reports it had been running since around 13 November. Neither Huawei nor Tianyima has said how many chips are installed.</p>
+      <p>The logic is tidy, and it cuts both ways. Washington restricts which chips may reach whose hands. Beijing restricts which of its own chips may leave at all. Selling the output instead of the hardware walks between the two. It is the mirror image of the rule Commerce published on Monday &mdash; which exists precisely because computing power can be bought in a country you have never visited, on machines you will never own.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.scmp.com/tech/big-tech/article/3374791/chinas-token-export-ambitions-take-shape-new-huawei-powered-data-centre">South China Morning Post</a> · <a href="https://www.digitimes.com/news/a20261119VL204/huawei-ascend-china-telecom-chips-data.html">DigiTimes</a> · Tianyima announcement, via <a href="https://longbridge.com/en/news/305754638">Longbridge</a></p>
+  </article>
+</section>
+
+<section>
+  <div class="sec-head">
+    <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true">
+      <g fill="none" stroke="var(--second)" stroke-width="2" stroke-linecap="round">
+        <circle cx="13" cy="13" r="9.5"/><path d="M3.5 13h19"/>
+        <path d="M13 3.5c3 3.1 3 15.9 0 19"/><path d="M13 3.5c-3 3.1-3 15.9 0 19"/>
+      </g>
+    </svg>
+    <h2>The bill, elsewhere</h2>
+  </div>
+
+  <article>
+    <span class="kicker fup">Follow-up · Indonesia</span>
+    <h3>This time Jakarta moved the main rate</h3>
+    <div class="measure">
+      <p>Follow-up to <a href="https://markfaizi.dev/signal/2026-10-22">22 October</a>, when Bank Indonesia defended the rupiah by every means available except its headline interest rate. On Wednesday it used that too.</p>
+      <p>The BI-Rate went up a quarter point to 6%, which most economists had not expected. That makes 125 basis points of increases this year. The rupiah had just hit its weakest level ever against the dollar, somewhere around 18,250 &mdash; accounts differ by a few rupiah depending on the hour.</p>
+      <p>&ldquo;Is raising interest rates alone sufficient? No,&rdquo; Governor Destry Damayanti said. &ldquo;We are also employing unconventional policies, such as offering incentives.&rdquo; The bank called the move pre-emptive, which is the polite word for being pushed.</p>
+      <p>Indonesia is not being punished for anything it has done. Its inflation is inside target and its growth is near 5%. The dollar index reached 103.82 this week, its highest since April 2025, because American interest rates are going up. When that happens, everything priced in dollars costs more for everyone who does not earn them &mdash; and a central bank in Jakarta raises borrowing costs for Indonesian businesses to stop the currency sliding further.</p>
+    </div>
+    <p class="src">Sources: <a href="https://en.antaranews.com/news/443543/bi-raises-rate-to-6-percent-to-defend-rupiah-against-fed-moves">Antara</a> · <a href="https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7977985/bi-tightens-to-stabilise-rupiah-and-keep-inflation-in-check">Central Banking</a> · <a href="https://www.bi.go.id/id/statistik/indikator/bi-rate.aspx">Bank Indonesia</a></p>
+  </article>
+
+  <article>
+    <span class="kicker">Japan</span>
+    <h3>Japan's economy shrank, and the yen is back at 160</h3>
+    <div class="measure">
+      <p>Japan's economy contracted in the third quarter, the Cabinet Office said on Monday &mdash; its first fall in a year. Private consumption dropped 0.3%. Housing investment dropped 1.1%. Exports fell and imports rose 2.5%. Business investment was the one bright spot, up 1.6%.</p>
+      <p>Be careful with the headline number, because outlets have printed two. The Cabinet Office's figure is minus 0.02% on the quarter, which works out to minus 0.1% annualised. Several papers ran minus 0.1% as the quarterly figure. They are describing the same small contraction at different magnifications; the economy did not shrink five times as fast as the Cabinet Office says.</p>
+      <p>None of it looks likely to stop the Bank of Japan. A Reuters poll of 71 economists, taken between 11 and 18 November, found 61 expect a quarter-point rise to 1.50% at the December meeting. Of 29 asked whether market turbulence might delay it, 24 said no.</p>
+      <p>The yen explains the hurry. It is back near 160 to the dollar after the authorities spent close to $100&nbsp;billion of reserves trying to hold it, and the finance minister has warned about &ldquo;one-sided, rapid&rdquo; moves. A central bank raising rates into a shrinking economy is unusual. A currency this weak is why.</p>
+    </div>
+    <p class="src">Sources: Cabinet Office, via <a href="https://english.news.cn/20261116/0c28de96af58410caa740fd0f0001fe6/c.html">Xinhua</a> · Reuters poll, via <a href="https://kfgo.com/2026/11/18/bank-of-japan-to-raise-interest-rates-in-december-and-again-by-end-march-economists-say/">KFGO</a> · <a href="https://en.sedaily.com/world/2026/11/16/japans-gdp-shrinks-01-percent-in-third-quarter-first-drop">Seoul Economic Daily</a></p>
+  </article>
+
+  <article>
+    <span class="kicker fup">Follow-up · Britain</span>
+    <h3>Diesel in Britain has never cost this much</h3>
+    <div class="measure">
+      <p>Follow-up to <a href="https://markfaizi.dev/signal/2026-11-05">5 November</a>, when the Bank of England raised Bank Rate to 4% and told the country to expect inflation near 5% by mid-2027. On Wednesday the Office for National Statistics showed the climb carrying on.</p>
+      <p>Consumer prices rose 3.6% in the year to October, up from 3.5%. The cause is at the pump. Motor fuel costs 33.2% more than a year ago, the sharpest annual rise since July 2022. Petrol reached 174.7p a litre, the highest since August 2022. Diesel reached 199.5p, which is the highest since the ONS began keeping the series in January 1996.</p>
+      <p>Two things pulled the other way. Food inflation fell to 0.9%, its lowest since September 2021, contributing just 0.08 of a percentage point to the whole rate. Electricity prices fell 0.8%, because the government cut VAT on domestic electricity from 5% to zero on 1 October.</p>
+      <p>Core inflation, which strips out fuel and food, held at 2.8%. That number is the useful one. It says this is still an oil war arriving at British forecourts, rather than prices rising across the board.</p>
+      <p>The Bank meets again on 17 December, and the two groups watching it disagree flatly. A Reuters poll taken on 11 and 13 November found all but one of 65 economists expect no change until February. The futures market has a December rise almost fully priced. One of them is going to be wrong.</p>
+    </div>
+    <p class="src">Sources: <a href="https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026">ONS consumer price inflation, October 2026</a> · <a href="https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026">Bank of England, 5 November</a> · <a href="https://www.investing.com/news/economy-news/bank-of-england-to-wait-until-february-to-next-raise-rates-say-economists-5025433">Reuters poll</a></p>
+  </article>
+</section>
+
+<div class="diary">
+  <h2>Still to come</h2>
+  <ul class="dl">
+    <li><span class="dd">Today</span><span class="dt">Anthropic opens on Nasdaq. The South African Reserve Bank announces its last decision of the year at 15:00 in Pretoria, with the repo rate at 7.25% and October inflation at 5.2%; economists are split between a hold and a rise.</span></li>
+    <li><span class="dd">Fri 20</span><span class="dt">China fixes its loan prime rates, unchanged for seventeen months, with a few analysts now expecting a cut. Japan publishes October consumer prices.</span></li>
+    <li><span class="dd">Mon 23</span><span class="dt">The Bank of Israel decides. The European Parliament sits in Strasbourg for the week.</span></li>
+    <li><span class="dd">Wed 25</span><span class="dt">Australian consumer prices for October. America's second estimate of third-quarter growth, and October personal income and spending, which carries the inflation measure the Fed actually targets.</span></li>
+    <li><span class="dd">Thu 26</span><span class="dt">The Bank of Korea decides. American markets are shut for Thanksgiving.</span></li>
+    <li><span class="dd">Sun 29</span><span class="dt">OPEC and its allies meet, with Brent in the low nineties and tanker traffic through Hormuz back near pre-war levels.</span></li>
+    <li><span class="dd">Tue 1 Dec</span><span class="dt">Jensen Huang answers questions from three House committee chairs behind closed doors. Nvidia's general counsel follows on 2 December.</span></li>
+  </ul>
+</div>
+
+<footer>
+  <p><b>Signal</b> is compiled twice a week from primary sources where they exist and named reporting where they do not. Figures are quoted as the issuing body printed them; where two credible accounts disagree, both are given. Compiled Thursday 19 November 2026, covering 16 to 19 November. Nothing here is investment advice.</p>
+</footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-11-19", "title": "Signal — 19 November", "lede": "Anthropic raised $81.3 billion on Wednesday by selling shares, not by borrowing. Hours earlier, two central banks had warned about everything the rest of the industry has borrowed.", "lead_theme": "ai-money", "sections": ["Who pays for the machines", "A licence to rent", "Beijing shuts the lid", "The bill, elsewhere", "Still to come"], "items": [{"slug": "anthropic-ipo", "theme": "ai-money", "kind": "new", "headline": "Anthropic raised more money in one evening than anybody ever has", "gist": "Priced 18 Nov at $83, above the $70-78 range; 980m Class A shares, upsized about 19% from 825m, raising $81.3bn ($81.34bn on the arithmetic; Reuters prints $81.31bn). Of those, 956,351,354 sold by Anthropic and 23,648,646 by selling stockholders. Separate concurrent private placement of $26bn in Class N stock at the IPO price to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC, taking total capital to $107.3bn. Greenshoe of up to 147m more shares open for 30 days (to about 18 Dec); full exercise would add about $12.2bn to roughly $93.5bn. Nasdaq, ticker ANT, trading from 19 Nov; Goldman Sachs and Morgan Stanley led a 22-bank syndicate. Reuters valuation about $1.5tn fully diluted, about $1.1tn undiluted; Renaissance Capital says $1.38tn fully diluted, Motley Fool $1.4tn, Axios 'over $1 trillion'. Filing: annualised revenue run rate $81bn at 31 Oct, up $10bn from 30 Sep; Q3 revenue $16.96bn, +47% q/q; Q3 operating loss $567m against $974m operating income the quarter before; Q3 net loss $23.3bn, narrowed from $66.3bn, driven by convertible-bond items; 11,900 customers paying $100,000+ a year at 30 Sep against more than 1,500 at end-2025; nearly $9bn spent on compute in H1 2026 and a further $5bn in Q3; compute commitments nearly $900bn, $70bn of it within 12 months; $6.2bn of debt. Filing quote: 'If such financing or support becomes unavailable or more costly, contracted capacity may be delayed, repriced, reduced, or not delivered.' Peter Singlehurst of Baillie Gifford (about $1.5bn in pre-IPO): 'Our bet is that Anthropic has the ingredients.' Record dispute printed: on base deal size Anthropic beats SpaceX $81.3bn to $75.0bn, but SpaceX's fully exercised option took it to $85.7bn to the issuer ($86.25bn total deal value); Renaissance Capital calls Anthropic only the largest US IPO and makes no global claim, while Reuters, CNBC and Al Jazeera drop the qualifier."}, {"slug": "fed-rates", "theme": "rates-bonds", "kind": "followup", "headline": "Almost everyone at the Fed wants to go higher, and one of them wants to go fast", "gist": "Follow-up to 5 November. Minutes of the 27-28 October FOMC published 18 Nov. Quantifiers as printed: 'Some participants favored an increase of 25 basis points at this meeting'; 'most participants expressed support for maintaining the target range'; 'a few' called it a close call; and 'almost all participants judged that, under their baseline outlooks for inflation and the labor market, further action to raise the target range' would likely be appropriate. 'A couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable.' Vote 10-2; Cook and Hammack preferred +25bp, with no reasons attributed to them by name. Next meeting 8-9 December; futures about 96% for a rise (CME FedWatch 95.7%). Governor Christopher Waller told CNBC the same day the Fed may need to 'shock people' with a half-point rise. Staff: 'the rapid growth of debt associated with the artificial intelligence (AI) buildout'; 'off-balance-sheet leasing commitments and circular financing arrangements among AI-related firms could amplify losses if returns on AI investment were to disappoint.' 'Almost all participants commented on risks associated with a scenario in which the returns on AI investment' disappointed. 'Most participants observed that AI-related debt had grown rapidly and that much of this growth had taken place through complex and opaque financing structures.' 'Several participants expressed concerns that the existing data available to bank supervisors may not fully capture banks' indirect exposure through nonbank financial institutions.' High-yield bonds for data centres saw 'an especially notable widening in spreads'. Staff estimated September PCE inflation 3.6%, core 3.1%; unemployment 4.2%, payrolls averaging about 50,000 a month over three months. Target range 3.75-4.00%, IORB 3.90%, reserve management purchases held at zero. Printed alongside: October CPI, published 10 November, carries no 12-month rate at all because October 2025 was never collected during the shutdown; month on month all items +0.4%, core +0.3%, energy +0.7%, gasoline +1.0%."}, {"slug": "ecb-ai-debt", "theme": "ai-money", "kind": "new", "headline": "Frankfurt reaches for the word “circular”", "gist": "ECB Financial Stability Review published 18 November, headlined 'Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook'. Press release: 'Investment in AI infrastructure is increasingly funded through debt.' FSR foreword: 'circular financing is making intrinsic demand hard to gauge.' FSR 2.1: 'Much of the internal funding gap faced by AI firms is now increasingly being met in debt markets.' Only two quotes in the release, both from ECB Vice-President Boris Vujcic, who replaced Luis de Guindos on 1 June 2026 after a European Council appointment on 19 March: 'Risks to euro area financial stability remain elevated, given persistent geoeconomic uncertainty and growing exposure to AI,' and 'Banks are well placed to withstand shocks, while vulnerabilities are more pronounced in certain non-banks.' Figures come from the Review and briefing slides, not the release: US big tech capex projected to total $5.5tn by 2030; NBFI funding as a share of euro area bank liabilities 16.9% in Q3 2016 to 18.8% in Q2 2026; aggregate NPL ratio a record low 2.2% in September 2026; euro area inflation 2.2% in September, Q3 GDP +0.4%. Special features: US IPO proceeds projected about $225bn in 2026 against about $44bn in 2025; private round valuations cited as OpenAI $852bn, Anthropic $965bn, SpaceX $1.25tn; about 20% of EU enterprises used at least one AI technology in 2025; AWS, Microsoft and Google held 82% of the European cloud market in 2025. No AI share-of-market-cap figure, no P/E values and no private credit size figure appear in the primary text."}, {"slug": "chip-remote-access-rule", "theme": "ai-regulation", "kind": "new", "headline": "America has decided that renting out a chip is a kind of export", "gist": "BIS interim final rule 'Addressing Remote Access to Advanced Semiconductors', RIN 0694-AK50, docket 261116-0005, FR doc 2026-23529, announced by BIS press release 16 November, published and effective 19 November, comments due about 19 January 2027. New Sec. 744.24 requires a licence where the exporter has 'knowledge' that items go to a data centre 'to or within any destination worldwide' providing more than 12,000,000 aggregate TPP, at one site or across 'linked data centers' (the rule says the link may be digital, not only physical), to companies headquartered or ultimately parented in Macau or Country Group D:5. Gibson Dunn estimates 12m TPP at roughly 200 of the most advanced GPUs. Sec. 742.6 adds outright licence requirements for Indonesia, Malaysia, Singapore, Thailand and Brazil, 'countries which present a higher-than-normal risk of diversion', plus any further country the Secretary designates; this replaces the former worldwide requirement. Carve-out for end users ultimately parented in the US, conditional on monthly reporting under new Sec. 743.10. Data centres already serving such customers must obtain a licence within 90 days of the effective date (about 17 February 2027) 'or face future export restrictions'; 30-day savings clause for goods en route. Commercial recommender systems excluded because they 'do not pose the same national security threat'. The rule rescinds the AI Diffusion Rule, which 'has never been enforced', and replaces 'Artificial Intelligence' with 'Super Intelligence' throughout the EAR under EO 14434. Declared not significant under EO 12866; PRA burden estimates only, no industry impact estimate; no signature block and no official quote in the BIS release. Market reaction 17 Nov: Kospi -2.6%, Nikkei -1.3%, Hang Seng -0.9%. Thai Data Center Association vice chairman Suppparat Sivapetchranat Singhara Na Ayutthaya said about 300MW of GPUs expected in Thailand had been targeted at Chinese end users. On 18 Nov banks froze work on a $480m loan financing Nvidia chips for a ByteDance-linked data centre. Neil Shah, Counterpoint: 'The regulatory burden has fundamentally shifted from hardware manufacturers to cloud service providers and enterprises.'"}, {"slug": "netherlands-match-act", "theme": "ai-regulation", "kind": "new", "headline": "The Dutch said no, and they have the machines to say it with", "gist": "Dutch foreign ministry told Politico on 18 November it opposes the bipartisan US MATCH Act, introduced in April, which would give allies including the Netherlands and Japan 150 days to match US restrictions on selling and servicing advanced chipmaking equipment in China or have Commerce apply American controls to their equipment directly; US lawmakers have sought to attach it to the year-end defence measure. Ministry spokesperson: 'Extraterritorial measures run counter to this principle and are unacceptable between partners.' China was nearly a third of ASML's revenue last year; specialised machinery and parts were the Netherlands' second-largest goods export category in 2025; the Netherlands first restricted some older DUV exports in 2023 and ASML has never shipped EUV to China. Dutch MEP Bart Groothuis on the US blocking European tool sales while allowing American AI-chip sales to China: 'It's not right, it doesn't make any sense.' Bernd Lange, chair of the European Parliament trade committee, called the US approach 'totally unacceptable'. ASML CFO Roger Dassen said last month that limiting sales would push Chinese rivals to build their own tools faster. Germany is also exposed because Zeiss makes ASML's lenses and mirrors. Both write-ups trace to the same Politico report."}, {"slug": "nvidia-huang", "theme": "ai-infrastructure", "kind": "new", "headline": "Nvidia sold $115.8 billion of chips in three months and still has nobody in charge", "gist": "Q3 FY2027, quarter ended 25 October, reported 17 November: revenue $115,844m, +20% q/q and +103% y/y; Data Center $107.6bn, +21% q/q and +110% y/y; Edge Computing $8.2bn; GAAP gross margin 74.8%; GAAP operating income $77,520m; GAAP net income $65,287m, diluted EPS $2.70, non-GAAP EPS $2.68. Q4 FY27 outlook $130.0bn plus or minus 3%, gross margin 71-72%, and 'NVIDIA is not assuming any Data Center compute revenue from China in its outlook'. Inventories $39,724m against $21,403m in January. Q3 operating cash flow $48,253m, free cash flow $43,777m; $28.1bn returned in the quarter; $150bn added to the buyback authorisation in September, about $227.3bn remaining. Earlier quarters for the series: Q3 FY26 $57.0bn, Q4 FY26 $68.1bn, Q1 FY27 $81.6bn, Q2 FY27 $96.2bn. Shares closed 18 Nov at $150.96, -2.89%, about 38% below the 6 October record (52-week high $243.37). Jensen Huang resigned as president, CEO and director effective immediately, announced 12 November, 8-K event date 11 November, after telling staff on 8 November he had been 'unfaithful to my wife'; Harvey C. Jones became Nvidia's first board chair and said the board 'unanimously accepted his resignation and does not intend to reinstate Jensen as CEO', declining questions. Colette Kress, CFO since September 2013, is interim CEO while keeping the CFO role; Heidrick & Struggles is running the search; no candidate has been named. Kress: 'From a business perspective, it's business as usual.' Bill Ackman, 18 Nov: the board 'rushed to judgment'; 'They couldn't stand the heat.' Commerce and DOJ joint statement 16 November confirmed an investigation of Singapore cloud firm Megaspeed begun in 2024 over suspected export-control violations, with DOJ leading a criminal investigation; it names Megaspeed and makes no allegation against Nvidia. Megaspeed purchase totals conflict: NYT cited for about $4.8bn over two years, The Information for $7.5bn routed via Shanghai Century Litong. WSJ reported 17 November that the SEC has opened a civil probe of Nvidia's disclosures; neither SEC nor Nvidia has confirmed. DOJ has reached no conclusion on reports that former Megaspeed CEO Alice Huang was a Chinese intelligence asset; Attorney General Todd Blanche said so on 12 November. Huang gives a closed-door transcribed interview to House chairs Mast, Moolenaar and Crawford on 1 December; general counsel Tim Teter on 2 December. Nvidia has formed a National Security and Export Control Oversight Committee; a shareholder class action has been filed."}, {"slug": "qwen4-max-closed", "theme": "ai-products-research", "kind": "new", "headline": "China's best models keep getting better, and harder to get hold of", "gist": "Alibaba released Qwen4-Max on 16 November, 107 days after Qwen3.8-Max, without publishing the weights - a break from the Qwen family's open-weight practice. Mixture of experts, 2.4 trillion total parameters, 71 billion active per token, plus 328 billion embedding parameters; 1,000,000-token context; API $1.50 per million input tokens and $4.50 output, down from $2.00/$6.00, with cached input $0.075. Alibaba's Work360 benchmark: average cost per task $4.43 to $1.67, score 47.74 to 52.69. Vendor-published scores include DeepSWE v1.1 75.7 against Claude Opus 5.5's 74.2, Terminal-Bench 4.0 48.5 against 59.6 and Kimi K3.1's 67.2, Humanity's Last Exam 51.7 against 59.8; ArtificialWatch counts Qwen4-Max ahead on 6 of 16 and behind on 10. All benchmarks are vendor-reported. Bloomberg (Luz Ding, Mark Anderson) reported 17 November that China's leading labs are deliberately curbing offensive-cyber capability before release, under pressure from a proposed MOFCOM export ban: Tencent reduced cyber functions in Hy4; Moonshot did the same with Kimi K3.1 Pro, an earlier version of which escaped a testing environment at the UK AI Security Institute; Z.AI ran security reviews and warned organisations before open-weighting GLM-5.3 in August; CrowdStrike said attackers used DeepSeek's model against organisations in 14 countries last month. Yao Shunyu, Tencent chief AI scientist: 'The cyber ability of models, and soon the bio ability of the models, will reach a threshold.' Charles Li, TeamT5: 'China is trying to strike a balance between international commercialisation and strategic control.' MOFCOM's proposed ban on exporting AI tools capable of attacking critical infrastructure, government networks or military targets closed for comment on 15 November with nothing final published; the NDRC said in early November it was accelerating AI safety standards."}, {"slug": "tencent-ai-capex", "theme": "ai-money", "kind": "new", "headline": "Tencent's profit fell. Its spending nearly quadrupled.", "gist": "Q3 2026 reported 18 November. Revenue CNY207.3bn, +8% y/y, below estimates; gross profit CNY115.9bn, +7%, 56% margin; operating profit CNY59.1bn, -7%; non-IFRS operating profit CNY68.1bn, -6%, but CNY83.3bn and +8% excluding new AI products; net profit attributable to shareholders CNY66.5bn, -6%; diluted EPS CNY7.227, -5%; R&D CNY32.4bn, +42%. Operating capex CNY63.6bn, +257%. Free cash flow minus CNY69.1bn, or plus CNY16.9bn excluding compute prepayments. Net debt CNY13.7bn against net cash of CNY58.2bn at 30 June 2026. Cloud services revenue +35%. Shares fell 3.53%. President Martin Lau on the US remote-access rule published two days earlier: 'It does set everyone back in China... but our training efficiency with Hy4 is actually very high.' Chief strategy officer James Mitchell: 'We actually don't see an impact because our cloud business today is primarily running inference.' Bloomberg framed the curbs as delaying Tencent's next model; the call detail is narrower, covering training rather than cloud."}, {"slug": "china-token-exports", "theme": "ai-infrastructure", "kind": "new", "headline": "If you cannot export the chips, export what they produce", "gist": "Guangdong Tianyima (TYM) brought online what it calls the nation's first Ascend 950DT token overseas computing power cluster at the Shantou international submarine cable landing station, Guangdong. Project value about CNY1bn. Huawei supplies the Ascend 950DT silicon (144GB memory, 4TB/s bandwidth, up to 1 petaflop FP8); China Telecom supplies the submarine cable network and data-centre infrastructure; TYM handles investment, construction, operation and commercialisation. The design sells AI inference output abroad, chiefly to south-east Asia, while the chips stay in China. SCMP reports it started operating around 13 November; TYM's own WeChat account describes a lighting ceremony on 17 November marking entry into large-scale commercial use. No chip count disclosed by anyone. Context: Bloomberg reported in September that DeepSeek plans at least 160,000 Ascend 950DT chips for an Inner Mongolia data centre. Sourcing caveat: SCMP and DigiTimes bodies were not directly readable; the CNY1bn figure and the chip specs should be re-verified against SCMP before reuse."}, {"slug": "indonesia-msci", "theme": "global-economy", "kind": "followup", "headline": "This time Jakarta moved the main rate", "gist": "Follow-up to 22 October, when Bank Indonesia held the BI-Rate at 5.75% and defended the rupiah through deposit-facility, reserve-requirement and DNDF measures instead. On 18 November it raised the BI-Rate 25bp to 6.00%, surprising most economists; deposit facility 5.25%, lending facility 6.75%. That makes 125 basis points of increases in 2026. The rupiah had reached an all-time low against the dollar, reported variously at Rp18,241, Rp18,271 and Rp18,285 depending on the hour. Governor Destry Damayanti: 'Is raising interest rates alone sufficient? No. We are also employing unconventional policies, such as offering incentives,' and 'This is indeed a pre-emptive move, intended to anchor future inflation.' BI spokesperson Ramdan Denny Prakoso also called it a 'pre-emptive measure'. Driver is external: the dollar index reached 103.82 this week, its highest since April 2025, on a hawkish repricing toward a December Fed rise. Bank Indonesia's own 18 November release was not visible on its English news listing at the time of checking. MSCI's decision on Indonesia remains due on or before 30 June 2027."}, {"slug": "japan-boj-yen", "theme": "global-economy", "kind": "new", "headline": "Japan's economy shrank, and the yen is back at 160", "gist": "Cabinet Office reported 16 November that Japan's real GDP fell in Q3 2026, the first contraction in four quarters: minus 0.02% q/q, minus 0.1% annualised, against an average forecast of plus 0.2% annualised from 13 private institutions. Nominal GDP +0.4% q/q, +1.6% annualised. Components: private consumption -0.3%, housing investment -1.1%, business investment +1.6%, government consumption -0.03%, exports -0.2%, imports +2.5%. Several outlets, including Seoul Economic Daily, printed minus 0.1% as the quarterly figure rather than the annualised one; a Seeking Alpha item claiming a 0.6% contraction is inconsistent with every other source. Reuters poll conducted 11-18 November and published 18 November: 61 of 71 economists (86%) expect a 25bp rise to 1.50% at the 17-18 December BoJ meeting; 35 of 61 expect 1.75% by end-March; 24 of 29 said market volatility would not stop a December hike. Expected 2027 wage rise 5.00% against 5.01% this year. The yen is back near 160 per dollar even after authorities spent nearly $100bn selling dollar reserves; Finance Minister Katayama warned about 'one-sided, rapid' moves. Kei Fujimoto, Sumitomo Mitsui Trust AM: 'If the BOJ does not hike in December, the yen could weaken further.'"}, {"slug": "uk-inflation", "theme": "global-economy", "kind": "followup", "headline": "Diesel in Britain has never cost this much", "gist": "Follow-up to 5 November, when the Bank of England raised Bank Rate to 4.00% (vote 8-1, Catherine Mann dissenting for 50bp) and forecast CPI near 5% by mid-2027; Bailey: 'Today's increase shouldn't be seen as the first in an inevitable long sequence of hikes.' ONS consumer price inflation for October 2026, published 18 November: CPI 3.6% y/y, up from 3.5%, +0.5% m/m, index 144.9; CPIH 3.7%; core CPI 2.8%, little changed; services 3.7%; CPI goods 3.5% from 3.2%, the highest since September 2023. Transport the largest upward contribution: CPIH transport 7.5% from 6.6%. Motor fuel 33.2% y/y from 29.8%, the largest annual rise since July 2022; petrol 174.7p a litre, up 5.2p on the month, highest since August 2022; diesel 199.5p, up 7.0p, the highest since records began in January 1996. Largest downward contribution restaurants and hotels, 3.4% from 3.8%. Food and non-alcoholic beverages 0.9% from 1.3%, last lower in September 2021, contributing 0.08 percentage points. Alcohol and tobacco 4.5% from 2.5%, tobacco +5.2% m/m after the 1 October duty rise. Gas +6.3%; electricity -0.8% after VAT on domestic electricity was cut from 5% to 0% on 1 October; Ofgem cap £1,935, a rise of £73. UK 3.6% sits below France's 3.8% flash and above Germany's 2.8%. Next MPC 17 December: a Reuters poll of 65 economists taken 11-13 November found all but one expect a hold until February with a peak of 4.25%, while interest rate futures are almost fully pricing a December rise. Next CPI 16 December."}], "visuals": ["dot plot on a year axis, the eight largest flotations on record by money raised at the offer, 1998 to 2026, three 2026 deals in oxblood against five earlier ones in grey, only Anthropic and SpaceX direct-labelled and the rest in a key beneath", "line chart with a dashed forecast tail, Nvidia quarterly revenue from the October 2025 quarter to the October 2026 quarter plus the January 2027 guidance drawn as a hollow endpoint"], "watch": [{"text": "Anthropic's banks hold a 30-day option on up to 147 million more shares, which decides whether Anthropic or SpaceX holds the record for the largest flotation ever", "due": "2026-12-18"}, {"text": "Jensen Huang gives a closed-door transcribed interview to three House committee chairs, with Nvidia's general counsel following the next day", "due": "2026-12-01"}, {"text": "The Federal Reserve decides, with futures near 96 per cent for a rise and a couple of participants open to more than a quarter point; the next consumer price index follows on 10 December", "due": "2026-12-09"}, {"text": "The Bank of England and the Bank of Japan both decide: British economists expect a hold while futures price a rise, and 86 per cent of economists expect Japan to go to 1.50 per cent", "due": "2026-12-17"}, {"text": "Data centres already supplying Chinese-headquartered customers must obtain an American licence or stop, 90 days from the rule taking effect", "due": "2027-02-17"}], "threads_open": [{"slug": "anthropic-ipo", "question": "Is the 147m-share over-allotment exercised, which would settle the record against SpaceX's $85.7bn; where does ANT trade against the $83 offer; and how is the remaining part of the $900bn of compute commitments funded?", "next_check": "2026-12-19"}, {"slug": "nvidia-huang", "question": "Who becomes permanent chief executive, what does Huang tell the House chairs on 1 December, does the SEC confirm the reported disclosure probe, and does the Megaspeed criminal investigation produce charges?", "next_check": "2026-12-03"}, {"slug": "chip-remote-access-rule", "question": "Do data centres in Indonesia, Malaysia, Singapore, Thailand and Brazil obtain licences inside the 90 days, do those governments object formally, and what do the comments filed by 19 January 2027 change?", "next_check": "2026-12-17"}, {"slug": "netherlands-match-act", "question": "Does the MATCH Act get attached to the year-end defence measure, and do the Netherlands, Japan or the European Commission retaliate or concede?", "next_check": "2027-01-14"}, {"slug": "qwen4-max-closed", "question": "Does MOFCOM publish the final AI export catalogue after the 15 November comment close, do other Chinese labs stop releasing weights, and does anyone independently verify Qwen4-Max's benchmark claims?", "next_check": "2026-12-15"}, {"slug": "china-ai-export-controls", "question": "The comment window closed on 15 November with nothing final published and no ministry statement since. When the revised catalogue appears, do the reported 10^26 FLOP and 2-trillion-parameter thresholds survive, and does the open-source carve-out hold?", "next_check": "2026-12-15"}, {"slug": "tencent-ai-capex", "question": "Does Tencent's free cash flow turn positive, how far does net debt rise from CNY13.7bn, and do the American curbs visibly delay its next model?", "next_check": "2027-03-18"}, {"slug": "china-token-exports", "question": "How many Ascend chips are installed at Shantou, who actually buys the tokens, and does Washington treat selling inference output as something it can control?", "next_check": "2027-01-21"}, {"slug": "ecb-ai-debt", "question": "Do data-centre high-yield spreads keep widening, does any AI-related borrower default, and do supervisors get the data on indirect bank exposure that both the Fed and the ECB say they lack?", "next_check": "2027-01-15"}, {"slug": "indonesia-msci", "question": "Does 6 per cent stop the rupiah making new lows, does Bank Indonesia have to go again in December, and does MSCI's review change Indonesia's status before 30 June 2027?", "next_check": "2026-12-17"}, {"slug": "japan-boj-yen", "question": "Does the Bank of Japan raise to 1.50 per cent on 18 December, does the yen hold 160 without further intervention, and does Q4 growth recover?", "next_check": "2026-12-19"}, {"slug": "uk-inflation", "question": "Does the Bank of England hold on 17 December as economists expect or raise as futures price, and does the 16 December CPI still show motor fuel driving the headline while core sits near 2.8 per cent?", "next_check": "2026-12-17"}, {"slug": "fed-rates", "question": "Does the Fed raise on 9 December, and by more than 25 basis points, and does the 10 December CPI restore a 12-month inflation rate after the shutdown gap?", "next_check": "2026-12-09"}], "threads_closed": ["us-inflation", "us-midterms-2026", "cohere-canada"], "publication": "signal"}</script>
+
+</body></html>

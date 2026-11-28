@@ -1,0 +1,811 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 12 November</title>
+<meta name="description" content="Jensen Huang built the most valuable company on earth. On Wednesday night his board met to decide whether to take it off him.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-11-12">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 12 November">
+<meta property="og:description" content="Jensen Huang built the most valuable company on earth. On Wednesday night his board met to decide whether to take it off him.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-11-12">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-11-12">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Signal — 12 November</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+/* Layout: single editorial column on warm paper — masthead, mono tape strip of the
+   period's figures, then four titled sections of items, each item a plain headline,
+   a short lede-sentence and source link. Charts are inline SVG, drawn from the
+   figures in the stories. */
+
+/* TimeBurner is not on Google Fonts. It renders where the reader has it installed.
+   To embed it, drop a base64 face in here:
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+*/
+
+:root {
+  --paper: #EDEAE7;
+  --paper-2: #E4E0DC;
+  --ink: #17110F;
+  --ink-soft: #4A403C;
+  --ink-faint: #7A6E69;
+  --rule: #C9C2BB;
+  --accent: #8E1F2F;
+  --accent-soft: #B35565;
+  --second: #1F5A5A;
+  --second-soft: #3C7D7B;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader",Georgia,"Times New Roman",serif;
+  --font-lede: "Bodoni Moda","Didot","Playfair Display",Georgia,serif;
+  --font-mono: "IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;
+
+  --measure: 37rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141110;
+    --paper-2: #1E1A18;
+    --ink: #EDE7E3;
+    --ink-soft: #C2B8B3;
+    --ink-faint: #958A85;
+    --rule: #3A3330;
+    --accent: #D96076;
+    --accent-soft: #E0808F;
+    --second: #5AAFAB;
+    --second-soft: #7FC4C1;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #141110;
+  --paper-2: #1E1A18;
+  --ink: #EDE7E3;
+  --ink-soft: #C2B8B3;
+  --ink-faint: #958A85;
+  --rule: #3A3330;
+  --accent: #D96076;
+  --accent-soft: #E0808F;
+  --second: #5AAFAB;
+  --second-soft: #7FC4C1;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  margin: 0;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 3rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(3.4rem, 13vw, 6.2rem);
+  line-height: 0.86;
+  letter-spacing: 0.015em;
+  font-weight: 700;
+  margin: 0;
+  text-transform: uppercase;
+}
+.wordmark .dot { color: var(--accent); }
+
+.standfirst {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 3px solid var(--ink);
+}
+.standfirst b { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+}
+.tape h2 {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.8rem;
+  font-weight: 600;
+}
+.tapegrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.2rem, 1fr));
+  gap: 0.95rem 1.2rem;
+}
+.tapecell { min-width: 0; }
+.tapek {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-bottom: 0.18rem;
+}
+.tapev {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 1.12rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.taped {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-faint);
+  margin-top: 0.1rem;
+}
+.up { color: var(--second); }
+.down { color: var(--accent); }
+
+/* ---------- lede ---------- */
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.55rem, 5.6vw, 2.15rem);
+  line-height: 1.26;
+  margin: 2.1rem 0 0;
+  max-width: 32rem;
+  text-wrap: balance;
+}
+.ledebody {
+  max-width: var(--measure);
+  margin: 1.1rem 0 0;
+}
+.ledebody p { margin: 0 0 0.9rem; }
+
+.sincebox {
+  margin-top: 1.9rem;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1.1rem;
+  max-width: var(--measure);
+}
+.sincebox h3 {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--second);
+  margin: 0 0 0.6rem;
+  font-weight: 600;
+}
+.sincebox p { margin: 0; font-size: 0.95em; color: var(--ink-soft); }
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.2rem; }
+.section > h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 6.4vw, 2.6rem);
+  line-height: 1.04;
+  margin: 0 0 0.35rem;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+.section > .sectionrule {
+  height: 0;
+  border-bottom: 2px solid var(--accent);
+  margin-bottom: 1.6rem;
+}
+.sectionkicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 0.5rem;
+}
+
+/* ---------- items ---------- */
+
+.item {
+  max-width: var(--measure);
+  padding-top: 1.7rem;
+  margin-top: 1.7rem;
+  border-top: 1px solid var(--rule);
+}
+.item:first-of-type { border-top: 0; margin-top: 0; padding-top: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.4rem;
+  font-weight: 600;
+}
+.hl {
+  font-family: var(--font-display);
+  font-size: clamp(1.42rem, 4.9vw, 1.85rem);
+  line-height: 1.14;
+  margin: 0 0 0.75rem;
+  letter-spacing: 0.004em;
+  text-wrap: balance;
+}
+.item p { margin: 0 0 0.9rem; }
+.item p:last-child { margin-bottom: 0; }
+
+blockquote.pull {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: 1.22rem;
+  line-height: 1.34;
+  margin: 1.3rem 0;
+  padding-left: 1.1rem;
+  border-left: 3px solid var(--second);
+  color: var(--ink);
+}
+blockquote.pull cite {
+  display: block;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 0.55rem;
+}
+
+.srcline {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.02em;
+  color: var(--ink-faint);
+  margin-top: 0.9rem;
+}
+.srcline a { color: var(--ink-soft); text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.srcline a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- figures ---------- */
+
+.fig {
+  max-width: var(--measure);
+  margin: 1.5rem 0;
+  overflow-x: auto;
+  min-width: 0;
+}
+.fig.lede-art { margin-top: 1.8rem; }
+.figtitle {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  line-height: 1.2;
+  margin: 0 0 0.15rem;
+}
+.figsub {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--ink-faint);
+  margin: 0 0 0.7rem;
+}
+.ccap {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  line-height: 1.45;
+  color: var(--ink-faint);
+  margin: 0.5rem 0 0;
+}
+.fig svg { display: block; width: 100%; height: auto; min-width: 560px; }
+.fig.lede-art svg { min-width: 0; max-width: 100%; }
+.s-label { font-family: "IBM Plex Mono",monospace; font-size: 14px; fill: var(--ink-faint); }
+.s-value { font-family: "IBM Plex Mono",monospace; font-size: 15px; font-weight: 600; fill: var(--ink); }
+.s-value.acc { fill: var(--accent); }
+.s-value.sec { fill: var(--second); }
+.s-axis  { font-family: "IBM Plex Mono",monospace; font-size: 14px; fill: var(--ink-soft); }
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 6.4vw, 2.6rem);
+  line-height: 1.04;
+  margin: 0 0 0.35rem;
+}
+.ahead .sectionrule { border-bottom: 2px solid var(--second); margin-bottom: 1.4rem; }
+.wa { max-width: var(--measure); display: grid; gap: 0.95rem; }
+.warow {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: 0.2rem 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--rule);
+}
+.warow:last-child { border-bottom: 0; padding-bottom: 0; }
+.wadate {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: 0.28rem;
+  font-weight: 600;
+}
+.wabody { font-size: 0.97em; margin: 0; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 3px solid var(--ink);
+  padding-top: 1.1rem;
+  max-width: var(--measure);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon p { margin: 0 0 0.5rem; }
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .standfirst { font-size: 12px; }
+  .tape h2, .sincebox h3, .section > h2 + .sectionrule { }
+  .tape h2 { font-size: 12px; }
+  .tapek, .taped { font-size: 12px; }
+  .tapev { font-size: 18px; }
+  .tapegrid { grid-template-columns: repeat(auto-fit, minmax(7.4rem, 1fr)); }
+  .kicker, .sectionkicker, .sincebox h3 { font-size: 12px; }
+  .srcline, .figsub, .ccap { font-size: 12.5px; }
+  blockquote.pull cite { font-size: 12px; }
+  .wadate { font-size: 13px; }
+  .warow { grid-template-columns: 1fr; }
+  .colophon { font-size: 12.5px; }
+  .hl { font-size: 1.46rem; }
+  .fig svg { min-width: 520px; }
+  .s-label, .s-axis { font-size: 15px; }
+  .s-value { font-size: 16px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <h1 class="wordmark">Signal<span class="dot">.</span></h1>
+    <div class="standfirst">
+      <span><b>Thursday 12 November 2026</b></span>
+      <span>The three days to Wednesday night</span>
+      <span>Technology · AI · Markets</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures">
+    <h2>The tape</h2>
+    <div class="tapegrid">
+      <div class="tapecell"><span class="tapek">S&amp;P 500</span><span class="tapev">7,619.38</span><span class="taped up">+1.31% · 11 Nov</span></div>
+      <div class="tapecell"><span class="tapek">Nasdaq Comp</span><span class="tapev">25,466.19</span><span class="taped up">+1.60% · 11 Nov</span></div>
+      <div class="tapecell"><span class="tapek">Nvidia</span><span class="tapev">$173.73</span><span class="taped down">−8.6% after hours</span></div>
+      <div class="tapecell"><span class="tapek">10-yr Treasury</span><span class="tapev">4.98%</span><span class="taped">10 Nov · bonds shut 11th</span></div>
+      <div class="tapecell"><span class="tapek">2-yr Treasury</span><span class="tapev">4.73%</span><span class="taped down">+17bp in a day</span></div>
+      <div class="tapecell"><span class="tapek">Brent crude</span><span class="tapev">$92.01</span><span class="taped up">+0.6% · 11 Nov</span></div>
+      <div class="tapecell"><span class="tapek">Gold, Dec</span><span class="tapev">$4,000.50</span><span class="taped down">−2.1% on 10 Nov</span></div>
+      <div class="tapecell"><span class="tapek">Dollar / yen</span><span class="tapev">159.86</span><span class="taped">18-month dollar high</span></div>
+    </div>
+  </section>
+
+  <p class="lede">Jensen Huang built the most valuable company on earth. On Wednesday night his board met to decide whether to take it off him.</p>
+
+  <div class="fig lede-art" role="img" aria-label="Line drawing of a boardroom table seen from above, eleven seats occupied and the seat at the head left empty.">
+    <svg viewBox="0 0 640 220" preserveAspectRatio="xMidYMid meet">
+      <ellipse cx="320" cy="120" rx="208" ry="62" fill="none" stroke="var(--ink)" stroke-width="2"></ellipse>
+      <ellipse cx="320" cy="120" rx="188" ry="48" fill="none" stroke="var(--rule)" stroke-width="1"></ellipse>
+      <!-- occupied seats: top row -->
+      <g fill="var(--ink)">
+        <rect x="186" y="34" width="34" height="18" rx="7"></rect>
+        <rect x="246" y="28" width="34" height="18" rx="7"></rect>
+        <rect x="306" y="26" width="34" height="18" rx="7"></rect>
+        <rect x="366" y="28" width="34" height="18" rx="7"></rect>
+        <rect x="426" y="34" width="34" height="18" rx="7"></rect>
+        <rect x="186" y="188" width="34" height="18" rx="7"></rect>
+        <rect x="246" y="194" width="34" height="18" rx="7"></rect>
+        <rect x="306" y="196" width="34" height="18" rx="7"></rect>
+        <rect x="366" y="194" width="34" height="18" rx="7"></rect>
+        <rect x="426" y="188" width="34" height="18" rx="7"></rect>
+        <rect x="88" y="111" width="18" height="34" rx="7"></rect>
+      </g>
+      <!-- the empty seat at the head -->
+      <rect x="534" y="103" width="20" height="38" rx="8" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="5 4"></rect>
+      <line x1="118" y1="206" x2="520" y2="206" stroke="var(--second)" stroke-width="1.5"></line>
+    </svg>
+    <p class="ccap">Eleven directors, and the chair at the head of the table. Nvidia lost about $430bn of market value in the two sessions before they met.</p>
+  </div>
+
+  <div class="ledebody">
+    <p>Three things moved the market this week, and none of them was a chip. A chief executive’s private life took about $430bn off Nvidia in two days. A customer’s sales forecast handed most of it back to the whole sector on Wednesday. And a Federal Reserve governor added up what the boom has borrowed: more than $800bn this year, with other promises worth three times that again.</p>
+    <p>The machinery is very large now, and it conducts shocks from anywhere. This edition follows the current: from a boardroom in Santa Clara to a factory gate in Guangdong, a mined tanker off Oman and a cancel button in Brussels.</p>
+  </div>
+
+  <div class="sincebox">
+    <h3>Since last time</h3>
+    <p>The Bank of England raised Bank Rate to 4% on 5 November, its first rise in three years, by eight votes to one. Catherine Mann wanted half a point. The Bank expects inflation near 5% by the middle of next year. America then added 165,000 jobs in October against forecasts of 59,000, and unemployment fell to 4.1%. Canada’s finance minister, François-Philippe Champagne, booked a C$62.3bn deficit and no route back to balance. And Britain’s Sovereign AI Fund did put money into Fractile: the London inference-chip designer raised $720m on 11 November, reportedly at about $7bn, roughly seven times its valuation in May. Ottawa’s stake in Cohere has still not closed, and no percentage has been disclosed.</p>
+  </div>
+
+  <!-- ===================== SECTION 1 ===================== -->
+  <section class="section">
+    <p class="sectionkicker">Section one</p>
+    <h2>The company and the man</h2>
+    <div class="sectionrule"></div>
+
+    <article class="item">
+      <p class="kicker">Nvidia</p>
+      <h3 class="hl">Nvidia never made a plan for life without Jensen Huang</h3>
+      <p>Nvidia’s board met late on Wednesday to decide whether to remove its founder. The Wall Street Journal reported, after the close, that it was preparing to do exactly that. Reuters confirmed the meeting through a source. Nvidia itself said nothing.</p>
+      <p>The trigger is personal. On 8 November Huang emailed the company: “I was unfaithful to my wife. My actions hurt her and our children. There is no excuse for what I did.” The board had already announced an independent investigation that morning, into reporting that he “has been the target of a foreign intelligence effort”. The woman at the centre of that reporting, Alice Huang — no relation — was an executive at Megaspeed, a Singapore data-centre company and one of Nvidia’s larger Asian customers. The New York Times reported that American intelligence believes she passed information to Beijing.</p>
+      <p>On Wednesday the Times reported a second affair, with an Nvidia vice-president. Reuters could not verify it and telephoned Huang to ask. He said “I don’t think you should be talking to me directly”, and hung up.</p>
+      <p>The independent directors hired outside counsel on 10 November: Joon Kim, once the acting United States attorney in Manhattan, and his firm Wachtell, Lipton, Rosen &amp; Katz. Markets did the rest. Nvidia fell 4.3% on Monday and 5.5% on Tuesday, shedding about $430bn across two sessions. Microsoft overtook it to become the world’s second most valuable company, for the first time since June 2025. On Wednesday Nvidia rose 2.9% to close at $173.73, then dropped about 8.6% after hours once the Journal published.</p>
+      <div class="fig">
+        <p class="figtitle">Four closes and one evening</p>
+        <p class="figsub">Nvidia share price, closing level, 6–11 November 2026. The dashed segment is the after-hours quote late on 11 November, reported at about $158.78.</p>
+        <svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Line chart of Nvidia's share price falling from $186.71 on 6 November to $168.89 on 10 November, recovering to $173.73 on 11 November, then falling to about $158.78 after hours.">
+          <g stroke="var(--rule)" stroke-width="1">
+            <line x1="70" y1="240" x2="612" y2="240"></line>
+            <line x1="70" y1="195.6" x2="612" y2="195.6"></line>
+            <line x1="70" y1="151.1" x2="612" y2="151.1"></line>
+            <line x1="70" y1="106.7" x2="612" y2="106.7"></line>
+            <line x1="70" y1="62.2" x2="612" y2="62.2"></line>
+          </g>
+          <g class="s-axis" text-anchor="end">
+            <text x="62" y="245">$150</text>
+            <text x="62" y="200.6">$160</text>
+            <text x="62" y="156.1">$170</text>
+            <text x="62" y="111.7">$180</text>
+            <text x="62" y="67.2">$190</text>
+          </g>
+          <polyline points="110,76.8 230,112.6 350,156.1 470,134.5" fill="none" stroke="var(--second)" stroke-width="2.5" stroke-linejoin="round"></polyline>
+          <polyline points="470,134.5 570,201" fill="none" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="7 5"></polyline>
+          <g fill="var(--paper)" stroke="var(--second)" stroke-width="2.5">
+            <circle cx="110" cy="76.8" r="5.5"></circle>
+            <circle cx="230" cy="112.6" r="5.5"></circle>
+            <circle cx="350" cy="156.1" r="5.5"></circle>
+            <circle cx="470" cy="134.5" r="5.5"></circle>
+          </g>
+          <circle cx="570" cy="201" r="5.5" fill="var(--accent)" stroke="var(--paper)" stroke-width="2.5"></circle>
+          <g class="s-value">
+            <text x="110" y="64" text-anchor="middle">186.71</text>
+            <text x="230" y="100" text-anchor="middle">178.67</text>
+            <text x="350" y="178" text-anchor="middle">168.89</text>
+            <text x="470" y="122" text-anchor="middle">173.73</text>
+          </g>
+          <text class="s-value acc" x="612" y="224" text-anchor="end">158.78</text>
+          <g class="s-label" text-anchor="middle">
+            <text x="110" y="268">Fri 6</text>
+            <text x="230" y="268">Mon 9</text>
+            <text x="350" y="268">Tue 10</text>
+            <text x="470" y="268">Wed 11</text>
+            <text x="570" y="268">after hrs</text>
+          </g>
+        </svg>
+        <p class="ccap">Closes from Nasdaq data as reported; the after-hours level drifted between about 7.7% and 8.6% down depending on the hour quoted.</p>
+      </div>
+      <p>Baird cut its rating to neutral and took its price target from $500 to $200, under the note title “Icarus’ Rise and Fall; Company Will Be Fine”. Morgan Stanley dropped Nvidia from its top picks, which its own rules require after a fall of more than 25%, and kept its buy rating. Fifty-nine of the sixty-four brokerages that cover the stock still say buy.</p>
+      <p>So the worry is not the business. It is that Huang has said he does not believe in succession planning, and Nvidia has no board chairman.</p>
+      <blockquote class="pull">“Mr Huang being removed immediately could be challenging for Nvidia since it does not have a succession plan in place.”<cite>Gil Luria, D.A. Davidson</cite></blockquote>
+      <p>Three House committee chairmen have asked Huang for a closed-door briefing by 18 November. Nvidia reports its quarterly results the day before.</p>
+      <p class="srcline">Sources: <a href="https://investor.nvidia.com/news/press-release-details/2026/Statement-from-NVIDIA-Board-of-Directors/default.aspx">Nvidia board statement, 8 Nov</a> · <a href="https://nvidianews.nvidia.com/news/a-message-to-our-company">Huang’s message to staff</a> · <a href="https://nvidianews.nvidia.com/news/statement-from-the-independent-members-of-the-nvidia-board">Independent directors, 10 Nov</a> · <a href="https://www.bnnbloomberg.ca/business/2026/11/12/nvidia-board-meets-to-decide-ceo-huangs-future-source-says/">Reuters</a> · <a href="https://www.aljazeera.com/economy/2026/11/12/nvidia-shares-plunge-amid-reports-board-to-discuss-ceo-huangs-future">Al Jazeera</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">CoreWeave</p>
+      <h3 class="hl">A loss-making cloud company calmed the whole market</h3>
+      <p>CoreWeave rents out Nvidia chips by the hour. On Tuesday it reported third-quarter revenue of $3.66bn, up 168% in a year, and raised its forecast for 2026 to between $13bn and $13.3bn. It also lost $709m in the quarter. The reason is one line: it paid $846m of interest.</p>
+      <p>That line is the whole story. CoreWeave has borrowed about $47bn to buy the machines, against roughly $21bn at the end of last year. Last Friday its bonds yielded more than 16% — the rate lenders charge a company they expect to struggle. So when the numbers came in strong, the relief spread far beyond CoreWeave. It closed up 24.7% on Wednesday. Micron rose 11.9%, AMD 7.3%, Oracle about 9%. The Nasdaq added 400 points.</p>
+      <p>Michael Intrator, the chief executive, used the call to rule out the expensive kind of borrowing. “Looking ahead, we will not use the unsecured debt market to fund our business at current yields. Nor do we need to,” he said. The plan instead is to collect from customers before spending: about $9bn of prepayments and deposits over the next three months. The order book stands at $132.5bn, and capital spending this year will be $37bn to $39bn.</p>
+      <p>A company that collects in advance and borrows against signed contracts is a sturdier company. It is also one that has moved the risk onto its customers.</p>
+      <p class="srcline">Sources: <a href="https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx">CoreWeave results, 10 Nov</a> · <a href="https://www.thestreet.com/stock-market-today/stock-market-today-dow-jones-sp-500-nasdaq-updates-nov-11-2026">TheStreet</a> · <a href="https://www.kiplinger.com/investing/stocks/nasdaq-adds-400-points-after-coreweave-earnings-stock-market-today">Kiplinger</a></p>
+    </article>
+  </section>
+
+  <!-- ===================== SECTION 2 ===================== -->
+  <section class="section">
+    <p class="sectionkicker">Section two</p>
+    <h2>What the boom borrowed</h2>
+    <div class="sectionrule"></div>
+
+    <article class="item">
+      <p class="kicker">Federal Reserve</p>
+      <h3 class="hl">A Fed governor added up the AI debt and reached $800bn</h3>
+      <p>Michelle Bowman supervises America’s banks for the Federal Reserve. She spoke at the Council on Foreign Relations on Tuesday and gave a number. Borrowing to build artificial intelligence is “on track to exceed $800 billion this year”. Promises that are not quite debt — long leases, supply contracts, guarantees that a half-used data centre will still be worth something — come to “more than three times” that again.</p>
+      <div class="fig">
+        <p class="figtitle">The debt, and the promises behind it</p>
+        <p class="figsub">AI-related obligations in 2026, as described by the Fed’s vice chair for supervision on 10 November 2026.</p>
+        <svg viewBox="0 0 640 215" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Two horizontal stems: AI-related debt of about $800bn in 2026, and other commitments of more than $2.4tn.">
+          <text class="s-label" x="20" y="34">Debt raised to build AI, 2026</text>
+          <line x1="20" y1="62" x2="204.6" y2="62" stroke="var(--second)" stroke-width="3"></line>
+          <circle cx="204.6" cy="62" r="7" fill="var(--second)" stroke="var(--paper)" stroke-width="2"></circle>
+          <text class="s-value sec" x="220" y="68">$800bn</text>
+
+          <text class="s-label" x="20" y="104">Leases, contracts and residual-value guarantees</text>
+          <line x1="20" y1="142" x2="573.8" y2="142" stroke="var(--accent)" stroke-width="3"></line>
+          <circle cx="573.8" cy="142" r="7" fill="var(--accent)" stroke="var(--paper)" stroke-width="2"></circle>
+          <text class="s-value acc" x="566" y="131" text-anchor="end">more than $2.4tn</text>
+
+          <line x1="20" y1="178" x2="620" y2="178" stroke="var(--rule)" stroke-width="1"></line>
+          <g stroke="var(--rule)" stroke-width="1">
+            <line x1="20" y1="178" x2="20" y2="184"></line>
+            <line x1="250.8" y1="178" x2="250.8" y2="184"></line>
+            <line x1="481.5" y1="178" x2="481.5" y2="184"></line>
+          </g>
+          <g class="s-label">
+            <text x="20" y="202" text-anchor="start">0</text>
+            <text x="250.8" y="202" text-anchor="middle">$1tn</text>
+            <text x="481.5" y="202" text-anchor="middle">$2tn</text>
+          </g>
+        </svg>
+        <p class="ccap">Bowman gave the second figure as a multiple, not a level; the bar shows three times $800bn.</p>
+      </div>
+      <p>Then she said who holds it. The largest American bank holding companies have “some exposure”. So do “life insurance companies, pension funds, private credit, and mutual funds”. Most are well capitalised, she said, but “the complex nature of the financing structures makes it difficult to properly assess counterparty risk”. Put plainly: the people lending the money cannot always see who else has lent it, or against what.</p>
+      <p>She added two details that matter more than the headline figure. Big technology companies have taken on liabilities that sit off their own balance sheets in order to support smaller, riskier borrowers. And they invest in one another, “creating the appearance of circular financing”.</p>
+      <p>SoftBank showed on Tuesday what this costs when it goes wrong. It reported a loss of ¥768bn, about $4.8bn, for the six months to September, against a ¥2.9tn profit a year earlier. Nearly ¥600bn of that came from changing its plans for American power equipment. Its equity ratio fell from 29% to 23.6%. In the same week it raised $5bn by borrowing against its shares in Arm.</p>
+      <p class="srcline">Sources: <a href="https://www.federalreserve.gov/newsevents/speech/bowman20261110a.htm">Bowman speech, 10 Nov</a> · <a href="https://group.softbank/media/Project/sbg/sbg/pdf/ir/financials/financial_reports/financial-report_q2fy2026_01_en.pdf">SoftBank half-year report</a> · <a href="https://www.bis.org/publications/bulletin-140-building-ai-credit-structures-and-spillovers.pdf">BIS Bulletin 140</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Anthropic</p>
+      <h3 class="hl">Anthropic has named a price, and nobody has ever asked for more</h3>
+      <p>Anthropic told investors on Tuesday what it wants for a share: $70 to $78. It is selling 825 million of them, which raises up to $64.4bn. Seven partners, among them Google, Nvidia and AMD, have agreed to buy a further $26bn of non-voting stock at whatever the price turns out to be. Fully diluted, that values the company at as much as $1.4tn. Trading is expected on Nasdaq on 19 November, under the ticker ANT.</p>
+      <p>The prospectus says revenue was running at about $81bn a year at the end of October, $10bn more than a month earlier. It lists computing commitments approaching $900bn. And in its own risk section it warns that using AI to build more capable AI “could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress”.</p>
+      <p>Jeff Zell of IPO Boutique told Reuters that pricing below expectations “allows investors to bid up the IPO”. Varun Datta of Truth Ventures was cooler: “at this valuation, much of that success is already reflected in the price.” Meanwhile Nscale, the Nvidia-backed cloud company, was reported to be considering delaying its own $35bn listing into 2027 — the third AI float this autumn to slip or stop.</p>
+      <p>Signal is written with Anthropic’s models. Readers should weigh that when reading this item.</p>
+      <p class="srcline">Sources: <a href="https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html">CNBC</a> · <a href="https://thenextweb.com/news/anthropic-ipo-terms-1-4-trillion-valuation">TNW</a> · <a href="https://www.thestar.com.my/tech/tech-news/2026/11/11/ai-cloud-firm-nscale-considers-delaying-35-billion-listing-the-telegraph-reports">Reuters on Nscale</a></p>
+    </article>
+  </section>
+
+  <!-- ===================== SECTION 3 ===================== -->
+  <section class="section">
+    <p class="sectionkicker">Section three</p>
+    <h2>Everybody’s inflation</h2>
+    <div class="sectionrule"></div>
+
+    <article class="item">
+      <p class="kicker">Follow-up · United States</p>
+      <h3 class="hl">America cannot tell you its inflation rate</h3>
+      <p>Last week we said to watch October’s American consumer prices for the first sign that cheaper oil was pulling the headline rate down. The figures arrived on Tuesday, three days early, and did the opposite.</p>
+      <p>Prices rose 0.4% in October from September, against the 0.3% economists expected. Strip out food and fuel and they rose 0.3%, for the third month running. Energy contributed only 0.7% after September’s 5.2%, so this was not the war. Rent did roughly a third of the work. Lettuce rose 7.3% in the month; baby food 5.1%.</p>
+      <p>The missing number is the famous one. There is no annual inflation rate for October, because there is no October 2025 to compare it with. During last year’s shutdown the Bureau of Labor Statistics collected no prices at all that month. “BLS cannot publish 12-month percent changes for October 2026,” the release says, for most series. A country with a 2% inflation target spent this week unable to say what its inflation rate is.</p>
+      <p>Markets answered anyway. The two-year Treasury yield rose 17 basis points in a single day, to 4.73%; the ten-year reached 4.98%. Futures now price a rise at the Fed’s 9 December meeting as close to certain, with roughly one chance in ten that it is half a point rather than a quarter. Goldman Sachs added a third increase, in March. Governor Christopher Waller had said a core reading “around 0.3 percent or even higher” should put half a point on the table. It printed at 0.3%.</p>
+      <p class="srcline">Follows <a href="https://markfaizi.dev/signal/2026-11-05">Signal, 5 November</a>. Sources: <a href="https://www.bls.gov/news.release/cpi.nr0.htm">BLS consumer price index, 10 Nov</a> · <a href="https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&amp;field_tdr_date_value_month=202611">Treasury daily yield curve</a> · <a href="https://finance.yahoo.com/economy/article/not-great-october-cpi-inflation-data-comes-in-hotter-than-expected-as-food-and-rent-costs-spike-142323507.html">Yahoo Finance</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Japan</p>
+      <h3 class="hl">Japanese factory prices are rising at 7%, and the yen is doing it</h3>
+      <p>The Bank of Japan said on Thursday that the prices companies charge each other rose 7.1% in the year to October, up from 6.8% and above the 6.5% expected. This is not only fuel. Chemicals rose 15.5%, steel 6.3%, transport equipment 3.2%.</p>
+      <p>The cause sits in the currency. Measured in yen, the things Japan imports cost 24.8% more than a year ago. Measured in the currencies the contracts were written in, 19.2%. The 5.6-point gap is simply the yen falling.</p>
+      <p>It stood near 159.80 to the dollar on Thursday morning. Atsushi Mimura, the vice finance minister who speaks for Tokyo on currencies, said the moves of the past few days had been too rapid. That is the first rung of a ladder Japan has already climbed twice this year — and on Monday the finance ministry disclosed how far. It bought ¥7.98tn of yen on 30 July alone, about $50bn, the largest single day of intervention it has ever run. It bought ¥5.55tn more the next day, alongside the United States Treasury. Three days cost ¥15.4tn.</p>
+      <p>Four months later the yen is back where it started. Economists now expect the Bank of Japan to raise its policy rate to 1.5% on 18 December.</p>
+      <p class="srcline">Sources: <a href="https://www.boj.or.jp/en/statistics/pi/cgpi_release/index.htm">Bank of Japan producer price index</a> · <a href="https://english.news.cn/asiapacific/20261109/4ac08c5ffff14227bfe12c5223bd81af/c.html">Ministry of Finance intervention data, via Xinhua</a> · <a href="https://www.bloomberg.com/news/articles/2026-11-12/japan-producer-prices-pick-up-backing-case-for-another-boj-hike">Bloomberg</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">China</p>
+      <h3 class="hl">China’s factories are charging 5.7% more. Its shops are charging 0.7%.</h3>
+      <p>Two numbers came out of Beijing on Monday. Producer prices rose 5.7% in the year to October, the fastest in about four and a half years. Consumer prices rose 0.7%, and did not move at all from September.</p>
+      <p>The gap says where the money is going. Fresh vegetables cost 16.9% less than a year ago, pork 8.6% less. Factory gates are meanwhile passing on the price of the metals, chemicals and power that the AI build-out has bid up. Chinese households are not paying for that. Chinese exporters are collecting it.</p>
+      <p>The trade figures, published a day later, show how much. October exports rose 35.2%, and the surplus for the first ten months of the year reached $1.04tn. Semiconductor exports rose 137.1%, cars 37.6%. Exports to the United States, the country running a trade war against them, rose 32.9%.</p>
+      <p>“We expect Chinese exports to stay strong for the rest of this year, led by electronics and autos,” said Dave Chia of Moody’s Analytics. Alicia García-Herrero of Natixis put the same facts differently. The situation, she said, “is not sustainable”.</p>
+      <p class="srcline">Sources: <a href="https://english.news.cn/20261109/ed83dcec432f4fe3b8864b5f347d9de5/c.html">National Bureau of Statistics, 9 Nov</a> · <a href="https://www.cnbc.com/2026/11/10/china-trade-october-exports-imports-surplus-.html">CNBC on the trade data</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Korea · Taiwan</p>
+      <h3 class="hl">Half of everything South Korea sold this month was chips</h3>
+      <p>Korea’s customs service publishes export figures every ten days. For the first ten of November it reported $33.5bn, against $15.7bn a year earlier. Semiconductors alone came to $16.6bn, up 331%, and 49.7% of everything the country sold abroad. Cars fell 4.3%.</p>
+      <p>Treat the growth rates carefully: the comparison period may have had fewer working days, and nobody published the count. The level is the story. Korea has shipped $963.6bn this year and will pass a trillion dollars.</p>
+      <p>Taiwan reported the same shape on Monday. October exports were a record $96.76bn, up 58.9%, the thirty-sixth straight month of growth. Integrated circuits were $31.17bn of that. America now takes 31.7% of what Taiwan sells, the largest share in 36 years; China and Hong Kong take 23.8%, the smallest in 27. TSMC’s own October revenue, filed the next day, rose 59.7%.</p>
+      <div class="fig">
+        <p class="figtitle">What the chips are doing to three trade balances</p>
+        <p class="figsub">Export growth on a year earlier. China and Taiwan, October 2026. Korea, the first ten days of November 2026. Unadjusted for working days.</p>
+        <svg viewBox="0 0 640 300" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Grouped column chart. China: all exports up 35.2 per cent, semiconductors up 137.1 per cent. Taiwan: all exports up 58.9 per cent, integrated circuits up 63 per cent. Korea: all exports up 111.9 per cent, semiconductors up 331.2 per cent.">
+          <g stroke="var(--rule)" stroke-width="1">
+            <line x1="100" y1="240" x2="620" y2="240"></line>
+            <line x1="100" y1="181.2" x2="620" y2="181.2"></line>
+            <line x1="100" y1="122.4" x2="620" y2="122.4"></line>
+            <line x1="100" y1="63.6" x2="620" y2="63.6"></line>
+          </g>
+          <g class="s-axis" text-anchor="end">
+            <text x="92" y="245">0%</text>
+            <text x="92" y="186.2">100</text>
+            <text x="92" y="127.4">200</text>
+            <text x="92" y="68.6">300</text>
+          </g>
+          <g fill="var(--second)">
+            <rect x="113" y="219.3" width="46" height="20.7"></rect>
+            <rect x="303" y="205.4" width="46" height="34.6"></rect>
+            <rect x="493" y="174.2" width="46" height="65.8"></rect>
+          </g>
+          <g fill="var(--accent)">
+            <rect x="161" y="159.4" width="46" height="80.6"></rect>
+            <rect x="351" y="203.0" width="46" height="37.0"></rect>
+            <rect x="541" y="45.3" width="46" height="194.7"></rect>
+          </g>
+          <g class="s-value sec" text-anchor="middle">
+            <text x="136" y="213">+35</text>
+            <text x="326" y="199">+59</text>
+            <text x="516" y="168">+112</text>
+          </g>
+          <g class="s-value acc" text-anchor="middle">
+            <text x="184" y="153">+137</text>
+            <text x="374" y="196">+63</text>
+            <text x="564" y="39">+331</text>
+          </g>
+          <g class="s-label" text-anchor="middle">
+            <text x="160" y="266">China</text>
+            <text x="350" y="266">Taiwan</text>
+            <text x="540" y="266">Korea</text>
+          </g>
+          <g transform="translate(100,284)">
+            <rect x="0" y="0" width="14" height="14" fill="var(--second)"></rect>
+            <text class="s-label" x="20" y="12">All exports</text>
+            <rect x="140" y="0" width="14" height="14" fill="var(--accent)"></rect>
+            <text class="s-label" x="160" y="12">Chips</text>
+          </g>
+        </svg>
+        <p class="ccap">Korea’s chip figure covers semiconductors; Taiwan’s covers integrated circuits only, which is why its two bars sit so close together.</p>
+      </div>
+      <p>Two economies have been rebuilt around one customer’s shopping list. Which brings us back to the board meeting in Santa Clara.</p>
+      <p class="srcline">Sources: <a href="https://www.koreaherald.com/article/10933213">Korea Customs Service, via Yonhap</a> · <a href="https://focustaiwan.tw/business/202611090020">Taiwan Ministry of Finance, via CNA</a> · <a href="https://pr.tsmc.com/english/news/3349">TSMC October revenue</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Follow-up · Oil</p>
+      <h3 class="hl">Brent went under $90, then the mines went off again</h3>
+      <p>On 5 November we reported Brent crude falling from $117.64 to $93.52 in three sessions, as hopes rose that the war with Iran was ending. The fall carried on. Donald Trump, standing beside Qatar’s prime minister at the White House on Tuesday, said that “at this point, taking the military action doesn’t seem to be a very necessary thing”. Brent traded at $90.32 that afternoon, its first time below $90 since August.</p>
+      <p>Then the strait answered. Iran’s Revolutionary Guards said tankers had caught fire after striking naval mines on what Tehran calls the unauthorised route — two vessels by one account, three by another. Britain’s maritime trade office logged a tanker struck off Oman. India’s shipping minister said a Liberia-flagged ship carrying Indian crew was hit by a projectile; four of the twenty-two aboard were hurt. On Wednesday Iran’s army reported another mine strike and another fire. The American military said last month that it had cleared all the mines.</p>
+      <p>Brent closed back near $92. Nothing underneath has moved. Kpler counted 7.82m barrels a day going through Hormuz in the week to 8 November, about 46% of the flow before the war. The American naval blockade of Iranian ports remains in place, and an Iranian security official said this week that no talks are taking place.</p>
+      <blockquote class="pull">“There has been an increase of vessel attacks in the Gulf shipping lanes amid uncertainty of the diplomacy talks.”<cite>June Goh, Sparta Commodities</cite></blockquote>
+      <p>The Washington Institute counted 37 ships attacked in October, the most of any month of this war. November is not running slower.</p>
+      <p class="srcline">Follows <a href="https://markfaizi.dev/signal/2026-11-05">Signal, 5 November</a>. Sources: <a href="https://www.euronews.com/2026/11/11/oil-markets-rise-as-investors-monitor-shipping-disruption-in-the-strait-of-hormuz">Euronews</a> · <a href="https://www.timeslive.co.za/news/world/2026-11-11-oil-rebounds-as-hormuz-shipping-attacks-blunt-hopes-for-iran-truce/">Reuters, via TimesLIVE</a> · <a href="https://www.thenationalnews.com/business/energy/2026/11/10/brent-falls-below-90-a-barrel-for-the-first-time-since-august/">The National</a></p>
+    </article>
+  </section>
+
+  <!-- ===================== SECTION 4 ===================== -->
+  <section class="section">
+    <p class="sectionkicker">Section four</p>
+    <h2>Rules and loot</h2>
+    <div class="sectionrule"></div>
+
+    <article class="item">
+      <p class="kicker">European Union</p>
+      <h3 class="hl">Brussels wants to ban the cancel button you cannot find</h3>
+      <p>The European Commission proposed the Digital Fairness Act on Wednesday. Michael McGrath, the consumer protection commissioner, called it the biggest reform of European consumer law in more than twenty years. It reads mostly as a list of specific tricks.</p>
+      <p>Banned: false claims that only two rooms are left; loot boxes and daily-streak mechanics aimed at children; advertising and pricing personalised to minors or to people in difficulty; subscriptions built to be hard to cancel; prices that hide what the thing costs, including dynamic ticket pricing and in-game currencies with unclear exchange rates. Shopping agents — software that buys things on your behalf — would have to leave the purchase under your control.</p>
+      <p>The penalty is up to 6% of worldwide annual turnover, through a revised enforcement regulation. The Commission’s own assessment claims €88.4bn of consumer losses avoided between 2025 and 2035, against €678m a year in costs to business. “We are tackling the new unfair commercial practices that distort consumers’ choices,” said Henna Virkkunen, the technology commissioner.</p>
+      <p>Industry groups said within hours that it duplicates rules that already exist. Parliament and the member states will now spend years on it, alongside the EU Kids Act.</p>
+      <p class="srcline">Sources: <a href="https://www.euronews.com/2026/11/11/eu-targets-subscription-traps-addictive-design-and-hidden-fees-with-new-digital-rules">Euronews</a> · <a href="https://qz.com/eu-digital-fairness-act-dark-patterns-addictive-features-111126">Quartz</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Security</p>
+      <h3 class="hl">The thing worth stealing from a cloud company is now an API key</h3>
+      <p>Railway hosts other people’s software. On 20 October someone escaped its build sandbox using a flaw nobody knew about, took cloud credentials from a misconfigured login setting, and reached a machine that could decrypt customers’ stored secrets.</p>
+      <p>What the intruder went looking for is the new part. Railway’s postmortem, published on Tuesday, says they searched specifically for keys to AI providers, then ran up an estimated $740,000 of charges on other people’s accounts. Up to 100,000 workspaces may have had secrets decrypted, and 1,852 users had linked-account tokens exposed. Railway says it will not refund the AI spending and is “not responsible for usage of these keys”.</p>
+      <p>A model’s API key is a credit card with no limit and no statement until the month closes. That is a new category of loot, and it is kept in the same drawer as everything else.</p>
+      <p>Two other fixes landed in the same window. Barracuda confirmed that attackers are chaining two flaws in its email gateway to get root on the appliance; America’s cyber agency gave federal departments three days to patch, which is unusually short. And Microsoft’s monthly release closed more than a thousand flaws, including an Outlook bug already being used, which leaks a victim’s password hash when they open a crafted file. Microsoft credits the researcher who found it — and the AI model that helped him.</p>
+      <p class="srcline">Sources: <a href="https://thehackernews.com/2026/11/railway-says-stolen-customer-ai-keys.html">The Hacker News</a> · <a href="https://trust.barracuda.com/security/pre-authentication-authorization-bypass-command-injection">Barracuda advisory</a> · <a href="https://www.tenable.com/blog/microsoft-november-2026-patch-tuesday-addresses-1093-cves-cve-2026-124194">Tenable on Patch Tuesday</a></p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">COP31</p>
+      <h3 class="hl">The rich countries have cut climate money by seven tenths</h3>
+      <p>COP31 opened in Antalya on Monday. On Wednesday Carbon Brief published the figure that will shape it. Developed countries have pledged about $11.7bn a year of public climate finance for the rest of the decade, against roughly $40bn before. That is a fall of about 70%.</p>
+      <p>The arithmetic is not complicated. Most multi-year pledges ran out in 2025 and nobody renewed them. Germany and France each promised €6bn a year through 2025 and nothing after it. The United States has pledged nothing since leaving the Paris agreement. Australia, which is chairing the negotiations, has pledged nothing at all. Britain accounts for about half of what remains.</p>
+      <p>The target agreed in Baku was $300bn a year by 2035. “Any conversation on new fresh money is dead in the water,” Wopke Hoekstra, the EU’s climate commissioner, told Bloomberg. Simon Stiell, who runs the UN climate body, said it more carefully on Monday: “Mandates are growing. Funds are shrinking.”</p>
+      <p>One number cuts the other way. Clean energy drew $2.2tn of investment last year, nearly twice what went into fossil fuels. The money has not disappeared. It has stopped being a gift and become a trade.</p>
+      <p class="srcline">Sources: <a href="https://unfccc.int/news/cop31-must-supercharge-solutions-un-climate-chief-on-opening-day-of-cop31">UNFCCC, opening day</a> · <a href="https://streamlinefeed.co.ke/news/climate-finance-pledges-fall-70-as-cop31-opens-in-antalya">Carbon Brief analysis, relayed</a></p>
+    </article>
+  </section>
+
+  <!-- ===================== WEEK AHEAD ===================== -->
+  <section class="ahead">
+    <h2>Seven days out</h2>
+    <div class="sectionrule"></div>
+    <div class="wa">
+      <div class="warow">
+        <div class="wadate">Thu 12</div>
+        <p class="wabody">Cisco and Applied Materials report after the American close. Nebius, the other listed renter of Nvidia chips, reported this morning.</p>
+      </div>
+      <div class="warow">
+        <div class="wadate">Fri 13</div>
+        <p class="wabody">American producer prices for October — an inflation reading that, unlike Tuesday’s, does have a year to compare itself with.</p>
+      </div>
+      <div class="warow">
+        <div class="wadate">Sun 15</div>
+        <p class="wabody">Comments close on China’s draft catalogue of restricted AI technology exports, including the reported compute and parameter thresholds.</p>
+      </div>
+      <div class="warow">
+        <div class="wadate">Mon 16</div>
+        <p class="wabody">Japan’s third-quarter GDP, the first read on an economy whose factory prices are rising at 7%. The Fed’s H.15 fills in last week’s missing Treasury yields.</p>
+      </div>
+      <div class="warow">
+        <div class="wadate">Tue 17</div>
+        <p class="wabody">Nvidia reports its third quarter, with or without its founder.</p>
+      </div>
+      <div class="warow">
+        <div class="wadate">Wed 18</div>
+        <p class="wabody">Three House committee chairmen want Jensen Huang in a closed-door briefing. British October inflation lands, the figure the Bank of England’s rise will be judged against. The Quad’s export credit agencies meet in Tokyo.</p>
+      </div>
+      <div class="warow">
+        <div class="wadate">Thu 19</div>
+        <p class="wabody">Anthropic expects to start trading on Nasdaq, at up to $1.4tn.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p>Signal is a twice-weekly digest of technology, artificial intelligence and markets. Compiled Thursday 12 November 2026, covering the three days to Wednesday night. Market levels are closing figures unless stated; the American bond market was shut on 11 November for Veterans Day, so Treasury yields are the 10 November close.</p>
+    <p>Where two credible accounts conflict, both are given. Figures marked as reported rest on a single source. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-11-12", "title": "Signal — 12 November", "lede": "Jensen Huang built the most valuable company on earth. On Wednesday night his board met to decide whether to take it off him.", "lead_theme": "deals-corporate", "sections": ["The company and the man", "What the boom borrowed", "Everybody's inflation", "Rules and loot", "Seven days out"], "items": [{"slug": "nvidia-huang", "theme": "deals-corporate", "kind": "new", "headline": "Nvidia never made a plan for life without Jensen Huang", "gist": "Nvidia's board met late Wed 11 Nov to decide Huang's future; WSJ (Robbie Whelan, Josh Dawsey, Amrith Ramkumar) reported after the close it was preparing to oust him, Reuters confirmed the meeting via a source, Nvidia did not comment and no decision was announced. Chain: NYT reported c.29 Oct an affair with Alice Huang (no relation), a Chinese citizen and former Megaspeed executive whom US intelligence believes passed information to Beijing; board statement 8 Nov announced an independent investigation into reporting that Huang 'has been the target of a foreign intelligence effort', said it had 'no reason to believe' national security or Nvidia secrets were compromised; Huang's 8 Nov staff email 'I was unfaithful to my wife... There is no excuse for what I did'; spokesman John Rizzo 'Today's news will not slow Nvidia'; 10 Nov the independent directors retained Joon H. Kim and Wachtell, Lipton, Rosen & Katz; 11 Nov NYT reported a second affair, with VP of healthcare Kimberly Powell, which Reuters could not verify and Huang refused to discuss ('I don't think you should be talking to me directly'). Closes: 6 Nov $186.71, 9 Nov $178.67 (-4.3%), 10 Nov $168.89 (-5.5%), 11 Nov $173.73 (+2.9%), then about -8.6% after hours to roughly $158.78 by late evening. Two-day loss about $430bn (Decrypt/Yahoo arithmetic; a Reuters intraday projection of $470bn on 10 Nov is superseded); record close $239.24 on 6 Oct; Microsoft overtook Nvidia as second most valuable company, first time since June 2025. Baird's Tristan Gerra cut to Neutral, target $500 to $200, note 'Icarus' Rise and Fall; Company Will Be Fine'; Morgan Stanley's Joseph Moore removed it from top picks under a 25% stop-loss rule, kept Overweight and $300; 59 of 64 brokerages still Buy, median target $314. Gil Luria (D.A. Davidson): 'Mr Huang being removed immediately could be challenging for Nvidia since it does not have a succession plan in place.' Huang has said he does not believe in succession planning; Nvidia has no board chair. Names floated by others, none by the board: Colette Kress (CFO, via Semafor as some directors' interim preference, single-source), Ian Buck, Rene Haas. Polymarket 88% he goes by year-end; Kalshi 80% by 1 Dec. House chairmen Brian Mast, John Moolenaar and Rick Crawford asked for a closed-door briefing by 18 Nov. Earnings 17 Nov. Unverified and not printed: The Information's ~$7.5bn of facilitated chip shipments (Reuters could not verify); NYT's >$4.8bn of Megaspeed purchases; a Bernstein downgrade to Market-Perform with a $200 target (single-source)."}, {"slug": "coreweave-q3", "theme": "ai-money", "kind": "new", "headline": "A loss-making cloud company calmed the whole market", "gist": "CoreWeave Q3 2026, reported 10 Nov (company release): revenue $3,661m +168% from $1,365m and up more than $1bn sequentially; operating income $207m (6% margin); net interest expense $846m against $310m; net loss $709m, EPS $(1.27); adjusted EBITDA $2,256m (62% margin); adjusted operating income $379m (10% margin, 'a quarter ahead of plan'). Nine months revenue $8,314m, net loss $(2,075)m. Backlog about $132.5bn in the release, 'approximately 133 billion, up 138%' on the call. Cash $4,122m; PP&E net $56,778m; total debt ex-leases about $46.9bn against about $21.4bn at end-2025; Q3 capex $9,441m, nine-month $23,558m. Guidance raised: FY26 revenue $13.0-13.3bn, adjusted operating income $1.275-1.375bn, capex $37-39bn, exit-2026 ARR $20-21bn, Q4 interest expense $1.05-1.15bn, year-end active power above 1.85GW; contracted power 4.6GW. CEO Michael Intrator: 'a breakout quarter'; 'Looking ahead, we will not use the unsecured debt market to fund our business at current yields. Nor do we need to'; 'In the next 3 months alone, we will collect approximately 9 billion in prepayments and deposits'; 'We have 10x as much qualified demand as available capacity through the end of 27'; more than 75% of committed capex tied to investment-grade and enterprise customers. CFO Nitin Agrawal: no further parent-level unsecured debt through 2027, next DDTL at an implied 7-7.5% yield, under $5bn of incremental parent capital through 2027, liquidity $6.5bn plus nearly $5bn undrawn, weighted average cost of debt 7.9%. Context: its bonds yielded more than 16% on 7 Nov and CDS had widened past 11% (CNBC, reached second-hand). Reaction 11 Nov: CRWV +24.71%, biggest day since 3 Jun 2025; Micron +11.89%, AMD +7.32%, Broadcom +3.99%, Nvidia +2.87%, Oracle about +9%, Nebius about +15%, Coherent +18%, Lumentum +12.3%. Nasdaq 25,466.19 +1.60% (+400.31), S&P 500 7,619.38 +1.31%, Dow 52,486.49 +0.49%, Russell 2000 2,846.26 +0.88%; Apple a record above $355.42 for $5.16tn. Citi raised its target to $149 from $128; Jefferies cut to $90 from $150, both Buy. Paul Meeks (Freedom Capital Markets): 'We've been awfully lonely as the seemingly only bull on this neocloud.'"}, {"slug": "ai-debt-bowman", "theme": "ai-money", "kind": "new", "headline": "A Fed governor added up the AI debt and reached $800bn", "gist": "Michelle W. Bowman, Federal Reserve vice chair for supervision, speech at the Council on Foreign Relations, 10 Nov 2026 (federalreserve.gov, primary). Verbatim: AI-related debt 'has been rising rapidly' and is 'on track to exceed $800 billion this year'; potential payments on long-term lease and contract commitments and residual value guarantees 'are estimated at more than three times the amount of debt'. Hyperscalers and large tech firms have 'assumed off-balance-sheet liabilities' to support smaller, riskier borrowers, and cross-investment is 'creating the appearance of circular financing'. 'The largest U.S. bank holding companies have some exposure to AI-related financing'; 'Life insurance companies, pension funds, private credit, and mutual funds also have exposure', mostly 'well capitalized' with 'stable funding', but 'the complex nature of the financing structures makes it difficult to properly assess counterparty risk'. She flagged the risk of 'a large correction in equity valuations, if returns on AI investment fall short of expectations', said 'Our progress on lowering inflation has disappointed' with core PCE having 'likely moved up further to 3.3 percent in October', and that 'Monetary policy is not on a preset course'. Backdrop (BIS Bulletin 140, 27 Oct, Drehmann and Eren, outside the window): hyperscaler capex above $800bn by end-2026, about 2.5% of US GDP; $222bn of gross bond issuance by September 2026; Moody's $1.2tn of data-centre lease commitments; $75-100bn of SPV-linked bonds and ABS placed in 2026 including Meta/Blue Owl's Hyperion at $27.3bn. Illustration used in the item: SoftBank's half-year to 30 Sep 2026 (company filing) — net sales Yen4,235,037m +13.3%, loss before tax Yen(438,705)m, net loss attributable to owners Yen(768,007)m (about $4.8bn) against a Yen2,924,066m profit; Yen597,248m loss on realigning US AI data-centre power equipment procurement; AI Computing segment loss Yen(322,050)m; Vision Funds segment pre-tax loss Yen(76,154)m; equity ratio 23.6% from 29.0%; OpenAI cumulative investment $64.6bn for about 13% after a $10bn October tranche; raised $5bn on 10 Nov by expanding an Arm-backed margin loan. Note: press reported a Jul-Sep quarterly net loss of about Yen1.1tn ($7bn); the filing gives only half-year consolidated figures, so the Yen768bn half-year number was the one printed."}, {"slug": "anthropic-ipo", "theme": "ai-money", "kind": "new", "headline": "Anthropic has named a price, and nobody has ever asked for more", "gist": "Anthropic set IPO terms on 10 Nov 2026: $70-$78 a share for 825m shares (about 801.4m from the company, 23.6m from existing holders), raising up to $64.4bn gross, plus about $26bn of non-voting stock bought at the IPO price by seven strategic partners led by Google, Nvidia and AMD and including Broadcom, Micron, Microsoft and TSMC — up to about $90.4bn in all. Implied fully diluted valuation up to about $1.4tn (nearer $1tn excluding options and restricted stock). Nasdaq, ticker ANT, trading expected Thursday 19 Nov; Goldman Sachs and Morgan Stanley leading. Prospectus: annualised revenue about $81bn at 31 Oct, up from about $71bn in late September; computing commitments approaching $900bn with partners including Amazon and Google; risk-factor warning that using AI to build more capable AI 'could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress'. Jeff Zell (IPO Boutique) told Reuters pricing below expectations 'allows investors to bid up the IPO'; Varun Datta (Truth Ventures): 'at this valuation, much of that success is already reflected in the price.' Conflicting accounts on the raise ($61bn v $64.4bn) and total ($85-90bn v $90.4bn); Dealroom reported the range as $70-$80 and the valuation as up to $1.02tn, probably an outstanding-share basis; an FT report that underwriters were considering raising the range toward $1.5tn is single-source and was not printed. Alongside it, Nscale was reported (Telegraph via Reuters, single-source) to be considering delaying its $35bn listing into 2027, after Firmus pulled its float on 9 Oct and SK hynix shelved Solidigm on 23 Oct. The edition disclosed that Signal is written with Anthropic's models."}, {"slug": "us-inflation", "theme": "us-macro", "kind": "followup", "headline": "America cannot tell you its inflation rate", "gist": "Follow-up to 5 Nov, which told readers to watch October CPI on 13 November for the first fall driven by cheaper energy. BLS release USDL-26-1685 came on Tuesday 10 Nov instead (the 13 Nov date was never the schedule; October 2026 PPI is on 13 Nov). Seasonally adjusted m/m: all items +0.4% against +0.3% expected (Dow Jones survey), after +0.6% in September; core +0.3% for the third month running against +0.2% expected; energy +0.7% after +5.2%; gasoline +1.0% after +9.1%; food +0.5%; shelter +0.3%, 'accounting for over thirty percent of the monthly all items increase'. Detail: lettuce +7.3%, baby food +5.1%, owners' equivalent rent +0.3%, rent +0.2%, transportation +0.8%. No annual rates: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations' and 'BLS cannot publish 12-month percent changes for October 2026' for most series; last published core y/y was 2.6% to September 2026. A few components keep a 12-month figure, gasoline reported at +37.4%. Kevin Gordon (Schwab Center for Financial Research): 'CPI for October is not great'; 'Inflation breadth still looking poor across goods and services.' Market response, Treasury CMT closes: 2-year 4.56% to 4.73% (+17bp), 10-year 4.88% to 4.98% (+10bp), 30-year 5.26% to 5.35%; intraday prints of a 19bp 2-year move and a 5.01% 10-year were not used. Bond market shut 11 Nov for Veterans Day. CME FedWatch via secondary relays on 11-12 Nov: 25bp hike at the 9 December FOMC about 88-91%, 50bp about 9-12%, hold priced out, against about 72-84% for any hike a week earlier. Goldman's David Mericle added a third 25bp hike, most likely March 2027, terminal 4.25-4.50%, first cut pushed to December 2027: 'a third hike could come earlier in January, but we think March is a bit more likely.' Governor Christopher Waller: 'A 50 basis point hike in the policy rate should be considered at the December meeting', having set the trigger at core 'around 0.3 percent or even higher'. Effective funds rate 3.88% throughout, target 3.75-4.00%."}, {"slug": "japan-ppi-yen", "theme": "global-economy", "kind": "new", "headline": "Japanese factory prices are rising at 7%, and the yen is doing it", "gist": "Bank of Japan Corporate Goods Price Index for October, released 12 Nov 2026: +7.1% y/y from 6.8%, above the 6.5% consensus; +0.7% m/m after -0.2%. Components: petroleum and coal products +15.9%, electric power/gas/water +15.8%, chemicals +15.5%, iron and steel +6.3%, transport equipment +3.2%. Yen-based import prices +24.8% y/y and +3.3% m/m against +19.2% in contract currencies; energy imports +46.1%. At about 00:13 GMT on 12 Nov, vice finance minister for international affairs Atsushi Mimura warned that currency moves including those of the past few days had been too rapid, with USD/JPY at 159.65-159.80 (it had reached 159.86 on 11 Nov as the dollar index hit an 18-month high). Mimura's words were paraphrased, not quoted verbatim, in the source reached. On Monday 9 Nov the Ministry of Finance published its July-September intervention data: Yen7.98tn (about $50.4bn) of yen bought on 30 July alone, a record single day, Yen5.55tn on 31 July in a joint operation with the US Treasury — the first coordinated yen buying since 1998 — and a further operation on 3 August, Yen15.4tn across three days. The yen had hit the upper 163 range in late July, recovered to the lower 155s on 3 August and 152 on 8 September, and was back in the 158-160 range by 12 November. BOJ policy rate 1.25%; analysts widely expect 25bp to 1.50% at the 17-18 December meeting. Finance minister Satsuki Katayama said in August Japan 'will not hesitate to conduct further coordinated interventions in the future'."}, {"slug": "china-ppi-cpi", "theme": "global-economy", "kind": "new", "headline": "China's factories are charging 5.7% more. Its shops are charging 0.7%.", "gist": "National Bureau of Statistics, 9 Nov 2026: October PPI +5.7% y/y from 5.0%, highest in about four and a half years, +0.7% m/m; CPI +0.7% y/y and flat m/m, Jan-Oct average +0.9%. Food -2.9% (fresh vegetables -16.9%, pork -8.6%, fruit -3.8%, eggs +12.3%), non-food +1.5%. NBS statistician Dong Lijuan attributed the moves to 'a combination of imported inflation and domestic demand'; spokesperson Wang Guanhua: 'China's price gains remain relatively mild'. Customs data the next day, 10 Nov: October exports +35.2% y/y, imports +41.6%, monthly surplus $105.3bn (down from $133.5bn in September), Jan-Oct surplus $1.04tn against 2025's full-year record of $1.2tn; semiconductor exports +137.1%, autos +37.6%; exports to the US +32.9%, to the EU +24.3%; Jan-Oct surplus with the US about $266.5bn and with the EU over $310bn. Same release: October rare-earth exports 4,386 tonnes, +2.7% m/m and +1.0% y/y, Jan-Oct 48,097t, -8.7% y/y. Dave Chia (Moody's Analytics): 'We expect Chinese exports to stay strong for the rest of this year, led by electronics and autos.' Alicia Garcia-Herrero (Natixis) said the situation 'is not sustainable'. Larry Hu (Macquarie) on 12 Nov called Chinese equities 'disappointing' this year and said export strength will determine how much domestic stimulus Beijing provides in 2027. Growth rates are nominal-dollar and partly base and price effects; no working-day-adjusted equivalent was published."}, {"slug": "korea-taiwan-exports", "theme": "global-economy", "kind": "new", "headline": "Half of everything South Korea sold this month was chips", "gist": "Korea Customs Service via Yonhap, 11 Nov 2026: exports in the first ten days of November $33.5bn against $15.7bn a year earlier (+111.9%); semiconductors $16.6bn, +331.2%, 49.7% of all exports, up 25.3 percentage points; imports $24.7bn (+45%), surplus $8.8bn; cars -4.3% to $1.4bn; China $9.16bn (+148%), US $6.79bn (+163.6%). Cumulative 2026 exports $963.6bn with a $303.7bn surplus, on course for a first $1tn export year. Neither Yonhap nor Korea Customs published the working-day count and the year-earlier base looks low, so the rates are unadjusted and were printed with that caveat. Taiwan Ministry of Finance, 9 Nov: October exports a record US$96.76bn, +58.9% y/y, beating September's $87.22bn, 36th consecutive month of growth; imports $68.89bn (+75.1%), surplus $27.88bn (+29.4%); electronic components $32.68bn (+61.4%) of which ICs $31.17bn (+63.0%); ICT and audiovisual $47.60bn (+72.9%); US $32.93bn (+55.9%), a record 34% of the total; China and Hong Kong $20.44bn (+42.9%). Jan-Oct exports $758.29bn (+47.7%); US share 31.7%, highest in 36 years; China/HK share 23.8%, lowest in 27. MOF statistics chief Beatrice Tsai guided November exports to $94.2-96.7bn (+47-51%) and full-year above $900bn. TSMC's own monthly filing, 10 Nov: October revenue NT$586.89bn, +14.7% m/m and +59.7% y/y; Jan-Oct NT$4,485.62bn, +43.3%."}, {"slug": "oil-hormuz", "theme": "oil-energy-war", "kind": "followup", "headline": "Brent went under $90, then the mines went off again", "gist": "Follow-up to 5 Nov. The fall continued: Brent broke below $90 on Tuesday 10 Nov, trading $90.32 at 13:33 UAE time and extending Monday's roughly 6% drop, its first time under $90 since August; WTI -2.27% at $84.77. Trigger: Trump, after meeting Qatari PM Sheikh Mohammed bin Abdulrahman at the White House, said 'At this point, taking the military action doesn't seem to be a very necessary thing.' Prices then rebounded on fresh attacks. Brent on 11 Nov: $92.01 up 52 cents (+0.6%) at 07:30 GMT per Reuters, or $91.71 (+0.2%) late morning per Euronews; WTI $86.20 (+0.2%) or $86.12 (+0.1%). By 12 Nov Brent was about $91.7, -1.2%. Attacks: on 10 Nov the Revolutionary Guards said tankers caught fire after striking naval mines on the 'unauthorised route' — two vessels per Reuters, three per Euronews, a direct conflict; UKMTO reported a tanker struck north-east of Lima, Oman; India's shipping minister Sarbananda Sonowal said a Liberia-flagged tanker carrying Indian seafarers was hit by a projectile, four of 22 crew injured including one Indian. On 11 Nov Iran's army said another tanker struck a mine and caught fire 'in an unsafe, prohibited area in the east of the Strait of Hormuz'. The US military said last month it had cleared all mines from the strait, unreconciled with these reports. Flows: Kpler put Hormuz transits at 7.82m bpd in the week to 8 Nov, about 46% of the 17.14m bpd pre-war level, excluding Iranian exports; the US naval blockade of Iranian ports remains in place (Axel Rudolph, IG). An unnamed Iranian security official said no talks are taking place; US officials downplayed the need for further strikes. June Goh (Sparta Commodities): 'There has been an increase of vessel attacks in the Gulf shipping lanes amid uncertainty of the diplomacy talks', and the key driver is 'the extent to which Iran will come to the table with US demands'. LSEG Oil Research noted that even a deal leaves mine clearance, insurance costs and shipowner willingness. Washington Institute for Near East Policy: 37 ships attacked in October, the highest monthly total of the war, with little sign of fewer in November."}, {"slug": "eu-digital-fairness", "theme": "consumer-tech", "kind": "new", "headline": "Brussels wants to ban the cancel button you cannot find", "gist": "European Commission proposed the Digital Fairness Act on Wednesday 11 Nov 2026. Bans dark patterns including false scarcity claims; loot boxes and streak mechanics aimed at children (still permitted for adults); personalised advertising and pricing targeting minors or exploiting vulnerabilities; subscriptions engineered to be hard to cancel; unclear pricing including dynamic ticket pricing and opaque virtual-currency conversion rates. AI shopping agents would have to leave purchase control with the user. Enforcement through a revised Consumer Protection Cooperation Regulation with fines up to 6% of annual global turnover. Commission impact assessment: EUR88.4bn of consumer losses avoided 2025-2035, EUR13.7bn a year, against EUR678m a year of recurring business costs. Technology commissioner Henna Virkkunen: 'We are tackling the new unfair commercial practices that distort consumers' choices.' Consumer protection commissioner Michael McGrath called it 'the most significant reform of EU consumer protection rules in more than 20 years.' Goes to Parliament and member states, to be negotiated alongside the EU Kids Act; MLex reported the same day that tech groups argue it duplicates the existing digital rulebook. Note for later runs: the EU AI Act omnibus deal delaying high-risk obligations was 6-13 May 2026, not November, and the White House AI preemption framework was 20 March 2026."}, {"slug": "railway-ai-keys", "theme": "security-breaches", "kind": "new", "headline": "The thing worth stealing from a cloud company is now an API key", "gist": "Railway published a postmortem on 10 Nov 2026 of an October intrusion. An attacker used a zero-day to escape build sandbox isolation at 07:28 UTC on 20 October, abused a misconfigured OIDC binding to obtain cloud credentials, and reached an SSH key to an orchestration machine able to decrypt customer variables via cloud KMS. Up to about 100,000 workspaces (1.85%) had variables decrypted, an upper bound not a confirmed count; 1,852 users had linked-account tokens exposed; 353 build histories were read; more than 100,000 precautionary reset requests followed. The attacker searched specifically for AI provider API keys, producing an estimated $740,000 of unauthorised AI usage charges. Railway found no evidence customer databases were accessed or repositories downloaded and has filed a complaint with the FBI's IC3; it said it 'is unable to refund customers for spend performed with compromised API keys' and 'is not responsible for usage of these keys'. Same window: Barracuda updated its advisory on 9 November to confirm exploitation of CVE-2026-116606 (pre-auth authorization bypass, CVSS 9.3, ESG only) chained with CVE-2026-111560 (OS command injection, CVSS 8.6, across ESG, Load Balancer ADC, Message Archiver, WAF Control Center, WAF and Web Security Gateway), which together 'could allow an attacker to bypass authorization controls and obtain root access to the device'; CISA added both to KEV on 10 November with a 13 November federal deadline, an unusually short three days. Microsoft's November Patch Tuesday on 10 November fixed an extraordinary volume — Tenable counts 1,093 CVEs (63 Critical, 1,029 Important, 1 Moderate) across 287 products, while BleepingComputer says 1,235 — including CVE-2026-124194, an exploited Outlook spoofing flaw, CVSS 6.5 and rated Moderate, that leaks a victim's NTLMv2 hash when a crafted Office file is opened; the fix ships in Office updates, not the Windows cumulative update, CISA added it to KEV on 10 November with a 24 November deadline, and Microsoft's advisory credits a researcher who used Claude to find it."}, {"slug": "cop31-finance", "theme": "global-economy", "kind": "new", "headline": "The rich countries have cut climate money by seven tenths", "gist": "COP31 opened 9 Nov 2026 in Antalya, Turkiye, with Murat Kurum as conference president and Australia's Chris Bowen as president of negotiations. On 11 Nov Carbon Brief published analysis finding developed countries have pledged only about $11.7bn a year of public climate finance for the rest of the decade, down from about $40bn — a 71% fall, or 70% including Tropical Forest Forever Facility pledges. Most multi-year pledges expired in 2025 without replacement. Covers 23 developed countries plus the EU, drawing on the NRDC/E3G Climate Finance Commitments Tracker. The UK accounts for half the post-2026 total (GBP6bn aid plus GBP6.7bn additional public finance, averaging $5.7bn a year); Germany and France each pledged EUR6bn a year through 2025 and nothing beyond; the US has no new pledge after leaving Paris, against a $11.4bn a year Biden-era target; Australia has pledged nothing while chairing negotiations. Set against Baku targets of $300bn a year by 2035 and $1.3tn a year public and private. EU climate commissioner Wopke Hoekstra told Bloomberg that 'any conversation on new fresh money is dead in the water'; Joe Thwaites (NRDC) said the absence of announcements 'is making the finance negotiations tougher than they need to be'. UNFCCC opening-day release: Simon Stiell said 'Mandates are growing. Funds are shrinking' and 'We can't keep doing more with less'; warming projections now about 2.6C against about 4C pre-Paris; 160+ countries have filed updated NDCs and 130+ their first Biennial Transparency Reports; $2.2tn went into clean energy last year, nearly double fossil fuels."}], "visuals": ["lede illustration, inline SVG: a boardroom table seen from above, eleven seats drawn solid in ink and the chair at the head left as an empty dashed oxblood outline, a teal rule beneath labelled '$430bn in two sessions'", "connected-dot line chart, Nvidia's four closing prices from 6 to 11 November in teal with hollow markers, extended by a dashed oxblood segment falling to the after-hours quote of about $158.78", "two-stem lollipop chart on a shared axis to $2tn, AI-related debt of $800bn in teal against more than $2.4tn of leases, contracts and residual-value guarantees in oxblood", "grouped paired columns, October export growth on a year earlier for China, Taiwan and Korea, all exports in teal beside chips in oxblood, Korea's +331% semiconductor column setting the scale"], "watch": [{"text": "American producer prices for October, an inflation reading that unlike Tuesday's consumer prices does have a year to compare itself with", "due": "2026-11-13"}, {"text": "Comments close on China's draft catalogue of restricted AI technology exports, including the reported compute and parameter thresholds", "due": "2026-11-15"}, {"text": "Japan's third-quarter GDP, the first read on an economy whose factory prices are rising at 7 per cent; the Fed's H.15 fills in the Treasury yields missed over Veterans Day", "due": "2026-11-16"}, {"text": "Nvidia reports its third quarter, with or without its founder", "due": "2026-11-17"}, {"text": "Three House committee chairmen want Jensen Huang in a closed-door briefing; British October inflation lands, the figure the Bank of England's rise to 4 per cent will be judged against", "due": "2026-11-18"}, {"text": "Anthropic expects to begin trading on Nasdaq under the ticker ANT, at up to $1.4tn", "due": "2026-11-19"}], "threads_open": [{"slug": "nvidia-huang", "question": "Does the board remove Jensen Huang, who replaces him and on what terms, what does the Wachtell and Joon Kim investigation find about the foreign-intelligence claim, does Huang brief the three House chairmen by 18 November, and what does Nvidia report on 17 November?", "next_check": "2026-11-16"}, {"slug": "coreweave-q3", "question": "Does CoreWeave stay out of the unsecured bond market as promised, do the roughly $9bn of customer prepayments arrive, do its bonds come back from more than 16 per cent, and does the next DDTL price near the implied 7 to 7.5 per cent?", "next_check": "2026-11-30"}, {"slug": "ai-debt-bowman", "question": "Does AI-related borrowing pass Bowman's $800bn, do bank supervisors act on the off-balance-sheet lease and guarantee commitments she put at more than three times that, and does anyone publish who actually holds the paper?", "next_check": "2026-12-10"}, {"slug": "anthropic-ipo", "question": "Does Anthropic price inside $70 to $78 and trade on 19 November, at what valuation, does the $26bn partner placement hold, and does Nscale delay its own listing into 2027?", "next_check": "2026-11-19"}, {"slug": "japan-ppi-yen", "question": "Does Tokyo intervene again if the yen passes 160, does the Bank of Japan raise to 1.5 per cent on 18 December, and do producer prices keep accelerating past 7.1 per cent?", "next_check": "2026-12-18"}, {"slug": "cop31-finance", "question": "Does COP31 produce any new public climate finance before it closes, or does the $11.7bn a year stand against the $300bn Baku target?", "next_check": "2026-11-23"}, {"slug": "us-inflation", "question": "Does the November CPI restore a year-on-year figure, does the Fed raise on 9 December by a quarter or a half point, and do Cook, Hammack and Waller get the move they wanted?", "next_check": "2026-12-09"}, {"slug": "oil-hormuz", "question": "Do US-Iran talks actually begin, does Washington lift the naval blockade, do Hormuz flows rise above 46 per cent of the pre-war 17.14m barrels a day, and does Brent hold below $100?", "next_check": "2026-11-19"}], "threads_closed": ["cohere-canada", "oracle-funding-cap", "us-midterms-2026", "china-market-rescue"], "publication": "signal"}</script>
+
+</body></html>

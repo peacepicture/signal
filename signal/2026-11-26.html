@@ -1,0 +1,749 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 26 November</title>
+<meta name="description" content="Jensen Huang resigned from Nvidia on 12 November. On 23 November the same board voted him back in, unanimously.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-11-26">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 26 November">
+<meta property="og:description" content="Jensen Huang resigned from Nvidia on 12 November. On 23 November the same board voted him back in, unanimously.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-11-26">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-11-26">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Signal — 26 November</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>
+/* Layout: single editorial column on warm paper — masthead, mono tape strip,
+   lede with inline SVG illustration, four titled sections of items, week ahead. */
+
+/* TimeBurner is not on Google Fonts. Drop a base64 face in here to switch it on.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #7A6E69;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.mark { margin-bottom: .55rem; }
+.mark svg { display: block; width: 42px; height: 42px; color: var(--accent); }
+.wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.1rem, 13vw, 5.4rem);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.issue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: .9rem;
+  border-bottom: 2px solid var(--ink);
+}
+.issue .edition { color: var(--accent); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tape-row {
+  display: flex;
+  gap: 1.6rem;
+  min-width: max-content;
+}
+.tick { display: flex; flex-direction: column; gap: .18rem; }
+.tick .k {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tick .v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tick .d { font-size: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dn { color: var(--accent); }
+.up { color: var(--teal); }
+.tape-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-top: .9rem;
+  letter-spacing: .02em;
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.26;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cap {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+.since {
+  margin-top: 1.9rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--teal);
+}
+.since .eyebrow { color: var(--teal); }
+.since p { margin: .5rem 0 0; font-size: 17.5px; line-height: 1.58; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.4rem; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  border-top: 2px solid var(--ink);
+  padding-top: .8rem;
+  margin-bottom: 2rem;
+}
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  padding-top: .35rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.08;
+  letter-spacing: .005em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-bottom: .45rem;
+}
+.kicker.fu { color: var(--accent); }
+
+.hl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.9vw, 1.78rem);
+  line-height: 1.14;
+  letter-spacing: .004em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .25rem;
+}
+.chart-sub {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin: 0 0 1rem;
+}
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+.cx-lab { font-family: var(--font-mono); font-size: 12px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .tick .k, .tick .d { font-size: 12px; }
+  .tick .v { font-size: 17.5px; }
+  .cap, .src, .chart-sub, .colophon { font-size: 12.5px; }
+  .eyebrow, .kicker, .section-num { font-size: 12px; }
+  .tape-note { font-size: 12px; }
+  .since p, .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+  /* SVGs scale down with the column, so inner text sizes are raised in
+     viewBox units to keep every chart label at 12px or more on a phone. */
+  .cx-lab { font-size: 23px; }
+  .cx-val, .cx-key { font-size: 24px; }
+  .masthead { padding-block: 1.9rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" fill="none">
+        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1 class="wordmark">Signal</h1>
+    <div class="issue">
+      <span class="edition">No. 19</span>
+      <span>Thursday 26 November 2026</span>
+      <span>Technology &middot; AI &middot; Finance</span>
+      <span>Period covered: 23&ndash;26 November</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <div class="tape-row">
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">7,182.78</span><span class="d dn">&minus;0.25%</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">23,585.80</span><span class="d dn">&minus;0.62%</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">50,182.95</span><span class="d up">+0.33%</span></div>
+      <div class="tick"><span class="k">Nvidia</span><span class="v">$149.30</span><span class="d dn">&minus;3.91%</span></div>
+      <div class="tick"><span class="k">Anthropic</span><span class="v">$82.79</span><span class="d dn">vs $83 offer</span></div>
+      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">4.91%</span><span class="d">24 Nov</span></div>
+      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.63%</span><span class="d">24 Nov</span></div>
+      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">3.88%</span><span class="d">24 Nov</span></div>
+      <div class="tick"><span class="k">Core PCE y/y</span><span class="v">3.3%</span><span class="d dn">3-yr high</span></div>
+      <div class="tick"><span class="k">VIX</span><span class="v">28.29</span><span class="d dn">+7.32%</span></div>
+    </div>
+    <p class="tape-note">Index and share closes, Wednesday 25 November. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release of 25 November, latest observation 24 November.</p>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">Jensen Huang resigned from Nvidia on 12 November. On 23 November the same board voted him back in, unanimously.</p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 680 272" role="img" aria-labelledby="illo-t">
+        <title id="illo-t">A boardroom table seen from above, eleven seats around it, one seat filled again from outside the room</title>
+        <!-- table -->
+        <rect x="170" y="78" width="340" height="104" rx="52" fill="none" stroke="var(--ink)" stroke-width="2.4"/>
+        <!-- seats, far side -->
+        <g fill="none" stroke="var(--ink-faint)" stroke-width="2.2">
+          <rect x="212" y="42" width="40" height="24" rx="8"/>
+          <rect x="266" y="42" width="40" height="24" rx="8"/>
+          <rect x="320" y="42" width="40" height="24" rx="8"/>
+          <rect x="374" y="42" width="40" height="24" rx="8"/>
+          <rect x="428" y="42" width="40" height="24" rx="8"/>
+          <rect x="212" y="194" width="40" height="24" rx="8"/>
+          <rect x="266" y="194" width="40" height="24" rx="8"/>
+          <rect x="374" y="194" width="40" height="24" rx="8"/>
+          <rect x="428" y="194" width="40" height="24" rx="8"/>
+          <rect x="128" y="118" width="24" height="24" rx="8"/>
+        </g>
+        <!-- the reinstated seat -->
+        <rect x="320" y="194" width="40" height="24" rx="8" fill="var(--accent)" stroke="var(--accent)" stroke-width="2.2"/>
+        <!-- arrow entering from outside -->
+        <path d="M612 236 C 520 236, 430 238, 352 226" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="7 6"/>
+        <path d="M352 226 l 14 9 l -4 -12 z" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+        <text x="648" y="246" text-anchor="end" class="cx-key" style="fill:var(--accent)">THE CHIEF EXECUTIVE'S SEAT,</text>
+        <text x="648" y="262" text-anchor="end" class="cx-key" style="fill:var(--accent)">FILLED FROM OUTSIDE THE ROOM</text>
+      </svg>
+      <figcaption class="cap">The board had already refused Huang's offer to return. The vote that brought him back was unanimous, and the president of the United States said it went the way he wanted.</figcaption>
+    </figure>
+
+    <div class="standfirst">
+      <p>Three weeks ago the argument about artificial intelligence was whether the demand for it was real. That argument has gone quiet. The questions now are about people and governments.</p>
+      <p>Who is allowed to run the companies. Who pays for the next round of building. What inflation does to the money that funds it. Nvidia's chief executive left over a national security scandal and came back after the White House leaned on his board. Anthropic sold the largest share offering ever recorded and fell below its own price in four days. Brussels drafted a &euro;50bn fund because European investors will not write the cheque. And on Wednesday American inflation reached a three-year high. The machines work. The arrangements around them are not settled.</p>
+    </div>
+
+    <div class="since">
+      <p class="eyebrow">Since last time</p>
+      <p>The Bank of England raised Bank Rate to 4 per cent on 5 November by eight votes to one, and warned inflation would approach 5 per cent. British prices then rose 3.6 per cent in the year to October, up from 3.5 per cent, with core at 2.8 per cent. American payrolls added 165,000 jobs in October and unemployment fell to 4.1 per cent. Comments on China's draft catalogue of restricted AI exports closed on 15 November; the registration duty in Announcement No. 48 is already in force, and no final catalogue has appeared.</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 1 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">I</span>
+      <h2 class="section-title">Back in the chair</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Nvidia</span>
+      <h3 class="hl">Trump told Nvidia's board to take Huang back. It did.</h3>
+      <p>Jensen Huang resigned as Nvidia's chief executive on 12 November. He had admitted an affair with a woman suspected of working for Chinese intelligence. Colette Kress, the finance chief, took over as interim boss. Last week the board rejected his offer to come back.</p>
+      <p>Then the president got involved. Donald Trump spoke to Huang on Sunday night and called publicly for his return. On Monday the board voted unanimously to reinstate him as president, chief executive and director. Harvey Jones, the chair, said the board was satisfied as to Huang's candour and stays in post himself.</p>
+      <div class="pull">&ldquo;The board decided to do what we wanted them to do.&rdquo;
+        <cite>Donald Trump, to CNBC, 23 November</cite></div>
+      <p>Trump also said he believed his intervention was very important, and that he was represented in the board meeting without saying whether he joined it. Asked whether falling share prices shaped his thinking, he said they probably did. Nvidia's own statement credits input from senior levels of the United States government and names nobody.</p>
+      <p>The market gave an answer and then took it back. Shares rose as much as 31.5 per cent on Monday, the biggest one-day gain in more than two decades, adding roughly $952bn. They fell 5.9 per cent on Tuesday to $155.38 and 3.9 per cent on Wednesday to $149.30. That is around 38 per cent below the early-October high of about $240.</p>
+      <p>The investigations did not go away. A committee of independent directors is still examining Huang's conduct with its own counsel, and the board has set up a second committee on national security and export control. The Justice Department is looking at possible export-control breaches at Megaspeed, a Singapore cloud company. Huang answers questions from three House committees on 1 December.</p>
+      <p class="src">Sources: <a href="https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director">Nvidia press release, 23 Nov</a> &middot; <a href="https://www.pbs.org/newshour/nation/nvidia-board-unanimously-reinstates-jensen-huang-as-ceo-and-chairman">PBS NewsHour / AP</a> &middot; <a href="https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo">Al Jazeera</a> &middot; <a href="https://www.fool.com/coverage/stock-market-today/2026/11/25/stock-market-today-nov-25-nvidia-slides-3-9-as-the-market-considers-hot-pce-inflation-data-and-new-tariff-proposals/">Motley Fool market report, 25 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Anthropic</span>
+      <h3 class="hl">The largest share sale ever went underwater in four days</h3>
+      <p>Anthropic priced its shares at $83 on 18 November and raised about $81bn on the base offering. No company has ever raised more in a flotation. The stock opened at $111.50 the next morning, touched $115.10, and closed its first day at $97.17.</p>
+      <p>It has fallen in almost every session since. On Tuesday it closed at $81.91, below the price the buyers had paid. On Wednesday it recovered a little to $82.79, still under water. The company is worth about $1.08 trillion, against $1.28 trillion on its first evening.</p>
+
+      <figure class="chart">
+        <h4 class="chart-title">Below the line it set itself</h4>
+        <p class="chart-sub">Anthropic (ANT) closing share price, by session, 19&ndash;25 November 2026</p>
+        <svg viewBox="0 0 680 300" role="img" aria-labelledby="ch1-t">
+          <title id="ch1-t">Line chart of Anthropic's closing share price falling from $97.17 on 19 November to $82.79 on 25 November, crossing below the $83 offer price on 24 November</title>
+          <!-- y gridlines at 80, 85, 90, 95, 100 -->
+          <g class="cx-grid">
+            <line x1="92" y1="236" x2="648" y2="236"/>
+            <line x1="92" y1="188" x2="648" y2="188"/>
+            <line x1="92" y1="140" x2="648" y2="140"/>
+            <line x1="92" y1="92" x2="648" y2="92"/>
+            <line x1="92" y1="44" x2="648" y2="44"/>
+          </g>
+          <g class="cx-lab" text-anchor="end">
+            <text x="82" y="240">$80</text>
+            <text x="82" y="192">$85</text>
+            <text x="82" y="144">$90</text>
+            <text x="82" y="96">$95</text>
+            <text x="82" y="48">$100</text>
+          </g>
+          <!-- offer price reference line at $83 -> y = 236 - (3/5)*48 = 207.2 -->
+          <line x1="92" y1="207" x2="648" y2="207" stroke="var(--teal)" stroke-width="2" stroke-dasharray="8 6"/>
+          <text x="96" y="196" text-anchor="start" class="cx-key" style="fill:var(--teal)">$83 OFFER PRICE</text>
+          <!-- series: 19 Nov 97.17 (y=71.1), 20 Nov 88.91 (y=150.3), 23 Nov 87.64 (y=162.5), 24 Nov 81.91 (y=217.5), 25 Nov 82.79 (y=209.0) -->
+          <polyline points="140,71 266,150 392,163 518,218 644,209" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="var(--accent)" stroke="var(--paper)" stroke-width="2">
+            <circle cx="140" cy="71" r="5.5"/>
+            <circle cx="266" cy="150" r="5.5"/>
+            <circle cx="392" cy="163" r="5.5"/>
+            <circle cx="518" cy="218" r="5.5"/>
+            <circle cx="644" cy="209" r="5.5"/>
+          </g>
+          <g class="cx-val" text-anchor="middle">
+            <text x="140" y="54">97.17</text>
+            <text x="266" y="133">88.91</text>
+            <text x="392" y="146">87.64</text>
+            <text x="518" y="246">81.91</text>
+          </g>
+          <text x="644" y="192" text-anchor="end" class="cx-val">82.79</text>
+          <!-- x axis -->
+          <line x1="92" y1="262" x2="648" y2="262" class="cx-axis"/>
+          <g class="cx-lab" text-anchor="middle">
+            <text x="140" y="282">19 NOV</text>
+            <text x="266" y="282">20 NOV</text>
+            <text x="392" y="282">23 NOV</text>
+            <text x="518" y="282">24 NOV</text>
+            <text x="668" y="282" text-anchor="end">25 NOV</text>
+          </g>
+        </svg>
+        <figcaption class="cap">The dashed line is the $83 that institutional buyers paid on 18 November. Closes from Kotak Neo and The Motley Fool; the 25 November close is as of 4pm New York time.</figcaption>
+      </figure>
+
+      <p>The founders had already sold. Dario Amodei and Daniela Amodei each sold 3,378,378 shares to the underwriters at $83, roughly $280m apiece. All seven co-founders sold the same number, about $1.96bn between them. The filings appeared on Monday.</p>
+      <p>Two dates now sit on the calendar. Lock-up rules, which stop insiders selling in the weeks after a flotation, lift on about 303 million shares on 15 December and on another 303 million on 5 January. Those are shares nobody can sell today and anybody can sell then.</p>
+      <p>The business underneath is large and loss-making on the standard measure. Anthropic reported $33.2bn of revenue over nine months and an annualised run-rate of about $81bn at the end of October, with a nine-month operating loss of $1.26bn under American accounting rules.</p>
+      <p class="src">Sources: <a href="https://www.useluminix.com/reports/company-overviews/anthropic-ipo-price-and-valuation">Luminix IPO report</a> &middot; <a href="https://www.kotakneo.com/news/stocks/anthropic-share-price-falls-below-ipo-price-nasdaq-debut/">Kotak Neo</a> &middot; <a href="https://www.fool.com/investing/2026/11/24/why-anthropic-stock-fell-again/">The Motley Fool</a> &middot; <a href="https://finance.yahoo.com/technology/ai/articles/anthropic-stock-falls-below-ipo-203714977.html">TheStreet via Yahoo Finance</a> &middot; <a href="https://www.fastcompany.com/91648273/ant-stock-is-down-why-anthropic-shares-dipped-below-ipo-price">Fast Company</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Markets</span>
+      <h3 class="hl">The Dow climbed back over 50,000 as the chipmakers fell</h3>
+      <p>America's two best-known indices have come apart. The Dow Jones Industrial Average reclaimed 50,000 on Tuesday and closed Wednesday at 50,182.95, up 0.33 per cent. The Nasdaq Composite closed at 23,585.80, which is 14.5 per cent below its high of 6 October. The S&amp;P 500, which holds both sorts of company, sits 8.1 per cent under its own October peak of 7,818.93.</p>
+      <p>Thirty large industrial firms are doing perfectly well. What is being sold is the group that designs, builds and rents out the machines. Oracle fell 8.9 per cent at one point on Wednesday, SoftBank about 10.3 per cent. Larry Ellison's holding in Oracle lost $9.6bn of value in a day; Huang's in Nvidia lost about $9.5bn in the first quarter of an hour.</p>
+      <p>The cost of insuring against further falls went up. The VIX rose 7.32 per cent to 28.29. Trading was thin before the holiday, at about 3.47 billion shares against a twenty-day average of 5.54 billion, so Wednesday's prices were set by fewer people than usual.</p>
+      <p class="src">Sources: <a href="https://journalarta.com/en/2026/11/26/sp-500-slips-in-pre-thanksgiving-trading-as-tech-drag-persists/">JournalArta session report</a> &middot; <a href="https://fxstreet.com/news/dow-jones-industrial-average-back-at-50-000-as-nvidia-leads-tech-down-202611242214">FXStreet, 24 Nov</a> &middot; <a href="https://www.forbes.com/sites/zacharyfolk/2026/11/25/nvidia-down-8-as-tech-stocks-extend-selloff/">Forbes</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 2 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">II</span>
+      <h2 class="section-title">The last number before the vote</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">Cheaper oil did not bring American inflation down</h3>
+      <p>On 5 November this digest asked whether falling crude would finally pull the American headline rate lower. The answer arrived on Wednesday, and it is no.</p>
+      <p>Prices rose 3.8 per cent in the year to October, the Commerce Department said. Strip out food and fuel, which jump about for their own reasons, and the rate was 3.3 per cent. That is the highest in three years. Both measures rose 0.3 per cent during the month. Forecasters had the headline figure right and the core figure wrong by a tenth.</p>
+      <p>The recent trend is worse than the annual one. Bradley Saunders of Capital Economics put the last three months at an annualised 3.6 per cent, up from 3 per cent in September. He blames crude from the Middle East war, which raises the price of diesel, which raises the cost of moving everything else.</p>
+      <p>Incomes rose 0.7 per cent in October and spending rose $63.8bn, mostly on services. Adjusted for inflation, spending did not rise at all. Americans earned more and took home the same shopping. The saving rate was 4.1 per cent.</p>
+      <p>The Federal Reserve meets on 9 December. On Polymarket, a quarter-point rise was priced at 94 per cent on Wednesday morning, up from 93 per cent the day before and 92 per cent a week earlier.</p>
+      <p class="src">Earlier: <a href="https://markfaizi.dev/signal/2026-11-05">Signal, 5 November</a>. Sources: <a href="https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026">BEA, Personal Income and Outlays, October 2026</a> &middot; <a href="https://www.marketplace.org/story/2026/11/25/core-pce-inflation-hit-a-3year-high-last-month">Marketplace</a> &middot; <a href="https://unusualwhales.com/news/october-pce-prices-match-forecast-core-tops-2026-11-25">Unusual Whales</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Statistics</span>
+      <h3 class="hl">Nobody can say what American consumer prices did over the past year</h3>
+      <p>The Bureau of Labor Statistics published October's consumer price index on 10 November without the number everyone quotes. There is no annual rate. There cannot be one.</p>
+      <p>Last October the federal government ran out of money and the statisticians stopped collecting prices. October 2025 was never surveyed. You cannot compare this October with last October if last October is missing from the file.</p>
+
+      <figure class="chart">
+        <h4 class="chart-title">The subtraction that cannot be done</h4>
+        <p class="chart-sub">Why the October 2026 consumer price index carries no 12-month change</p>
+        <svg viewBox="0 0 680 206" role="img" aria-labelledby="ch2-t">
+          <title id="ch2-t">Diagram showing the October 2026 price index minus the October 2025 price index, with the 2025 figure drawn as an empty hatched box because no prices were collected, and the subtraction arrow struck through</title>
+          <defs>
+            <pattern id="hatch" width="9" height="9" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+              <line x1="0" y1="0" x2="0" y2="9" stroke="var(--ink-faint)" stroke-width="1.6"/>
+            </pattern>
+          </defs>
+          <!-- 2026 block -->
+          <rect x="18" y="52" width="176" height="104" rx="4" fill="var(--accent)" stroke="var(--accent)" stroke-width="2"/>
+          <text x="106" y="100" text-anchor="middle" class="cx-key" style="fill:var(--paper);font-size:13px">OCTOBER 2026</text>
+          <text x="106" y="124" text-anchor="middle" class="cx-key" style="fill:var(--paper);font-size:13px">INDEX PUBLISHED</text>
+          <text x="106" y="180" text-anchor="middle" class="cx-lab">+0.4% on the month</text>
+          <!-- minus sign, struck through -->
+          <line x1="214" y1="104" x2="250" y2="104" stroke="var(--ink)" stroke-width="3.2"/>
+          <line x1="206" y1="76" x2="258" y2="132" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round"/>
+          <!-- 2025 block, empty -->
+          <rect x="278" y="52" width="176" height="104" rx="4" fill="url(#hatch)" stroke="var(--ink-faint)" stroke-width="2" stroke-dasharray="7 5"/>
+          <text x="366" y="100" text-anchor="middle" class="cx-key" style="font-size:13px">OCTOBER 2025</text>
+          <text x="366" y="124" text-anchor="middle" class="cx-key" style="font-size:13px">NEVER COLLECTED</text>
+          <text x="366" y="180" text-anchor="middle" class="cx-lab">government shutdown</text>
+          <!-- equals -->
+          <g stroke="var(--ink)" stroke-width="3.2">
+            <line x1="474" y1="96" x2="510" y2="96"/>
+            <line x1="474" y1="112" x2="510" y2="112"/>
+          </g>
+          <!-- result -->
+          <rect x="534" y="52" width="130" height="104" rx="4" fill="none" stroke="var(--accent)" stroke-width="2"/>
+          <text x="599" y="118" text-anchor="middle" style="font-family:var(--font-display);font-size:34px;font-weight:700;fill:var(--accent)">NONE</text>
+          <text x="599" y="180" text-anchor="middle" class="cx-lab">no annual rate</text>
+        </svg>
+        <figcaption class="cap">The index itself is fine. The annual rate, which is this month's index divided by the same month a year earlier, has no denominator. Source: BLS release USDL-26-1685, 10 November 2026.</figcaption>
+      </figure>
+
+      <p>So the release gives monthly changes only. All items rose 0.4 per cent in October. Core prices rose 0.3 per cent for the third month in a row. September, for comparison, was 0.6 per cent on all items.</p>
+      <p>The Fed will vote on 9 December with a hole where its most-watched consumer series should be. The next reading, for November, lands on 10 December. That is the day after the decision.</p>
+      <p class="src">Source: <a href="https://www.bls.gov/news.release/cpi.nr0.htm">Bureau of Labor Statistics, Consumer Price Index Summary, October 2026</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Trade</span>
+      <h3 class="hl">Fourteen countries were named in a tariff notice on Wednesday</h3>
+      <p>The United States proposed new tariffs on fourteen trading partners. China faces up to 20 per cent on most covered goods, rising to 40 per cent if it breaks last year's truce. The European Union faces 15 per cent, with 20 per cent held in reserve. Japan and South Korea face up to 15 per cent each. India, Taiwan, Switzerland, Singapore, Indonesia, Malaysia, Thailand, Cambodia and Bangladesh fall in a band from 15 per cent to more than 25. Vietnam could reach 35 per cent. Mexico and Norway are still being decided. Brazil gets its own proposal, on sugar and aircraft.</p>
+      <p>The legal route has changed, and that is the real news. In February the Supreme Court struck down the April 2025 tariffs, which the administration had imposed by declaring a national emergency. In March it opened fresh investigations under Section 301 of the Trade Act of 1974, a law that lets the executive punish unfair trading practices after a formal inquiry. An inquiry takes longer to run. It is also much harder to unpick in court.</p>
+      <p>Comments close on 5 January. Jamieson Greer, the trade representative, said he did not think any of this would take effect earlier than a couple of months from now. The two accounts of what the inquiry actually examined do not match: Time describes unfair practices and excess manufacturing capacity, while a local broadcaster reports a months-long investigation into industrial subsidies. The distinction decides which goods are covered, and nobody has published a product list.</p>
+      <p class="src">Sources: <a href="https://time.com/article/2026/11/25/trump-administration-new-tariffs-china-european-union-india/">Time</a> &middot; <a href="https://www.wtvm.com/2026/11/26/trump-administration-proposes-new-tariffs/">WTVM</a> &middot; <a href="https://www.washingtonpost.com/politics/2026/11/25/trump-proposes-new-tariffs-china-europe-other-trade-partners/">The Washington Post</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 3 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">III</span>
+      <h2 class="section-title">The cheque writers</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">European Union</span>
+      <h3 class="hl">Brussels wants &euro;50bn for the bets its own investors will not make</h3>
+      <p>The European Commission is drafting a fund to put public money into European artificial intelligence and quantum computing. The Financial Times reported it on Wednesday. The working name is the Sovereign Tech Equity Fund.</p>
+      <p>The design matters more than the headline figure. Brussels would not spend &euro;50bn of its own. It would commit a smaller sum as seed money and try to pull in up to six private euros for every public one. An independent manager would run it, on the model of the Scaleup Europe Fund.</p>
+      <p>Europe's weakness has never been inventing things. It is that nobody at home will fund a company through the years when it only loses money, so the founders take it to California. An official told the FT these would be long-term, stable investments in risky things, which is an unusually honest description of what a state fund is for.</p>
+      <p>Two cautions. Reuters could not verify the report, which rests on two unnamed officials, and the financing is not secured. And &euro;50bn is roughly a tenth of what the Commission privately reckons full technological independence would cost. Details go to EU leaders in February, at a competitiveness meeting at Alden Biesen in Belgium.</p>
+      <p class="src">Sources: <a href="https://theoutpost.ai/news-story/the-eu-wants-a-50bn-fund-to-make-the-risky-tech-bets-it-usually-avoids-34100/">The Outpost, summarising the FT and Reuters</a> &middot; <a href="https://www.bloomberg.com/news/articles/2026-11-25/eu-seeks-50-billion-for-frontier-technology-to-rival-us-china">Bloomberg</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">Nova Scotia's opposition wants the Anthropic data centre put on hold</h3>
+      <p>On 19 October this digest reported that EverWind Fuels had announced a $10bn data centre at Point Tupper in Cape Breton, with a twenty-year lease signed by Anthropic. On Wednesday Becky Druhan, the new Liberal leader, asked Premier Tim Houston to pause it.</p>
+      <p>The objections are physical, not abstract. The site would draw 95 megawatts in its first phase and 425 when finished. It would take water from Landrie Lake, a reservoir whose safe daily yield is 34 million litres; the plant's own estimates range from 100,000 to 500,000 litres a day, and the withdrawal has already been approved. An application for a diesel generator is under review. No environmental assessment is required.</p>
+      <p>What worries the critics is that none of the promises are written down. EverWind says it will pay for the electricity infrastructure and that power rates will not rise. Houston has said the same. But at a legislative committee in October the deputy energy minister conceded that the cost of building too much generating capacity usually ends up on ordinary customers' bills. Susan Leblanc, an MLA from Dartmouth North, put it more directly: people are upset because nothing is written down.</p>
+      <p>A petition against the project had 12,700 signatures by 19 October. Nova Scotia has passed no data-centre legislation and signed no public contract.</p>
+      <p class="src">Earlier: <a href="https://markfaizi.dev/signal/2026-10-19">Signal, 19 October</a>. Sources: <a href="https://www.ctvnews.ca/atlantic/nova-scotia/article/nova-scotias-new-liberal-leaders-calling-on-pc-government-to-pause-ai-data-centre/">CTV News / Canadian Press, 25 Nov</a> &middot; <a href="https://www.theenergymix.com/everwinds-10b-ai-data-centre-draws-public-backlash-call-for-debate/">The Energy Mix</a> &middot; <a href="https://www.thecoast.ca/news-opinion/five-takeaways-from-the-everwind-data-centre-committee-meeting/">The Coast</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Pharmaceuticals</span>
+      <h3 class="hl">Sanofi paid $41bn for two lung drugs and a deadline</h3>
+      <p>Sanofi agreed on Tuesday to buy Insmed, an American drugmaker, for $175 a share in cash. The total is about $41bn. It is the largest pharmaceutical acquisition since Pfizer bought Seagen for $43bn in 2023, and Sanofi's own biggest since the Aventis merger of 2004.</p>
+      <p>A date explains the price. Dupixent, Sanofi's eczema and asthma injection, sold &euro;15.7bn last year and made up 39 per cent of group sales last quarter. Its American compound patent expires in March 2031. After that, rivals may copy the molecule, and the money goes.</p>
+      <p>Insmed sells two lung medicines and is testing a third. Brinsupri, a daily pill for bronchiectasis, has taken about $1.09bn since it launched in August 2025. Arikayce, an inhaled antibiotic for a lung infection called MAC, sold $433.8m last year. Sanofi's management thinks the pair could eventually pass $10bn a year; one analyst at Guggenheim says $15bn.</p>
+      <p>Insmed shares rose about 14 per cent on the news. Sanofi's rose about 9 per cent in Paris, which is the unusual part, because buyers usually fall. The deal needs Insmed's shareholders and several regulators, and should close in the first half of 2027.</p>
+      <p>The premium depends where you start counting. Against Monday's close of $149.09 it is 17.4 per cent. Against 18 November, before the takeover was reported, it is about 46 per cent. BioPharma Dive gives 26 per cent against Monday, which does not reconcile with the closing price the other outlets print.</p>
+      <p class="src">Sources: <a href="https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/">BioPharma Dive</a> &middot; <a href="https://www.fiercepharma.com/pharma/sanofi-inks-41b-insmed-buyout-post-dupixent-growth-drivers">Fierce Pharma</a> &middot; <a href="https://www.geneonline.com/sanofi-bets-41-billion-on-insmed-as-dupixents-2031-patent-cliff-looms/">GeneOnline</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 4 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">IV</span>
+      <h2 class="section-title">Locks and licences</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Security</span>
+      <h3 class="hl">The European Commission was hacked with an AI tool and said so a month later</h3>
+      <p>The Commission spotted the intrusion on 22 October. It said nothing in public until 19 November. On Monday it confirmed that names and email addresses had been taken.</p>
+      <p>The system was EU Academy, a free online learning platform for people who want to understand how the European Union works. The people whose details were stolen are from outside the institutions: students, officials of other countries, the merely curious. The Commission does not yet know how many. It has written to none of them. It posted a notice on the website instead, warning that they may now receive convincing phishing emails from people pretending to run EU courses.</p>
+      <p>The Commission says the attackers used an AI-assisted hacking tool. It will not name the tool, or say whether they have been pushed out. Thomas Regnier, a spokesman, said he would make no conclusive statements while the investigation runs. Several internal applications were taken offline and most have returned.</p>
+      <p>One detail sits oddly. EU Academy will be offline from 11 November to 14 January while it is rebuilt. Users must register again and lose their coursework. Asked whether that is connected to the breach, the Commission did not answer.</p>
+      <p class="src">Source: <a href="https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834">The Register, 24 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Export control</span>
+      <h3 class="hl">Renting a chip abroad now counts as importing one</h3>
+      <p>The Commerce Department closed a gap on 16 November. Export rules stopped Chinese companies buying advanced American chips. They did not stop those companies renting time on the same chips inside a data centre in Singapore or Jakarta. The chip never moved, so nothing was exported.</p>
+      <p>The new interim rule ties the licence to the customer instead of the border. A data centre anywhere that supplies more than 12 million units of processing power to a company headquartered in China, Macau or another restricted country now needs permission from Washington. Twelve million sounds enormous. Lawyers put it at roughly 200 of the newest graphics processors, or about 750 of the previous generation.</p>
+      <p>Indonesia, Malaysia, Singapore, Thailand and Brazil join the controlled list. Operators already serving Chinese customers above the threshold have ninety days to apply. Requests to supply a Chinese company directly carry a presumption of denial, which means they will be refused unless something exceptional is shown.</p>
+      <p>The same rule finally scraps the AI Diffusion Framework, written in the last days of the Biden administration, which tried to set chip quotas country by country. Washington has stopped drawing lines on the map. It is drawing them around companies.</p>
+      <p class="src">Sources: <a href="https://www.gibsondunn.com/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion/">Gibson Dunn client alert</a> &middot; <a href="https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/">TechCrunch</a> &middot; <a href="https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors">Federal Register, 19 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Models</span>
+      <h3 class="hl">OpenAI's new chat model does better on OpenAI's own tests</h3>
+      <p>OpenAI began rolling out GPT-6.2 Sol in ChatGPT's chat tab on 23 November. Subscribers on Plus, Pro, Business and Enterprise get it. Free and Go users do not. Enterprise staff get it only if an administrator has allowed it.</p>
+      <p>The claimed improvements are precise. On OpenAI's image-understanding test the model scored 71.7 per cent against GPT-6's 47.4. On deliberately difficult instructions it followed them 78.1 per cent of the time, up from 62.5. On staying inside OpenAI's own safety policies in hard conversations it managed 91 to 94 per cent, against 77 to 80.</p>
+      <p>Every one of those numbers comes from OpenAI's internal evaluations, on tasks OpenAI chose. None of them measures how often the answer is correct. That is worth saying plainly, because a figure like 91 per cent reads like accuracy and is not. GPT-5.6 Sol leaves the service on 23 December.</p>
+      <p class="src">Sources: <a href="https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/">MacRumors</a> &middot; <a href="https://techbriefly.com/2026/11/25/openai-rolls-out-chat-tuned-gpt-62-sol-to-paid-chatgpt-users/">TechBriefly</a> &middot; <a href="https://superpowerdaily.com/posts/openai-brings-gpt-6-2-sol-to-paid-chatgpt-chats-with-gains-in-its-own-tests">Superpower Daily</a></p>
+    </article>
+  </section>
+
+  <!-- ============ WEEK AHEAD ============ -->
+  <section class="ahead">
+    <div class="section-head">
+      <span class="section-num">V</span>
+      <h2 class="section-title">Seven days out</h2>
+    </div>
+    <ol>
+      <li><span class="when">Tue 1 Dec</span><span class="what">Jensen Huang answers questions from three House committees, nine days after being reinstated.</span></li>
+      <li><span class="when">Thu 3 Dec</span><span class="what">The Senate Banking Committee holds an open hearing titled Protecting America's AI Edge: Oversight of U.S. Export Controls.</span></li>
+      <li><span class="when">Wed 9 Dec</span><span class="what">The Federal Reserve decides, with a quarter-point rise priced at 94 per cent and no annual consumer-price figure to go on.</span></li>
+      <li><span class="when">Thu 10 Dec</span><span class="what">November consumer prices, published the day after the Fed has already voted.</span></li>
+      <li><span class="when">Mon 15 Dec</span><span class="what">The first Anthropic lock-up expires, freeing about 303 million shares to be sold.</span></li>
+      <li><span class="when">December</span><span class="what">The Bank of Japan meets, with its policy rate widely expected to go from 1.25 to 1.50 per cent.</span></li>
+      <li><span class="when">Mon 5 Jan</span><span class="what">Comments close on the Section 301 tariffs; a second tranche of Anthropic shares comes free the same day.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p><strong>Signal</strong> &middot; No. 19 &middot; compiled Thursday 26 November 2026 &middot; period covered 23&ndash;26 November, with catch-up notes back to 5 November.</p>
+    <p>Market anchors from the Federal Reserve's H.15 release and wire reports. Where two credible outlets disagree, both accounts appear above. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-11-26", "title": "Signal — 26 November", "lede": "Jensen Huang resigned from Nvidia on 12 November. On 23 November the same board voted him back in, unanimously.", "lead_theme": "ai-money", "sections": ["Back in the chair", "The last number before the vote", "The cheque writers", "Locks and licences", "Seven days out"], "items": [{"slug": "nvidia-huang-ceo", "theme": "deals-corporate", "kind": "new", "headline": "Trump told Nvidia's board to take Huang back. It did.", "gist": "Huang resigned 12 Nov after admitting an affair with a woman suspected of working for Chinese intelligence; CFO Colette Kress was interim CEO; the board had rejected his offer to return, then voted unanimously to reinstate him as president, CEO and director on 23 Nov after Trump spoke to him on Sunday night and called publicly for it. Trump to CNBC: 'The board decided to do what we wanted them to do', his intervention 'was very important', he was 'represented in the board meeting', and falling share prices 'probably' shaped his thinking; AG Todd Blanche said there is no evidence of unlawful conduct. Nvidia's release credits 'input from senior levels of the United States government', names no one, keeps Harvey Jones as chair, and says an independent-director committee with its own counsel still investigates Huang plus a new National Security and Export Control Committee. Shares +31.5% intraday Mon 23 Nov, biggest one-day gain in over two decades, about +$952bn; -5.86% to $155.38 on 24 Nov; -3.91% to $149.30 on 25 Nov, roughly 38% below the early-October high (sources give $239.24 and $242.87). DOJ examining possible export-control breaches at Megaspeed, a Singapore cloud firm. Huang before three House committees 1 Dec; Senate Banking hearing 3 Dec."}, {"slug": "anthropic-ipo", "theme": "ai-money", "kind": "new", "headline": "The largest share sale ever went underwater in four days", "gist": "Priced $83 on 18 Nov, 980m Class A shares, about $81.3bn gross on the base offering (about $107bn including a $26bn Class N placement to seven strategic buyers), listed on Nasdaq as ANT 19 Nov. Opened $111.50, high $115.10, first-day close $97.17 (+17.1%), about $1.28tn. Then 20 Nov $88.91, 23 Nov $87.64, 24 Nov $81.91 (first close below the $83 offer, intraday low $75.61), 25 Nov $82.79 (+1.08%), market cap about $1.08tn. Dario and Daniela Amodei each sold 3,378,378 shares to underwriters at $83, about $280m each; all seven co-founders sold the same number, about $1.96bn in total, filings disclosed Mon 23 Nov. Lock-ups free about 303m shares on 15 Dec and another 303m on 5 Jan. Nine-month GAAP revenue $33.2bn, run-rate about $81bn at end-October, nine-month GAAP operating loss about $1.26bn."}, {"slug": "ai-market-selloff", "theme": "ai-money", "kind": "new", "headline": "The Dow climbed back over 50,000 as the chipmakers fell", "gist": "Dow reclaimed 50,000 on 24 Nov and closed 50,182.95 (+0.33%) on 25 Nov; Nasdaq Composite 23,585.80 (-0.62%), 14.54% below its 6 Oct high; S&P 500 7,182.78 (-0.25%), 8.14% below its 6 Oct peak of 7,818.93 and down 7.25% on the month. Intraday 25 Nov: Oracle -8.9%, SpaceX -8.7%, SoftBank -10.3%, Anthropic -8.9%. Ellison lost $9.6bn, Huang about $9.5bn in 15 minutes. VIX +7.32% to 28.29; volume about 3.47bn shares against a 20-day average of 5.54bn."}, {"slug": "us-inflation", "theme": "us-macro", "kind": "followup", "headline": "Cheaper oil did not bring American inflation down", "gist": "Follow-up to 5 Nov. BEA, released 25 Nov: October PCE price index +3.8% y/y and +0.3% m/m; core +3.3% y/y, a three-year high, and +0.3% m/m. Headline matched the 3.8% forecast, core beat the 3.2% forecast; September was 3.6% headline and 3.1% core. Capital Economics' Bradley Saunders puts the three-month annualised core at 3.6%, up from 3.0%, blaming Middle East crude feeding into diesel. Personal income +0.7% ($201.8bn), disposable income +0.8%, PCE +$63.8bn but real PCE essentially unchanged; saving rate 4.1%. Polymarket priced a quarter-point December rise at 94% on Wednesday morning, from 93% a day earlier and 92% a week earlier. Baird's Ross Mayfield expects two more rises by March."}, {"slug": "cpi-data-gap", "theme": "us-macro", "kind": "new", "headline": "Nobody can say what American consumer prices did over the past year", "gist": "BLS release USDL-26-1685, published 10 Nov, carries no 12-month change for all-items or core CPI because October 2025 prices were never collected during the appropriations lapse, so there is no denominator. Monthly figures only: all items +0.4% seasonally adjusted (+0.2% unadjusted), core +0.3% for a third month; September all items was +0.6%. Fed decides 9 Dec; the next CPI, for November, lands 10 Dec, the day after."}, {"slug": "section-301-tariffs", "theme": "global-economy", "kind": "new", "headline": "Fourteen countries were named in a tariff notice on Wednesday", "gist": "USTR proposals announced 25 Nov under Section 301 of the Trade Act of 1974, after the Supreme Court struck down the April 2025 IEEPA tariffs in February 2026 and the administration opened Section 301 investigations in March. China up to 20% on most covered goods, 40% if the truce breaks; EU 15% (an all-inclusive ceiling per an EU spokesman), 20% in reserve; Japan and South Korea up to 15%; India, Taiwan, Switzerland, Singapore, Indonesia, Malaysia, Thailand, Cambodia and Bangladesh 15% to over 25%; Vietnam up to 35%; Mexico and Norway pending; a separate Brazil proposal on sugar and aircraft. Comments close 5 Jan 2027; Greer says nothing takes effect 'earlier than a couple months from now', so January 2027 at the earliest. No product list published. Accounts of the inquiry's basis conflict: Time says unfair practices and excess manufacturing capacity, WTVM says industrial subsidies."}, {"slug": "eu-sovereign-tech-fund", "theme": "ai-money", "kind": "new", "headline": "Brussels wants €50bn for the bets its own investors will not make", "gist": "FT reported 25 Nov that the European Commission is drafting a Sovereign Tech Equity Fund ('Stef') for long-term, high-risk investment in European AI and quantum, mobilising up to €50bn (about $54.84bn per Reuters). EU money would be seed capital targeting up to €6 private for every €1 committed, run by an independent manager modelled on the Scaleup Europe Fund. Still at draft stage, financing unsecured, resting on two unnamed officials; Reuters could not verify. €50bn is about a tenth of the Commission's own internal estimate of what full tech sovereignty would cost. Operational details go to EU leaders in February at a competitiveness retreat in Alden Biesen, Belgium."}, {"slug": "anthropic-everwind-ns", "theme": "ai-infrastructure", "kind": "followup", "headline": "Nova Scotia's opposition wants the Anthropic data centre put on hold", "gist": "Follow-up to 19 Oct. On 25 Nov new Liberal leader Becky Druhan asked Premier Tim Houston to pause EverWind's $10bn Point Tupper data centre in Cape Breton, which Anthropic has leased for twenty years. 95MW in phase one, 425MW complete; water from Landrie Lake (safe daily yield 34m litres) with estimates of 100,000 to 500,000 litres a day and the withdrawal already approved; a diesel generator application under review; no environmental assessment required. EverWind and Houston both say power rates will not rise, but at an October legislative committee the deputy energy minister conceded over-capacity costs typically pass to customers; Dartmouth North MLA Susan Leblanc: 'People are mad, and upset and scared because nothing is written down.' A Change.org petition had 12,700 signatures by 19 Oct. No data-centre legislation and no public contract."}, {"slug": "sanofi-insmed", "theme": "deals-corporate", "kind": "new", "headline": "Sanofi paid $41bn for two lung drugs and a deadline", "gist": "Announced 24 Nov: Sanofi to buy Insmed for $175 a share in cash, about $41bn, funded with new debt and cash with committed financing. Largest biopharma deal since Pfizer-Seagen ($43bn, 2023) and Sanofi's biggest since the 2004 Aventis merger. Driver is Dupixent, €15.7bn in 2025 and 39% of Q3 2026 net sales, whose US compound patent expires March 2031. Insmed assets: Brinsupri (brensocatib) for non-CF bronchiectasis, about $1.09bn since its August 2025 launch; Arikayce for MAC lung disease, $433.8m in 2025; TPIP in phase 3. Sanofi sees combined peak sales above $10bn, Guggenheim above $15bn; cost savings above $500m; EPS accretive by end-2028. Insmed +14%, Sanofi +9% in Paris. Closes H1 2027 subject to Insmed shareholders and regulators. Premium disputed: 17.4% over the 23 Nov close of $149.09 (Fierce, GeneOnline), about 46% over 18 Nov pre-leak, and BioPharma Dive's 26% over Monday does not reconcile."}, {"slug": "ec-eu-academy-breach", "theme": "security-breaches", "kind": "new", "headline": "The European Commission was hacked with an AI tool and said so a month later", "gist": "Suspicious activity detected 22 Oct, first publicly acknowledged 19 Nov, and on Mon 23 Nov the Commission confirmed names and email addresses of people outside the EU institutions were stolen from EU Academy, its free online learning platform. Numbers affected unknown; no individual notification, only a website notice warning of spearphishing and impersonation. The Commission says the attackers used an AI-assisted hacking tool but will not name it or say whether they have been evicted; spokesman Thomas Regnier declined to make conclusive statements. Several internal applications were taken offline and most restored. EU Academy is offline 11 Nov to 14 Jan for a rebuild, with re-registration required and coursework lost; the Commission would not say whether that is connected. EDPS notified in phases, case ongoing."}, {"slug": "bis-remote-access", "theme": "ai-regulation", "kind": "new", "headline": "Renting a chip abroad now counts as importing one", "gist": "BIS interim final rule 'Addressing Remote Access to Advanced Semiconductors', released 16 Nov and published in the Federal Register 19 Nov, effective on publication, comments 60 days later. Licence required (new section 744.24) where an overseas data centre supplies more than 12,000,000 aggregate TPP to companies headquartered in Macau or a D:5 country, measured per site or across linked sites; lawyers read 12m TPP as roughly 200 of the newest GPUs or about 750 H100/H200. Section 744.23(a)(3) requires a licence for any quantity destined 'for' a covered company, with a presumption of denial, and BIS treats this as existing law. Indonesia, Malaysia, Singapore, Thailand and Brazil newly controlled, with carve-outs for US-headquartered consignees filing monthly 743.10 reports; UAE needs a licence unless all parties are in Supplement No. 8. Existing operators get 90 days to apply. The rule formally rescinds the January 2025 AI Diffusion Framework, its model-weight controls (ECCN 4E091), the AIA and LPP licence exceptions and the Data Center VEU."}, {"slug": "gpt-62-sol", "theme": "ai-products-research", "kind": "new", "headline": "OpenAI's new chat model does better on OpenAI's own tests", "gist": "GPT-6.2 Sol began rolling out to ChatGPT's chat tab on 23 Nov for Plus, Pro, Business and Enterprise, not Free or Go, with Enterprise access subject to administrator settings; ChatGPT Work and Codex got it about a week earlier and are unchanged. OpenAI's own evaluations: image understanding 71.7% against GPT-6's 47.4%; instruction-following on especially difficult prompts 78.1% against 62.5%; safety-policy compliance in challenging conversations 91-94% against 77-80%. Superpower Daily adds BrowseComp hard questions 64.5% at Extra High against 54.4%. All are internal tests on selected tasks and measure neither accuracy nor general capability. The Pro thinking level still runs GPT-6 Pro. GPT-5.6 Sol retires from Chat, Work and Codex on 23 Dec. No pricing, context window or usage limits disclosed in coverage."}], "visuals": ["lede illustration, inline SVG: a boardroom table seen from above with ten outlined seats and one filled in oxblood, and a dashed arrow curving in from outside the frame labelled 'from outside the room'", "line chart with a dashed horizontal reference line, Anthropic's closing share price over five sessions from 19 to 25 November, every point direct-labelled, crossing below the teal dashed $83 offer price on 24 November", "subtraction diagram, inline SVG: a solid oxblood block for the published October 2026 index minus a hatched empty block for the uncollected October 2025 index, the minus sign struck through and the result shown as an em dash labelled 'no rate'"], "watch": [{"text": "Jensen Huang answers questions from three House committees, nine days after being reinstated", "due": "2026-12-01"}, {"text": "The Senate Banking Committee holds an open hearing titled Protecting America's AI Edge: Oversight of U.S. Export Controls", "due": "2026-12-03"}, {"text": "The Federal Reserve decides, with a quarter-point rise priced at 94 per cent and no annual consumer-price figure to go on", "due": "2026-12-09"}, {"text": "November American consumer prices, published the day after the Fed has already voted, and whether an annual rate can be shown at all", "due": "2026-12-10"}, {"text": "The first Anthropic lock-up expires, freeing about 303 million shares to be sold", "due": "2026-12-15"}, {"text": "The Bank of Japan meets, with its policy rate widely expected to go from 1.25 to 1.50 per cent", "due": "2026-12-18"}, {"text": "Comments close on the Section 301 tariffs, and a second tranche of Anthropic shares comes free the same day", "due": "2027-01-05"}], "threads_open": [{"slug": "nvidia-huang-ceo", "question": "What does Huang tell the three House committees on 1 December and what does the Senate Banking hearing on 3 December establish; what does the independent-director committee conclude about his conduct; does the DOJ charge anyone over Megaspeed; and does the share price hold above $150?", "next_check": "2026-12-04"}, {"slug": "anthropic-ipo", "question": "Does ANT regain its $83 offer price, how much selling arrives at the 15 December and 5 January lock-up expiries, and does the market value hold above $1 trillion?", "next_check": "2026-12-16"}, {"slug": "us-inflation", "question": "Does the Fed raise on 9 December, does core PCE keep climbing past 3.3 per cent, and when can an annual CPI rate be published again?", "next_check": "2026-12-10"}, {"slug": "fed-rates", "question": "Does the Fed raise on 9 December with core PCE at a three-year high and no annual CPI, do any governors dissent, and does the 10-year yield go back above 5 per cent after touching 4.91 on 24 November?", "next_check": "2026-12-09"}, {"slug": "ai-market-selloff", "question": "Does the Nasdaq fall the further 5.5 per cent that would take it into a correction from its 6 October high, and does the Dow keep rising while the AI complex falls?", "next_check": "2026-12-10"}, {"slug": "section-301-tariffs", "question": "Which products does USTR actually list, are hearings held before comments close on 5 January, and do the headline rates survive to a January 2027 start?", "next_check": "2027-01-06"}, {"slug": "eu-sovereign-tech-fund", "question": "Does the Commission confirm the Sovereign Tech Equity Fund at the February retreat in Alden Biesen, how much is EU money rather than hoped-for private money, and do member states agree to it?", "next_check": "2027-02-10"}, {"slug": "anthropic-everwind-ns", "question": "Does Houston pause the Point Tupper project, is anything about electricity rates or water put into a contract or into law, and is the diesel generator permit granted?", "next_check": "2026-12-17"}, {"slug": "sanofi-insmed", "question": "Do Insmed shareholders approve the $175 cash offer, do US and other regulators clear it for a first-half 2027 close, and does Arikayce win the first-line MAC approval expected in January?", "next_check": "2027-02-24"}, {"slug": "ec-eu-academy-breach", "question": "How many people had data stolen, which AI-assisted tool was used, have the attackers been removed, and does EU Academy return on 14 January as planned?", "next_check": "2027-01-15"}, {"slug": "bis-remote-access", "question": "How many overseas data centres apply within the 90-day window, how does BIS treat applications carrying a presumption of denial, and does the 60-day comment period loosen the 12m TPP threshold?", "next_check": "2027-02-16"}, {"slug": "china-ai-export-controls", "question": "Comments on Announcement No. 48 closed on 15 November with no final catalogue published; do the 10^26 FLOP and 2-trillion-parameter thresholds survive, and does the open-weight carve-out hold?", "next_check": "2026-12-20"}, {"slug": "china-market-rescue", "question": "Does the permanent 1 per cent buyback relending facility stop the CSI 300's losing streak, how large is the third SFISF allotment, and does Beijing add a bigger tool?", "next_check": "2026-12-14"}, {"slug": "reddit-ai-referrals", "question": "Does Reddit's logged-in test roll out, do global daily uniques fall by the low double-digit percentage it warned of, and does Google say anything about AI Mode and publisher traffic?", "next_check": "2026-12-10"}, {"slug": "marvell-lumentum", "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed 4.5-share exchange ratio, and do antitrust reviewers let it through?", "next_check": "2026-12-14"}, {"slug": "apple-ternus-memory", "question": "Does Apple land December-quarter gross margin inside 45-46 per cent, does it raise prices again, and what does it charge for expanded server-side AI access?", "next_check": "2027-01-28"}], "threads_closed": ["uk-inflation", "us-midterms-2026", "wordpress-upgrade-cve", "oracle-funding-cap", "intel-fab28", "cohere-canada"], "publication": "signal"}</script>
+
+</body></html>

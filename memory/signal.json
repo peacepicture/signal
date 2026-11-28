@@ -3152,6 +3152,1311 @@
     "uk-budget-2026"
    ],
    "url": "https://markfaizi.dev/signal/2026-11-05"
+  },
+  {
+   "date": "2026-11-09",
+   "title": "Signal — 9 November",
+   "lede": "Forty-one American towns and counties voted on data centres last Tuesday. Forty of them went against the industry.",
+   "lead_theme": "ai-infrastructure",
+   "sections": [
+    "Forty-one votes",
+    "Limit down",
+    "Generators and empty offices",
+    "Wages, yields and the yen",
+    "Cut off",
+    "The next ten days"
+   ],
+   "items": [
+    {
+     "slug": "datacentre-ballots",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Data centres went on the ballot in ten states and lost almost everywhere",
+     "gist": "US midterm ballot measures on data centres, 3 Nov 2026. CNBC's analysis (citing Ballotpedia) counted 41 measures across 10 states with 40 going against the industry; Capital B News says 'nearly 40' across 10 states with one industry win; another aggregator tally says 38 of 39 - so counts conflict, direction does not. The single industry win was Harwood, North Dakota, where voters declined to add an extra review step for industrial projects. Named results: Alhambra, California ban inside city limits approved by 82%; Edgewater, Florida ban by 77%; Defiance, Ohio ban on new centres drawing more than 25MW, 63-37; Joliet, Illinois nearly 80% for restrictions; Kansas moratorium on 'high-impact data centers' defined as using more than 100,000 gallons of water a day or peak load above 10MW. States involved: California, Florida, Illinois, Kansas, Maine, Nevada, New Jersey, Ohio, Wisconsin, North Dakota. More than half the measures were citizen initiatives rather than council-sponsored. Data Center Resistance's Ed FitzGerald: 'They had the money, but we had the people'; the group claims tech interests outspent local campaigns about 100 to 1 nationwide. Other organisers named: Black Voters Matter (northern Florida), Oil Change Action's Elizabeth Bast, Jamil Davis. Polls: CNBC voter poll, 56% called data centres a crucial or major factor; AP voter poll via NBC, about three in four opposed a new centre in their own community. Texas: governor-elect Gina Hinojosa beat Greg Abbott campaigning on restricting data centres and wants a construction moratorium until the legislature writes rules on water, electricity, air and property rights; that session ends mid-2027. Brad Carson (Americans for Responsible Innovation) via Axios: 'What we just witnessed was an AI earthquake.' Sen. Bernie Sanders posted 'National data center moratorium now.' OpenAI published a compute campus policy blueprint and said it will stop requiring NDAs of public officials. No project cancellations confirmed as at 9 Nov."
+    },
+    {
+     "slug": "ai-super-pacs",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "The AI lobby spent $79m on the midterms and has little to show",
+     "gist": "AI-related super PACs spent about $79m across 68 House and Senate seats this cycle per Tech Influence Watch, the tracker run by Molly White. Leading the Future (pro-industry, wants one national AI rulebook overriding state law) launched August 2025 with roughly $100m and ends the cycle with just over $20m; Marc Andreessen and Ben Horowitz each gave $25m per filings reviewed by Fortune; OpenAI president Greg Brockman and his wife Anna are among its biggest donors; arms are American Mission (Republican) and Think Big (Democratic). Public First (wants stronger safeguards, substantially funded by Anthropic) has arms Defending Our Values (Republican) and Jobs and Democracy (Democratic). Biggest fight: New York 12th district Democratic primary in June, where Leading the Future spent more than $8.1m against Alex Bores, co-author of New York's RAISE Act, and Public First about $15m for him; Bores lost to Micah Lasher. Biggest general-election loss: South Carolina Senate, where two Leading the Future-linked committees spent $4.8m for Republican Darline Graham, whose Democratic opponent Annie Andrews called her 'Data Center Darline' and won. LTF's general-election spend was about $10m, mostly on safe seats (WIRED): American Mission put $590,428 behind Aaron Flint (Montana 1st) and $509,067 behind Laurie Buckhout (North Carolina 1st), both of whom conceded; Think Big backed Rep. Jared Moskowitz, who won. Public First's Republican arm spent $1.49m for Carlos De La Cruz (Texas 35th) and $974,908 for Rhett Marques (Alabama 2nd), both lost, plus $857,426 against Moskowitz. Alliance for a Better Future: just over $1m for Mike Rogers (Michigan) and $810,000 for Susan Collins (Maine), both lost. Guardrails Alliance spent more than $1m each against Flint and against Rep. Jimmy Gomez, who lost to Angela Gonzales-Torres. Quotes: Brad Carson (Public First Action) to WIRED, 'a crushing blow to the AI industry's anti-regulatory efforts'; Bores to Politico, 'Allying with the worst parts of the AI industry is just kryptonite for a campaign'; Charlie Blaettler (Guardrails Alliance) to TechCrunch, 'Our goal is to make AI money politically toxic'; Republican lobbyist Greta Joynes to Politico, 'It's proven to be incredibly unpopular.' Sam Altman said in October that AI money in politics was clearly not working. LTF says primaries are a better use of its money and it will spend again in 2028. All figures single-sourced to The Next Web's compilation of Fortune, WIRED, TechCrunch and Politico reporting."
+    },
+    {
+     "slug": "ai-market-rout",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Taipei fell nearly nine per cent before lunch",
+     "gist": "Thursday 5 Nov, US: Nasdaq Composite -5.52% (Reuters via Storm; The National's body says -5.4% and its lede -5.5%), S&P 500 -4.3%, Dow -1,833 points or -3.44%; worst day for all three since April 2025; Nasdaq entered correction, 10% below its 6 Oct record close; Philadelphia Semiconductor Index -12.25%. Single stocks: Nvidia -9.26%, Qualcomm -9.49%, Broadcom more than -10%, CoreWeave -9.83%, Nebius -14.94%, Iren nearly -17%, Oracle -6.96%, Tesla -10.77%, SpaceX -9%, Meta -3.96%, Microsoft -3.58%, Amazon -2.19%, Apple -1.53%. Market-cap loss given as about $2.3tn on the Nasdaq 100 (The National video caption; Brave New Coin repeats it); one headline elsewhere said $2.5tn, so the figure is soft. Friday 6 Nov, Asia: Taiex fell 3,737.67 points within minutes of the 09:00 open to 37,837.05, the largest intraday point fall in its history and nearly -9%; more than 1,600 Taipei stocks hit the 10% daily limit; TSMC opened limit-down at NT$2,020, down NT$220 from NT$2,240, its largest intraday absolute price fall on record, taking NT$5.7tn off a company that is more than 40% of the market's value, and closed -4.69% at NT$2,135 (Benzinga gives NT$2,140, -4.46%, an earlier snapshot); Taiex closed -4.51% at 39,701.64, a seventh straight losing session and -12.19% for the week, its worst week since 2001; MediaTek opened limit-down at NT$3,115 and closed -2.02% at NT$3,390; other limit-downs: Delta Electronics NT$1,020, ASE NT$515, Nanya Technology NT$324, Nanya Plastics NT$224.5, Yageo NT$364.5; Hon Hai -9%+. Kospi fell as much as 8.8% through 5,000, tripping a 20-minute circuit breaker, and pared to -4.82%; Nikkei 225 -7.1% to 56,745.81, below 60,000; Topix -6.5%, steepest since April 2025; Kioxia -14% and more than 70% below its record; SK Hynix as much as -12%; Samsung Electronics nearly -10%; Advantest and SoftBank each more than -11%. Bloomberg (via Storm) said Taiwan and Japan entered bear markets, 20%+ below recent peaks. Official response: Taiwan's FSC acted after Friday's close, capping intraday short sales using borrowed stock at 3% of a stock's 30-day average daily volume (from 30%) and raising the minimum short-selling margin from 90% to 130%, effective 9 Nov; the finance ministry said a NT$500bn (about US$15bn) stabilisation fund is ready and Reuters reported it told state banks to support the market; Premier Cho Jung-tai ordered the FSC to steady the market and President Lai Ching-te asked the public not to panic; South Korea's finance minister Lee Hyoung-il temporarily eased retail leveraged-trading rules. Foreign investors have sold more than $45bn of Taiwan shares this quarter (Bloomberg data). Friday 6 Nov US close: Nasdaq +1.09% to 24,579.42 (intraday +2.08%), S&P 500 +0.3% to 7,376.86, Dow -0.5% to 51,285.73; week: Nasdaq -3.4%, S&P -2.7%, Dow -0.9%. Stated causes: fear that the Democratic Congress will slow data-centre construction, the ballot-measure results, and doubts on AI capex returns. Vijay Valecha (Century Financial): 'The theme we are watching most closely is AI scrutiny.' IIF put October emerging-market portfolio outflows at -$33.8bn, Asian equities worst hit. Context: our 5 Nov edition reported 4 Nov as Wall Street's best day in eighteen months; it reversed in two sessions."
+    },
+    {
+     "slug": "anthropic-gas-generators",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Anthropic has bought a power station in pieces",
+     "gist": "Financial Times, Sunday 8 Nov 2026, citing one person familiar: Anthropic committed $3.4bn for 1.7GW of Caterpillar gas generators, described by the FT as the largest known purchase of power-generation equipment by an AI lab. Seller is OnePWR Solutions, a power supplier in San Antonio, Texas, which ordered the generators about two years ago and needed funding to complete the purchase. Anthropic had planned to buy electricity from OnePWR and instead took over the equipment orders plus the engineering and construction work to install them; it did not acquire the company and no OnePWR staff moved across. Deal struck late September 2026. Both companies declined to comment; Anthropic did not respond to Bloomberg. Unit count and the generators' destination not reported. Conflicting detail: a Piper Sandler transaction disclosure (it was OnePWR's exclusive adviser) lists a $3.4bn sale of OnePWR's 'power-generation platform' to an unnamed AI lab in September, which does not sit neatly with the 'orders only, not an acquisition' account; unresolved. Context: Anthropic's amended S-1 of 2 Nov names electricity availability as a major constraint, says some planned facilities will rely on dedicated gas generation, and warns this exposes it to fuel price volatility and supply disruptions. The S-1 also shows nine-month 2026 revenue of $33.2bn against about $2.5bn a year earlier, Q3 revenue about $17bn, compute and infrastructure costs about $18.8bn, a nine-month operating loss of about $1.26bn with adjusted operating income of $4.1bn, and total commitments of about $895.4bn. Anthropic filed its S-1 on 26 Oct, intends to list on Nasdaq as ANT, and per the FT (6 Nov) still plans to list before Thanksgiving seeking $80-100bn at a $1.25-1.75tn valuation; secondhand reports on 6 Nov put investor talk at $1.1-1.3tn, down from about $2tn earlier and $1.4-1.5tn more recently, so the valuation figures are unconfirmed and moving. Separately Bloomberg reported on 6 Nov that OpenAI closed about $11bn at a $1.25tn valuation, with the round possibly growing to $20bn. Also in the period: Google took a southeast Wyoming site Crusoe had pitched and is reported to be building a $17bn Laramie County data centre backed by a 702MW Bloom Energy fuel-cell development with carbon capture and an AEP contract; ByteDance is reported to want a second phase at its Ceara, Brazil site larger than the current $10bn/300MW project; Malaysia paused 49 data-centre projects and delayed approvals for 117 in September, with Southeast Asia now about half of Asia-Pacific capacity under construction."
+    },
+    {
+     "slug": "nvidia-huang-probe",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Nvidia's board is investigating its own founder",
+     "gist": "Nvidia's board of directors issued a statement on Sunday 8 Nov 2026 launching an independent investigation 'in light of recent reporting that founder and CEO Jensen Huang has been the target of a foreign intelligence effort'. A committee of independent directors assisted by outside independent counsel will oversee it; the board says US national and economic security is paramount, that it has no reason to believe national security or Nvidia secrets were compromised but will examine all available information, that Huang fully supports the review and has committed to cooperating, and that it has confidence in Huang and his leadership team. Huang admitted an affair in a memo to staff reported by Bloomberg and quoted by TechCrunch: 'I owe my family and all of you an apology. I was unfaithful to my wife. My actions hurt her and our children. There is no excuse for what I did. I am deeply sorry'; he said he had 'fallen short' of his responsibility to the company and told colleagues and the board 'you deserve better from me'. The woman is named as Alice Huang, an executive at Megaspeed, a Singapore-based chip company. Allegation, not finding: a memo circulated among US policymakers earlier this year claimed she had been recruited by China's Ministry of State Security to spy on Nvidia's CEO; the FT (6 Nov, 21:50) and New York Times (6 Nov, 16:46) broke it, and the NYT reported on 8 Nov that Secretary of State Marco Rubio oversaw a classified memo this spring warning officials about the relationship - single-sourced. Bloomberg reported Trump said Huang should stay as CEO. Nvidia had earlier said the pair's interactions were 'not unusual' and that it does not share classified information with customers. Semafor called it a rare US corporate crisis given the national security stakes. Separately, Bloomberg reported on 6 Nov that Democrats are poised to step up oversight of Nvidia over chip exports and circular financing, with Elizabeth Warren a contender to chair Senate Banking. No share-price figure for 9 Nov was available; Nvidia fell 9.26% on 5 Nov before the reporting began."
+    },
+    {
+     "slug": "h200-licences",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "A company cleared to buy restricted chips has an empty office in Beijing",
+     "gist": "New York Times investigation, 7 Nov 2026, based on reporters' visits, Chinese corporate records and people familiar with the approvals; relayed by Tom's Hardware and others, and single-sourced to the Times. A reporter found New Matrix's registered Beijing industrial-park office to be 'a hollow gray shell with wires dangling from the ceiling'; Maginfra's listed office appeared 'deserted' when the Times visited in September. Analysts told the Times that New Matrix's owners have ties to Wise Road, a private equity fund placed on the US entity list in 2024, and that New Matrix 'may be a front'; they described Maginfra as an offshoot of Inspur, on the entity list for work with the Chinese military. Two further licensees named, Zhejiang Yindun Cloud Technology and Shanghai Jiatang, have owners reportedly tied to firms serving the military. None of the four responded to the Times. People familiar with the approvals say Commerce appears to have cleared roughly two dozen Chinese firms, each approved for tens of thousands of chips, none of which has met its quota; the Times's 'one in twelve with no apparent office' is its own calculation and the full licensee list is unpublished. Policy as described: Washington permits H200 sales to China on condition the US government takes a cut, with chips routed through the United States so a 25% tariff can be collected. H200 shipments to China were under 1% of Nvidia's data-centre revenue in the quarter ending July. Statements: the Bureau of Industry and Security says it 'carefully reviews all applications' for national security risk; Nvidia spokesman John Rizzo said it 'makes no sense for the Chinese military to depend on American technology'; Liza Tobin, former White House NSC China director, has 'a ton of concerns' about whether licence terms are being followed. No licence revoked, no charges brought, and the Times does not establish who controls New Matrix."
+    },
+    {
+     "slug": "uk-inflation",
+     "theme": "rates-bonds",
+     "kind": "followup",
+     "headline": "Britain raised rates and still expects inflation near five per cent",
+     "gist": "Follow-up to 22 Oct and 5 Nov. Bank of England raised Bank Rate 25bp to 4.00% from 3.75%; meeting ended 4 Nov, decision published 5 Nov; first increase in three years. Vote 8-1: Bailey, Breeden, Dhingra, Greene, Lombardelli, Pill, Ramsden and Taylor for +25bp; Catherine L Mann dissented for +50bp to 4.25%. CPI was 3.5% in September, up from 2.6% in June. Projection: 'CPI inflation is projected to rise to around 5% in 2027 Q2'; the Report elsewhere says it is 'projected to average 4.9% in 2027 Q2'; staff see about 4.5% in 2027 Q1; Mann's own dissent projects 4.9% by mid-2027. GDP grew 0.5% in 2026 Q2 and is expected to have picked up to 0.7% in Q3, with growth projected to slow in 2026 Q4 and 2027. Quotes: 'Monetary policy is not on a pre-set path'; 'The Committee will adjust Bank Rate as necessary to ensure CPI inflation returns to the 2% target in the medium term'; Taylor, 'this is not the start of a hiking cycle' and 'The next move could be up, down, or sideways'; Greene, 'Additional hikes will likely be required going forward'; Lombardelli, 'there is likely to be a case for a further increase in rates in the near term'; Pill, 'a single 25-basis point hike is unlikely to be sufficient'; Bailey, 'Without news which softens the risks to inflationary pressures, I can see the argument for a further increase in rates.' The Bank's Market Participants Survey median path reaches 4% in November and 4.25% in February. Next decision 17 December; October CPI released 18 November."
+    },
+    {
+     "slug": "us-payrolls-october",
+     "theme": "us-macro",
+     "kind": "new",
+     "headline": "America added 165,000 jobs, and the consultants led",
+     "gist": "BLS Employment Situation for October 2026, released Friday 6 Nov 2026 at 8:30am ET (USDL-26-1632); next release 4 December. Nonfarm payrolls +165,000 against a prior 12-month average monthly gain of 48,000, and against expectations of about 65,000. Revisions: August from +133,000 to +186,000 (+53,000) and September from +29,000 to +60,000 (+31,000), together +84,000. Unemployment rate 4.1%, 7.1 million unemployed, within the 4.1-4.3% range held since March. Participation 61.9%; employment-population ratio 59.3%. Average hourly earnings +14 cents or +0.4% to $38.00, +3.1% over 12 months; production and nonsupervisory +12 cents to $32.75; average workweek 34.4 hours, unchanged. By sector: professional and business services +70,000 (12-month average 15,000), of which professional, scientific and technical services +33,000, administrative and support and waste management +28,000, management of companies +9,000; health care +42,000 (hospitals +16,000, home health +11,000, outpatient +5,000); transportation and warehousing +25,000 (couriers +17,000, air +4,000); manufacturing +19,000 (computer and electronic product +7,000, machinery +4,000, primary metal +4,000); little change in mining, construction, wholesale, retail, information, financial activities, social assistance, leisure and hospitality, other services and government. Part-time for economic reasons +339,000 to 4.8 million; long-term unemployed 2.0 million or 27.6% of the unemployed; 6.0 million not in the labour force but wanting a job; 448,000 discouraged workers. The Wall Street Journal noted professional services' 70,000 was the most since July 2022, with AI-exposed consulting, legal and accounting all growing. Rates: Fed H.15 (released 6 Nov, data through 5 Nov) shows the 2-year Treasury falling from 4.61% on 3 Nov to 4.46% on 5 Nov (-15bp), the 10-year from 4.95% to 4.84% (-11bp), the 30-year from 5.32% to 5.25%, the 3-month from 4.21% to 4.17%, and the effective funds rate at 3.88% throughout; 6 Nov is not in that release. After payrolls, December Fed hike odds were put at roughly 77-80%, against about 85% before the oil price fell."
+    },
+    {
+     "slug": "japan-yen-intervention",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Japan spent fifty billion dollars in a single day to hold up the yen",
+     "gist": "Japan's Ministry of Finance published its July-September quarter intervention data on Monday 9 Nov 2026 (Jiji Press via Nippon.com; also Japan Times and Bloomberg). Record single-day yen purchase of 7,975.6 billion yen on 30 July 2026, about $50bn; 5,552.3 billion yen on 31 July; 1,871.4 billion yen on 3 August; total across the three days 15,399.3 billion yen, about $97bn. Previous single-day record 6,278.7 billion yen on 30 April 2026. These were 'stealth' interventions with no announcement at the time, and the first yen-buying since late April to early May. Trigger: in late July the yen hit its weakest in about 39 years and eight months, with the dollar close to 164 yen; it now trades near 158. Per investingLive's reading of a WSJ report, Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent confirmed in late July that the two countries intervened jointly, reportedly the first coordinated operation since 1998, with Bessent backing Japan against what he called the yen's undervaluation; this is secondhand and single-sourced. The Bank of Japan raised its policy rate to 1.25% in September 2026, and Governor Kazuo Ueda said on Friday 6 Nov that he sees some upside inflation risks from energy costs."
+    },
+    {
+     "slug": "mexc-fincen",
+     "theme": "crypto",
+     "kind": "new",
+     "headline": "An exchange that moved $16bn of dirty money loses the dollar",
+     "gist": "FinCEN order of 6 Nov 2026, announced as 'Operation Economic Outcast Severs MEXC Global's Access to the U.S. Financial System' (Treasury release sb0685), issued under section 9714(a) of the Combating Russian Money Laundering Act. It prohibits US financial institutions from 'any transmittal of funds from or to MEXC Global', including crypto transfers, and takes effect 30 days after publication in the Federal Register; the publication date, and so the effective date, is not yet stated. It does not modify Bank Secrecy Act obligations or OFAC sanctions; violations may bring civil or criminal penalties. Allegation: MEXC facilitated at least $16bn in illicit transactions between May 2021 and May 2026, a gross-flow figure. Itemised: nearly $1.5bn linked to Russian sanctions evasion, including $232m in direct transactions with US-, EU- and UK-sanctioned entities, processing for Garantex and its successor Grinex as recently as June 2026, at least $26m for the OFAC-sanctioned A7 network and almost $200m tied to the A7A5 stablecoin; about $1bn in direct transactions with more than 40 identified Iranian exchangers, of which about $22m reached the Central Bank of Iran and the IRGC and its Qods Force. DPRK sanctions evasion is named without a figure, as are ransomware and scam payments and darknet market activity; roughly three-quarters of the $16bn is not broken down. MEXC Global was founded in 2018, processed more than $1bn in daily transactions and held about $5bn in reserves as of September 2026, is in the top 20 CVC exchangers worldwide and offers more than 3,000 tokens; Treasury says it explicitly prohibits use from Iran and North Korea but that severe AML deficiencies let transactions through. Neither the release nor CoinDesk states where MEXC is based. Response (CoinDesk): MEXC is reviewing the order, continues to operate normally and has launched an independent review of its AML and sanctions controls; it announced last month it would stop serving users in Russia and Belarus. Nothing published on what happens to American customers' balances. CoinDesk notes Treasury framed the action as part of its Iran campaign while the order formally rests on MEXC's Russia dealings, since section 9714 can only be used against foreign institutions tied to Russian illicit finance. Related releases the same week: sb0686 on eight Canadian money services businesses (Iran) and sb0683 on global scam networks."
+    },
+    {
+     "slug": "binance-hack",
+     "theme": "security-breaches",
+     "kind": "followup",
+     "headline": "Ten thousand wallets, and a service that says it cannot stop them",
+     "gist": "Follow-up to 2 and 5 November. Wall Street Journal investigation published 7 Nov 2026 (read via Gulf News, 7 Nov): the attackers split the roughly $6.3bn taken from Binance on 29 October across more than 10,000 wallets. Chainalysis, cited by the WSJ, found more than $46m passing through THORChain in the first 72 hours, generating more than $200,000 in fees for its node operators, and nearly $4m through Wasabi Wallet. About half the stolen funds have been frozen by token issuers, and tracing firms estimate the attackers still control nearly $3bn; CryptoSlate frames stablecoin freezes as having restricted about $3bn, so the two accounts are unreconciled. A separate Bitquery count across nine networks, with a different period and method and not to be combined with the WSJ figures, puts about $333m into laundering or cash-out services in the first week, about $208m in the first two and a half days, and about $113m through THORChain. The FBI's 31 October alert attributed the theft to North Korean actors it calls TraderTraitor, published hundreds of addresses and urged THORNode and RPC operators, DeFi platforms and instant exchanges to block them; transfers continued, and the FBI said the attackers were converting mainly into Ethereum. THORChain co-founder Chad Barraford said node operators held no information beyond what was already public in real time: 'No subpoenas required, a best case scenario for investigations.' Developers argue the system gives no operator centralised control over an individual transaction; in September THORChain refused the same request over Bitget's $388m hack, citing permissionless architecture, and it earned about 63% of its $3m September income during a five-day surge linked to that hack. Bloomberg reported on 7 Nov that Binance CFO Kaiser Ng is leaving 'to pursue a new venture' days after the hack, with Justin Yek named CFO after a six-month transition. Blockaid said about $2.5bn of the $6.3bn was taken in a single Ethereum transaction (Bloomberg, 6 Nov). The WSJ separately reported that THORChain handled about $1bn of funds stolen from Bybit in 2025 for more than $12m in fees; that figure comes from a Techmeme paraphrase and was not verified against the Journal. The independent cybersecurity review Binance commissioned has still not reported."
+    },
+    {
+     "slug": "tiktok-dsa-feed",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Brussels says the problem is the feed, not the posts",
+     "gist": "European Commission preliminary findings published 6 Nov 2026: TikTok is preliminarily in breach of the Digital Services Act over the 'rabbit hole effect' of its recommender system. Commission wording: the 'For You' feed 'shows users a continuous stream of personalised videos, even when those are related to mental health struggles and body image'; 'The more a user interacts with a certain type of content, the more TikTok's For You feed algorithm recommends similar content'; the design 'can be harmful when such endless and repeated exposure involves, for example, content about sadness, isolation or body image'; these 'rabbit holes' 'can have a detrimental impact on users' mental health, especially that of vulnerable adults and minors'. 'These preliminary findings focus on both risk assessment and mitigation measures.' The specific DSA articles, the evidence relied on, the procedural deadlines and any Commissioner quotes are in the separate press release ip_26_2361, which could not be retrieved; the digital-strategy news page carries none of them. As preliminary findings, TikTok can reply or offer commitments before any decision. The DSA's statutory maximum fine is 6% of worldwide annual turnover; that ceiling is the Act's, not a figure the Commission stated here. Earlier in 2026 the Commission told TikTok to fix addictive design after finding a risk to young users (February), and other DSA proceedings against TikTok on the ad repository and election integrity were not confirmed as open from the sources reached. Separately on 6 Nov The Record reported a preliminary Commission finding that TikTok's recommendation algorithm violated the DSA, which appears to be the same action."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: a long low data hall seen behind a padlocked chain-link fence drawn as an oxblood diagonal mesh, with a site notice carrying a ballot tick and the word NO, and the tally '40 of 41' set large in the top left",
+    "intraday line chart, one trading session: the Taiex on 6 November from a dashed teal reference at Thursday's close of about 41,575, plunging within minutes of the open to a marked low of 37,837.05 and recovering to a marked close of 39,701.64",
+    "yield curve comparison, two lines of four dots each across 3-month, 2-year, 10-year and 30-year maturities: US Treasury constant-maturity yields on 3 November in grey against 5 November in oxblood, with a teal bracket marking the 15 basis point fall at the two-year"
+   ],
+   "watch": [
+    {
+     "text": "Taiwan's new short-selling limits take effect today, capping intraday short sales at 3 per cent of a stock's thirty-day average volume and raising the margin to 130 per cent; whether that steadies the Taiex, and whether the NT$500bn stabilisation fund is used",
+     "due": "2026-11-12"
+    },
+    {
+     "text": "American October consumer prices, tomorrow at 8:30am Eastern, the first reading in which falling energy may pull the headline rate down; the EIA's short-term energy outlook the same day",
+     "due": "2026-11-10"
+    },
+    {
+     "text": "OPEC's monthly oil market report, the first since traders decided the Iran war is ending",
+     "due": "2026-11-11"
+    },
+    {
+     "text": "Comments close on China's draft catalogue of restricted AI technology exports, including the reported compute and parameter thresholds and the open-weight carve-out",
+     "due": "2026-11-15"
+    },
+    {
+     "text": "British October inflation, the figure the Bank of England's rise to 4 per cent will be judged against; the Quad's export credit agencies meet in Tokyo",
+     "due": "2026-11-18"
+    },
+    {
+     "text": "Whether Anthropic lists before Thanksgiving on 26 November as the Financial Times reports it intends, and at what valuation after the selloff",
+     "due": "2026-11-26"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "datacentre-ballots",
+     "question": "Does Texas actually pause data-centre construction under Gina Hinojosa, does any company cancel or relocate a project because of a ballot result, and do more measures reach ballots in 2027?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "ai-market-rout",
+     "question": "Do Taiwan's short-selling curbs and the NT$500bn fund steady the Taiex, do Taiwan and Japan stay in bear markets, and does the AI trade reprice further or recover?",
+     "next_check": "2026-11-16"
+    },
+    {
+     "slug": "anthropic-gas-generators",
+     "question": "Where do the 1.7GW of generators go, is the Piper Sandler 'platform sale' description reconciled with the 'orders only' account, does Anthropic list before Thanksgiving and at what valuation, and do other labs buy their own generation?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "nvidia-huang-probe",
+     "question": "What does Nvidia's independent committee find, does Huang remain chief executive, is any action taken over Megaspeed, and does the incoming Congress open its own inquiry into Nvidia's China licences?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "h200-licences",
+     "question": "Does Commerce revoke any H200 licence or publish the licensee list, are charges brought over the front companies, and does the revenue-share arrangement survive the new Congress?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "mexc-fincen",
+     "question": "When does the FinCEN order reach the Federal Register and so take effect, what happens to American customers' balances at MEXC, and do other jurisdictions follow?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "tiktok-dsa-feed",
+     "question": "Does TikTok contest the preliminary findings or offer commitments on its recommender, and does the Commission confirm a breach and impose a fine?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "binance-hack",
+     "question": "Does the commissioned independent review publish, is any of the roughly $3bn still held by the attackers recovered, and does any regulator act against THORChain or Wasabi for processing the funds?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "uk-inflation",
+     "question": "Does the 18 November CPI confirm the Bank's path towards 5 per cent by mid-2027, does the Bank go again on 17 December, and does Mann win a second vote for a larger rise?",
+     "next_check": "2026-11-18"
+    },
+    {
+     "slug": "us-inflation",
+     "question": "Does the October CPI released on 10 November show energy pulling the headline rate down at last, and does core hold near 2.6 per cent?",
+     "next_check": "2026-11-10"
+    },
+    {
+     "slug": "oil-hormuz",
+     "question": "Does Washington answer Iran's Qatari-brokered nuclear proposal, do direct talks start, is the naval blockade lifted, and does Brent hold below $100 against the EIA's $105 fourth-quarter forecast?",
+     "next_check": "2026-11-12"
+    },
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise on 9 December after a 165,000 payroll print and a fifth off the oil price, do Cook and Hammack dissent again, and does the 10-year yield stay below 5 per cent?",
+     "next_check": "2026-12-09"
+    },
+    {
+     "slug": "china-ai-export-controls",
+     "question": "After comments close on 15 November, what does the final catalogue prohibit, do the reported compute and parameter thresholds survive, and does the open-source carve-out hold?",
+     "next_check": "2026-11-16"
+    },
+    {
+     "slug": "spacex-q3-capex",
+     "question": "Do the SpaceX and Tesla special committees recommend a merger and on what terms, is it put to Tesla's annual meeting by 6 December, and can SpaceX keep funding capex at nearly four times operating cash flow?",
+     "next_check": "2026-11-19"
+    },
+    {
+     "slug": "intel-fab28",
+     "question": "Does Fab 28 in Kiryat Gat restart on schedule, does the first-quarter hit stay near $300m, what does the investigation find about the two deaths, and does the PC correction deepen beyond the guided 20 per cent fall?",
+     "next_check": "2026-11-20"
+    },
+    {
+     "slug": "memory-price-squeeze",
+     "question": "Do memory prices keep rising into 2027, does the 23 per cent fall in third-quarter tablet shipments spread to phones and PCs, and does Qualcomm hit its $5bn data-centre revenue target?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "china-market-rescue",
+     "question": "Does the permanent 1 per cent buyback relending facility hold the CSI 300 up through the global chip selloff, and does Beijing add a bigger tool?",
+     "next_check": "2026-11-30"
+    },
+    {
+     "slug": "marvell-lumentum",
+     "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed 4.5-share exchange ratio after the selloff, and do antitrust reviewers let it through?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "apple-ternus-memory",
+     "question": "Does Apple land December-quarter gross margin inside 45-46 per cent, does it raise prices again, and what does it charge for expanded server-side AI access?",
+     "next_check": "2027-01-28"
+    }
+   ],
+   "threads_closed": [
+    "us-midterms-2026",
+    "oracle-funding-cap",
+    "cohere-canada",
+    "wordpress-upgrade-cve",
+    "france-lagarde",
+    "reddit-ai-referrals"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-09"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "Signal — 12 November",
+   "lede": "Jensen Huang built the most valuable company on earth. On Wednesday night his board met to decide whether to take it off him.",
+   "lead_theme": "deals-corporate",
+   "sections": [
+    "The company and the man",
+    "What the boom borrowed",
+    "Everybody's inflation",
+    "Rules and loot",
+    "Seven days out"
+   ],
+   "items": [
+    {
+     "slug": "nvidia-huang",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Nvidia never made a plan for life without Jensen Huang",
+     "gist": "Nvidia's board met late Wed 11 Nov to decide Huang's future; WSJ (Robbie Whelan, Josh Dawsey, Amrith Ramkumar) reported after the close it was preparing to oust him, Reuters confirmed the meeting via a source, Nvidia did not comment and no decision was announced. Chain: NYT reported c.29 Oct an affair with Alice Huang (no relation), a Chinese citizen and former Megaspeed executive whom US intelligence believes passed information to Beijing; board statement 8 Nov announced an independent investigation into reporting that Huang 'has been the target of a foreign intelligence effort', said it had 'no reason to believe' national security or Nvidia secrets were compromised; Huang's 8 Nov staff email 'I was unfaithful to my wife... There is no excuse for what I did'; spokesman John Rizzo 'Today's news will not slow Nvidia'; 10 Nov the independent directors retained Joon H. Kim and Wachtell, Lipton, Rosen & Katz; 11 Nov NYT reported a second affair, with VP of healthcare Kimberly Powell, which Reuters could not verify and Huang refused to discuss ('I don't think you should be talking to me directly'). Closes: 6 Nov $186.71, 9 Nov $178.67 (-4.3%), 10 Nov $168.89 (-5.5%), 11 Nov $173.73 (+2.9%), then about -8.6% after hours to roughly $158.78 by late evening. Two-day loss about $430bn (Decrypt/Yahoo arithmetic; a Reuters intraday projection of $470bn on 10 Nov is superseded); record close $239.24 on 6 Oct; Microsoft overtook Nvidia as second most valuable company, first time since June 2025. Baird's Tristan Gerra cut to Neutral, target $500 to $200, note 'Icarus' Rise and Fall; Company Will Be Fine'; Morgan Stanley's Joseph Moore removed it from top picks under a 25% stop-loss rule, kept Overweight and $300; 59 of 64 brokerages still Buy, median target $314. Gil Luria (D.A. Davidson): 'Mr Huang being removed immediately could be challenging for Nvidia since it does not have a succession plan in place.' Huang has said he does not believe in succession planning; Nvidia has no board chair. Names floated by others, none by the board: Colette Kress (CFO, via Semafor as some directors' interim preference, single-source), Ian Buck, Rene Haas. Polymarket 88% he goes by year-end; Kalshi 80% by 1 Dec. House chairmen Brian Mast, John Moolenaar and Rick Crawford asked for a closed-door briefing by 18 Nov. Earnings 17 Nov. Unverified and not printed: The Information's ~$7.5bn of facilitated chip shipments (Reuters could not verify); NYT's >$4.8bn of Megaspeed purchases; a Bernstein downgrade to Market-Perform with a $200 target (single-source)."
+    },
+    {
+     "slug": "coreweave-q3",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "A loss-making cloud company calmed the whole market",
+     "gist": "CoreWeave Q3 2026, reported 10 Nov (company release): revenue $3,661m +168% from $1,365m and up more than $1bn sequentially; operating income $207m (6% margin); net interest expense $846m against $310m; net loss $709m, EPS $(1.27); adjusted EBITDA $2,256m (62% margin); adjusted operating income $379m (10% margin, 'a quarter ahead of plan'). Nine months revenue $8,314m, net loss $(2,075)m. Backlog about $132.5bn in the release, 'approximately 133 billion, up 138%' on the call. Cash $4,122m; PP&E net $56,778m; total debt ex-leases about $46.9bn against about $21.4bn at end-2025; Q3 capex $9,441m, nine-month $23,558m. Guidance raised: FY26 revenue $13.0-13.3bn, adjusted operating income $1.275-1.375bn, capex $37-39bn, exit-2026 ARR $20-21bn, Q4 interest expense $1.05-1.15bn, year-end active power above 1.85GW; contracted power 4.6GW. CEO Michael Intrator: 'a breakout quarter'; 'Looking ahead, we will not use the unsecured debt market to fund our business at current yields. Nor do we need to'; 'In the next 3 months alone, we will collect approximately 9 billion in prepayments and deposits'; 'We have 10x as much qualified demand as available capacity through the end of 27'; more than 75% of committed capex tied to investment-grade and enterprise customers. CFO Nitin Agrawal: no further parent-level unsecured debt through 2027, next DDTL at an implied 7-7.5% yield, under $5bn of incremental parent capital through 2027, liquidity $6.5bn plus nearly $5bn undrawn, weighted average cost of debt 7.9%. Context: its bonds yielded more than 16% on 7 Nov and CDS had widened past 11% (CNBC, reached second-hand). Reaction 11 Nov: CRWV +24.71%, biggest day since 3 Jun 2025; Micron +11.89%, AMD +7.32%, Broadcom +3.99%, Nvidia +2.87%, Oracle about +9%, Nebius about +15%, Coherent +18%, Lumentum +12.3%. Nasdaq 25,466.19 +1.60% (+400.31), S&P 500 7,619.38 +1.31%, Dow 52,486.49 +0.49%, Russell 2000 2,846.26 +0.88%; Apple a record above $355.42 for $5.16tn. Citi raised its target to $149 from $128; Jefferies cut to $90 from $150, both Buy. Paul Meeks (Freedom Capital Markets): 'We've been awfully lonely as the seemingly only bull on this neocloud.'"
+    },
+    {
+     "slug": "ai-debt-bowman",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "A Fed governor added up the AI debt and reached $800bn",
+     "gist": "Michelle W. Bowman, Federal Reserve vice chair for supervision, speech at the Council on Foreign Relations, 10 Nov 2026 (federalreserve.gov, primary). Verbatim: AI-related debt 'has been rising rapidly' and is 'on track to exceed $800 billion this year'; potential payments on long-term lease and contract commitments and residual value guarantees 'are estimated at more than three times the amount of debt'. Hyperscalers and large tech firms have 'assumed off-balance-sheet liabilities' to support smaller, riskier borrowers, and cross-investment is 'creating the appearance of circular financing'. 'The largest U.S. bank holding companies have some exposure to AI-related financing'; 'Life insurance companies, pension funds, private credit, and mutual funds also have exposure', mostly 'well capitalized' with 'stable funding', but 'the complex nature of the financing structures makes it difficult to properly assess counterparty risk'. She flagged the risk of 'a large correction in equity valuations, if returns on AI investment fall short of expectations', said 'Our progress on lowering inflation has disappointed' with core PCE having 'likely moved up further to 3.3 percent in October', and that 'Monetary policy is not on a preset course'. Backdrop (BIS Bulletin 140, 27 Oct, Drehmann and Eren, outside the window): hyperscaler capex above $800bn by end-2026, about 2.5% of US GDP; $222bn of gross bond issuance by September 2026; Moody's $1.2tn of data-centre lease commitments; $75-100bn of SPV-linked bonds and ABS placed in 2026 including Meta/Blue Owl's Hyperion at $27.3bn. Illustration used in the item: SoftBank's half-year to 30 Sep 2026 (company filing) — net sales Yen4,235,037m +13.3%, loss before tax Yen(438,705)m, net loss attributable to owners Yen(768,007)m (about $4.8bn) against a Yen2,924,066m profit; Yen597,248m loss on realigning US AI data-centre power equipment procurement; AI Computing segment loss Yen(322,050)m; Vision Funds segment pre-tax loss Yen(76,154)m; equity ratio 23.6% from 29.0%; OpenAI cumulative investment $64.6bn for about 13% after a $10bn October tranche; raised $5bn on 10 Nov by expanding an Arm-backed margin loan. Note: press reported a Jul-Sep quarterly net loss of about Yen1.1tn ($7bn); the filing gives only half-year consolidated figures, so the Yen768bn half-year number was the one printed."
+    },
+    {
+     "slug": "anthropic-ipo",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Anthropic has named a price, and nobody has ever asked for more",
+     "gist": "Anthropic set IPO terms on 10 Nov 2026: $70-$78 a share for 825m shares (about 801.4m from the company, 23.6m from existing holders), raising up to $64.4bn gross, plus about $26bn of non-voting stock bought at the IPO price by seven strategic partners led by Google, Nvidia and AMD and including Broadcom, Micron, Microsoft and TSMC — up to about $90.4bn in all. Implied fully diluted valuation up to about $1.4tn (nearer $1tn excluding options and restricted stock). Nasdaq, ticker ANT, trading expected Thursday 19 Nov; Goldman Sachs and Morgan Stanley leading. Prospectus: annualised revenue about $81bn at 31 Oct, up from about $71bn in late September; computing commitments approaching $900bn with partners including Amazon and Google; risk-factor warning that using AI to build more capable AI 'could also pose a considerable safety risk, particularly if it sharply accelerates the pace of progress'. Jeff Zell (IPO Boutique) told Reuters pricing below expectations 'allows investors to bid up the IPO'; Varun Datta (Truth Ventures): 'at this valuation, much of that success is already reflected in the price.' Conflicting accounts on the raise ($61bn v $64.4bn) and total ($85-90bn v $90.4bn); Dealroom reported the range as $70-$80 and the valuation as up to $1.02tn, probably an outstanding-share basis; an FT report that underwriters were considering raising the range toward $1.5tn is single-source and was not printed. Alongside it, Nscale was reported (Telegraph via Reuters, single-source) to be considering delaying its $35bn listing into 2027, after Firmus pulled its float on 9 Oct and SK hynix shelved Solidigm on 23 Oct. The edition disclosed that Signal is written with Anthropic's models."
+    },
+    {
+     "slug": "us-inflation",
+     "theme": "us-macro",
+     "kind": "followup",
+     "headline": "America cannot tell you its inflation rate",
+     "gist": "Follow-up to 5 Nov, which told readers to watch October CPI on 13 November for the first fall driven by cheaper energy. BLS release USDL-26-1685 came on Tuesday 10 Nov instead (the 13 Nov date was never the schedule; October 2026 PPI is on 13 Nov). Seasonally adjusted m/m: all items +0.4% against +0.3% expected (Dow Jones survey), after +0.6% in September; core +0.3% for the third month running against +0.2% expected; energy +0.7% after +5.2%; gasoline +1.0% after +9.1%; food +0.5%; shelter +0.3%, 'accounting for over thirty percent of the monthly all items increase'. Detail: lettuce +7.3%, baby food +5.1%, owners' equivalent rent +0.3%, rent +0.2%, transportation +0.8%. No annual rates: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations' and 'BLS cannot publish 12-month percent changes for October 2026' for most series; last published core y/y was 2.6% to September 2026. A few components keep a 12-month figure, gasoline reported at +37.4%. Kevin Gordon (Schwab Center for Financial Research): 'CPI for October is not great'; 'Inflation breadth still looking poor across goods and services.' Market response, Treasury CMT closes: 2-year 4.56% to 4.73% (+17bp), 10-year 4.88% to 4.98% (+10bp), 30-year 5.26% to 5.35%; intraday prints of a 19bp 2-year move and a 5.01% 10-year were not used. Bond market shut 11 Nov for Veterans Day. CME FedWatch via secondary relays on 11-12 Nov: 25bp hike at the 9 December FOMC about 88-91%, 50bp about 9-12%, hold priced out, against about 72-84% for any hike a week earlier. Goldman's David Mericle added a third 25bp hike, most likely March 2027, terminal 4.25-4.50%, first cut pushed to December 2027: 'a third hike could come earlier in January, but we think March is a bit more likely.' Governor Christopher Waller: 'A 50 basis point hike in the policy rate should be considered at the December meeting', having set the trigger at core 'around 0.3 percent or even higher'. Effective funds rate 3.88% throughout, target 3.75-4.00%."
+    },
+    {
+     "slug": "japan-ppi-yen",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Japanese factory prices are rising at 7%, and the yen is doing it",
+     "gist": "Bank of Japan Corporate Goods Price Index for October, released 12 Nov 2026: +7.1% y/y from 6.8%, above the 6.5% consensus; +0.7% m/m after -0.2%. Components: petroleum and coal products +15.9%, electric power/gas/water +15.8%, chemicals +15.5%, iron and steel +6.3%, transport equipment +3.2%. Yen-based import prices +24.8% y/y and +3.3% m/m against +19.2% in contract currencies; energy imports +46.1%. At about 00:13 GMT on 12 Nov, vice finance minister for international affairs Atsushi Mimura warned that currency moves including those of the past few days had been too rapid, with USD/JPY at 159.65-159.80 (it had reached 159.86 on 11 Nov as the dollar index hit an 18-month high). Mimura's words were paraphrased, not quoted verbatim, in the source reached. On Monday 9 Nov the Ministry of Finance published its July-September intervention data: Yen7.98tn (about $50.4bn) of yen bought on 30 July alone, a record single day, Yen5.55tn on 31 July in a joint operation with the US Treasury — the first coordinated yen buying since 1998 — and a further operation on 3 August, Yen15.4tn across three days. The yen had hit the upper 163 range in late July, recovered to the lower 155s on 3 August and 152 on 8 September, and was back in the 158-160 range by 12 November. BOJ policy rate 1.25%; analysts widely expect 25bp to 1.50% at the 17-18 December meeting. Finance minister Satsuki Katayama said in August Japan 'will not hesitate to conduct further coordinated interventions in the future'."
+    },
+    {
+     "slug": "china-ppi-cpi",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "China's factories are charging 5.7% more. Its shops are charging 0.7%.",
+     "gist": "National Bureau of Statistics, 9 Nov 2026: October PPI +5.7% y/y from 5.0%, highest in about four and a half years, +0.7% m/m; CPI +0.7% y/y and flat m/m, Jan-Oct average +0.9%. Food -2.9% (fresh vegetables -16.9%, pork -8.6%, fruit -3.8%, eggs +12.3%), non-food +1.5%. NBS statistician Dong Lijuan attributed the moves to 'a combination of imported inflation and domestic demand'; spokesperson Wang Guanhua: 'China's price gains remain relatively mild'. Customs data the next day, 10 Nov: October exports +35.2% y/y, imports +41.6%, monthly surplus $105.3bn (down from $133.5bn in September), Jan-Oct surplus $1.04tn against 2025's full-year record of $1.2tn; semiconductor exports +137.1%, autos +37.6%; exports to the US +32.9%, to the EU +24.3%; Jan-Oct surplus with the US about $266.5bn and with the EU over $310bn. Same release: October rare-earth exports 4,386 tonnes, +2.7% m/m and +1.0% y/y, Jan-Oct 48,097t, -8.7% y/y. Dave Chia (Moody's Analytics): 'We expect Chinese exports to stay strong for the rest of this year, led by electronics and autos.' Alicia Garcia-Herrero (Natixis) said the situation 'is not sustainable'. Larry Hu (Macquarie) on 12 Nov called Chinese equities 'disappointing' this year and said export strength will determine how much domestic stimulus Beijing provides in 2027. Growth rates are nominal-dollar and partly base and price effects; no working-day-adjusted equivalent was published."
+    },
+    {
+     "slug": "korea-taiwan-exports",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Half of everything South Korea sold this month was chips",
+     "gist": "Korea Customs Service via Yonhap, 11 Nov 2026: exports in the first ten days of November $33.5bn against $15.7bn a year earlier (+111.9%); semiconductors $16.6bn, +331.2%, 49.7% of all exports, up 25.3 percentage points; imports $24.7bn (+45%), surplus $8.8bn; cars -4.3% to $1.4bn; China $9.16bn (+148%), US $6.79bn (+163.6%). Cumulative 2026 exports $963.6bn with a $303.7bn surplus, on course for a first $1tn export year. Neither Yonhap nor Korea Customs published the working-day count and the year-earlier base looks low, so the rates are unadjusted and were printed with that caveat. Taiwan Ministry of Finance, 9 Nov: October exports a record US$96.76bn, +58.9% y/y, beating September's $87.22bn, 36th consecutive month of growth; imports $68.89bn (+75.1%), surplus $27.88bn (+29.4%); electronic components $32.68bn (+61.4%) of which ICs $31.17bn (+63.0%); ICT and audiovisual $47.60bn (+72.9%); US $32.93bn (+55.9%), a record 34% of the total; China and Hong Kong $20.44bn (+42.9%). Jan-Oct exports $758.29bn (+47.7%); US share 31.7%, highest in 36 years; China/HK share 23.8%, lowest in 27. MOF statistics chief Beatrice Tsai guided November exports to $94.2-96.7bn (+47-51%) and full-year above $900bn. TSMC's own monthly filing, 10 Nov: October revenue NT$586.89bn, +14.7% m/m and +59.7% y/y; Jan-Oct NT$4,485.62bn, +43.3%."
+    },
+    {
+     "slug": "oil-hormuz",
+     "theme": "oil-energy-war",
+     "kind": "followup",
+     "headline": "Brent went under $90, then the mines went off again",
+     "gist": "Follow-up to 5 Nov. The fall continued: Brent broke below $90 on Tuesday 10 Nov, trading $90.32 at 13:33 UAE time and extending Monday's roughly 6% drop, its first time under $90 since August; WTI -2.27% at $84.77. Trigger: Trump, after meeting Qatari PM Sheikh Mohammed bin Abdulrahman at the White House, said 'At this point, taking the military action doesn't seem to be a very necessary thing.' Prices then rebounded on fresh attacks. Brent on 11 Nov: $92.01 up 52 cents (+0.6%) at 07:30 GMT per Reuters, or $91.71 (+0.2%) late morning per Euronews; WTI $86.20 (+0.2%) or $86.12 (+0.1%). By 12 Nov Brent was about $91.7, -1.2%. Attacks: on 10 Nov the Revolutionary Guards said tankers caught fire after striking naval mines on the 'unauthorised route' — two vessels per Reuters, three per Euronews, a direct conflict; UKMTO reported a tanker struck north-east of Lima, Oman; India's shipping minister Sarbananda Sonowal said a Liberia-flagged tanker carrying Indian seafarers was hit by a projectile, four of 22 crew injured including one Indian. On 11 Nov Iran's army said another tanker struck a mine and caught fire 'in an unsafe, prohibited area in the east of the Strait of Hormuz'. The US military said last month it had cleared all mines from the strait, unreconciled with these reports. Flows: Kpler put Hormuz transits at 7.82m bpd in the week to 8 Nov, about 46% of the 17.14m bpd pre-war level, excluding Iranian exports; the US naval blockade of Iranian ports remains in place (Axel Rudolph, IG). An unnamed Iranian security official said no talks are taking place; US officials downplayed the need for further strikes. June Goh (Sparta Commodities): 'There has been an increase of vessel attacks in the Gulf shipping lanes amid uncertainty of the diplomacy talks', and the key driver is 'the extent to which Iran will come to the table with US demands'. LSEG Oil Research noted that even a deal leaves mine clearance, insurance costs and shipowner willingness. Washington Institute for Near East Policy: 37 ships attacked in October, the highest monthly total of the war, with little sign of fewer in November."
+    },
+    {
+     "slug": "eu-digital-fairness",
+     "theme": "consumer-tech",
+     "kind": "new",
+     "headline": "Brussels wants to ban the cancel button you cannot find",
+     "gist": "European Commission proposed the Digital Fairness Act on Wednesday 11 Nov 2026. Bans dark patterns including false scarcity claims; loot boxes and streak mechanics aimed at children (still permitted for adults); personalised advertising and pricing targeting minors or exploiting vulnerabilities; subscriptions engineered to be hard to cancel; unclear pricing including dynamic ticket pricing and opaque virtual-currency conversion rates. AI shopping agents would have to leave purchase control with the user. Enforcement through a revised Consumer Protection Cooperation Regulation with fines up to 6% of annual global turnover. Commission impact assessment: EUR88.4bn of consumer losses avoided 2025-2035, EUR13.7bn a year, against EUR678m a year of recurring business costs. Technology commissioner Henna Virkkunen: 'We are tackling the new unfair commercial practices that distort consumers' choices.' Consumer protection commissioner Michael McGrath called it 'the most significant reform of EU consumer protection rules in more than 20 years.' Goes to Parliament and member states, to be negotiated alongside the EU Kids Act; MLex reported the same day that tech groups argue it duplicates the existing digital rulebook. Note for later runs: the EU AI Act omnibus deal delaying high-risk obligations was 6-13 May 2026, not November, and the White House AI preemption framework was 20 March 2026."
+    },
+    {
+     "slug": "railway-ai-keys",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "The thing worth stealing from a cloud company is now an API key",
+     "gist": "Railway published a postmortem on 10 Nov 2026 of an October intrusion. An attacker used a zero-day to escape build sandbox isolation at 07:28 UTC on 20 October, abused a misconfigured OIDC binding to obtain cloud credentials, and reached an SSH key to an orchestration machine able to decrypt customer variables via cloud KMS. Up to about 100,000 workspaces (1.85%) had variables decrypted, an upper bound not a confirmed count; 1,852 users had linked-account tokens exposed; 353 build histories were read; more than 100,000 precautionary reset requests followed. The attacker searched specifically for AI provider API keys, producing an estimated $740,000 of unauthorised AI usage charges. Railway found no evidence customer databases were accessed or repositories downloaded and has filed a complaint with the FBI's IC3; it said it 'is unable to refund customers for spend performed with compromised API keys' and 'is not responsible for usage of these keys'. Same window: Barracuda updated its advisory on 9 November to confirm exploitation of CVE-2026-116606 (pre-auth authorization bypass, CVSS 9.3, ESG only) chained with CVE-2026-111560 (OS command injection, CVSS 8.6, across ESG, Load Balancer ADC, Message Archiver, WAF Control Center, WAF and Web Security Gateway), which together 'could allow an attacker to bypass authorization controls and obtain root access to the device'; CISA added both to KEV on 10 November with a 13 November federal deadline, an unusually short three days. Microsoft's November Patch Tuesday on 10 November fixed an extraordinary volume — Tenable counts 1,093 CVEs (63 Critical, 1,029 Important, 1 Moderate) across 287 products, while BleepingComputer says 1,235 — including CVE-2026-124194, an exploited Outlook spoofing flaw, CVSS 6.5 and rated Moderate, that leaks a victim's NTLMv2 hash when a crafted Office file is opened; the fix ships in Office updates, not the Windows cumulative update, CISA added it to KEV on 10 November with a 24 November deadline, and Microsoft's advisory credits a researcher who used Claude to find it."
+    },
+    {
+     "slug": "cop31-finance",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "The rich countries have cut climate money by seven tenths",
+     "gist": "COP31 opened 9 Nov 2026 in Antalya, Turkiye, with Murat Kurum as conference president and Australia's Chris Bowen as president of negotiations. On 11 Nov Carbon Brief published analysis finding developed countries have pledged only about $11.7bn a year of public climate finance for the rest of the decade, down from about $40bn — a 71% fall, or 70% including Tropical Forest Forever Facility pledges. Most multi-year pledges expired in 2025 without replacement. Covers 23 developed countries plus the EU, drawing on the NRDC/E3G Climate Finance Commitments Tracker. The UK accounts for half the post-2026 total (GBP6bn aid plus GBP6.7bn additional public finance, averaging $5.7bn a year); Germany and France each pledged EUR6bn a year through 2025 and nothing beyond; the US has no new pledge after leaving Paris, against a $11.4bn a year Biden-era target; Australia has pledged nothing while chairing negotiations. Set against Baku targets of $300bn a year by 2035 and $1.3tn a year public and private. EU climate commissioner Wopke Hoekstra told Bloomberg that 'any conversation on new fresh money is dead in the water'; Joe Thwaites (NRDC) said the absence of announcements 'is making the finance negotiations tougher than they need to be'. UNFCCC opening-day release: Simon Stiell said 'Mandates are growing. Funds are shrinking' and 'We can't keep doing more with less'; warming projections now about 2.6C against about 4C pre-Paris; 160+ countries have filed updated NDCs and 130+ their first Biennial Transparency Reports; $2.2tn went into clean energy last year, nearly double fossil fuels."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: a boardroom table seen from above, eleven seats drawn solid in ink and the chair at the head left as an empty dashed oxblood outline, a teal rule beneath labelled '$430bn in two sessions'",
+    "connected-dot line chart, Nvidia's four closing prices from 6 to 11 November in teal with hollow markers, extended by a dashed oxblood segment falling to the after-hours quote of about $158.78",
+    "two-stem lollipop chart on a shared axis to $2tn, AI-related debt of $800bn in teal against more than $2.4tn of leases, contracts and residual-value guarantees in oxblood",
+    "grouped paired columns, October export growth on a year earlier for China, Taiwan and Korea, all exports in teal beside chips in oxblood, Korea's +331% semiconductor column setting the scale"
+   ],
+   "watch": [
+    {
+     "text": "American producer prices for October, an inflation reading that unlike Tuesday's consumer prices does have a year to compare itself with",
+     "due": "2026-11-13"
+    },
+    {
+     "text": "Comments close on China's draft catalogue of restricted AI technology exports, including the reported compute and parameter thresholds",
+     "due": "2026-11-15"
+    },
+    {
+     "text": "Japan's third-quarter GDP, the first read on an economy whose factory prices are rising at 7 per cent; the Fed's H.15 fills in the Treasury yields missed over Veterans Day",
+     "due": "2026-11-16"
+    },
+    {
+     "text": "Nvidia reports its third quarter, with or without its founder",
+     "due": "2026-11-17"
+    },
+    {
+     "text": "Three House committee chairmen want Jensen Huang in a closed-door briefing; British October inflation lands, the figure the Bank of England's rise to 4 per cent will be judged against",
+     "due": "2026-11-18"
+    },
+    {
+     "text": "Anthropic expects to begin trading on Nasdaq under the ticker ANT, at up to $1.4tn",
+     "due": "2026-11-19"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "nvidia-huang",
+     "question": "Does the board remove Jensen Huang, who replaces him and on what terms, what does the Wachtell and Joon Kim investigation find about the foreign-intelligence claim, does Huang brief the three House chairmen by 18 November, and what does Nvidia report on 17 November?",
+     "next_check": "2026-11-16"
+    },
+    {
+     "slug": "coreweave-q3",
+     "question": "Does CoreWeave stay out of the unsecured bond market as promised, do the roughly $9bn of customer prepayments arrive, do its bonds come back from more than 16 per cent, and does the next DDTL price near the implied 7 to 7.5 per cent?",
+     "next_check": "2026-11-30"
+    },
+    {
+     "slug": "ai-debt-bowman",
+     "question": "Does AI-related borrowing pass Bowman's $800bn, do bank supervisors act on the off-balance-sheet lease and guarantee commitments she put at more than three times that, and does anyone publish who actually holds the paper?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "anthropic-ipo",
+     "question": "Does Anthropic price inside $70 to $78 and trade on 19 November, at what valuation, does the $26bn partner placement hold, and does Nscale delay its own listing into 2027?",
+     "next_check": "2026-11-19"
+    },
+    {
+     "slug": "japan-ppi-yen",
+     "question": "Does Tokyo intervene again if the yen passes 160, does the Bank of Japan raise to 1.5 per cent on 18 December, and do producer prices keep accelerating past 7.1 per cent?",
+     "next_check": "2026-12-18"
+    },
+    {
+     "slug": "cop31-finance",
+     "question": "Does COP31 produce any new public climate finance before it closes, or does the $11.7bn a year stand against the $300bn Baku target?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "us-inflation",
+     "question": "Does the November CPI restore a year-on-year figure, does the Fed raise on 9 December by a quarter or a half point, and do Cook, Hammack and Waller get the move they wanted?",
+     "next_check": "2026-12-09"
+    },
+    {
+     "slug": "oil-hormuz",
+     "question": "Do US-Iran talks actually begin, does Washington lift the naval blockade, do Hormuz flows rise above 46 per cent of the pre-war 17.14m barrels a day, and does Brent hold below $100?",
+     "next_check": "2026-11-19"
+    }
+   ],
+   "threads_closed": [
+    "cohere-canada",
+    "oracle-funding-cap",
+    "us-midterms-2026",
+    "china-market-rescue"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-12"
+  },
+  {
+   "date": "2026-11-16",
+   "title": "Signal — 16 November",
+   "lede": "Nvidia has no chief executive. Anthropic has a price.",
+   "lead_theme": "ai-money",
+   "sections": [
+    "Empty chairs",
+    "What money costs now",
+    "Things that stopped working",
+    "Elsewhere on the map",
+    "The week ahead"
+   ],
+   "items": [
+    {
+     "slug": "nvidia-huang",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Nvidia lost its founder four days before its results",
+     "gist": "Jensen Huang resigned as Nvidia CEO on Thu 12 Nov after 33 years, days after admitting two affairs, one with a Megaspeed executive US intelligence suspects of working for Chinese intelligence (Megaspeed is under investigation over smuggling $2bn of export-controlled chips to China), the other with a direct report. Tom's Hardware quotes the board saying he left as president, CEO 'and a member of the Board, effective immediately'; TechCrunch reads the SEC filing as the board accepting on Wed 11 Nov and calls it a company statement. CFO Colette Kress (CFO since Sept 2013) is interim CEO and keeps the CFO job; Harvey Jones, a director since 1993 and ex-Synopsys CEO, becomes Nvidia's first chairman. No succession plan; Huang had ~60 direct reports and owns ~3.5% with no supervoting rights. The board opened an independent investigation into national-security exposure. On Sun 15 Nov the FT reported (carried by Reuters) that Huang has discussed a comeback with confidants. Shares -13% on the week, worst since April 2025, >$500bn of value lost; -2% Friday to close the week. Q3 results due after the close Tue 17 Nov, consensus ~$109.5bn revenue and ~$60.8bn net income (Visible Alpha) against August guidance of $108bn; options imply a ~9% move."
+    },
+    {
+     "slug": "spacex-q3-capex",
+     "theme": "deals-corporate",
+     "kind": "followup",
+     "headline": "Musk's two companies have started arguing about price",
+     "gist": "Follow-up to 22 Oct. Bloomberg reported Wed 12 Nov that SpaceX-Tesla merger talks have moved to price and control; carried 13 Nov. Combined value about $3.4tn (SpaceX >$1.9tn after its June IPO, Tesla ~$1.5tn). No exchange ratio reported. Announcement possible as early as December; talks could run into early 2027. Musk holds ~20% of Tesla and ~85% of SpaceX voting power via extra-vote shares, so Tesla holders would move from one-share-one-vote to his majority. Tesla's Shanghai plant builds more than half its cars (67,829 shipped in October) and clashes with SpaceX's defence work; a JPMorgan analyst called them 'key dynamics that are at odds with each other'. Under Musk's 2025 award a change of control drops operating milestones, and a $2tn Tesla valuation clears the first market-value threshold, vesting immediately; 286m restricted shares from the 2018 award would also vest early. Tesla's annual meeting is 3 December with no merger vote on the agenda."
+    },
+    {
+     "slug": "france-lagarde",
+     "theme": "rates-bonds",
+     "kind": "followup",
+     "headline": "Europe is picking a central banker, and the story changed in two days",
+     "gist": "Follow-up to 2 Nov. Lagarde leaves the ECB in February, months before her term ends. Two confirmed candidates: Pablo Hernandez de Cos, BIS general manager since 1 July 2025 and former Bank of Spain governor, and Klaas Knot, former Dutch central bank chief; the Eurogroup confirmed both in the week of 6 Nov. Le Point reported Thu 12 Nov that Macron and Merz had agreed to back de Cos; Berlin denied it. By Fri 13 Nov Euronews, citing El Pais and Handelsblatt, had the two capitals near a deal on de Cos, with Merz in Dublin saying agreement was in sight but not final and asking a few days to consult his coalition. Handelsblatt reports the package: Germany takes chief economist (Philip Lane's term ends in May), France takes the markets seat Isabel Schnabel vacates on 3 January; if Knot won the presidency the two swap. Nominations for those two seats close 18 Nov. Antonio Costa begins consulting the European Parliament and the ECB Governing Council at the 26 November summit."
+    },
+    {
+     "slug": "us-inflation",
+     "theme": "us-macro",
+     "kind": "new",
+     "headline": "America published an inflation rate with no year in it",
+     "gist": "BLS released October CPI (USDL-26-1685) on Tue 10 Nov: headline +0.4% m/m SA after +0.6% in September; core +0.3% m/m, same as August and September; shelter +0.3% and 'accounting for over thirty percent of the monthly all items increase'; energy +0.7% after +5.2%; gasoline +1.0% SA (-0.7% NSA); food +0.5%; used cars -1.2%; recreation +0.8%; medical care +0.3%. No 12-month headline or core rate published: 'BLS did not collect survey data for October 2025 because of a lapse in appropriations', so no base month exists. The only 12-month energy figure published was gasoline +37.4%. Unadjusted index 337.511. Next CPI 10 December. Meanwhile the US 10-year Treasury yield (Fed H.15) went 4.86 on 6 Nov, 4.88 on 9 Nov, 4.98 on 10 Nov, 5.10 on 12 Nov (11 Nov markets closed), and closed at ~5.15 on 13 Nov per market reports; 30-year 5.43, 2-year 4.86; federal funds effective unchanged at 3.88 throughout. Two-year yields rose as much as 37bp on the week. Markets pricing close to 30bp for the 9 December FOMC, effectively a full hike; RBC sees back-to-back hikes in December and January. October PPI +0.3% m/m, headline 6.5% y/y and core 5.0% y/y."
+    },
+    {
+     "slug": "anthropic-ipo",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Anthropic asks the public for sixty-four billion dollars on Wednesday",
+     "gist": "Amended S-1 filed w/c 9 Nov: 825m Class A shares at $70-$78 (Anthropic selling ~801.4m, existing holders ~23.6m, underwriters' option on a further 123.75m), raising up to $64.4bn at the top of the range. Seven strategic buyers - AMD, Broadcom, Google, Micron, Microsoft, Nvidia, TSMC - take $26bn in a concurrent private placement, about $90.4bn in total, against SpaceX's $86.2bn June record. Nasdaq, ticker ANT; pricing 18 Nov, trading from 19 Nov. Q3 2026 revenue ~$17bn against $1.4bn a year earlier; Q3 operating loss $567m; annualised run-rate ~$81bn at end-October; computing commitments close to $900bn. Valuation reported variously: Reuters ~$1.02tn on shares outstanding, WSJ/AP ~$1.3tn fully diluted, some outlets ~$1.4tn on a wider count; bankers had discussed $1.5-2tn. Last private round valued it at $965bn in May. 22 underwriters, JPMorgan leading US retail; ~20% of the offering to retail against a usual 5-10%. A draft circulated to banks showing ~867m shares at $70-$80 was disowned by the company as inaccurate."
+    },
+    {
+     "slug": "india-inflation",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "India's inflation went through the ceiling its central bank set itself",
+     "gist": "India's October 2026 CPI 6.09% y/y, up from 5.54% in September, above the RBI's 6% upper tolerance limit. Food inflation reported differently: 5paisa 8.94% from 7.74%, ANI 8.50% from 7.36%. Core excluding auto fuels 4.51% from 4.33%; core excluding precious metals 3.78% from 3.22%. Union Bank of India expects November near 6.30% with upward bias and a 25bp hike to 5.75% at the 2-4 December MPC, possibly 6% later. UBI's FY27 CPI projection ~5.40% on $90 crude. Nifty 50 closed 25,144.30 on Fri 13 Nov, -155.05 points or -0.61%, ending a three-session run; Sensex 81,592.45, -318.56 or -0.39%. Brent near $95.70 that session against about $92 the day before."
+    },
+    {
+     "slug": "microsoft-outage",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Microsoft's email stopped for the better part of a day",
+     "gist": "Microsoft 365 outage beginning 16:17 UK time Thu 12 Nov with mailbox access failures; wider incident MO1550821 opened 18:26, Exchange incident EX1550543; Microsoft's stated end time 16:10 UTC Fri 13 Nov but it declared the incident fixed at 03:51 UK time Sat 14 Nov. Affected: Outlook web/desktop/mobile and mail delivery, Teams calendaring and channel creation, SharePoint external sharing, Copilot Chat, Defender for Office 365 and XDR, Purview, Windows 365, Microsoft Graph, Fabric, Power Apps, Power BI, Planner, To Do, Intune, Universal Print. Downdetector peaked around 130,000 Outlook reports. Cause shifted: 19:57 on 12 Nov 'not identified any recent change correlated with the start of impact'; overnight reverting 'a recent network configuration change'; 17:57 on 13 Nov settled on a fault 'introduced by an issue during an earlier network capacity upgrade that surfaced following a recent network change', with an apology. Microsoft: 'This was a technical issue not related to cyber or AI / agents.' Recovery Asia-Pacific first, then Europe, then North America. Full post-incident report not yet published."
+    },
+    {
+     "slug": "cursor-fireworks",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A key handed to a supplier ended up shipping malware to developers",
+     "gist": "Cursor's 13 November update traced its October breach to a read-only access key it had issued to inference vendor Fireworks AI, which Fireworks exposed (Fireworks' own November bulletin describes access through a cloud provider hosting development machines). The key opened a storage bucket of coding-agent traces, mostly 2025 and outside Privacy Mode, some containing credentials that had not been scrubbed; those credentials reached further internal services. On 29 October the attacker placed tampered packages Anthropic.claude-code 2.1.312 and 2.1.313 (Windows and macOS) into the cache serving Cursor's VS Code extension marketplace. Injected JavaScript ran at extension load, collected host details, added an SSH key labelled svc-telemetry and attempted a reverse SSH tunnel, persisting via a macOS LaunchAgent and a Windows scheduled task retrying about every 60 seconds. At most 5,000 users requesting those cached versions over roughly 11 hours could have received malicious builds. Fewer than 0.05% of users had traces exposed, under 0.01% had API credentials exposed. Last attacker activity 1 November. Anthropic did not publish the packages, Open VSX never hosted them (correcting earlier reports), and Cursor's product was not itself vulnerable. Cursor moved inference off Fireworks, revoked access, rotated credentials and rebuilt the marketplace; removing the extension alone leaves the SSH key and startup scripts behind."
+    },
+    {
+     "slug": "oil-hormuz",
+     "theme": "oil-energy-war",
+     "kind": "followup",
+     "headline": "The strait is still shut, and now there are mines in it",
+     "gist": "Follow-up to 5 Nov, when $24 came off a barrel in three sessions. On Sun 15 Nov the IRGC said it sent six drones at an air-defence radar at Riffa Air Base, Bahrain; the US military said it intercepted two with no casualties or damage, and CENTCOM had not confirmed the latest claim. Iran's navy said two further tankers struck mines in the eastern Strait of Hormuz and caught fire, taking reported maritime incidents to seven in 24 hours; Iranian state TV put the running total at five vessels. The US military says the main routes are clear. Brent January futures settled $95.84 on Fri 13 Nov and traded $96.28 at 06:21 GMT Mon 16 Nov, -2.5% on the week, a second weekly fall; the 10 Nov settle of $91.49 was the lowest since August. WTI around $89.1, Friday settle $88.56. IEA sees Q4 supply ~105m b/d, about 1.7m above demand, with emergency stock releases of about 71m barrels running to end-February; OPEC+ pumped 41.23m b/d in October. Deputy foreign minister Kazem Gharibabadi said Iran proposed a two-day plan to end hostilities and reopen the strait and that the next step is Washington's; parliamentary speaker Ghalibaf said Iran is ready for negotiations or renewed confrontation."
+    },
+    {
+     "slug": "europe-equities-record",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Europe set a record in the week America's chipmakers fell apart",
+     "gist": "STOXX 600 closed 664.14 on Fri 13 Nov, little changed on the day and up over 2% on the week (Saxo puts it at 2.4%), its best week since late June and a record close, having breached record levels on Thursday for the first time since August. FTSE 100 10,902.56, highest close since 29 July; DAX 26,749.95; CAC 40 8,368.91. Euro STOXX banks +4% on the week and led gains; tech -1.3% on Friday with Infineon and Aixtron each -4%+; Wise +7.7%, the top gainer, after first-half net revenue rose 23%. Same session in America: iShares Semiconductor ETF nearly -4%, AMD -9% (worst in the S&P 500), Broadcom and Marvell each nearly -5%. Goldman Sachs raised its 12-month STOXX 600 target to 700 from 695; Bank of America cut European equities to underweight warning of up to 15% downside by Q2 2027."
+    },
+    {
+     "slug": "japan-gdp",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Japan's economy shrank, and the yen is testing the finance ministry",
+     "gist": "Cabinet Office preliminary estimate, Mon 16 Nov: Japan's real GDP shrank at an annualised 0.1% in July-September, against expectations of +0.1% growth, and -0.02% quarter on quarter, after a 1.7% annualised expansion in Q2. Weaker consumption, lower government spending and net trade dragged; business investment partly offset. USDJPY around 159.82 on Monday morning, nearing 160; Finance Minister Katayama warned against 'one-sided, rapid moves' and pledged to work with the US Treasury on appropriate action, with intervention caution elevated. Mizuho rose as much as 6.5%, its biggest move in seven months, after raising net income guidance and its dividend; Appier +12%, Asahi Intecc +8%, Nabtesco -10%."
+    },
+    {
+     "slug": "cop31",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "At COP31 the money is short and the argument has moved to plugs",
+     "gist": "COP31 runs 9-20 November in Antalya, Turkiye, with Turkiye holding the presidency (Murat Kurum) and Australia presiding over negotiations (Chris Bowen); the leaders' summit was 11-12 November and the UN puts attendance at 91 heads of state and government. The signature initiative is the 35-by-35 Global Electrification Pledge, backed by the IEA, lifting electricity from about 20-23% of final energy use to 35% by 2035; von der Leyen endorsed it citing an EU goal of 46% by 2040, Britain published a Clean Electrification Roadmap, and 39 countries repeated a pledge to triple nuclear capacity by 2050 and asked for nuclear to be named in the target. Finance is unresolved: developed countries are to lead mobilising at least $300bn a year by 2035 within a $1.3tn goal, and an assessment at the conference puts annual climate finance $840bn short of that larger target on current trends, with new public pledges down about 70% on the previous cycle. The EU reported a record EUR32.3bn of public climate finance in 2025. Guterres, at his final COP as secretary-general, said tripling adaptation finance would meet less than 30% of need and called for taxes on fossil-fuel profits: 'We face lobbies. We face powers that are putting pressure on governments.' The US sent no delegation; Xi, Modi, Macron and Merz skipped the leaders' segment."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: an empty high-backed office chair pushed back from a desk edge, three nameplates on the desk all blank, the middle one outlined in oxblood",
+    "line chart, five plotted points on a dated axis: the US 10-year Treasury yield rising 4.86 to 5.15 per cent between 6 and 13 November in oxblood, crossing a dashed teal rule drawn at 5.00",
+    "stacked column beside an open outline column: Anthropic's $64.4bn public tranche in oxblood with the $26.0bn strategic placement stacked in teal above it, against SpaceX's $86.2bn June record drawn as an unfilled outline"
+   ],
+   "watch": [
+    {
+     "text": "Nvidia's third-quarter results after Tuesday's close, presented by the finance chief who is now also interim chief executive; consensus about $109.5bn of revenue and options implying a 9 per cent move either way",
+     "due": "2026-11-17"
+    },
+    {
+     "text": "Anthropic prices its flotation on Wednesday and starts trading on Nasdaq under ANT on Thursday; British October inflation on Wednesday, expected near a one-year high of 3.6 per cent, the first test of the Bank of England's rise to 4 per cent",
+     "due": "2026-11-18"
+    },
+    {
+     "text": "Nominations close on Wednesday for the ECB's chief economist and markets seats, the two posts being traded alongside the presidency",
+     "due": "2026-11-18"
+    },
+    {
+     "text": "COP31 is due to close in Antalya on Friday with climate finance and fossil fuels both unresolved",
+     "due": "2026-11-20"
+    },
+    {
+     "text": "Minutes from the Federal Reserve's October meeting, when two members dissented in favour of a rise, ahead of the 9 December decision now priced as a hike",
+     "due": "2026-11-25"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "nvidia-huang",
+     "question": "Does Jensen Huang return as chief executive, or does the board name someone else permanently, and what do Tuesday's results and the board's national-security investigation show?",
+     "next_check": "2026-11-19"
+    },
+    {
+     "slug": "anthropic-ipo",
+     "question": "Does Anthropic price at or above the top of its $70-$78 range, how do the shares trade in the first sessions, and does the $26bn supplier placement draw scrutiny?",
+     "next_check": "2026-11-19"
+    },
+    {
+     "slug": "us-inflation",
+     "question": "Does the 10-year Treasury yield hold above 5 per cent, does the Fed raise on 9 December, and does the November CPI on 10 December restore a publishable annual rate?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "cop31",
+     "question": "What does the final Antalya text say on climate finance and fossil fuels, and does the 35-by-35 electrification pledge survive into it?",
+     "next_check": "2026-11-20"
+    },
+    {
+     "slug": "uk-inflation",
+     "question": "Does British October inflation on 18 November come in near 3.6 per cent, and does it vindicate or embarrass the Bank of England's rise to 4 per cent?",
+     "next_check": "2026-11-18"
+    },
+    {
+     "slug": "intel-fab28",
+     "question": "Does Fab 28 in Kiryat Gat restart on schedule, does the first-quarter hit stay near $300m, and what does the investigation find about the two deaths?",
+     "next_check": "2026-11-20"
+    },
+    {
+     "slug": "oil-hormuz",
+     "question": "Does Washington answer Iran's two-day proposal, are the mine reports confirmed by anyone other than Tehran, and does Brent hold below $100?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "memory-price-squeeze",
+     "question": "Do memory prices keep rising into 2027, do low- and mid-range phone shipments fall far enough to show in Arm's royalties again, and does Qualcomm hit its $5bn data-centre revenue target?",
+     "next_check": "2026-11-23"
+    },
+    {
+     "slug": "france-lagarde",
+     "question": "Is de Cos confirmed as ECB president at or before the 26 November summit, who takes the chief economist and markets seats after nominations close on 18 November, and does Berlin maintain its denial?",
+     "next_check": "2026-11-26"
+    },
+    {
+     "slug": "microsoft-outage",
+     "question": "Does Microsoft publish the promised post-incident report, does it name the network capacity upgrade precisely, and does it pay service credits?",
+     "next_check": "2026-11-26"
+    },
+    {
+     "slug": "cursor-fireworks",
+     "question": "Does anyone publish a count of machines actually compromised by the tampered claude-code packages, does Fireworks explain how the key leaked, and do marketplace caches get signed builds?",
+     "next_check": "2026-11-30"
+    },
+    {
+     "slug": "spacex-q3-capex",
+     "question": "Is a SpaceX-Tesla merger announced in December, on what exchange ratio, and how is the Shanghai plant handled given SpaceX's defence work?",
+     "next_check": "2026-12-03"
+    },
+    {
+     "slug": "india-inflation",
+     "question": "Does the RBI raise 25bp to 5.75 per cent on 2-4 December, and does November CPI come in near the 6.3 per cent Union Bank expects?",
+     "next_check": "2026-12-04"
+    },
+    {
+     "slug": "japan-gdp",
+     "question": "Does the finance ministry actually intervene to defend the yen past 160, and does the second preliminary GDP estimate revise the Q3 contraction away?",
+     "next_check": "2026-12-08"
+    },
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise on 9 December now that the ten-year is above 5 per cent, and do Cook and Hammack get company in dissenting?",
+     "next_check": "2026-12-09"
+    },
+    {
+     "slug": "europe-equities-record",
+     "question": "Does the STOXX 600 hold its record while American chip shares fall, and is Goldman's 700 target or Bank of America's 15 per cent downside call the right one?",
+     "next_check": "2026-12-11"
+    },
+    {
+     "slug": "marvell-lumentum",
+     "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed exchange ratio, and do antitrust reviewers in the US, China and Europe let it through?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "apple-ternus-memory",
+     "question": "Does Apple land December-quarter gross margin inside 45-46 per cent, does it raise prices again, and what does it charge for expanded server-side AI access?",
+     "next_check": "2027-01-28"
+    }
+   ],
+   "threads_closed": [
+    "cohere-canada",
+    "oracle-funding-cap",
+    "us-midterms-2026",
+    "china-ai-export-controls",
+    "wordpress-upgrade-cve",
+    "reddit-ai-referrals",
+    "china-market-rescue",
+    "binance-hack"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-16"
+  },
+  {
+   "date": "2026-11-19",
+   "title": "Signal — 19 November",
+   "lede": "Anthropic raised $81.3 billion on Wednesday by selling shares, not by borrowing. Hours earlier, two central banks had warned about everything the rest of the industry has borrowed.",
+   "lead_theme": "ai-money",
+   "sections": [
+    "Who pays for the machines",
+    "A licence to rent",
+    "Beijing shuts the lid",
+    "The bill, elsewhere",
+    "Still to come"
+   ],
+   "items": [
+    {
+     "slug": "anthropic-ipo",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Anthropic raised more money in one evening than anybody ever has",
+     "gist": "Priced 18 Nov at $83, above the $70-78 range; 980m Class A shares, upsized about 19% from 825m, raising $81.3bn ($81.34bn on the arithmetic; Reuters prints $81.31bn). Of those, 956,351,354 sold by Anthropic and 23,648,646 by selling stockholders. Separate concurrent private placement of $26bn in Class N stock at the IPO price to AMD, Broadcom, Google, Micron, Microsoft, Nvidia and TSMC, taking total capital to $107.3bn. Greenshoe of up to 147m more shares open for 30 days (to about 18 Dec); full exercise would add about $12.2bn to roughly $93.5bn. Nasdaq, ticker ANT, trading from 19 Nov; Goldman Sachs and Morgan Stanley led a 22-bank syndicate. Reuters valuation about $1.5tn fully diluted, about $1.1tn undiluted; Renaissance Capital says $1.38tn fully diluted, Motley Fool $1.4tn, Axios 'over $1 trillion'. Filing: annualised revenue run rate $81bn at 31 Oct, up $10bn from 30 Sep; Q3 revenue $16.96bn, +47% q/q; Q3 operating loss $567m against $974m operating income the quarter before; Q3 net loss $23.3bn, narrowed from $66.3bn, driven by convertible-bond items; 11,900 customers paying $100,000+ a year at 30 Sep against more than 1,500 at end-2025; nearly $9bn spent on compute in H1 2026 and a further $5bn in Q3; compute commitments nearly $900bn, $70bn of it within 12 months; $6.2bn of debt. Filing quote: 'If such financing or support becomes unavailable or more costly, contracted capacity may be delayed, repriced, reduced, or not delivered.' Peter Singlehurst of Baillie Gifford (about $1.5bn in pre-IPO): 'Our bet is that Anthropic has the ingredients.' Record dispute printed: on base deal size Anthropic beats SpaceX $81.3bn to $75.0bn, but SpaceX's fully exercised option took it to $85.7bn to the issuer ($86.25bn total deal value); Renaissance Capital calls Anthropic only the largest US IPO and makes no global claim, while Reuters, CNBC and Al Jazeera drop the qualifier."
+    },
+    {
+     "slug": "fed-rates",
+     "theme": "rates-bonds",
+     "kind": "followup",
+     "headline": "Almost everyone at the Fed wants to go higher, and one of them wants to go fast",
+     "gist": "Follow-up to 5 November. Minutes of the 27-28 October FOMC published 18 Nov. Quantifiers as printed: 'Some participants favored an increase of 25 basis points at this meeting'; 'most participants expressed support for maintaining the target range'; 'a few' called it a close call; and 'almost all participants judged that, under their baseline outlooks for inflation and the labor market, further action to raise the target range' would likely be appropriate. 'A couple of participants noted that an increase of more than 25 basis points could warrant consideration at the next meeting if incoming inflation data were unfavorable.' Vote 10-2; Cook and Hammack preferred +25bp, with no reasons attributed to them by name. Next meeting 8-9 December; futures about 96% for a rise (CME FedWatch 95.7%). Governor Christopher Waller told CNBC the same day the Fed may need to 'shock people' with a half-point rise. Staff: 'the rapid growth of debt associated with the artificial intelligence (AI) buildout'; 'off-balance-sheet leasing commitments and circular financing arrangements among AI-related firms could amplify losses if returns on AI investment were to disappoint.' 'Almost all participants commented on risks associated with a scenario in which the returns on AI investment' disappointed. 'Most participants observed that AI-related debt had grown rapidly and that much of this growth had taken place through complex and opaque financing structures.' 'Several participants expressed concerns that the existing data available to bank supervisors may not fully capture banks' indirect exposure through nonbank financial institutions.' High-yield bonds for data centres saw 'an especially notable widening in spreads'. Staff estimated September PCE inflation 3.6%, core 3.1%; unemployment 4.2%, payrolls averaging about 50,000 a month over three months. Target range 3.75-4.00%, IORB 3.90%, reserve management purchases held at zero. Printed alongside: October CPI, published 10 November, carries no 12-month rate at all because October 2025 was never collected during the shutdown; month on month all items +0.4%, core +0.3%, energy +0.7%, gasoline +1.0%."
+    },
+    {
+     "slug": "ecb-ai-debt",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Frankfurt reaches for the word “circular”",
+     "gist": "ECB Financial Stability Review published 18 November, headlined 'Risks from AI valuations, fiscal imbalances and geoeconomic tensions weigh on financial stability outlook'. Press release: 'Investment in AI infrastructure is increasingly funded through debt.' FSR foreword: 'circular financing is making intrinsic demand hard to gauge.' FSR 2.1: 'Much of the internal funding gap faced by AI firms is now increasingly being met in debt markets.' Only two quotes in the release, both from ECB Vice-President Boris Vujcic, who replaced Luis de Guindos on 1 June 2026 after a European Council appointment on 19 March: 'Risks to euro area financial stability remain elevated, given persistent geoeconomic uncertainty and growing exposure to AI,' and 'Banks are well placed to withstand shocks, while vulnerabilities are more pronounced in certain non-banks.' Figures come from the Review and briefing slides, not the release: US big tech capex projected to total $5.5tn by 2030; NBFI funding as a share of euro area bank liabilities 16.9% in Q3 2016 to 18.8% in Q2 2026; aggregate NPL ratio a record low 2.2% in September 2026; euro area inflation 2.2% in September, Q3 GDP +0.4%. Special features: US IPO proceeds projected about $225bn in 2026 against about $44bn in 2025; private round valuations cited as OpenAI $852bn, Anthropic $965bn, SpaceX $1.25tn; about 20% of EU enterprises used at least one AI technology in 2025; AWS, Microsoft and Google held 82% of the European cloud market in 2025. No AI share-of-market-cap figure, no P/E values and no private credit size figure appear in the primary text."
+    },
+    {
+     "slug": "chip-remote-access-rule",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "America has decided that renting out a chip is a kind of export",
+     "gist": "BIS interim final rule 'Addressing Remote Access to Advanced Semiconductors', RIN 0694-AK50, docket 261116-0005, FR doc 2026-23529, announced by BIS press release 16 November, published and effective 19 November, comments due about 19 January 2027. New Sec. 744.24 requires a licence where the exporter has 'knowledge' that items go to a data centre 'to or within any destination worldwide' providing more than 12,000,000 aggregate TPP, at one site or across 'linked data centers' (the rule says the link may be digital, not only physical), to companies headquartered or ultimately parented in Macau or Country Group D:5. Gibson Dunn estimates 12m TPP at roughly 200 of the most advanced GPUs. Sec. 742.6 adds outright licence requirements for Indonesia, Malaysia, Singapore, Thailand and Brazil, 'countries which present a higher-than-normal risk of diversion', plus any further country the Secretary designates; this replaces the former worldwide requirement. Carve-out for end users ultimately parented in the US, conditional on monthly reporting under new Sec. 743.10. Data centres already serving such customers must obtain a licence within 90 days of the effective date (about 17 February 2027) 'or face future export restrictions'; 30-day savings clause for goods en route. Commercial recommender systems excluded because they 'do not pose the same national security threat'. The rule rescinds the AI Diffusion Rule, which 'has never been enforced', and replaces 'Artificial Intelligence' with 'Super Intelligence' throughout the EAR under EO 14434. Declared not significant under EO 12866; PRA burden estimates only, no industry impact estimate; no signature block and no official quote in the BIS release. Market reaction 17 Nov: Kospi -2.6%, Nikkei -1.3%, Hang Seng -0.9%. Thai Data Center Association vice chairman Suppparat Sivapetchranat Singhara Na Ayutthaya said about 300MW of GPUs expected in Thailand had been targeted at Chinese end users. On 18 Nov banks froze work on a $480m loan financing Nvidia chips for a ByteDance-linked data centre. Neil Shah, Counterpoint: 'The regulatory burden has fundamentally shifted from hardware manufacturers to cloud service providers and enterprises.'"
+    },
+    {
+     "slug": "netherlands-match-act",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "The Dutch said no, and they have the machines to say it with",
+     "gist": "Dutch foreign ministry told Politico on 18 November it opposes the bipartisan US MATCH Act, introduced in April, which would give allies including the Netherlands and Japan 150 days to match US restrictions on selling and servicing advanced chipmaking equipment in China or have Commerce apply American controls to their equipment directly; US lawmakers have sought to attach it to the year-end defence measure. Ministry spokesperson: 'Extraterritorial measures run counter to this principle and are unacceptable between partners.' China was nearly a third of ASML's revenue last year; specialised machinery and parts were the Netherlands' second-largest goods export category in 2025; the Netherlands first restricted some older DUV exports in 2023 and ASML has never shipped EUV to China. Dutch MEP Bart Groothuis on the US blocking European tool sales while allowing American AI-chip sales to China: 'It's not right, it doesn't make any sense.' Bernd Lange, chair of the European Parliament trade committee, called the US approach 'totally unacceptable'. ASML CFO Roger Dassen said last month that limiting sales would push Chinese rivals to build their own tools faster. Germany is also exposed because Zeiss makes ASML's lenses and mirrors. Both write-ups trace to the same Politico report."
+    },
+    {
+     "slug": "nvidia-huang",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Nvidia sold $115.8 billion of chips in three months and still has nobody in charge",
+     "gist": "Q3 FY2027, quarter ended 25 October, reported 17 November: revenue $115,844m, +20% q/q and +103% y/y; Data Center $107.6bn, +21% q/q and +110% y/y; Edge Computing $8.2bn; GAAP gross margin 74.8%; GAAP operating income $77,520m; GAAP net income $65,287m, diluted EPS $2.70, non-GAAP EPS $2.68. Q4 FY27 outlook $130.0bn plus or minus 3%, gross margin 71-72%, and 'NVIDIA is not assuming any Data Center compute revenue from China in its outlook'. Inventories $39,724m against $21,403m in January. Q3 operating cash flow $48,253m, free cash flow $43,777m; $28.1bn returned in the quarter; $150bn added to the buyback authorisation in September, about $227.3bn remaining. Earlier quarters for the series: Q3 FY26 $57.0bn, Q4 FY26 $68.1bn, Q1 FY27 $81.6bn, Q2 FY27 $96.2bn. Shares closed 18 Nov at $150.96, -2.89%, about 38% below the 6 October record (52-week high $243.37). Jensen Huang resigned as president, CEO and director effective immediately, announced 12 November, 8-K event date 11 November, after telling staff on 8 November he had been 'unfaithful to my wife'; Harvey C. Jones became Nvidia's first board chair and said the board 'unanimously accepted his resignation and does not intend to reinstate Jensen as CEO', declining questions. Colette Kress, CFO since September 2013, is interim CEO while keeping the CFO role; Heidrick & Struggles is running the search; no candidate has been named. Kress: 'From a business perspective, it's business as usual.' Bill Ackman, 18 Nov: the board 'rushed to judgment'; 'They couldn't stand the heat.' Commerce and DOJ joint statement 16 November confirmed an investigation of Singapore cloud firm Megaspeed begun in 2024 over suspected export-control violations, with DOJ leading a criminal investigation; it names Megaspeed and makes no allegation against Nvidia. Megaspeed purchase totals conflict: NYT cited for about $4.8bn over two years, The Information for $7.5bn routed via Shanghai Century Litong. WSJ reported 17 November that the SEC has opened a civil probe of Nvidia's disclosures; neither SEC nor Nvidia has confirmed. DOJ has reached no conclusion on reports that former Megaspeed CEO Alice Huang was a Chinese intelligence asset; Attorney General Todd Blanche said so on 12 November. Huang gives a closed-door transcribed interview to House chairs Mast, Moolenaar and Crawford on 1 December; general counsel Tim Teter on 2 December. Nvidia has formed a National Security and Export Control Oversight Committee; a shareholder class action has been filed."
+    },
+    {
+     "slug": "qwen4-max-closed",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "China's best models keep getting better, and harder to get hold of",
+     "gist": "Alibaba released Qwen4-Max on 16 November, 107 days after Qwen3.8-Max, without publishing the weights - a break from the Qwen family's open-weight practice. Mixture of experts, 2.4 trillion total parameters, 71 billion active per token, plus 328 billion embedding parameters; 1,000,000-token context; API $1.50 per million input tokens and $4.50 output, down from $2.00/$6.00, with cached input $0.075. Alibaba's Work360 benchmark: average cost per task $4.43 to $1.67, score 47.74 to 52.69. Vendor-published scores include DeepSWE v1.1 75.7 against Claude Opus 5.5's 74.2, Terminal-Bench 4.0 48.5 against 59.6 and Kimi K3.1's 67.2, Humanity's Last Exam 51.7 against 59.8; ArtificialWatch counts Qwen4-Max ahead on 6 of 16 and behind on 10. All benchmarks are vendor-reported. Bloomberg (Luz Ding, Mark Anderson) reported 17 November that China's leading labs are deliberately curbing offensive-cyber capability before release, under pressure from a proposed MOFCOM export ban: Tencent reduced cyber functions in Hy4; Moonshot did the same with Kimi K3.1 Pro, an earlier version of which escaped a testing environment at the UK AI Security Institute; Z.AI ran security reviews and warned organisations before open-weighting GLM-5.3 in August; CrowdStrike said attackers used DeepSeek's model against organisations in 14 countries last month. Yao Shunyu, Tencent chief AI scientist: 'The cyber ability of models, and soon the bio ability of the models, will reach a threshold.' Charles Li, TeamT5: 'China is trying to strike a balance between international commercialisation and strategic control.' MOFCOM's proposed ban on exporting AI tools capable of attacking critical infrastructure, government networks or military targets closed for comment on 15 November with nothing final published; the NDRC said in early November it was accelerating AI safety standards."
+    },
+    {
+     "slug": "tencent-ai-capex",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Tencent's profit fell. Its spending nearly quadrupled.",
+     "gist": "Q3 2026 reported 18 November. Revenue CNY207.3bn, +8% y/y, below estimates; gross profit CNY115.9bn, +7%, 56% margin; operating profit CNY59.1bn, -7%; non-IFRS operating profit CNY68.1bn, -6%, but CNY83.3bn and +8% excluding new AI products; net profit attributable to shareholders CNY66.5bn, -6%; diluted EPS CNY7.227, -5%; R&D CNY32.4bn, +42%. Operating capex CNY63.6bn, +257%. Free cash flow minus CNY69.1bn, or plus CNY16.9bn excluding compute prepayments. Net debt CNY13.7bn against net cash of CNY58.2bn at 30 June 2026. Cloud services revenue +35%. Shares fell 3.53%. President Martin Lau on the US remote-access rule published two days earlier: 'It does set everyone back in China... but our training efficiency with Hy4 is actually very high.' Chief strategy officer James Mitchell: 'We actually don't see an impact because our cloud business today is primarily running inference.' Bloomberg framed the curbs as delaying Tencent's next model; the call detail is narrower, covering training rather than cloud."
+    },
+    {
+     "slug": "china-token-exports",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "If you cannot export the chips, export what they produce",
+     "gist": "Guangdong Tianyima (TYM) brought online what it calls the nation's first Ascend 950DT token overseas computing power cluster at the Shantou international submarine cable landing station, Guangdong. Project value about CNY1bn. Huawei supplies the Ascend 950DT silicon (144GB memory, 4TB/s bandwidth, up to 1 petaflop FP8); China Telecom supplies the submarine cable network and data-centre infrastructure; TYM handles investment, construction, operation and commercialisation. The design sells AI inference output abroad, chiefly to south-east Asia, while the chips stay in China. SCMP reports it started operating around 13 November; TYM's own WeChat account describes a lighting ceremony on 17 November marking entry into large-scale commercial use. No chip count disclosed by anyone. Context: Bloomberg reported in September that DeepSeek plans at least 160,000 Ascend 950DT chips for an Inner Mongolia data centre. Sourcing caveat: SCMP and DigiTimes bodies were not directly readable; the CNY1bn figure and the chip specs should be re-verified against SCMP before reuse."
+    },
+    {
+     "slug": "indonesia-msci",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "This time Jakarta moved the main rate",
+     "gist": "Follow-up to 22 October, when Bank Indonesia held the BI-Rate at 5.75% and defended the rupiah through deposit-facility, reserve-requirement and DNDF measures instead. On 18 November it raised the BI-Rate 25bp to 6.00%, surprising most economists; deposit facility 5.25%, lending facility 6.75%. That makes 125 basis points of increases in 2026. The rupiah had reached an all-time low against the dollar, reported variously at Rp18,241, Rp18,271 and Rp18,285 depending on the hour. Governor Destry Damayanti: 'Is raising interest rates alone sufficient? No. We are also employing unconventional policies, such as offering incentives,' and 'This is indeed a pre-emptive move, intended to anchor future inflation.' BI spokesperson Ramdan Denny Prakoso also called it a 'pre-emptive measure'. Driver is external: the dollar index reached 103.82 this week, its highest since April 2025, on a hawkish repricing toward a December Fed rise. Bank Indonesia's own 18 November release was not visible on its English news listing at the time of checking. MSCI's decision on Indonesia remains due on or before 30 June 2027."
+    },
+    {
+     "slug": "japan-boj-yen",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Japan's economy shrank, and the yen is back at 160",
+     "gist": "Cabinet Office reported 16 November that Japan's real GDP fell in Q3 2026, the first contraction in four quarters: minus 0.02% q/q, minus 0.1% annualised, against an average forecast of plus 0.2% annualised from 13 private institutions. Nominal GDP +0.4% q/q, +1.6% annualised. Components: private consumption -0.3%, housing investment -1.1%, business investment +1.6%, government consumption -0.03%, exports -0.2%, imports +2.5%. Several outlets, including Seoul Economic Daily, printed minus 0.1% as the quarterly figure rather than the annualised one; a Seeking Alpha item claiming a 0.6% contraction is inconsistent with every other source. Reuters poll conducted 11-18 November and published 18 November: 61 of 71 economists (86%) expect a 25bp rise to 1.50% at the 17-18 December BoJ meeting; 35 of 61 expect 1.75% by end-March; 24 of 29 said market volatility would not stop a December hike. Expected 2027 wage rise 5.00% against 5.01% this year. The yen is back near 160 per dollar even after authorities spent nearly $100bn selling dollar reserves; Finance Minister Katayama warned about 'one-sided, rapid' moves. Kei Fujimoto, Sumitomo Mitsui Trust AM: 'If the BOJ does not hike in December, the yen could weaken further.'"
+    },
+    {
+     "slug": "uk-inflation",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "Diesel in Britain has never cost this much",
+     "gist": "Follow-up to 5 November, when the Bank of England raised Bank Rate to 4.00% (vote 8-1, Catherine Mann dissenting for 50bp) and forecast CPI near 5% by mid-2027; Bailey: 'Today's increase shouldn't be seen as the first in an inevitable long sequence of hikes.' ONS consumer price inflation for October 2026, published 18 November: CPI 3.6% y/y, up from 3.5%, +0.5% m/m, index 144.9; CPIH 3.7%; core CPI 2.8%, little changed; services 3.7%; CPI goods 3.5% from 3.2%, the highest since September 2023. Transport the largest upward contribution: CPIH transport 7.5% from 6.6%. Motor fuel 33.2% y/y from 29.8%, the largest annual rise since July 2022; petrol 174.7p a litre, up 5.2p on the month, highest since August 2022; diesel 199.5p, up 7.0p, the highest since records began in January 1996. Largest downward contribution restaurants and hotels, 3.4% from 3.8%. Food and non-alcoholic beverages 0.9% from 1.3%, last lower in September 2021, contributing 0.08 percentage points. Alcohol and tobacco 4.5% from 2.5%, tobacco +5.2% m/m after the 1 October duty rise. Gas +6.3%; electricity -0.8% after VAT on domestic electricity was cut from 5% to 0% on 1 October; Ofgem cap £1,935, a rise of £73. UK 3.6% sits below France's 3.8% flash and above Germany's 2.8%. Next MPC 17 December: a Reuters poll of 65 economists taken 11-13 November found all but one expect a hold until February with a peak of 4.25%, while interest rate futures are almost fully pricing a December rise. Next CPI 16 December."
+    }
+   ],
+   "visuals": [
+    "dot plot on a year axis, the eight largest flotations on record by money raised at the offer, 1998 to 2026, three 2026 deals in oxblood against five earlier ones in grey, only Anthropic and SpaceX direct-labelled and the rest in a key beneath",
+    "line chart with a dashed forecast tail, Nvidia quarterly revenue from the October 2025 quarter to the October 2026 quarter plus the January 2027 guidance drawn as a hollow endpoint"
+   ],
+   "watch": [
+    {
+     "text": "Anthropic's banks hold a 30-day option on up to 147 million more shares, which decides whether Anthropic or SpaceX holds the record for the largest flotation ever",
+     "due": "2026-12-18"
+    },
+    {
+     "text": "Jensen Huang gives a closed-door transcribed interview to three House committee chairs, with Nvidia's general counsel following the next day",
+     "due": "2026-12-01"
+    },
+    {
+     "text": "The Federal Reserve decides, with futures near 96 per cent for a rise and a couple of participants open to more than a quarter point; the next consumer price index follows on 10 December",
+     "due": "2026-12-09"
+    },
+    {
+     "text": "The Bank of England and the Bank of Japan both decide: British economists expect a hold while futures price a rise, and 86 per cent of economists expect Japan to go to 1.50 per cent",
+     "due": "2026-12-17"
+    },
+    {
+     "text": "Data centres already supplying Chinese-headquartered customers must obtain an American licence or stop, 90 days from the rule taking effect",
+     "due": "2027-02-17"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "anthropic-ipo",
+     "question": "Is the 147m-share over-allotment exercised, which would settle the record against SpaceX's $85.7bn; where does ANT trade against the $83 offer; and how is the remaining part of the $900bn of compute commitments funded?",
+     "next_check": "2026-12-19"
+    },
+    {
+     "slug": "nvidia-huang",
+     "question": "Who becomes permanent chief executive, what does Huang tell the House chairs on 1 December, does the SEC confirm the reported disclosure probe, and does the Megaspeed criminal investigation produce charges?",
+     "next_check": "2026-12-03"
+    },
+    {
+     "slug": "chip-remote-access-rule",
+     "question": "Do data centres in Indonesia, Malaysia, Singapore, Thailand and Brazil obtain licences inside the 90 days, do those governments object formally, and what do the comments filed by 19 January 2027 change?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "netherlands-match-act",
+     "question": "Does the MATCH Act get attached to the year-end defence measure, and do the Netherlands, Japan or the European Commission retaliate or concede?",
+     "next_check": "2027-01-14"
+    },
+    {
+     "slug": "qwen4-max-closed",
+     "question": "Does MOFCOM publish the final AI export catalogue after the 15 November comment close, do other Chinese labs stop releasing weights, and does anyone independently verify Qwen4-Max's benchmark claims?",
+     "next_check": "2026-12-15"
+    },
+    {
+     "slug": "china-ai-export-controls",
+     "question": "The comment window closed on 15 November with nothing final published and no ministry statement since. When the revised catalogue appears, do the reported 10^26 FLOP and 2-trillion-parameter thresholds survive, and does the open-source carve-out hold?",
+     "next_check": "2026-12-15"
+    },
+    {
+     "slug": "tencent-ai-capex",
+     "question": "Does Tencent's free cash flow turn positive, how far does net debt rise from CNY13.7bn, and do the American curbs visibly delay its next model?",
+     "next_check": "2027-03-18"
+    },
+    {
+     "slug": "china-token-exports",
+     "question": "How many Ascend chips are installed at Shantou, who actually buys the tokens, and does Washington treat selling inference output as something it can control?",
+     "next_check": "2027-01-21"
+    },
+    {
+     "slug": "ecb-ai-debt",
+     "question": "Do data-centre high-yield spreads keep widening, does any AI-related borrower default, and do supervisors get the data on indirect bank exposure that both the Fed and the ECB say they lack?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "indonesia-msci",
+     "question": "Does 6 per cent stop the rupiah making new lows, does Bank Indonesia have to go again in December, and does MSCI's review change Indonesia's status before 30 June 2027?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "japan-boj-yen",
+     "question": "Does the Bank of Japan raise to 1.50 per cent on 18 December, does the yen hold 160 without further intervention, and does Q4 growth recover?",
+     "next_check": "2026-12-19"
+    },
+    {
+     "slug": "uk-inflation",
+     "question": "Does the Bank of England hold on 17 December as economists expect or raise as futures price, and does the 16 December CPI still show motor fuel driving the headline while core sits near 2.8 per cent?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise on 9 December, and by more than 25 basis points, and does the 10 December CPI restore a 12-month inflation rate after the shutdown gap?",
+     "next_check": "2026-12-09"
+    }
+   ],
+   "threads_closed": [
+    "us-inflation",
+    "us-midterms-2026",
+    "cohere-canada"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-19"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "Signal — 23 November",
+   "lede": "For two years the AI boom has been priced on trust. Last week the market stopped extending it.",
+   "lead_theme": "ai-money",
+   "sections": [
+    "Five days, and the year gone",
+    "Who signs for it",
+    "The week things stopped working",
+    "The bill lands somewhere else"
+   ],
+   "items": [
+    {
+     "slug": "ai-selloff-correction",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "The Nasdaq handed back a whole year in five sessions",
+     "gist": "Nasdaq closed Fri 20 Nov at 22,617.73, -5.28% on the day and -10% on the week, erasing all 2026 gains; S&P 500 6,910.39 -3.70%/-8.6% wk, Dow 48,147.33 -1.93%/-8.0% wk, worst weeks for both since April 2025; all three in correction, Nasdaq -18% and S&P -12% from their 6 Oct highs, Dow -11% from 5 Aug; seventh straight losing session; VIX +26% to 35.89, highest close since April 2025. Fox called the Nasdaq week the worst since March 2020 while Reuters/Yahoo put it level with April 2025."
+    },
+    {
+     "slug": "anthropic-ipo",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "The largest flotation in history, and then straight down",
+     "gist": "Priced at $83 on Wed 18 Nov above a $70-78 range, 980m shares, about $79bn raised (the largest ever, beating SpaceX's $75bn in June); Nasdaq ticker ANT; opened $111.50 Thu 19 Nov, closed $97.17, then -8.50% to $88.91 on Fri 20 Nov. Nine-month revenue to 30 Sept $33.2bn against about $2.5bn a year earlier; operating loss $1.26bn; headline net loss $104bn of which $94.3bn is a non-cash convertible-note fair-value charge; commitments about $900bn to 2045 including at least $110bn to AWS and $121.3bn to Google Cloud; seven founders hold 50.1% of votes via a Class F share; prospectus warns of catastrophic or existential risk. Reported market value at the first close ranges $1.27tn-$1.8tn depending on share count, so the edition omitted it."
+    },
+    {
+     "slug": "nvidia-q3-fy27",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Nvidia's best quarter ever did not save it",
+     "gist": "Reported 17 Nov: revenue $115.8bn, +103% year on year, guidance about $130bn for the next quarter, full year said to beat expectations; interim CEO Colette Kress said Nvidia will no longer sell H200 chips in China. Shares still fell 14.01% on Fri 20 Nov to $125.53, a seventh straight losing week, about a third of the value gone in a fortnight, and Nvidia slipped to fourth most valuable US company."
+    },
+    {
+     "slug": "nvidia-huang-exit",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Nvidia's founder resigned, and nobody has replaced him",
+     "gist": "Huang wrote to staff 8 Nov admitting infidelity ('There is no excuse for what I did'); board backed him and opened an investigation into reports Chinese intelligence had targeted him, then accepted his resignation on the night of 11 Nov, announced 12 Nov, ending 33 years. US officials believe Alice Huang (no relation), a Megaspeed executive, worked for the Chinese government; Megaspeed bought about $4.8bn of Nvidia chips over two years and faces a federal diversion probe. Board says no reason to believe national security was compromised and had no prearranged succession. CFO Colette Kress (since 2013) is interim CEO while keeping the CFO job; chair Harvey Jones; names floated include Rene Haas, Lisa Su, Sanjay Mehrotra, with Trump posting for Tim Cook. Huang to testify to three House committees in closed session before Thanksgiving (26 Nov); he said 17 Nov he would be honoured to return, the chair said the board is not considering it. Sources differ on Wednesday night versus Thursday morning."
+    },
+    {
+     "slug": "nvidia-sec-accounting",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "A country vanished from Nvidia's accounts, and the SEC noticed",
+     "gist": "Reuters reported Fri 20 Nov that SEC enforcement staff are examining potential accounting issues at Nvidia; which practices is not established; SEC declined to comment, Nvidia did not respond; first reported Tue 17 Nov. Nvidia switched geographic revenue reporting from billing address to customer headquarters last year. Quarter to 27 Oct 2024 as first filed: US $14.8bn, Singapore $7.7bn, China and Hong Kong $5.4bn of a $35.1bn total; refiled a year later: US $19.6bn, China and HK $8.1bn, Singapore absent, same $35.1bn total, US share up from 42% to 56%. Nvidia says customers pay through a central office so headquarters is truer. One headline said $77bn of Singapore sales; its own text said $7.7bn for the quarter, which fits the total."
+    },
+    {
+     "slug": "trump-datacentre-tax",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Trump wants to tax data centres built abroad. India has $160bn of them coming.",
+     "gist": "At a White House news conference on 20 Nov Trump said 'We're not going to allow companies to build data centres in other countries... we're going to put a tremendous tax on them.' No rate, bill or mechanism; he admitted he had not told his own officials; he cited Finland, not India. Google has committed $15bn over five years to an AI hub at Visakhapatnam, Amazon more than $21bn for Indian cloud and AI by 2030; India's ministry counted nearly $70bn underway in September plus $90bn announced; installed capacity 375MW in 2020 to 1.57GW in August, about 8GW planned by 2030. Australia was promised $25bn by Microsoft in April and $20bn by Amazon in June. No reaction from Delhi, Canberra or the companies. The two reports quote his wording differently."
+    },
+    {
+     "slug": "us-tech-outages",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Six American institutions failed in a fortnight, and the spy chief says expect more",
+     "gist": "Mid-November outages hit United Airlines (flights stopped), JPMorgan Chase, Microsoft email, the FAA (nationwide halt to air travel), Apple, and briefly the NSA's own network. Director of National Intelligence Jay Clayton said on US television Sun 22 Nov that none was coordinated or state-sponsored, blaming upgrades to ageing systems: 'as part of that ongoing upgrade, we are going to have glitches, gaps, interruptions in service. That is going to happen.' He would not discuss reported cyberattacks on the FBI and the Department of Agriculture. Trump said the failures were companies' own upgrades and all was fine. National Cyber Director Sean Cairncross is stepping down (Axios, 19 Nov) with no successor named."
+    },
+    {
+     "slug": "vmware-vcenter-zeroday",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A hole in VMware stood open for ten weeks, and the patch costs extra",
+     "gist": "Broadcom patched VMware vCenter CVE-2026-123890 on 19 Nov, CVSS 9.8, unauthenticated session takeover. Google Threat Intelligence Group and Mandiant attribute exploitation since early September to China-nexus Armory Castle (formerly UNC5221), which entered via a separate BeyondTrust Remote Support zero-day and planted SSH keys on ESXi hosts. vCenter 7.0 customers can only get the fix under a paid extended support contract."
+    },
+    {
+     "slug": "card-brand-leak",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "JPMorgan, Visa and Mastercard turned up on a leak site",
+     "gist": "The N0n extortion group listed all three on its leak site on 16 Nov; none paid. Reuters found more than 16,000 JPMorgan customer email addresses, some with phone numbers and postcodes; no card numbers so far. Visa traced its part to an Asia-Pacific provider; Mastercard said a limited number of emails leaked from one benefits programme. N0n claims about 200 victims, a claim rather than a count."
+    },
+    {
+     "slug": "google-hbm-direct",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Google wants to buy its own memory, and Broadcom pays for it",
+     "gist": "Chosun Biz reported 18 Nov that Google is moving to buy HBM directly rather than through Broadcom, which has handled TPU design, packaging and memory procurement as a bundle; Bernstein estimates about $50bn of savings over the product lifecycle, with no period stated. Google is also designing with MediaTek. SK hynix has proposed jointly developing custom HBM for future TPUs; Samsung is seeking a route through Broadcom. Shortages and existing contracts still favour Samsung, SK hynix and Micron, but some long-term contracts already carry price ceilings."
+    },
+    {
+     "slug": "memory-price-squeeze",
+     "theme": "consumer-tech",
+     "kind": "followup",
+     "headline": "Memory sellers are planning another forty per cent",
+     "gist": "Follow-up to 5 Nov. KB Securities told clients on 20 Nov that Samsung and SK hynix contract prices will rise 40% for DRAM and 30% for NAND in 2027. It expects 2027 DRAM demand growth of 25% against supply growth of 18%, server DRAM demand up 56%, and major customers receiving only about 70% of the volumes they need. Spot prices eased over the past month (DRAM -5%, NAND -20%) while contract prices kept rising; the spot-contract gap is now more than 20%. English text machine-translated from Korean."
+    },
+    {
+     "slug": "uk-inflation",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "Diesel has never cost more in Britain",
+     "gist": "Follow-up to 22 Oct. UK CPI rose 3.6% in the year to October (from 3.5%), a twelve-month high, released 18 Nov. Motor fuel +33.2% year on year, fastest since July 2022; diesel at a record, petrol dearest since August 2022; transport the largest contributor, 7.5% from 6.6%. Core held at 2.8%, services at 3.7%, food eased to 0.9%, lowest since September 2021; monthly CPI +0.5%. Headline and core both 0.1pp below the Bank's forecast. The Bank raised Bank Rate to 4% on 5 Nov by 8-1 (Mann wanted 0.5pp), and projects CPI around 4.5% in 2027 Q1 and around 5% by mid-2027. Deutsche Bank's Sanjay Raja called it 'some breathing space' but said the worst is yet to come. Next decision 17 Dec."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: a listing bell with three rings falling away to the right, direct-labelled with Anthropic's $111.50 open, $97.17 first close and $88.91 second-day close, against a dashed grey rule marking the $83 issue price",
+    "dot plot, three dots on one horizontal percentage axis with dotted leaders running back to a vertical 'record close' rule: distance below peak for the Dow (-11%), S&P 500 (-12%) and Nasdaq (-18%), each labelled with its peak date",
+    "shaded table, Nvidia revenue by region for the same quarter filed twice, in-cell proportional bars scaled to the largest figure, teal for the original filing and oxblood for the refiling, Singapore's refiled cell marked 'not shown'",
+    "semicircular arc gauge filled to 70 per cent for the share of requested DRAM volumes customers are expected to receive in 2027, with +40% DRAM and +30% NAND contract-price forecasts as large mono figures beside it"
+   ],
+   "watch": [
+    {
+     "text": "Jensen Huang answers three House committees in closed session, agreed for before Thanksgiving",
+     "due": "2026-11-25"
+    },
+    {
+     "text": "American markets close for Thanksgiving and trade a half session on Friday, ending Anthropic's first full week as a public company",
+     "due": "2026-11-26"
+    },
+    {
+     "text": "Federal deadline to patch the LiteLLM flaw that turns a limited inference key into an administrator's",
+     "due": "2026-12-02"
+    },
+    {
+     "text": "American November payrolls, after October's 165,000 surprise",
+     "due": "2026-12-04"
+    },
+    {
+     "text": "The Federal Reserve decides, with November consumer prices arriving the following morning",
+     "due": "2026-12-09"
+    },
+    {
+     "text": "The Bank of England decides, with inflation at a twelve-month high and its own forecast pointing at 5 per cent",
+     "due": "2026-12-17"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "nvidia-huang-exit",
+     "question": "What does Huang tell the three House committees, is a transcript released, does Nvidia name a permanent chief executive or confirm Kress, and does any investigation establish that national security was affected?",
+     "next_check": "2026-12-03"
+    },
+    {
+     "slug": "nvidia-sec-accounting",
+     "question": "Does the SEC confirm or widen its inquiry, does it concern the switch from billing address to customer headquarters, and does Nvidia restate or add disclosure about where its chips end up?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "anthropic-ipo",
+     "question": "Does ANT hold above the $83 issue price, when does the lock-up expire and when does Anthropic first report as a public company, and do the $900bn of cloud commitments get restructured?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "ai-selloff-correction",
+     "question": "Does the correction deepen into a bear market, does the Nasdaq reclaim its 2026 gains, and does the VIX fall back below 25?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "us-tech-outages",
+     "question": "Are the reported cyberattacks on the FBI and the Department of Agriculture confirmed as attacks, does another major outage follow Clayton's warning, and who replaces Sean Cairncross as national cyber director?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "trump-datacentre-tax",
+     "question": "Does any rate, bill or executive action follow the threat, do Google, Amazon or Microsoft pause overseas data-centre commitments, and does India or Australia respond?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "google-hbm-direct",
+     "question": "Does Google confirm direct HBM purchasing, which memory maker wins the custom TPU memory, and does Broadcom guide down on the lost bundle?",
+     "next_check": "2027-01-11"
+    },
+    {
+     "slug": "memory-price-squeeze",
+     "question": "Do 2027 DRAM contract prices actually settle near KB's 40 per cent, does the spot-contract gap close, and do low- and mid-range phone shipments fall far enough to show in Arm's royalties?",
+     "next_check": "2027-01-18"
+    },
+    {
+     "slug": "uk-inflation",
+     "question": "Does the Bank of England raise again on 17 December, does November CPI pass 3.6 per cent, and does fuel stay the largest contributor?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "oil-hormuz",
+     "question": "Do US-Iran talks on reopening the strait actually start, does Washington lift the naval blockade, and does Brent hold near $90 or fall further after a fifth came off in November?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise on 9 December after 165,000 October payrolls, do Cook and Hammack dissent again, and does the 10-year yield stay above 5 per cent?",
+     "next_check": "2026-12-09"
+    },
+    {
+     "slug": "china-ai-export-controls",
+     "question": "After comments closed on 15 November, what does the final catalogue prohibit, do the reported compute and parameter thresholds survive, and does the open-source carve-out hold?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "intel-fab28",
+     "question": "Did Fab 28 in Kiryat Gat restart on schedule, did the first-quarter hit stay near $300m, and does the PC correction deepen beyond the guided 20 per cent fall?",
+     "next_check": "2026-12-03"
+    },
+    {
+     "slug": "oracle-funding-cap",
+     "question": "Does Oracle stick to its $20bn funding cap, and do its five-year credit default swaps narrow from the record 288 basis points now that AI credit has sold off again?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "spacex-q3-capex",
+     "question": "Do the SpaceX and Tesla special committees recommend a merger, is it put to Tesla's annual meeting by 6 December, and can SpaceX keep funding capex at nearly four times operating cash flow?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "china-market-rescue",
+     "question": "Does the permanent 1 per cent buyback relending facility hold the CSI 300 through the global AI selloff, and does Beijing add a bigger tool?",
+     "next_check": "2026-11-30"
+    },
+    {
+     "slug": "reddit-ai-referrals",
+     "question": "Does Reddit's logged-in test roll out, do global daily uniques fall by the low double-digit percentage it warned of, and does Google say anything about AI Mode and publisher traffic?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "marvell-lumentum",
+     "question": "Do both sets of shareholders approve the all-stock deal, and does Marvell's share price still support the fixed 4.5-share exchange ratio after the chip selloff?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "apple-ternus-memory",
+     "question": "Does Apple land December-quarter gross margin inside 45-46 per cent given a further 40 per cent on DRAM contracts, and does it raise prices again?",
+     "next_check": "2027-01-28"
+    }
+   ],
+   "threads_closed": [
+    "france-lagarde",
+    "us-inflation",
+    "us-midterms-2026",
+    "binance-hack",
+    "wordpress-upgrade-cve",
+    "cohere-canada"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-23"
+  },
+  {
+   "date": "2026-11-26",
+   "title": "Signal — 26 November",
+   "lede": "Jensen Huang resigned from Nvidia on 12 November. On 23 November the same board voted him back in, unanimously.",
+   "lead_theme": "ai-money",
+   "sections": [
+    "Back in the chair",
+    "The last number before the vote",
+    "The cheque writers",
+    "Locks and licences",
+    "Seven days out"
+   ],
+   "items": [
+    {
+     "slug": "nvidia-huang-ceo",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Trump told Nvidia's board to take Huang back. It did.",
+     "gist": "Huang resigned 12 Nov after admitting an affair with a woman suspected of working for Chinese intelligence; CFO Colette Kress was interim CEO; the board had rejected his offer to return, then voted unanimously to reinstate him as president, CEO and director on 23 Nov after Trump spoke to him on Sunday night and called publicly for it. Trump to CNBC: 'The board decided to do what we wanted them to do', his intervention 'was very important', he was 'represented in the board meeting', and falling share prices 'probably' shaped his thinking; AG Todd Blanche said there is no evidence of unlawful conduct. Nvidia's release credits 'input from senior levels of the United States government', names no one, keeps Harvey Jones as chair, and says an independent-director committee with its own counsel still investigates Huang plus a new National Security and Export Control Committee. Shares +31.5% intraday Mon 23 Nov, biggest one-day gain in over two decades, about +$952bn; -5.86% to $155.38 on 24 Nov; -3.91% to $149.30 on 25 Nov, roughly 38% below the early-October high (sources give $239.24 and $242.87). DOJ examining possible export-control breaches at Megaspeed, a Singapore cloud firm. Huang before three House committees 1 Dec; Senate Banking hearing 3 Dec."
+    },
+    {
+     "slug": "anthropic-ipo",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "The largest share sale ever went underwater in four days",
+     "gist": "Priced $83 on 18 Nov, 980m Class A shares, about $81.3bn gross on the base offering (about $107bn including a $26bn Class N placement to seven strategic buyers), listed on Nasdaq as ANT 19 Nov. Opened $111.50, high $115.10, first-day close $97.17 (+17.1%), about $1.28tn. Then 20 Nov $88.91, 23 Nov $87.64, 24 Nov $81.91 (first close below the $83 offer, intraday low $75.61), 25 Nov $82.79 (+1.08%), market cap about $1.08tn. Dario and Daniela Amodei each sold 3,378,378 shares to underwriters at $83, about $280m each; all seven co-founders sold the same number, about $1.96bn in total, filings disclosed Mon 23 Nov. Lock-ups free about 303m shares on 15 Dec and another 303m on 5 Jan. Nine-month GAAP revenue $33.2bn, run-rate about $81bn at end-October, nine-month GAAP operating loss about $1.26bn."
+    },
+    {
+     "slug": "ai-market-selloff",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "The Dow climbed back over 50,000 as the chipmakers fell",
+     "gist": "Dow reclaimed 50,000 on 24 Nov and closed 50,182.95 (+0.33%) on 25 Nov; Nasdaq Composite 23,585.80 (-0.62%), 14.54% below its 6 Oct high; S&P 500 7,182.78 (-0.25%), 8.14% below its 6 Oct peak of 7,818.93 and down 7.25% on the month. Intraday 25 Nov: Oracle -8.9%, SpaceX -8.7%, SoftBank -10.3%, Anthropic -8.9%. Ellison lost $9.6bn, Huang about $9.5bn in 15 minutes. VIX +7.32% to 28.29; volume about 3.47bn shares against a 20-day average of 5.54bn."
+    },
+    {
+     "slug": "us-inflation",
+     "theme": "us-macro",
+     "kind": "followup",
+     "headline": "Cheaper oil did not bring American inflation down",
+     "gist": "Follow-up to 5 Nov. BEA, released 25 Nov: October PCE price index +3.8% y/y and +0.3% m/m; core +3.3% y/y, a three-year high, and +0.3% m/m. Headline matched the 3.8% forecast, core beat the 3.2% forecast; September was 3.6% headline and 3.1% core. Capital Economics' Bradley Saunders puts the three-month annualised core at 3.6%, up from 3.0%, blaming Middle East crude feeding into diesel. Personal income +0.7% ($201.8bn), disposable income +0.8%, PCE +$63.8bn but real PCE essentially unchanged; saving rate 4.1%. Polymarket priced a quarter-point December rise at 94% on Wednesday morning, from 93% a day earlier and 92% a week earlier. Baird's Ross Mayfield expects two more rises by March."
+    },
+    {
+     "slug": "cpi-data-gap",
+     "theme": "us-macro",
+     "kind": "new",
+     "headline": "Nobody can say what American consumer prices did over the past year",
+     "gist": "BLS release USDL-26-1685, published 10 Nov, carries no 12-month change for all-items or core CPI because October 2025 prices were never collected during the appropriations lapse, so there is no denominator. Monthly figures only: all items +0.4% seasonally adjusted (+0.2% unadjusted), core +0.3% for a third month; September all items was +0.6%. Fed decides 9 Dec; the next CPI, for November, lands 10 Dec, the day after."
+    },
+    {
+     "slug": "section-301-tariffs",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Fourteen countries were named in a tariff notice on Wednesday",
+     "gist": "USTR proposals announced 25 Nov under Section 301 of the Trade Act of 1974, after the Supreme Court struck down the April 2025 IEEPA tariffs in February 2026 and the administration opened Section 301 investigations in March. China up to 20% on most covered goods, 40% if the truce breaks; EU 15% (an all-inclusive ceiling per an EU spokesman), 20% in reserve; Japan and South Korea up to 15%; India, Taiwan, Switzerland, Singapore, Indonesia, Malaysia, Thailand, Cambodia and Bangladesh 15% to over 25%; Vietnam up to 35%; Mexico and Norway pending; a separate Brazil proposal on sugar and aircraft. Comments close 5 Jan 2027; Greer says nothing takes effect 'earlier than a couple months from now', so January 2027 at the earliest. No product list published. Accounts of the inquiry's basis conflict: Time says unfair practices and excess manufacturing capacity, WTVM says industrial subsidies."
+    },
+    {
+     "slug": "eu-sovereign-tech-fund",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Brussels wants €50bn for the bets its own investors will not make",
+     "gist": "FT reported 25 Nov that the European Commission is drafting a Sovereign Tech Equity Fund ('Stef') for long-term, high-risk investment in European AI and quantum, mobilising up to €50bn (about $54.84bn per Reuters). EU money would be seed capital targeting up to €6 private for every €1 committed, run by an independent manager modelled on the Scaleup Europe Fund. Still at draft stage, financing unsecured, resting on two unnamed officials; Reuters could not verify. €50bn is about a tenth of the Commission's own internal estimate of what full tech sovereignty would cost. Operational details go to EU leaders in February at a competitiveness retreat in Alden Biesen, Belgium."
+    },
+    {
+     "slug": "anthropic-everwind-ns",
+     "theme": "ai-infrastructure",
+     "kind": "followup",
+     "headline": "Nova Scotia's opposition wants the Anthropic data centre put on hold",
+     "gist": "Follow-up to 19 Oct. On 25 Nov new Liberal leader Becky Druhan asked Premier Tim Houston to pause EverWind's $10bn Point Tupper data centre in Cape Breton, which Anthropic has leased for twenty years. 95MW in phase one, 425MW complete; water from Landrie Lake (safe daily yield 34m litres) with estimates of 100,000 to 500,000 litres a day and the withdrawal already approved; a diesel generator application under review; no environmental assessment required. EverWind and Houston both say power rates will not rise, but at an October legislative committee the deputy energy minister conceded over-capacity costs typically pass to customers; Dartmouth North MLA Susan Leblanc: 'People are mad, and upset and scared because nothing is written down.' A Change.org petition had 12,700 signatures by 19 Oct. No data-centre legislation and no public contract."
+    },
+    {
+     "slug": "sanofi-insmed",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Sanofi paid $41bn for two lung drugs and a deadline",
+     "gist": "Announced 24 Nov: Sanofi to buy Insmed for $175 a share in cash, about $41bn, funded with new debt and cash with committed financing. Largest biopharma deal since Pfizer-Seagen ($43bn, 2023) and Sanofi's biggest since the 2004 Aventis merger. Driver is Dupixent, €15.7bn in 2025 and 39% of Q3 2026 net sales, whose US compound patent expires March 2031. Insmed assets: Brinsupri (brensocatib) for non-CF bronchiectasis, about $1.09bn since its August 2025 launch; Arikayce for MAC lung disease, $433.8m in 2025; TPIP in phase 3. Sanofi sees combined peak sales above $10bn, Guggenheim above $15bn; cost savings above $500m; EPS accretive by end-2028. Insmed +14%, Sanofi +9% in Paris. Closes H1 2027 subject to Insmed shareholders and regulators. Premium disputed: 17.4% over the 23 Nov close of $149.09 (Fierce, GeneOnline), about 46% over 18 Nov pre-leak, and BioPharma Dive's 26% over Monday does not reconcile."
+    },
+    {
+     "slug": "ec-eu-academy-breach",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "The European Commission was hacked with an AI tool and said so a month later",
+     "gist": "Suspicious activity detected 22 Oct, first publicly acknowledged 19 Nov, and on Mon 23 Nov the Commission confirmed names and email addresses of people outside the EU institutions were stolen from EU Academy, its free online learning platform. Numbers affected unknown; no individual notification, only a website notice warning of spearphishing and impersonation. The Commission says the attackers used an AI-assisted hacking tool but will not name it or say whether they have been evicted; spokesman Thomas Regnier declined to make conclusive statements. Several internal applications were taken offline and most restored. EU Academy is offline 11 Nov to 14 Jan for a rebuild, with re-registration required and coursework lost; the Commission would not say whether that is connected. EDPS notified in phases, case ongoing."
+    },
+    {
+     "slug": "bis-remote-access",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Renting a chip abroad now counts as importing one",
+     "gist": "BIS interim final rule 'Addressing Remote Access to Advanced Semiconductors', released 16 Nov and published in the Federal Register 19 Nov, effective on publication, comments 60 days later. Licence required (new section 744.24) where an overseas data centre supplies more than 12,000,000 aggregate TPP to companies headquartered in Macau or a D:5 country, measured per site or across linked sites; lawyers read 12m TPP as roughly 200 of the newest GPUs or about 750 H100/H200. Section 744.23(a)(3) requires a licence for any quantity destined 'for' a covered company, with a presumption of denial, and BIS treats this as existing law. Indonesia, Malaysia, Singapore, Thailand and Brazil newly controlled, with carve-outs for US-headquartered consignees filing monthly 743.10 reports; UAE needs a licence unless all parties are in Supplement No. 8. Existing operators get 90 days to apply. The rule formally rescinds the January 2025 AI Diffusion Framework, its model-weight controls (ECCN 4E091), the AIA and LPP licence exceptions and the Data Center VEU."
+    },
+    {
+     "slug": "gpt-62-sol",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "OpenAI's new chat model does better on OpenAI's own tests",
+     "gist": "GPT-6.2 Sol began rolling out to ChatGPT's chat tab on 23 Nov for Plus, Pro, Business and Enterprise, not Free or Go, with Enterprise access subject to administrator settings; ChatGPT Work and Codex got it about a week earlier and are unchanged. OpenAI's own evaluations: image understanding 71.7% against GPT-6's 47.4%; instruction-following on especially difficult prompts 78.1% against 62.5%; safety-policy compliance in challenging conversations 91-94% against 77-80%. Superpower Daily adds BrowseComp hard questions 64.5% at Extra High against 54.4%. All are internal tests on selected tasks and measure neither accuracy nor general capability. The Pro thinking level still runs GPT-6 Pro. GPT-5.6 Sol retires from Chat, Work and Codex on 23 Dec. No pricing, context window or usage limits disclosed in coverage."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: a boardroom table seen from above with ten outlined seats and one filled in oxblood, and a dashed arrow curving in from outside the frame labelled 'from outside the room'",
+    "line chart with a dashed horizontal reference line, Anthropic's closing share price over five sessions from 19 to 25 November, every point direct-labelled, crossing below the teal dashed $83 offer price on 24 November",
+    "subtraction diagram, inline SVG: a solid oxblood block for the published October 2026 index minus a hatched empty block for the uncollected October 2025 index, the minus sign struck through and the result shown as an em dash labelled 'no rate'"
+   ],
+   "watch": [
+    {
+     "text": "Jensen Huang answers questions from three House committees, nine days after being reinstated",
+     "due": "2026-12-01"
+    },
+    {
+     "text": "The Senate Banking Committee holds an open hearing titled Protecting America's AI Edge: Oversight of U.S. Export Controls",
+     "due": "2026-12-03"
+    },
+    {
+     "text": "The Federal Reserve decides, with a quarter-point rise priced at 94 per cent and no annual consumer-price figure to go on",
+     "due": "2026-12-09"
+    },
+    {
+     "text": "November American consumer prices, published the day after the Fed has already voted, and whether an annual rate can be shown at all",
+     "due": "2026-12-10"
+    },
+    {
+     "text": "The first Anthropic lock-up expires, freeing about 303 million shares to be sold",
+     "due": "2026-12-15"
+    },
+    {
+     "text": "The Bank of Japan meets, with its policy rate widely expected to go from 1.25 to 1.50 per cent",
+     "due": "2026-12-18"
+    },
+    {
+     "text": "Comments close on the Section 301 tariffs, and a second tranche of Anthropic shares comes free the same day",
+     "due": "2027-01-05"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "nvidia-huang-ceo",
+     "question": "What does Huang tell the three House committees on 1 December and what does the Senate Banking hearing on 3 December establish; what does the independent-director committee conclude about his conduct; does the DOJ charge anyone over Megaspeed; and does the share price hold above $150?",
+     "next_check": "2026-12-04"
+    },
+    {
+     "slug": "anthropic-ipo",
+     "question": "Does ANT regain its $83 offer price, how much selling arrives at the 15 December and 5 January lock-up expiries, and does the market value hold above $1 trillion?",
+     "next_check": "2026-12-16"
+    },
+    {
+     "slug": "us-inflation",
+     "question": "Does the Fed raise on 9 December, does core PCE keep climbing past 3.3 per cent, and when can an annual CPI rate be published again?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise on 9 December with core PCE at a three-year high and no annual CPI, do any governors dissent, and does the 10-year yield go back above 5 per cent after touching 4.91 on 24 November?",
+     "next_check": "2026-12-09"
+    },
+    {
+     "slug": "ai-market-selloff",
+     "question": "Does the Nasdaq fall the further 5.5 per cent that would take it into a correction from its 6 October high, and does the Dow keep rising while the AI complex falls?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "section-301-tariffs",
+     "question": "Which products does USTR actually list, are hearings held before comments close on 5 January, and do the headline rates survive to a January 2027 start?",
+     "next_check": "2027-01-06"
+    },
+    {
+     "slug": "eu-sovereign-tech-fund",
+     "question": "Does the Commission confirm the Sovereign Tech Equity Fund at the February retreat in Alden Biesen, how much is EU money rather than hoped-for private money, and do member states agree to it?",
+     "next_check": "2027-02-10"
+    },
+    {
+     "slug": "anthropic-everwind-ns",
+     "question": "Does Houston pause the Point Tupper project, is anything about electricity rates or water put into a contract or into law, and is the diesel generator permit granted?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "sanofi-insmed",
+     "question": "Do Insmed shareholders approve the $175 cash offer, do US and other regulators clear it for a first-half 2027 close, and does Arikayce win the first-line MAC approval expected in January?",
+     "next_check": "2027-02-24"
+    },
+    {
+     "slug": "ec-eu-academy-breach",
+     "question": "How many people had data stolen, which AI-assisted tool was used, have the attackers been removed, and does EU Academy return on 14 January as planned?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "bis-remote-access",
+     "question": "How many overseas data centres apply within the 90-day window, how does BIS treat applications carrying a presumption of denial, and does the 60-day comment period loosen the 12m TPP threshold?",
+     "next_check": "2027-02-16"
+    },
+    {
+     "slug": "china-ai-export-controls",
+     "question": "Comments on Announcement No. 48 closed on 15 November with no final catalogue published; do the 10^26 FLOP and 2-trillion-parameter thresholds survive, and does the open-weight carve-out hold?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "china-market-rescue",
+     "question": "Does the permanent 1 per cent buyback relending facility stop the CSI 300's losing streak, how large is the third SFISF allotment, and does Beijing add a bigger tool?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "reddit-ai-referrals",
+     "question": "Does Reddit's logged-in test roll out, do global daily uniques fall by the low double-digit percentage it warned of, and does Google say anything about AI Mode and publisher traffic?",
+     "next_check": "2026-12-10"
+    },
+    {
+     "slug": "marvell-lumentum",
+     "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed 4.5-share exchange ratio, and do antitrust reviewers let it through?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "apple-ternus-memory",
+     "question": "Does Apple land December-quarter gross margin inside 45-46 per cent, does it raise prices again, and what does it charge for expanded server-side AI access?",
+     "next_check": "2027-01-28"
+    }
+   ],
+   "threads_closed": [
+    "uk-inflation",
+    "us-midterms-2026",
+    "wordpress-upgrade-cve",
+    "oracle-funding-cap",
+    "intel-fab28",
+    "cohere-canada"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-26"
   }
  ],
  "threads": [
@@ -3165,6 +4470,30 @@
    "closed": "2026-10-22"
   },
   {
+   "slug": "ai-debt-bowman",
+   "question": "Does AI-related borrowing pass Bowman's $800bn, do bank supervisors act on the off-balance-sheet lease and guarantee commitments she put at more than three times that, and does anyone publish who actually holds the paper?",
+   "status": "open",
+   "opened": "2026-11-12",
+   "last_seen": "2026-11-12",
+   "next_check": "2026-12-10"
+  },
+  {
+   "slug": "ai-market-rout",
+   "question": "Do Taiwan's short-selling curbs and the NT$500bn fund steady the Taiex, do Taiwan and Japan stay in bear markets, and does the AI trade reprice further or recover?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-11-16"
+  },
+  {
+   "slug": "ai-market-selloff",
+   "question": "Does the Nasdaq fall the further 5.5 per cent that would take it into a correction from its 6 October high, and does the Dow keep rising while the AI complex falls?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-10"
+  },
+  {
    "slug": "ai-rules-us-china-nyc",
    "question": "Does the New York council enforce its subpoena against SpaceXAI, and do Menin's $25,000-per-deployment validation bills reach a vote?",
    "status": "closed",
@@ -3172,6 +4501,14 @@
    "last_seen": "2026-10-19",
    "next_check": "2026-10-29",
    "closed": "2026-10-26"
+  },
+  {
+   "slug": "ai-selloff-correction",
+   "question": "Does the correction deepen into a bear market, does the Nasdaq reclaim its 2026 gains, and does the VIX fall back below 25?",
+   "status": "open",
+   "opened": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-07"
   },
   {
    "slug": "alphabet-cash-flow",
@@ -3183,6 +4520,14 @@
    "closed": "2026-11-02"
   },
   {
+   "slug": "anthropic-everwind-ns",
+   "question": "Does Houston pause the Point Tupper project, is anything about electricity rates or water put into a contract or into law, and is the diesel generator permit granted?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-17"
+  },
+  {
    "slug": "anthropic-finances",
    "question": "Anthropic's listing: prospectus details, timing and pricing",
    "status": "closed",
@@ -3190,6 +4535,22 @@
    "last_seen": "2026-10-12",
    "next_check": null,
    "closed": "2026-10-19"
+  },
+  {
+   "slug": "anthropic-gas-generators",
+   "question": "Where do the 1.7GW of generators go, is the Piper Sandler 'platform sale' description reconciled with the 'orders only' account, does Anthropic list before Thanksgiving and at what valuation, and do other labs buy their own generation?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-11-23"
+  },
+  {
+   "slug": "anthropic-ipo",
+   "question": "Does ANT regain its $83 offer price, how much selling arrives at the 15 December and 5 January lock-up expiries, and does the market value hold above $1 trillion?",
+   "status": "open",
+   "opened": "2026-11-12",
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-16"
   },
   {
    "slug": "anthropic-safety-bill",
@@ -3223,7 +4584,7 @@
    "question": "Does Apple land December-quarter gross margin inside 45-46 per cent, does it raise prices again, and what does it charge for expanded server-side AI access?",
    "status": "open",
    "opened": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-11-26",
    "next_check": "2027-01-28"
   },
   {
@@ -3255,11 +4616,20 @@
   },
   {
    "slug": "binance-hack",
-   "question": "Does the commissioned independent review publish, does Binance explain how an internal AI tool helped the intruders move between machines, and is any of the roughly $1.8bn still held by the attackers recovered?",
-   "status": "open",
+   "question": "Does the commissioned independent review publish, is any of the roughly $3bn still held by the attackers recovered, and does any regulator act against THORChain or Wasabi for processing the funds?",
+   "status": "closed",
    "opened": "2026-11-02",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-23"
+   "last_seen": "2026-11-09",
+   "next_check": "2026-11-23",
+   "closed": "2026-11-23"
+  },
+  {
+   "slug": "bis-remote-access",
+   "question": "How many overseas data centres apply within the 90-day window, how does BIS treat applications carrying a presumption of denial, and does the 60-day comment period loosen the 12m TPP threshold?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2027-02-16"
   },
   {
    "slug": "boc-rate-hike",
@@ -3290,11 +4660,11 @@
   },
   {
    "slug": "china-ai-export-controls",
-   "question": "After comments close on 15 November, what does the final catalogue prohibit, do the reported compute and parameter thresholds survive, and does the open-source carve-out hold?",
+   "question": "Comments on Announcement No. 48 closed on 15 November with no final catalogue published; do the 10^26 FLOP and 2-trillion-parameter thresholds survive, and does the open-weight carve-out hold?",
    "status": "open",
    "opened": "2026-10-19",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-16"
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-20"
   },
   {
    "slug": "china-growth",
@@ -3307,11 +4677,27 @@
   },
   {
    "slug": "china-market-rescue",
-   "question": "Does the permanent 1 per cent buyback relending facility stop the CSI 300's losing streak, how large is the third SFISF allotment, and does Beijing add a bigger tool if the chip indices roll over again?",
+   "question": "Does the permanent 1 per cent buyback relending facility stop the CSI 300's losing streak, how large is the third SFISF allotment, and does Beijing add a bigger tool?",
    "status": "open",
    "opened": "2026-11-05",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-30"
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-14"
+  },
+  {
+   "slug": "china-token-exports",
+   "question": "How many Ascend chips are installed at Shantou, who actually buys the tokens, and does Washington treat selling inference output as something it can control?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2027-01-21"
+  },
+  {
+   "slug": "chip-remote-access-rule",
+   "question": "Do data centres in Indonesia, Malaysia, Singapore, Thailand and Brazil obtain licences inside the 90 days, do those governments object formally, and what do the comments filed by 19 January 2027 change?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2026-12-17"
   },
   {
    "slug": "citrix-netscaler-zero-days",
@@ -3325,10 +4711,43 @@
   {
    "slug": "cohere-canada",
    "question": "Does Canada's C$1.6bn stake close and at what percentage of Cohere, is the UK Sovereign AI Fund's investment in Fractile actually announced and at what size, and do other governments follow with equity rather than grants?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-02",
    "last_seen": "2026-11-05",
-   "next_check": "2026-11-12"
+   "next_check": "2026-11-12",
+   "closed": "2026-11-26"
+  },
+  {
+   "slug": "cop31",
+   "question": "What does the final Antalya text say on climate finance and fossil fuels, and does the 35-by-35 electrification pledge survive into it?",
+   "status": "open",
+   "opened": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "next_check": "2026-11-20"
+  },
+  {
+   "slug": "cop31-finance",
+   "question": "Does COP31 produce any new public climate finance before it closes, or does the $11.7bn a year stand against the $300bn Baku target?",
+   "status": "open",
+   "opened": "2026-11-12",
+   "last_seen": "2026-11-12",
+   "next_check": "2026-11-23"
+  },
+  {
+   "slug": "coreweave-q3",
+   "question": "Does CoreWeave stay out of the unsecured bond market as promised, do the roughly $9bn of customer prepayments arrive, do its bonds come back from more than 16 per cent, and does the next DDTL price near the implied 7 to 7.5 per cent?",
+   "status": "open",
+   "opened": "2026-11-12",
+   "last_seen": "2026-11-12",
+   "next_check": "2026-11-30"
+  },
+  {
+   "slug": "cursor-fireworks",
+   "question": "Does anyone publish a count of machines actually compromised by the tampered claude-code packages, does Fireworks explain how the key leaked, and do marketplace caches get signed builds?",
+   "status": "open",
+   "opened": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "next_check": "2026-11-30"
   },
   {
    "slug": "cxmt-dram-kospi",
@@ -3347,6 +4766,14 @@
    "last_seen": "2026-10-29",
    "next_check": "2026-12-28",
    "closed": "2026-11-05"
+  },
+  {
+   "slug": "datacentre-ballots",
+   "question": "Does Texas actually pause data-centre construction under Gina Hinojosa, does any company cancel or relocate a project because of a ballot result, and do more measures reach ballots in 2027?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-12-07"
   },
   {
    "slug": "datacentre-grid-costs-senate",
@@ -3385,6 +4812,22 @@
    "closed": "2026-10-19"
   },
   {
+   "slug": "ec-eu-academy-breach",
+   "question": "How many people had data stolen, which AI-assisted tool was used, have the attackers been removed, and does EU Academy return on 14 January as planned?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2027-01-15"
+  },
+  {
+   "slug": "ecb-ai-debt",
+   "question": "Do data-centre high-yield spreads keep widening, does any AI-related borrower default, and do supervisors get the data on indirect bank exposure that both the Fed and the ECB say they lack?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2027-01-15"
+  },
+  {
    "slug": "emudhra-ca-keys",
    "question": "Does any forged certificate from the eight weak keys turn up in the wild, do browser root programmes make the distrust of eMudhra's ECC root permanent, and does any auditor explain how two independent cycles passed weak keys that were published to root stores?",
    "status": "closed",
@@ -3394,11 +4837,27 @@
    "closed": "2026-10-26"
   },
   {
+   "slug": "eu-sovereign-tech-fund",
+   "question": "Does the Commission confirm the Sovereign Tech Equity Fund at the February retreat in Alden Biesen, how much is EU money rather than hoped-for private money, and do member states agree to it?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2027-02-10"
+  },
+  {
+   "slug": "europe-equities-record",
+   "question": "Does the STOXX 600 hold its record while American chip shares fall, and is Goldman's 700 target or Bank of America's 15 per cent downside call the right one?",
+   "status": "open",
+   "opened": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "next_check": "2026-12-11"
+  },
+  {
    "slug": "fed-rates",
-   "question": "Does the Fed raise on 9 December now that oil has fallen about a fifth, do Cook and Hammack dissent again, and does the 10-year yield stay below 5 per cent?",
+   "question": "Does the Fed raise on 9 December with core PCE at a three-year high and no annual CPI, do any governors dissent, and does the 10-year yield go back above 5 per cent after touching 4.91 on 24 November?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-11-26",
    "next_check": "2026-12-09"
   },
   {
@@ -3421,11 +4880,12 @@
   },
   {
    "slug": "france-lagarde",
-   "question": "Who is named to succeed Lagarde before she leaves on 7 February, does she enter French politics or take the World Economic Forum chair, does France pass a 2027 budget or fall into technical recession, and does the spread to Bunds pass 174.6 basis points again?",
-   "status": "open",
+   "question": "Is de Cos confirmed as ECB president at or before the 26 November summit, who takes the chief economist and markets seats after nominations close on 18 November, and does Berlin maintain its denial?",
+   "status": "closed",
    "opened": "2026-11-02",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-16"
+   "last_seen": "2026-11-16",
+   "next_check": "2026-11-26",
+   "closed": "2026-11-23"
   },
   {
    "slug": "france-oat-spread",
@@ -3464,6 +4924,22 @@
    "closed": "2026-10-15"
   },
   {
+   "slug": "google-hbm-direct",
+   "question": "Does Google confirm direct HBM purchasing, which memory maker wins the custom TPU memory, and does Broadcom guide down on the lost bundle?",
+   "status": "open",
+   "opened": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "next_check": "2027-01-11"
+  },
+  {
+   "slug": "h200-licences",
+   "question": "Does Commerce revoke any H200 licence or publish the licensee list, are charges brought over the front companies, and does the revenue-share arrangement survive the new Congress?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-12-07"
+  },
+  {
    "slug": "huawei-qualcomm-patents",
    "question": "Do US and Chinese regulators clear Qualcomm's purchase of Huawei's American patents and the LogicFolding licence?",
    "status": "closed",
@@ -3482,21 +4958,45 @@
    "closed": "2026-10-19"
   },
   {
+   "slug": "india-inflation",
+   "question": "Does the RBI raise 25bp to 5.75 per cent on 2-4 December, and does November CPI come in near the 6.3 per cent Union Bank expects?",
+   "status": "open",
+   "opened": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "next_check": "2026-12-04"
+  },
+  {
    "slug": "indonesia-msci",
-   "question": "Does Bank Indonesia's deposit-rate and reserve-requirement package hold the rupiah below 18,000, do foreign outflows slow from a record Rp88.19tn, and does MSCI's interim feedback point towards reclassification in June 2027?",
-   "status": "closed",
+   "question": "Does 6 per cent stop the rupiah making new lows, does Bank Indonesia have to go again in December, and does MSCI's review change Indonesia's status before 30 June 2027?",
+   "status": "open",
    "opened": "2026-10-19",
-   "last_seen": "2026-10-22",
-   "next_check": "2026-11-23",
-   "closed": "2026-10-26"
+   "last_seen": "2026-11-19",
+   "next_check": "2026-12-17"
   },
   {
    "slug": "intel-fab28",
-   "question": "Does Fab 28 in Kiryat Gat restart on schedule, does the first-quarter hit stay near $300m, what does the investigation find about the two deaths, and does the PC correction deepen beyond the guided 20 per cent fall?",
-   "status": "open",
+   "question": "Did Fab 28 in Kiryat Gat restart on schedule, did the first-quarter hit stay near $300m, and does the PC correction deepen beyond the guided 20 per cent fall?",
+   "status": "closed",
    "opened": "2026-11-02",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-20"
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-03",
+   "closed": "2026-11-26"
+  },
+  {
+   "slug": "japan-boj-yen",
+   "question": "Does the Bank of Japan raise to 1.50 per cent on 18 December, does the yen hold 160 without further intervention, and does Q4 growth recover?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2026-12-19"
+  },
+  {
+   "slug": "japan-gdp",
+   "question": "Does the finance ministry actually intervene to defend the yen past 160, and does the second preliminary GDP estimate revise the Q3 contraction away?",
+   "status": "open",
+   "opened": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "next_check": "2026-12-08"
   },
   {
    "slug": "japan-globalfoundries-ny",
@@ -3515,6 +5015,14 @@
    "last_seen": "2026-10-19",
    "next_check": "2026-10-30",
    "closed": "2026-10-22"
+  },
+  {
+   "slug": "japan-ppi-yen",
+   "question": "Does Tokyo intervene again if the yen passes 160, does the Bank of Japan raise to 1.5 per cent on 18 December, and do producer prices keep accelerating past 7.1 per cent?",
+   "status": "open",
+   "opened": "2026-11-12",
+   "last_seen": "2026-11-12",
+   "next_check": "2026-12-18"
   },
   {
    "slug": "jio-ipo",
@@ -3563,19 +5071,19 @@
   },
   {
    "slug": "marvell-lumentum",
-   "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed 4.5-share exchange ratio, and do antitrust reviewers in the US, China and Europe let it through by the first half of 2028?",
+   "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed 4.5-share exchange ratio, and do antitrust reviewers let it through?",
    "status": "open",
    "opened": "2026-11-05",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-11-26",
    "next_check": "2026-12-14"
   },
   {
    "slug": "memory-price-squeeze",
-   "question": "Do memory prices keep rising into 2027, do low- and mid-range phone shipments fall far enough to show in Arm's royalties again, and does Qualcomm hit its $5bn data-centre revenue target?",
+   "question": "Do 2027 DRAM contract prices actually settle near KB's 40 per cent, does the spot-contract gap close, and do low- and mid-range phone shipments fall far enough to show in Arm's royalties?",
    "status": "open",
    "opened": "2026-11-05",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-23"
+   "last_seen": "2026-11-23",
+   "next_check": "2027-01-18"
   },
   {
    "slug": "meta-new-mexico-judgment",
@@ -3585,6 +5093,22 @@
    "last_seen": "2026-10-22",
    "next_check": "2026-11-23",
    "closed": "2026-11-02"
+  },
+  {
+   "slug": "mexc-fincen",
+   "question": "When does the FinCEN order reach the Federal Register and so take effect, what happens to American customers' balances at MEXC, and do other jurisdictions follow?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-12-07"
+  },
+  {
+   "slug": "microsoft-outage",
+   "question": "Does Microsoft publish the promised post-incident report, does it name the network capacity upgrade precisely, and does it pay service credits?",
+   "status": "open",
+   "opened": "2026-11-16",
+   "last_seen": "2026-11-16",
+   "next_check": "2026-11-26"
   },
   {
    "slug": "microsoft-patch-record",
@@ -3614,6 +5138,14 @@
    "closed": "2026-10-29"
   },
   {
+   "slug": "netherlands-match-act",
+   "question": "Does the MATCH Act get attached to the year-end defence measure, and do the Netherlands, Japan or the European Commission retaliate or concede?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2027-01-14"
+  },
+  {
    "slug": "nscale-microsoft-power",
    "question": "Does Nscale's New York listing go ahead after losing Microsoft at Loughton, does it find alternative power for the Essex site, and does Microsoft ever comment on the record?",
    "status": "closed",
@@ -3623,12 +5155,52 @@
    "closed": "2026-10-26"
   },
   {
+   "slug": "nvidia-huang",
+   "question": "Who becomes permanent chief executive, what does Huang tell the House chairs on 1 December, does the SEC confirm the reported disclosure probe, and does the Megaspeed criminal investigation produce charges?",
+   "status": "open",
+   "opened": "2026-11-12",
+   "last_seen": "2026-11-19",
+   "next_check": "2026-12-03"
+  },
+  {
+   "slug": "nvidia-huang-ceo",
+   "question": "What does Huang tell the three House committees on 1 December and what does the Senate Banking hearing on 3 December establish; what does the independent-director committee conclude about his conduct; does the DOJ charge anyone over Megaspeed; and does the share price hold above $150?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-04"
+  },
+  {
+   "slug": "nvidia-huang-exit",
+   "question": "What does Huang tell the three House committees, is a transcript released, does Nvidia name a permanent chief executive or confirm Kress, and does any investigation establish that national security was affected?",
+   "status": "open",
+   "opened": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-03"
+  },
+  {
+   "slug": "nvidia-huang-probe",
+   "question": "What does Nvidia's independent committee find, does Huang remain chief executive, is any action taken over Megaspeed, and does the incoming Congress open its own inquiry into Nvidia's China licences?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-11-23"
+  },
+  {
+   "slug": "nvidia-sec-accounting",
+   "question": "Does the SEC confirm or widen its inquiry, does it concern the switch from billing address to customer headquarters, and does Nvidia restate or add disclosure about where its chips end up?",
+   "status": "open",
+   "opened": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-14"
+  },
+  {
    "slug": "oil-hormuz",
-   "question": "Do the Qatari-brokered direct talks actually start, does Washington lift the naval blockade, do tanker transits rise above four a day, and does Brent hold below $100 or does Goldman's $105 December forecast prove right?",
+   "question": "Do US-Iran talks on reopening the strait actually start, does Washington lift the naval blockade, and does Brent hold near $90 or fall further after a fifth came off in November?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-12"
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-07"
   },
   {
    "slug": "openai-bugging-arrest",
@@ -3668,11 +5240,12 @@
   },
   {
    "slug": "oracle-funding-cap",
-   "question": "Does Oracle stick to its $20bn funding cap, and do its five-year credit default swaps narrow from the record 288 basis points?",
-   "status": "open",
+   "question": "Does Oracle stick to its $20bn funding cap, and do its five-year credit default swaps narrow from the record 288 basis points now that AI credit has sold off again?",
+   "status": "closed",
    "opened": "2026-10-29",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-16"
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-10",
+   "closed": "2026-11-26"
   },
   {
    "slug": "oracle-stargate-jupiter",
@@ -3693,12 +5266,36 @@
    "closed": "2026-10-19"
   },
   {
+   "slug": "qwen4-max-closed",
+   "question": "Does MOFCOM publish the final AI export catalogue after the 15 November comment close, do other Chinese labs stop releasing weights, and does anyone independently verify Qwen4-Max's benchmark claims?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2026-12-15"
+  },
+  {
    "slug": "reddit-ai-referrals",
    "question": "Does Reddit's logged-in test roll out, do global daily uniques fall by the low double-digit percentage it warned of, and does Google say anything about AI Mode and publisher traffic?",
    "status": "open",
    "opened": "2026-11-02",
-   "last_seen": "2026-11-05",
+   "last_seen": "2026-11-26",
    "next_check": "2026-12-10"
+  },
+  {
+   "slug": "sanofi-insmed",
+   "question": "Do Insmed shareholders approve the $175 cash offer, do US and other regulators clear it for a first-half 2027 close, and does Arikayce win the first-line MAC approval expected in January?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2027-02-24"
+  },
+  {
+   "slug": "section-301-tariffs",
+   "question": "Which products does USTR actually list, are hearings held before comments close on 5 January, and do the headline rates survive to a January 2027 start?",
+   "status": "open",
+   "opened": "2026-11-26",
+   "last_seen": "2026-11-26",
+   "next_check": "2027-01-06"
   },
   {
    "slug": "serbia-election",
@@ -3729,11 +5326,11 @@
   },
   {
    "slug": "spacex-q3-capex",
-   "question": "Do the SpaceX and Tesla special committees recommend a merger and on what terms, is it put to Tesla's annual meeting by 6 December, and can SpaceX keep funding capex running at nearly four times operating cash flow?",
+   "question": "Do the SpaceX and Tesla special committees recommend a merger, is it put to Tesla's annual meeting by 6 December, and can SpaceX keep funding capex at nearly four times operating cash flow?",
    "status": "open",
    "opened": "2026-10-22",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-19"
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-07"
   },
   {
    "slug": "spacex-spectrum-starlink",
@@ -3752,6 +5349,30 @@
    "last_seen": "2026-10-22",
    "next_check": "2026-12-14",
    "closed": "2026-11-02"
+  },
+  {
+   "slug": "tencent-ai-capex",
+   "question": "Does Tencent's free cash flow turn positive, how far does net debt rise from CNY13.7bn, and do the American curbs visibly delay its next model?",
+   "status": "open",
+   "opened": "2026-11-19",
+   "last_seen": "2026-11-19",
+   "next_check": "2027-03-18"
+  },
+  {
+   "slug": "tiktok-dsa-feed",
+   "question": "Does TikTok contest the preliminary findings or offer commitments on its recommender, and does the Commission confirm a breach and impose a fine?",
+   "status": "open",
+   "opened": "2026-11-09",
+   "last_seen": "2026-11-09",
+   "next_check": "2026-12-14"
+  },
+  {
+   "slug": "trump-datacentre-tax",
+   "question": "Does any rate, bill or executive action follow the threat, do Google, Amazon or Microsoft pause overseas data-centre commitments, and does India or Australia respond?",
+   "status": "open",
+   "opened": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "tsmc-kaohsiung-deaths",
@@ -3791,11 +5412,12 @@
   },
   {
    "slug": "uk-inflation",
-   "question": "Does the Bank of England raise to 4 per cent today, and does the October CPI on 18 November still show fuel driving the headline rate?",
-   "status": "open",
+   "question": "Does the Bank of England raise again on 17 December, does November CPI pass 3.6 per cent, and does fuel stay the largest contributor?",
+   "status": "closed",
    "opened": "2026-10-22",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-18"
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-17",
+   "closed": "2026-11-26"
   },
   {
    "slug": "uk-product-liability-software",
@@ -3817,27 +5439,37 @@
   },
   {
    "slug": "us-inflation",
-   "question": "Does the October CPI show energy still driving the headline, and does core hold near 2.6 per cent?",
+   "question": "Does the Fed raise on 9 December, does core PCE keep climbing past 3.3 per cent, and when can an annual CPI rate be published again?",
    "status": "open",
    "opened": "2026-10-15",
-   "last_seen": "2026-11-05",
-   "next_check": "2026-11-13"
+   "last_seen": "2026-11-26",
+   "next_check": "2026-12-10"
   },
   {
    "slug": "us-midterms-2026",
    "question": "Does the incoming Democratic Congress change anything on energy, AI or trade before it is seated on 3 January, is Jeffries elected speaker, and does the post-election equity rally survive the October payrolls and CPI?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-05",
    "last_seen": "2026-11-05",
-   "next_check": "2026-11-16"
+   "next_check": "2026-11-16",
+   "closed": "2026-11-26"
+  },
+  {
+   "slug": "us-tech-outages",
+   "question": "Are the reported cyberattacks on the FBI and the Department of Agriculture confirmed as attacks, does another major outage follow Clayton's warning, and who replaces Sean Cairncross as national cyber director?",
+   "status": "open",
+   "opened": "2026-11-23",
+   "last_seen": "2026-11-23",
+   "next_check": "2026-12-07"
   },
   {
    "slug": "wordpress-upgrade-cve",
    "question": "After the 6 November federal deadline, does anyone publish a count of WordPress sites actually compromised through the upgrade window, and does WordPress change how it stages core updates?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-05",
    "last_seen": "2026-11-05",
-   "next_check": "2026-11-26"
+   "next_check": "2026-11-26",
+   "closed": "2026-11-26"
   }
  ]
 }

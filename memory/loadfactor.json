@@ -412,9 +412,111 @@
     "finding": "Group accounts to 31 July 2024: turnover GBP 40.56m, up 27%; cash GBP 21.13m; net liabilities GBP 27.41m; 81 employees. A GBP 15.03m share allotment in March 2025 and a January 2024 refinancing show the owner supporting the balance sheet; redundancies followed in May 2026. Used to teach why large cash and negative net assets coexist in a deposit-funded operator."
    },
    "url": "https://markfaizi.dev/loadfactor/2026-11-01"
+  },
+  {
+   "date": "2026-11-15",
+   "title": "Load Factor — 15 November",
+   "lede": "A trust account that was meant to hold every pound of its customers' money was £285,000 short. The business behind it sold for £100,000.",
+   "lead_theme": "insolvency",
+   "sections": [
+    "The Fortnight",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "ts-travel-administration",
+     "theme": "insolvency",
+     "kind": "new",
+     "headline": "The trust account was £285,000 short",
+     "gist": "TS Travel (trading as TS Tours), an escorted tours specialist, and sister media company Tripsmiths sold out of administration to The Travel Network Group for £100,000 in a pre-pack; Travel Gossip 11 Nov 2026. Administrators Michael Solomons and Andrew Pear of Moorfields appointed 14 May 2026. Their Travel Trust Association trust account showed a £285,000 shortfall; TTA is part of TTNG, so the guarantor bought the business. TTNG CEO Gary Lewis attributed the gap to an error in administering a complex business. Bookings honoured; now trading as Tripsmiths Travel and a newly created TS Tours, directors Lewis and founder Charles Starmer-Smith (ex-Telegraph). Model was media-partnership group tours (Telegraph, WSJ) on revenue share; founder blamed Covid, partner changes, falling search traffic and circulation."
+    },
+    {
+     "slug": "apollo-easyjet-ttc",
+     "theme": "results-ownership",
+     "kind": "new",
+     "headline": "The owner of Trafalgar is about to own an airline",
+     "gist": "11 Nov 2026: easyJet shareholders approved Apollo's 715p-a-share, £5.7bn offer — 97.07% of votes cast at the court meeting, 96.67% at the general meeting. Votes on 233.9m shares held outside the EU suspended for EU ownership rules; Apollo funds to hold no more than 49.9% of the new parent; completion expected by end of March 2027, subject to court sanction and regulators in UK, Austria and Switzerland (three AOCs); UK HQ retained; plan to scale easyJet holidays; consultation on up to 50 of c.2,300 head-office roles. Apollo has owned The Travel Corporation (Trafalgar, Insight, Costsaver, Contiki, Luxury Gold, Uniworld) since 2024. Companies House trail read 15 Nov 2026: TTC Group Services Ltd (00437506) was Trafalgar Tours Ltd, incorporated 23 Jun 1947; Travcorp UK Ltd (02115531) carries SIC 79120, formerly Trafalgar London Handling; Victoria Tollman O'Hana ceased as PSC on 10 May 2024, replaced by Travcorp Group Ltd (75%+); Project Horizon Bidco UK Ltd inc. 4 Jul 2024, renamed The Travel Corporation Bidco Ltd Nov 2025, PSC Apollo Global Management Inc (Delaware), 'significant influence or control' from 4 Jul 2024; two Barclays charges, 8 Nov 2024 and 8 Apr 2025 (the latter as collateral agent for first-priority secured parties). The Travel Corporation UK Holdco Ltd (16000884) filed its first FULL accounts to 31 Dec 2025 on 5 Nov 2026; Bidco's first accounts, due 4 Aug 2026, marked OVERDUE. Neither PDF could be opened this edition — the register's document host refused the requests."
+    },
+    {
+     "slug": "discount-season-2026",
+     "theme": "demand-distribution",
+     "kind": "new",
+     "headline": "The sale started before the sale season",
+     "gist": "Just You (G Touring) opened 'Purple November' on 9 Nov 2026: up to 10% off 400+ tours departing 2027, bookings by 30 Nov; 8-day Andalucia from £1,499 saving up to £150, 23-day Australia from £9,249 saving up to £1,050; own room at no extra charge; average group 27 (Selling Travel 9 Nov, Travel Monitor 10 Nov). Black Friday fell 27 Nov 2026, so the discount came three weeks early. Barclays Consumer Spend Report via TTG 10 Nov: travel card spending +1.7% y/y in October, from +2.0% Sept and +3.1% Aug; travel agents +2.4% (from +4.4% Aug); airlines +1.4% spend on -1.6% transactions; total card spending +2.3%, a 15-month high but below CPIH 3.6%; all five confidence measures fell in October (pre-Budget survey 23-27 Oct); post-Budget survey 31 Oct-3 Nov had 27% less confident, 11% more, 54% cutting discretionary spending."
+    },
+    {
+     "slug": "weroad-ma",
+     "theme": "demand-distribution",
+     "kind": "new",
+     "headline": "A nine-year-old group tour company starts buying rivals",
+     "gist": "12 Nov 2026: WeRoad (founded Milan 2017) acquired Swiss TravelTribe, its first deal in an M&A strategy targeting €70m of additional revenue over three years, hunting group travel platforms and event businesses with 2,000-40,000 participants a year across nearly every continent (tech.eu, EconomyUp 12 Nov; Startupticker 13 Nov). Price undisclosed. TravelTribe founded 2024 in Zurich by two ex-WeRoad trip leaders, Francesco Lorenzo and Francesco Staccone, c.1,600 travellers; Staccone joins WeRoad to run WeMeet events app. WeRoad: $58m Series C led by Airbnb in May 2026, US launch May 2026, 300,000+ travellers, c.1,000 itineraries, 4,000 coordinators, c.60% rebook annually, 200+ staff in UK, Spain, France, Germany. Model: book alone, shared same-sex rooms so no single supplement, international flights excluded, trips led by trained coordinators not career tour managers."
+    }
+   ],
+   "visuals": [
+    "contribution per traveller at 0/5/10/15% off, inline SVG column chart with a dashed fixed-cost-per-head break-even line at £307",
+    "break-even discount mix, inline SVG coach-seat pictogram: 3 amber seats claiming -£150 against 2 green new seats at +£229, net +£8",
+    "illustrative single-departure cost table, 8-day European tour, 27 solo travellers with own rooms, banded fixed/variable/margin"
+   ],
+   "watch": [
+    {
+     "text": "Whether Black Friday discounting deepens beyond 10%, or whether operators instead run fewer, fuller departures and quietly drop 2027 dates from booking engines.",
+     "due": "2026-12-01"
+    },
+    {
+     "text": "The court sanction and regulatory clearances on Apollo's easyJet purchase, and whether Apollo's touring brands and the airline ever trade with each other on arm's-length terms.",
+     "due": "2027-03-31"
+    },
+    {
+     "text": "What is inside The Travel Corporation UK Holdco's full accounts filed 5 November 2026, and whether the bidco files its overdue first accounts.",
+     "due": "2026-12-01"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "apollo-easyjet-ttc",
+     "question": "Read The Travel Corporation UK Holdco Limited (16000884) full accounts to 31 Dec 2025, filed 5 Nov 2026, and The Travel Corporation Bidco Limited (15819666) first accounts, overdue since 4 Aug 2026: turnover, the acquisition debt behind the Barclays charges, net assets and employee numbers. The register's document service refused the PDFs on 15 Nov 2026; try again or use an alternative route.",
+     "next_check": "2026-12-01"
+    },
+    {
+     "slug": "ts-travel-administration",
+     "question": "Does the £285,000 trust shortfall prompt any change in how the Travel Trust Association reconciles or audits member trust accounts, and do the administrators' reports show what the shell owed?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "discount-season-2026",
+     "question": "How deep did touring discounts go through Black Friday and the January peak, and did any operator cut capacity rather than price for 2027?",
+     "next_check": "2026-12-15"
+    },
+    {
+     "slug": "weroad-ma",
+     "question": "Which business does WeRoad buy next, and does it buy a UK group-tour operator? Target is €70m of acquired revenue over three years.",
+     "next_check": "2027-02-01"
+    }
+   ],
+   "threads_closed": [],
+   "explainer": {
+    "area": "unit-economics",
+    "topic": "What a discount actually costs: fixed versus variable cost, contribution per traveller, why 10% off the fare is 40% off the margin, the break-even mix of new versus cannibalised bookings (two new travellers for every three who would have booked anyway), and why operators discount selected departures early rather than everything late"
+   },
+   "method": "companies-house",
+   "companies_house": {
+    "company": "The Travel Corporation group's UK entities: TTC Group Services Limited (00437506, formerly Trafalgar Tours Limited), Travcorp UK Limited (02115531), The Travel Corporation Bidco Limited (15819666) and The Travel Corporation UK Holdco Limited (16000884)",
+    "finding": "The register records the change of ownership the press reported: Victoria Tollman O'Hana ceased as a person with significant control of the trading company on 10 May 2024; Project Horizon Bidco UK Limited was incorporated on 4 July 2024 and names Apollo Global Management, Inc. of Delaware as having significant influence or control from that date; Barclays took two charges over it, in November 2024 and April 2025, the second as collateral agent for first-priority secured parties. The UK holding company filed its first full accounts to 31 December 2025 on 5 November 2026; the bidco's first accounts, due 4 August 2026, are marked overdue. Both accounts PDFs were refused by the register's document service on 15 November 2026, so no figures were read."
+   },
+   "url": "https://markfaizi.dev/loadfactor/2026-11-15"
   }
  ],
  "threads": [
+  {
+   "slug": "apollo-easyjet-ttc",
+   "question": "Read The Travel Corporation UK Holdco Limited (16000884) full accounts to 31 Dec 2025, filed 5 Nov 2026, and The Travel Corporation Bidco Limited (15819666) first accounts, overdue since 4 Aug 2026: turnover, the acquisition debt behind the Barclays charges, net assets and employee numbers. The register's document service refused the PDFs on 15 Nov 2026; try again or use an alternative route.",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2026-12-01"
+  },
   {
    "slug": "atol-reform",
    "question": "Still no consultation date from the DfT or CAA. With the TOMS review now running, is ATOL reform parked behind it?",
@@ -438,6 +540,14 @@
    "opened": "2026-11-01",
    "last_seen": "2026-11-01",
    "next_check": "2027-01-15"
+  },
+  {
+   "slug": "discount-season-2026",
+   "question": "How deep did touring discounts go through Black Friday and the January peak, and did any operator cut capacity rather than price for 2027?",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2026-12-15"
   },
   {
    "slug": "grj-year-end",
@@ -504,6 +614,14 @@
    "next_check": "2027-01-15"
   },
   {
+   "slug": "ts-travel-administration",
+   "question": "Does the £285,000 trust shortfall prompt any change in how the Travel Trust Association reconciles or audits member trust accounts, and do the administrators' reports show what the shell owed?",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2027-01-15"
+  },
+  {
    "slug": "ttc-brand-consolidation",
    "question": "How the Trafalgar tiers sell for 2027 departures, especially around Black Friday",
    "status": "open",
@@ -527,6 +645,14 @@
    "opened": "2026-09-16",
    "last_seen": "2026-11-01",
    "next_check": "2026-12-31"
+  },
+  {
+   "slug": "weroad-ma",
+   "question": "Which business does WeRoad buy next, and does it buy a UK group-tour operator? Target is €70m of acquired revenue over three years.",
+   "status": "open",
+   "opened": "2026-11-15",
+   "last_seen": "2026-11-15",
+   "next_check": "2027-02-01"
   }
  ]
 }

@@ -1,0 +1,828 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 23 November</title>
+<meta name="description" content="For two years the AI boom has been priced on trust. Last week the market stopped extending it.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-11-23">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 23 November">
+<meta property="og:description" content="For two years the AI boom has been priced on trust. Last week the market stopped extending it.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-11-23">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-11-23">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Signal — 23 November</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%93%A1%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400;1,6..72,600&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+
+<style>
+/* Layout: single measured column on warm paper. Masthead, mono tape strip,
+   four argued sections, week-ahead ledger. Oxblood for the subject, teal for
+   the benchmark. */
+
+/*  TimeBurner is not served by Google Fonts. Drop a base64 face in here and
+    the masthead and headlines pick it up through --font-display.
+
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+*/
+
+:root {
+  --paper: #EDEAE7;
+  --paper-sunk: #E4E0DC;
+  --ink: #17110F;
+  --ink-soft: #544A45;
+  --ink-faint: #8A7F79;
+  --rule: #CBC4BE;
+  --accent: #8E1F2F;
+  --accent-wash: #8E1F2F1A;
+  --second: #1F5A5A;
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --font-quote: "Bodoni Moda","Didot","Hoefler Text",Georgia,serif;
+  --font-mono: "IBM Plex Mono","SFMono-Regular",Menlo,Consolas,monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #141110;
+    --paper-sunk: #1E1917;
+    --ink: #EDE7E3;
+    --ink-soft: #B7ADA7;
+    --ink-faint: #8C8279;
+    --rule: #342D29;
+    --accent: #D96076;
+    --accent-wash: #D9607622;
+    --second: #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #141110;
+  --paper-sunk: #1E1917;
+  --ink: #EDE7E3;
+  --ink-soft: #B7ADA7;
+  --ink-faint: #8C8279;
+  --rule: #342D29;
+  --accent: #D96076;
+  --accent-wash: #D9607622;
+  --second: #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0;
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(3.3rem, 13vw, 5.4rem);
+  line-height: .92;
+  letter-spacing: -.015em;
+  font-weight: 700;
+  margin: .3rem 0 .1rem;
+  text-transform: uppercase;
+}
+
+.masthead-line {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem 1.2rem;
+  align-items: baseline;
+  border-top: 2px solid var(--ink);
+  border-bottom: 1px solid var(--rule);
+  margin-top: 1rem;
+  padding-block: .55rem;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.masthead-line span:first-child { color: var(--accent); }
+
+/* ---------- tape ---------- */
+
+.tape {
+  background: var(--paper-sunk);
+  border: 1px solid var(--rule);
+  margin-top: 1.6rem;
+  padding: .85rem 1rem 1rem;
+}
+.tape h2 {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin: 0 0 .7rem;
+  font-weight: 500;
+}
+.tape-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.6rem, 1fr));
+  gap: .9rem 1.2rem;
+}
+.tick { min-width: 0; }
+.tick .k {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+.tick .v {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 19px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.01em;
+  margin-top: .12rem;
+}
+.tick .d {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-soft);
+}
+.dn { color: var(--accent); }
+.up { color: var(--second); }
+
+.tape-foot {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  margin: .85rem 0 0;
+  line-height: 1.5;
+}
+
+/* ---------- lede ---------- */
+
+.lede {
+  font-family: var(--font-quote);
+  font-style: italic;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.26;
+  margin: 2.2rem 0 1.1rem;
+  text-wrap: balance;
+}
+.standfirst { margin: 0 0 1.4rem; }
+.standfirst p { margin: 0 0 .9rem; }
+
+.sincebox {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-wash);
+  padding: 1rem 1.1rem .85rem;
+  margin: 1.8rem 0 2.4rem;
+}
+.sincebox h2 {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 .6rem;
+  font-weight: 600;
+}
+.sincebox ul { margin: 0; padding-left: 1.1rem; }
+.sincebox li { margin-bottom: .5rem; font-size: 17px; line-height: 1.55; }
+.sincebox li:last-child { margin-bottom: 0; }
+
+/* ---------- sections ---------- */
+
+.sec { margin-top: 3.2rem; }
+.sec-head {
+  display: flex;
+  align-items: baseline;
+  gap: .8rem;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: .4rem;
+  margin-bottom: 1.8rem;
+}
+.sec-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .1em;
+  color: var(--accent);
+  font-weight: 600;
+}
+.sec-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 6vw, 2.1rem);
+  font-weight: 700;
+  letter-spacing: -.01em;
+  margin: 0;
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+.item { margin-bottom: 2.5rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--second);
+  margin: 0 0 .35rem;
+  font-weight: 600;
+}
+.kicker.fu { color: var(--accent); }
+
+h3.hl {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 5.2vw, 1.72rem);
+  line-height: 1.16;
+  font-weight: 700;
+  letter-spacing: -.008em;
+  margin: 0 0 .7rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 .85rem; }
+.item p:last-child { margin-bottom: 0; }
+
+.srcline {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem !important;
+}
+.srcline a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
+.srcline a:hover { color: var(--accent); }
+a { color: var(--accent); }
+
+/* ---------- figures ---------- */
+
+figure {
+  margin: 1.6rem 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1.1rem;
+}
+figure.plain { border: 0; padding-block: 0; }
+.figtitle {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  margin: 0 0 .15rem;
+}
+.figsub {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin: 0 0 .9rem;
+}
+figcaption {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .8rem;
+}
+.svgbox { overflow-x: auto; }
+.svgbox svg { display: block; width: 100%; height: auto; max-width: 100%; }
+
+/* restatement table */
+.restate { overflow-x: auto; }
+table.rs {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  min-width: 19rem;
+}
+table.rs th {
+  text-align: left;
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  border-bottom: 1px solid var(--ink);
+  padding: 0 .5rem .4rem 0;
+  vertical-align: bottom;
+}
+table.rs td {
+  padding: .5rem .5rem .5rem 0;
+  border-bottom: 1px solid var(--rule);
+  vertical-align: middle;
+}
+table.rs tr:last-child td { border-bottom: 0; }
+table.rs .reg { color: var(--ink); white-space: nowrap; }
+.cell { display: block; position: relative; min-width: 4.4rem; }
+.cell .bar {
+  display: block;
+  height: 7px;
+  background: var(--second);
+  margin-bottom: .2rem;
+}
+.cell.a .bar { background: var(--accent); }
+.cell .num { display: block; font-weight: 600; }
+.cell.gone .num { color: var(--accent); font-weight: 600; }
+table.rs tr.tot td { font-weight: 600; border-top: 1px solid var(--ink); }
+
+/* pull quote */
+blockquote.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--second);
+  font-family: var(--font-quote);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.8vw, 1.55rem);
+  line-height: 1.3;
+}
+blockquote.pull cite {
+  display: block;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.2rem; border: 2px solid var(--ink); padding: 1.3rem 1.2rem 1.1rem; }
+.ahead h2 {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 5.6vw, 1.9rem);
+  text-transform: uppercase;
+  font-weight: 700;
+  margin: 0 0 1rem;
+  letter-spacing: -.005em;
+}
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 6.2rem 1fr;
+  gap: .2rem .9rem;
+  padding-block: .65rem;
+  border-top: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 0; padding-top: 0; }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+  padding-top: .28rem;
+}
+.ahead .what { font-size: 17px; line-height: 1.5; min-width: 0; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon p { margin: 0 0 .5rem; }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.62; }
+  .wrap { padding-block: 0 3rem; }
+  .eyebrow, .masthead-line, .tape h2, .tick .k, .tick .d, .tape-foot,
+  .kicker, .srcline, .figsub, figcaption, .sec-num, .colophon,
+  .ahead .when, blockquote.pull cite, table.rs th { font-size: 12.5px; }
+  .tick .v { font-size: 18px; }
+  table.rs td, table.rs { font-size: 13px; }
+  .sincebox li, .ahead .what { font-size: 17px; }
+  .tape-grid { grid-template-columns: repeat(auto-fit, minmax(7.4rem, 1fr)); }
+  .ahead li { grid-template-columns: 1fr; }
+  .ahead .when { padding-top: 0; }
+  h3.hl { font-size: 1.46rem; }
+  .sec-title { font-size: 1.6rem; }
+  .lede { font-size: 1.52rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <p class="eyebrow">Technology · Artificial intelligence · Markets</p>
+    <h1 class="wordmark">Signal</h1>
+    <div class="masthead-line">
+      <span>Edition of Monday 23 November 2026</span>
+      <span>Period covered: 16–23 November</span>
+      <span>Twice weekly</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <h2>The tape</h2>
+    <div class="tape-grid">
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">6,910.39</span><span class="d dn">−8.6% wk</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">22,617.73</span><span class="d dn">−10.0% wk</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">48,147.33</span><span class="d dn">−8.0% wk</span></div>
+      <div class="tick"><span class="k">VIX</span><span class="v">35.89</span><span class="d up">+26% Fri</span></div>
+      <div class="tick"><span class="k">US 10-year</span><span class="v">5.04%</span><span class="d">19 Nov, H.15</span></div>
+      <div class="tick"><span class="k">Fed funds, eff.</span><span class="v">3.88%</span><span class="d">unchanged</span></div>
+      <div class="tick"><span class="k">Nvidia</span><span class="v">$125.53</span><span class="d dn">−14.0% Fri</span></div>
+      <div class="tick"><span class="k">Anthropic</span><span class="v">$88.91</span><span class="d dn">−8.5% Fri</span></div>
+      <div class="tick"><span class="k">Brent</span><span class="v">$92.57</span><span class="d dn">−20% in Nov</span></div>
+      <div class="tick"><span class="k">Yen / dollar</span><span class="v">159.02</span><span class="d">23 Nov</span></div>
+      <div class="tick"><span class="k">Hormuz</span><span class="v">day 266</span><span class="d">still shut</span></div>
+      <div class="tick"><span class="k">DRAM 2027</span><span class="v">+40%</span><span class="d">KB forecast</span></div>
+    </div>
+    <p class="tape-foot">Equities and Nvidia at Friday 20 November's close. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release, latest column 19 November. Brent is Friday's settle.</p>
+  </section>
+
+  <p class="lede">For two years the AI boom has been priced on trust. Last week the market stopped extending it.</p>
+
+  <div class="standfirst">
+    <p>Nothing about the demand faltered. Nvidia sold $115.8bn of chips in three months, double a year earlier. Anthropic raised $79bn in the largest flotation ever held. The Nasdaq still fell 10 per cent in five days and gave back every gain it had made in 2026.</p>
+    <p>What changed was the quality of what investors were asked to believe. Nvidia's founder resigned over an affair with a woman American officials call a Chinese agent. The Securities and Exchange Commission began looking at how Nvidia books its sales. Half the systems that run American life fell over inside a fortnight, and the man in charge of US intelligence said to expect more. The money is still real. The confidence is not.</p>
+  </div>
+
+  <figure class="plain" aria-label="Illustration: the opening bell and three descending prices">
+    <div class="svgbox">
+      <svg viewBox="0 0 640 214" role="img" aria-labelledby="bellttl">
+        <title id="bellttl">A listing bell whose rings fall away: Anthropic at $111.50 on opening, $97.17 at Thursday's close, $88.91 on Friday</title>
+        <!-- bell -->
+        <path d="M104 150 C104 104 124 86 124 68 C124 56 136 48 150 48 C164 48 176 56 176 68 C176 86 196 104 196 150 Z"
+              fill="none" stroke="var(--accent)" stroke-width="3"/>
+        <line x1="96" y1="152" x2="204" y2="152" stroke="var(--accent)" stroke-width="3"/>
+        <circle cx="150" cy="168" r="9" fill="var(--accent)"/>
+        <line x1="150" y1="152" x2="150" y2="160" stroke="var(--accent)" stroke-width="3"/>
+        <line x1="150" y1="48" x2="150" y2="34" stroke="var(--accent)" stroke-width="3"/>
+        <circle cx="150" cy="30" r="5" fill="var(--accent)"/>
+        <!-- three rings, falling away -->
+        <path d="M232 46 C262 76 262 124 232 154" fill="none" stroke="var(--second)" stroke-width="3"/>
+        <path d="M300 72 C322 94 322 122 300 144" fill="none" stroke="var(--second)" stroke-width="3" opacity=".72"/>
+        <path d="M368 94 C382 106 382 116 368 128" fill="none" stroke="var(--second)" stroke-width="3" opacity=".46"/>
+        <text x="232" y="30" font-family="var(--font-mono)"><tspan font-size="17" font-weight="600" fill="var(--ink)">$111.50</tspan><tspan dx="10" font-size="13" fill="var(--ink-faint)">open, Thu</tspan></text>
+        <text x="300" y="58" font-family="var(--font-mono)"><tspan font-size="17" font-weight="600" fill="var(--ink)">$97.17</tspan><tspan dx="10" font-size="13" fill="var(--ink-faint)">close, Thu</tspan></text>
+        <text x="368" y="86" font-family="var(--font-mono)"><tspan font-size="17" font-weight="600" fill="var(--ink)">$88.91</tspan><tspan dx="10" font-size="13" fill="var(--ink-faint)">close, Fri</tspan></text>
+        <!-- issue price reference -->
+        <line x1="96" y1="202" x2="620" y2="202" stroke="var(--ink-faint)" stroke-width="2" stroke-dasharray="6 5"/>
+        <text x="96" y="194" font-family="var(--font-mono)" font-size="13" fill="var(--ink-soft)">issue price $83, after marketing at $70–78</text>
+      </svg>
+    </div>
+    <figcaption>Anthropic (ANT), Nasdaq. Issue price and range from the pricing; open, Thursday close and Friday close from the tape.</figcaption>
+  </figure>
+
+  <div class="sincebox">
+    <h2>Since last time</h2>
+    <ul>
+      <li>Britain raised Bank Rate to 4 per cent on 5 November, its first rise in three years, by eight votes to one. Catherine Mann wanted half a point.</li>
+      <li>American October prices arrived on 10 November with no annual rate at all. The statisticians never collected October 2025 during the shutdown, so there was nothing to compare against.</li>
+      <li>October payrolls came in at 165,000, against roughly 65,000 expected. Unemployment held at 4.1 per cent. Both readings pushed the Federal Reserve's December meeting back towards a rise.</li>
+      <li>Spain's Pablo Hernández de Cos is on track to take the European Central Bank from Christine Lagarde in February. France's Laurence Boone and Germany's Markus Brunnermeier take the other two seats.</li>
+      <li>Brent has lost about a fifth of its value this month. The Strait of Hormuz has now been closed for 266 days, and Iran's foreign minister said on Sunday it stays shut until its demands are met.</li>
+    </ul>
+  </div>
+
+  <!-- ============ SECTION 1 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2 class="sec-title">Five days, and the year gone</h2>
+    </div>
+
+    <article class="item">
+      <p class="kicker">Markets</p>
+      <h3 class="hl">The Nasdaq handed back a whole year in five sessions</h3>
+      <p>The Nasdaq Composite closed on Friday at 22,617.73. That was 5.28 per cent lower in a day and 10 per cent lower on the week, which wiped out every gain the index had made in 2026.</p>
+      <p>The S&amp;P 500 fell 8.6 per cent on the week and the Dow 8 per cent. For both, that was the worst week since April 2025. All three indexes are now in a correction, the term traders use for a fall of more than a tenth from a peak. The S&amp;P and Nasdaq peaked on 6 October, the Dow back on 5 August.</p>
+      <p>Friday was the seventh losing session in a row. The VIX, which measures what it costs to insure a portfolio against a fall, jumped 26 per cent to 35.89. That is its highest close since last year's tariff panic, when it went above 50.</p>
+      <p class="srcline">Sources: <a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-futures-plunge-131303598.html">Investopedia via Yahoo Finance</a> · <a href="https://www.foxbusiness.com/markets/wall-street-suffers-historic-losses-dow-sp-500-plunge-correction-territory">Fox Business</a>. Reuters and Yahoo put the Nasdaq's week level with April 2025; Fox called it the worst since March 2020.</p>
+    </article>
+
+    <figure>
+      <p class="figtitle">How far below the peak</p>
+      <p class="figsub">Close on Friday 20 November against each index's own record close</p>
+      <div class="svgbox">
+        <svg viewBox="0 0 640 200" role="img" aria-labelledby="ddttl">
+          <title id="ddttl">Dow 11 per cent below its 5 August high, S&amp;P 500 12 per cent and Nasdaq Composite 18 per cent below their 6 October highs</title>
+          <!-- zero rule -->
+          <line x1="600" y1="26" x2="600" y2="152" stroke="var(--ink)" stroke-width="2"/>
+          <text x="600" y="18" text-anchor="end" font-family="var(--font-mono)" font-size="13" fill="var(--ink-soft)">record close</text>
+          <!-- leaders + dots -->
+          <line x1="336" y1="48" x2="596" y2="48" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="2 4"/>
+          <circle cx="336" cy="48" r="8" fill="var(--second)"/>
+          <text x="0" y="43" font-family="var(--font-mono)" font-size="14" fill="var(--ink)">Dow</text>
+          <text x="0" y="60" font-family="var(--font-mono)" font-size="12" fill="var(--ink-faint)">high 5 Aug</text>
+          <text x="320" y="53" text-anchor="end" font-family="var(--font-mono)" font-size="16" font-weight="600" fill="var(--ink)">−11%</text>
+
+          <line x1="312" y1="90" x2="596" y2="90" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="2 4"/>
+          <circle cx="312" cy="90" r="8" fill="var(--second)"/>
+          <text x="0" y="85" font-family="var(--font-mono)" font-size="14" fill="var(--ink)">S&amp;P 500</text>
+          <text x="0" y="102" font-family="var(--font-mono)" font-size="12" fill="var(--ink-faint)">high 6 Oct</text>
+          <text x="296" y="95" text-anchor="end" font-family="var(--font-mono)" font-size="16" font-weight="600" fill="var(--ink)">−12%</text>
+
+          <line x1="168" y1="132" x2="596" y2="132" stroke="var(--rule)" stroke-width="1.5" stroke-dasharray="2 4"/>
+          <circle cx="168" cy="132" r="8" fill="var(--accent)"/>
+          <text x="0" y="127" font-family="var(--font-mono)" font-size="14" fill="var(--ink)">Nasdaq</text>
+          <text x="0" y="144" font-family="var(--font-mono)" font-size="12" fill="var(--ink-faint)">high 6 Oct</text>
+          <text x="152" y="137" text-anchor="end" font-family="var(--font-mono)" font-size="16" font-weight="600" fill="var(--ink)">−18%</text>
+
+          <!-- axis -->
+          <line x1="120" y1="166" x2="600" y2="166" stroke="var(--rule)" stroke-width="1.5"/>
+          <g font-family="var(--font-mono)" font-size="12" fill="var(--ink-faint)" text-anchor="middle">
+            <line x1="600" y1="166" x2="600" y2="172" stroke="var(--rule)" stroke-width="1.5"/><text x="600" y="190">0</text>
+            <line x1="480" y1="166" x2="480" y2="172" stroke="var(--rule)" stroke-width="1.5"/><text x="480" y="190">−5%</text>
+            <line x1="360" y1="166" x2="360" y2="172" stroke="var(--rule)" stroke-width="1.5"/><text x="360" y="190">−10%</text>
+            <line x1="240" y1="166" x2="240" y2="172" stroke="var(--rule)" stroke-width="1.5"/><text x="240" y="190">−15%</text>
+            <line x1="120" y1="166" x2="120" y2="172" stroke="var(--rule)" stroke-width="1.5"/><text x="120" y="190">−20%</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption>Two other falls are measured from different starting points and so sit outside this scale: Nvidia has lost about a third of its value in two weeks, and the Philadelphia semiconductor index is down almost 30 per cent from its recent peak.</figcaption>
+    </figure>
+
+    <article class="item">
+      <p class="kicker">Anthropic</p>
+      <h3 class="hl">The largest flotation in history, and then straight down</h3>
+      <p>Anthropic priced its shares at $83 on Wednesday night, above the $70 to $78 it had advertised. It sold 980 million of them and took in about $79bn. No company has ever raised more in a flotation; SpaceX's $75bn in June held the record until Thursday.</p>
+      <p>The stock opened at $111.50 and closed its first day at $97.17. On Friday it fell 8.5 per cent to $88.91. That is six dollars above the price institutions paid two days earlier.</p>
+      <p>The prospectus explains both the appetite and the nerves. Anthropic took $33.2bn of revenue in the nine months to September, against about $2.5bn in the same months of 2025. It has also promised to spend roughly $900bn out to 2045, including at least $110bn with Amazon's cloud and $121.3bn with Google's. The headline net loss of $104bn is mostly bookkeeping: $94.3bn of it is a paper charge on convertible notes, which grows larger the more the company itself is worth. Take that out and the nine-month operating loss was $1.26bn.</p>
+      <p>The filing also warns, in the risk section, that advanced models may pose catastrophic or existential risks to humanity. That is an unusual thing to tell new shareholders. Seven founders kept 50.1 per cent of the votes through a special share class, so they will be the ones deciding what to do about it.</p>
+      <p class="srcline">Sources: <a href="https://fortune.com/2026/11/19/anthropic-ipo-first-day-trading-nasdaq-record-valuation/">Fortune</a> · <a href="https://finance.yahoo.com/technology/live/anthropic-ipo-live-company-said-to-price-stock-at-83-begin-trading-thursday-212656452.html">Yahoo Finance</a> · <a href="https://www.wsws.org/en/articles/2026/11/21/qnyf-n21.html">prospectus coverage</a>. Reported market value at Thursday's close ranges from $1.27tn to $1.8tn depending on the share count used, so we have left it out.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Nvidia</p>
+      <h3 class="hl">Nvidia's best quarter ever did not save it</h3>
+      <p>Nvidia reported on 17 November and the figures were enormous. Revenue of $115.8bn for the quarter, up 103 per cent on a year earlier. Colette Kress, the interim chief executive, guided to about $130bn for the next three months and said the full year would beat expectations. She also said Nvidia will stop selling its H200 chips in China.</p>
+      <p>The shares then fell 14 per cent on Friday to $125.53, closing a seventh straight losing week. Nvidia has shed about a third of its value in a fortnight and dropped to the fourth most valuable company in America.</p>
+      <p>Demand was never what investors doubted.</p>
+      <p class="srcline">Sources: <a href="https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">TechCrunch</a> · <a href="https://www.forbes.com/sites/fionariley/2026/11/20/sec-is-investigating-nvidias-accounting-practices-according-to-report/">Forbes</a>. One account put Friday's fall at "more than 10 per cent" rather than 14; the quoted close and change come from the tape.</p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 2 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2 class="sec-title">Who signs for it</h2>
+    </div>
+
+    <article class="item">
+      <p class="kicker">Nvidia · succession</p>
+      <h3 class="hl">Nvidia's founder resigned, and nobody has replaced him</h3>
+      <p>Jensen Huang built Nvidia over 33 years. He left it in four days.</p>
+      <p>On 8 November he wrote to staff admitting he had been unfaithful to his wife. "There is no excuse for what I did," he said. The board backed him and opened an investigation into reports that Chinese intelligence had targeted him. By the night of 11 November it had accepted his resignation instead. The announcement came the following morning.</p>
+      <p>American officials believe the woman involved, Alice Huang — no relation — worked for the Chinese government. She was an executive at Megaspeed, a Singapore company that bought about $4.8bn of Nvidia chips over two years and is under federal investigation for sending them on to China. The board says it has no reason to think national security was compromised. No evidence has emerged that Huang knowingly helped Beijing.</p>
+      <p>Colette Kress, chief financial officer since 2013, is now running the company while keeping her old job. There is no permanent successor and no plan: the board said it had made no succession arrangements and would look both inside and outside. Reuters has heard Arm's Rene Haas, AMD's Lisa Su and Micron's Sanjay Mehrotra floated. President Trump posted that Tim Cook should get it.</p>
+      <p>Huang will answer questions from three House committees in closed session before Thanksgiving. On 17 November he said he would be honoured to return if the board thought it right. The chairman said the board is not considering it.</p>
+      <p class="srcline">Sources: <a href="https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress">Al Jazeera</a> · <a href="https://news.northeastern.edu/2026/11/12/jensen-huang-resigns-nvidia-successor/">Northeastern Global News</a> · <a href="https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/">TechCrunch</a>. Accounts differ on whether the board acted on Wednesday night or Thursday morning.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Regulation</p>
+      <h3 class="hl">A country vanished from Nvidia's accounts, and the SEC noticed</h3>
+      <p>Reuters reported on Friday that the Securities and Exchange Commission is examining Nvidia's accounting. Two people briefed on the matter said enforcement staff are looking at potential accounting problems. Nobody has established which practices. The SEC declined to comment and Nvidia did not respond.</p>
+      <p>One change in the filings shows the sort of thing an investigator might ask about. Nvidia used to report its revenue by the address it sent the bill to. Last year it switched to reporting by where the customer keeps its head office.</p>
+      <p>Take the quarter that ended on 27 October 2024. As first filed, $14.8bn of sales went to American addresses, $7.7bn to Singapore and $5.4bn to China and Hong Kong. Refiled a year later on the new basis, the same $35.1bn quarter shows $19.6bn American and $8.1bn Chinese. Singapore is simply gone. The American share of that quarter rose from 42 per cent to 56 per cent without a single chip moving.</p>
+      <p>Nvidia's explanation is that customers often pay through a central office, so head office gives shareholders a truer picture of who is buying. That is a reasonable argument. It is also exactly the sort of argument the SEC exists to test.</p>
+
+      <figure>
+        <p class="figtitle">The same quarter, filed twice</p>
+        <p class="figsub">Nvidia revenue by region, three months to 27 October 2024, $bn</p>
+        <div class="restate">
+          <table class="rs">
+            <thead>
+              <tr>
+                <th scope="col">Region</th>
+                <th scope="col">As first filed<br>by billing address</th>
+                <th scope="col">Refiled a year later<br>by head office</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="reg">United States</td>
+                <td><span class="cell"><span class="bar" style="width:76%"></span><span class="num">14.8</span></span></td>
+                <td><span class="cell a"><span class="bar" style="width:100%"></span><span class="num">19.6</span></span></td>
+              </tr>
+              <tr>
+                <td class="reg">Singapore</td>
+                <td><span class="cell"><span class="bar" style="width:39%"></span><span class="num">7.7</span></span></td>
+                <td><span class="cell gone"><span class="num">not shown</span></span></td>
+              </tr>
+              <tr>
+                <td class="reg">China &amp; Hong Kong</td>
+                <td><span class="cell"><span class="bar" style="width:28%"></span><span class="num">5.4</span></span></td>
+                <td><span class="cell a"><span class="bar" style="width:41%"></span><span class="num">8.1</span></span></td>
+              </tr>
+              <tr>
+                <td class="reg">Everywhere else</td>
+                <td><span class="cell"><span class="bar" style="width:37%"></span><span class="num">7.2</span></span></td>
+                <td><span class="cell a"><span class="bar" style="width:38%"></span><span class="num">7.4</span></span></td>
+              </tr>
+              <tr class="tot">
+                <td class="reg">Total</td>
+                <td><span class="cell"><span class="num">35.1</span></span></td>
+                <td><span class="cell"><span class="num">35.1</span></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <figcaption>Bars are scaled to the largest figure, $19.6bn. The three named regions are as reported; "everywhere else" is the balance to the total, worked out here. Teal is the original filing, oxblood the refiling.</figcaption>
+      </figure>
+      <p class="srcline">Sources: <a href="https://www.forbes.com/sites/fionariley/2026/11/20/sec-is-investigating-nvidias-accounting-practices-according-to-report/">Forbes</a> · <a href="https://dailycaller.com/2026/11/20/sec-reportedly-probing-nvidias-accounting-its-filings-show-how-77-billion-in-singapore-sales-dropped-out-of-view/">Daily Caller News Foundation review of the filings</a>, both on Reuters. One of those headlines says $77bn of Singapore sales; its own text says $7.7bn for the quarter, which is the figure that fits the $35.1bn total, so we have used it.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Policy · India</p>
+      <h3 class="hl">Trump wants to tax data centres built abroad. India has $160bn of them coming.</h3>
+      <p>Trump told reporters at the White House on 20 November that American companies would pay for building data centres overseas. "We're not going to allow companies to build data centres in other countries," he said. "If they do that, they can. But we're going to put a tremendous tax on them."</p>
+      <p>There is no rate, no bill and no mechanism. He admitted he had not told his own officials. He named Finland as his example.</p>
+      <p>The threat still points somewhere specific. Google has committed $15bn over five years to an AI campus at Visakhapatnam, on India's east coast. Amazon has promised more than $21bn for Indian cloud and AI capacity by 2030. India's own ministry counted nearly $70bn of data-centre building underway in September and another $90bn announced. Installed capacity has gone from 375 megawatts in 2020 to 1.57 gigawatts in August, with about 8 gigawatts planned by 2030. Australia is in the same position, having been promised $25bn by Microsoft in April and $20bn by Amazon in June.</p>
+      <p>Nobody in Delhi, Canberra or at any of the companies had a word to say.</p>
+      <p class="srcline">Sources: <a href="https://www.abc.net.au/news/2026-11-21/trump-vows-tax-companies-building-data-centres-overseas/107412162">ABC News (Australia)</a> · <a href="https://www.outlookindia.com/international/donald-trump-tremendous-tax-ai-data-centres-overseas-india-160-billion-investment-google-amazon-microsoft">Outlook Business</a>. The two reports quote his wording slightly differently.</p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 3 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2 class="sec-title">The week things stopped working</h2>
+    </div>
+
+    <article class="item">
+      <p class="kicker">Outages</p>
+      <h3 class="hl">Six American institutions failed in a fortnight, and the spy chief says expect more</h3>
+      <p>United Airlines lost its systems and stopped flying. JPMorgan Chase customers could not reach their accounts. Microsoft's email went down. The Federal Aviation Administration had a failure that halted air travel across the country. Apple had an outage. The National Security Agency's own network was briefly disrupted. All of that happened inside a fortnight in the middle of November.</p>
+      <p>Jay Clayton, the director of national intelligence, appeared on American television on Sunday and said none of it was coordinated and none of it was the work of a foreign state. He blamed upgrades to ageing systems, and said the upgrades are not finished.</p>
+      <blockquote class="pull">
+        “And as part of that ongoing upgrade, we are going to have glitches, gaps, interruptions in service. That is going to happen.”
+        <cite>Jay Clayton, Director of National Intelligence, 22 November</cite>
+      </blockquote>
+      <p>He would not discuss separate reports of cyberattacks on the FBI and the Department of Agriculture, saying investigators would answer in due course. Trump said the failures were the companies' own upgrades and that everything was fine. Sean Cairncross, the national cyber director, is leaving his job. Nobody has been named to replace him.</p>
+      <p>Clayton's explanation is probably true and also not reassuring. A system you cannot modernise without breaking is a system you cannot defend either.</p>
+      <p class="srcline">Sources: <a href="https://www.timeslive.co.za/news/world/2026-11-22-us-intelligence-chief-predicts-more-tech-outages-as-systems-undergo-upgrades/">Reuters, via TimesLIVE</a> · <a href="https://www.hbs.net/cybersecurity-weekly/this-week-in-cybersecurity-november-20-2026">weekly security roundup</a>, citing Axios on Cairncross.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Security</p>
+      <h3 class="hl">A hole in VMware stood open for ten weeks, and the patch costs extra</h3>
+      <p>Broadcom fixed a flaw in VMware vCenter on 19 November. The bug, CVE-2026-123890, scores 9.8 out of 10: someone who has never logged in can take over a live session.</p>
+      <p>Google's threat intelligence group and Mandiant say a China-linked crew they call Armory Castle has been exploiting it since early September. The intruders arrived through a second unpatched flaw in BeyondTrust's remote support tool, then planted their own SSH keys on the ESXi hosts underneath. Those hosts are the physical machines a company's entire data centre runs on top of, and vCenter is the console used to manage them. Control of vCenter is control of everything.</p>
+      <p>Customers still on vCenter 7.0 cannot have the fix unless they buy an extended support contract. That is a decision about who gets to be safe, taken by a supplier rather than an attacker.</p>
+      <p class="srcline">Source: <a href="https://www.hbs.net/cybersecurity-weekly/this-week-in-cybersecurity-november-20-2026">weekly security roundup</a>, citing Google Threat Intelligence Group and Mandiant.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker">Security</p>
+      <h3 class="hl">JPMorgan, Visa and Mastercard turned up on a leak site</h3>
+      <p>An extortion group calling itself N0n listed all three on 16 November. None of them paid. Reuters found more than 16,000 JPMorgan customer email addresses in the dump, some with phone numbers and postcodes. No card numbers have appeared.</p>
+      <p>Visa traced its part to a supplier in the Asia-Pacific region. Mastercard said a limited number of addresses leaked from a single benefits programme. N0n claims about 200 victims in total, which is a claim rather than a count.</p>
+      <p>None of this lets anyone spend your money. It does let someone write to you convincingly, pretending to be your bank, four days before your bank's systems went down and nobody could log in to check. That is how the next theft usually starts.</p>
+      <p class="srcline">Source: <a href="https://www.hbs.net/cybersecurity-weekly/this-week-in-cybersecurity-november-20-2026">weekly security roundup</a>, citing Reuters.</p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 4 ============ -->
+  <section class="sec">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2 class="sec-title">The bill lands somewhere else</h2>
+    </div>
+
+    <article class="item">
+      <p class="kicker">Supply chains</p>
+      <h3 class="hl">Google wants to buy its own memory, and Broadcom pays for it</h3>
+      <p>Chosun Biz reported on 18 November that Google is moving to buy high-bandwidth memory directly. Until now Broadcom has done the whole job for Google's Tensor processors: designing the chip, packaging it, and sourcing the memory that sits beside it.</p>
+      <p>Memory bought through a middleman carries the middleman's margin. Bernstein reckons buying it direct could save Google around $50bn over the life of the chips. Google has also started designing with MediaTek rather than relying on Broadcom alone.</p>
+      <p>The memory makers can see what is coming. SK hynix has offered to build custom memory for future Google processors. Samsung is trying to keep its place through Broadcom. Shortages still favour all three sellers — Samsung, SK hynix and Micron — but some long-term contracts already carry price ceilings. That is where the advantage starts to move, and it moves towards the buyer with the biggest cloud bill in the world.</p>
+      <p class="srcline">Sources: <a href="https://www.trendforce.com/news/2026/11/18/news-google-reportedly-eyes-direct-hbm-purchases-for-tpus-reducing-broadcom-related-costs/">TrendForce</a>, citing Chosun Biz and the Korea Herald. Bernstein's $50bn figure is reported without a stated period.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker fu">Follow-up</p>
+      <h3 class="hl">Memory sellers are planning another forty per cent</h3>
+      <p>On <a href="https://markfaizi.dev/signal/2026-11-05">5 November</a> we reported memory costs reaching the phone makers. They are not going to stop there.</p>
+      <p>KB Securities told clients on 20 November that Samsung and SK hynix will charge 40 per cent more for DRAM next year on contract prices, and 30 per cent more for NAND flash. The arithmetic behind that is plain. KB expects demand to grow 25 per cent in 2027 against supply growth of 18 per cent. Server memory demand alone should rise 56 per cent.</p>
+      <p>On those numbers, big customers get only about 70 per cent of the chips they ask for. Someone has to do without, and it will be whoever is building the cheap phones.</p>
+      <p>Spot prices have actually eased — DRAM down 5 per cent over the past month, NAND down 20 — while contract prices kept rising. The gap between the two is now more than 20 per cent. Spot is what you pay to buy a chip today. Contract is what you agreed to pay for the year. The phone and laptop makers signed contracts.</p>
+
+      <figure>
+        <p class="figtitle">Short by three chips in ten</p>
+        <p class="figsub">Share of requested DRAM volumes KB Securities expects major customers to receive in 2027</p>
+        <div class="svgbox">
+          <svg viewBox="0 0 640 200" role="img" aria-labelledby="gaugettl">
+            <title id="gaugettl">Major DRAM customers are expected to receive about 70 per cent of the volumes they ask for in 2027</title>
+            <path d="M50 160 A110 110 0 0 1 270 160" fill="none" stroke="var(--rule)" stroke-width="22" stroke-linecap="butt"/>
+            <path d="M50 160 A110 110 0 0 1 224.7 71" fill="none" stroke="var(--accent)" stroke-width="22" stroke-linecap="butt"/>
+            <text x="160" y="140" text-anchor="middle" font-family="var(--font-mono)" font-size="46" font-weight="600" fill="var(--ink)">70%</text>
+            <text x="160" y="186" text-anchor="middle" font-family="var(--font-mono)" font-size="13" fill="var(--ink-faint)">of volumes requested</text>
+            <!-- side figures -->
+            <line x1="340" y1="34" x2="340" y2="180" stroke="var(--rule)" stroke-width="1.5"/>
+            <text x="368" y="56" font-family="var(--font-mono)" font-size="13" fill="var(--ink-faint)">2027 CONTRACT PRICE, DRAM</text>
+            <text x="368" y="88" font-family="var(--font-mono)" font-size="30" font-weight="600" fill="var(--accent)">+40%</text>
+            <text x="368" y="130" font-family="var(--font-mono)" font-size="13" fill="var(--ink-faint)">2027 CONTRACT PRICE, NAND</text>
+            <text x="368" y="162" font-family="var(--font-mono)" font-size="30" font-weight="600" fill="var(--second)">+30%</text>
+          </svg>
+        </div>
+        <figcaption>KB Securities forecast published 20 November. Demand growth of 25 per cent against supply growth of 18 per cent is what leaves the gap.</figcaption>
+      </figure>
+      <p class="srcline">Source: <a href="https://en.sedaily.com/market/2026/11/20/kb-securities-sees-dram-contract-prices-jumping-40-percent">Seoul Economic Daily</a>. The English text is machine-translated from Korean.</p>
+    </article>
+
+    <article class="item">
+      <p class="kicker fu">Follow-up</p>
+      <h3 class="hl">Diesel has never cost more in Britain</h3>
+      <p>On <a href="https://markfaizi.dev/signal/2026-10-22">22 October</a> we wrote that a tank of petrol was setting Britain's interest rate. It still is.</p>
+      <p>British consumer prices rose 3.6 per cent in the year to October, up from 3.5 per cent and the highest in twelve months. Motor fuel costs 33.2 per cent more than a year ago, the fastest rise since July 2022. Diesel has reached a record price and petrol its dearest since August 2022. Transport added more to the headline rate than any other category.</p>
+      <p>Everything else behaved. Core inflation held at 2.8 per cent and services at 3.7 per cent. Food fell to 0.9 per cent, its lowest since September 2021. Both headline and core came in a tenth of a point below the Bank of England's own forecast.</p>
+      <p>The Bank had already moved, raising Bank Rate to 4 per cent on 5 November by eight votes to one. Its own projections have inflation near 4.5 per cent in the first quarter of 2027 and around 5 per cent by the middle of next year. Deutsche Bank's Sanjay Raja called October "some breathing space" and then said the worst is yet to come. The Bank decides again on 17 December.</p>
+      <p class="srcline">Sources: <a href="https://www.euronews.com/2026/11/18/uk-inflation-rises-to-36-as-petrol-and-diesel-prices-climb">Euronews</a> · <a href="https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-summary-and-minutes/2026/monetary-policy-summary-and-minutes-november-2026.pdf">Bank of England minutes, November 2026</a>.</p>
+    </article>
+  </section>
+
+  <!-- ============ WEEK AHEAD ============ -->
+  <section class="ahead" aria-label="The week ahead">
+    <h2>The week ahead</h2>
+    <ol>
+      <li><span class="when">Mon–Wed</span><span class="what">Jensen Huang answers three House committees in closed session. He agreed to do it before Thanksgiving, which falls on Thursday.</span></li>
+      <li><span class="when">Thu 26 Nov</span><span class="what">American markets close for Thanksgiving; Friday is a half session. Anthropic's first full week as a public company ends in the thinnest trading of the year.</span></li>
+      <li><span class="when">Wed 2 Dec</span><span class="what">Federal deadline to patch the LiteLLM flaw that turns a limited inference key into an administrator's.</span></li>
+      <li><span class="when">Fri 4 Dec</span><span class="what">American November payrolls, after October's 165,000 surprise.</span></li>
+      <li><span class="when">Wed 9 Dec</span><span class="what">The Federal Reserve decides. November consumer prices arrive the following morning, so the vote comes first and the evidence second.</span></li>
+      <li><span class="when">Thu 17 Dec</span><span class="what">The Bank of England decides, with inflation at a twelve-month high and its own forecast pointing at 5 per cent.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p>Signal · compiled Monday 23 November 2026 · covering 16–23 November. Written from primary sources and original reporting where available; market anchors from the Federal Reserve's H.15 release and wire reports. Where two credible accounts disagree, both are given.</p>
+    <p>Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-11-23", "title": "Signal — 23 November", "lede": "For two years the AI boom has been priced on trust. Last week the market stopped extending it.", "lead_theme": "ai-money", "sections": ["Five days, and the year gone", "Who signs for it", "The week things stopped working", "The bill lands somewhere else"], "items": [{"slug": "ai-selloff-correction", "theme": "ai-money", "kind": "new", "headline": "The Nasdaq handed back a whole year in five sessions", "gist": "Nasdaq closed Fri 20 Nov at 22,617.73, -5.28% on the day and -10% on the week, erasing all 2026 gains; S&P 500 6,910.39 -3.70%/-8.6% wk, Dow 48,147.33 -1.93%/-8.0% wk, worst weeks for both since April 2025; all three in correction, Nasdaq -18% and S&P -12% from their 6 Oct highs, Dow -11% from 5 Aug; seventh straight losing session; VIX +26% to 35.89, highest close since April 2025. Fox called the Nasdaq week the worst since March 2020 while Reuters/Yahoo put it level with April 2025."}, {"slug": "anthropic-ipo", "theme": "ai-money", "kind": "new", "headline": "The largest flotation in history, and then straight down", "gist": "Priced at $83 on Wed 18 Nov above a $70-78 range, 980m shares, about $79bn raised (the largest ever, beating SpaceX's $75bn in June); Nasdaq ticker ANT; opened $111.50 Thu 19 Nov, closed $97.17, then -8.50% to $88.91 on Fri 20 Nov. Nine-month revenue to 30 Sept $33.2bn against about $2.5bn a year earlier; operating loss $1.26bn; headline net loss $104bn of which $94.3bn is a non-cash convertible-note fair-value charge; commitments about $900bn to 2045 including at least $110bn to AWS and $121.3bn to Google Cloud; seven founders hold 50.1% of votes via a Class F share; prospectus warns of catastrophic or existential risk. Reported market value at the first close ranges $1.27tn-$1.8tn depending on share count, so the edition omitted it."}, {"slug": "nvidia-q3-fy27", "theme": "ai-money", "kind": "new", "headline": "Nvidia's best quarter ever did not save it", "gist": "Reported 17 Nov: revenue $115.8bn, +103% year on year, guidance about $130bn for the next quarter, full year said to beat expectations; interim CEO Colette Kress said Nvidia will no longer sell H200 chips in China. Shares still fell 14.01% on Fri 20 Nov to $125.53, a seventh straight losing week, about a third of the value gone in a fortnight, and Nvidia slipped to fourth most valuable US company."}, {"slug": "nvidia-huang-exit", "theme": "deals-corporate", "kind": "new", "headline": "Nvidia's founder resigned, and nobody has replaced him", "gist": "Huang wrote to staff 8 Nov admitting infidelity ('There is no excuse for what I did'); board backed him and opened an investigation into reports Chinese intelligence had targeted him, then accepted his resignation on the night of 11 Nov, announced 12 Nov, ending 33 years. US officials believe Alice Huang (no relation), a Megaspeed executive, worked for the Chinese government; Megaspeed bought about $4.8bn of Nvidia chips over two years and faces a federal diversion probe. Board says no reason to believe national security was compromised and had no prearranged succession. CFO Colette Kress (since 2013) is interim CEO while keeping the CFO job; chair Harvey Jones; names floated include Rene Haas, Lisa Su, Sanjay Mehrotra, with Trump posting for Tim Cook. Huang to testify to three House committees in closed session before Thanksgiving (26 Nov); he said 17 Nov he would be honoured to return, the chair said the board is not considering it. Sources differ on Wednesday night versus Thursday morning."}, {"slug": "nvidia-sec-accounting", "theme": "ai-regulation", "kind": "new", "headline": "A country vanished from Nvidia's accounts, and the SEC noticed", "gist": "Reuters reported Fri 20 Nov that SEC enforcement staff are examining potential accounting issues at Nvidia; which practices is not established; SEC declined to comment, Nvidia did not respond; first reported Tue 17 Nov. Nvidia switched geographic revenue reporting from billing address to customer headquarters last year. Quarter to 27 Oct 2024 as first filed: US $14.8bn, Singapore $7.7bn, China and Hong Kong $5.4bn of a $35.1bn total; refiled a year later: US $19.6bn, China and HK $8.1bn, Singapore absent, same $35.1bn total, US share up from 42% to 56%. Nvidia says customers pay through a central office so headquarters is truer. One headline said $77bn of Singapore sales; its own text said $7.7bn for the quarter, which fits the total."}, {"slug": "trump-datacentre-tax", "theme": "ai-infrastructure", "kind": "new", "headline": "Trump wants to tax data centres built abroad. India has $160bn of them coming.", "gist": "At a White House news conference on 20 Nov Trump said 'We're not going to allow companies to build data centres in other countries... we're going to put a tremendous tax on them.' No rate, bill or mechanism; he admitted he had not told his own officials; he cited Finland, not India. Google has committed $15bn over five years to an AI hub at Visakhapatnam, Amazon more than $21bn for Indian cloud and AI by 2030; India's ministry counted nearly $70bn underway in September plus $90bn announced; installed capacity 375MW in 2020 to 1.57GW in August, about 8GW planned by 2030. Australia was promised $25bn by Microsoft in April and $20bn by Amazon in June. No reaction from Delhi, Canberra or the companies. The two reports quote his wording differently."}, {"slug": "us-tech-outages", "theme": "security-breaches", "kind": "new", "headline": "Six American institutions failed in a fortnight, and the spy chief says expect more", "gist": "Mid-November outages hit United Airlines (flights stopped), JPMorgan Chase, Microsoft email, the FAA (nationwide halt to air travel), Apple, and briefly the NSA's own network. Director of National Intelligence Jay Clayton said on US television Sun 22 Nov that none was coordinated or state-sponsored, blaming upgrades to ageing systems: 'as part of that ongoing upgrade, we are going to have glitches, gaps, interruptions in service. That is going to happen.' He would not discuss reported cyberattacks on the FBI and the Department of Agriculture. Trump said the failures were companies' own upgrades and all was fine. National Cyber Director Sean Cairncross is stepping down (Axios, 19 Nov) with no successor named."}, {"slug": "vmware-vcenter-zeroday", "theme": "security-breaches", "kind": "new", "headline": "A hole in VMware stood open for ten weeks, and the patch costs extra", "gist": "Broadcom patched VMware vCenter CVE-2026-123890 on 19 Nov, CVSS 9.8, unauthenticated session takeover. Google Threat Intelligence Group and Mandiant attribute exploitation since early September to China-nexus Armory Castle (formerly UNC5221), which entered via a separate BeyondTrust Remote Support zero-day and planted SSH keys on ESXi hosts. vCenter 7.0 customers can only get the fix under a paid extended support contract."}, {"slug": "card-brand-leak", "theme": "security-breaches", "kind": "new", "headline": "JPMorgan, Visa and Mastercard turned up on a leak site", "gist": "The N0n extortion group listed all three on its leak site on 16 Nov; none paid. Reuters found more than 16,000 JPMorgan customer email addresses, some with phone numbers and postcodes; no card numbers so far. Visa traced its part to an Asia-Pacific provider; Mastercard said a limited number of emails leaked from one benefits programme. N0n claims about 200 victims, a claim rather than a count."}, {"slug": "google-hbm-direct", "theme": "ai-infrastructure", "kind": "new", "headline": "Google wants to buy its own memory, and Broadcom pays for it", "gist": "Chosun Biz reported 18 Nov that Google is moving to buy HBM directly rather than through Broadcom, which has handled TPU design, packaging and memory procurement as a bundle; Bernstein estimates about $50bn of savings over the product lifecycle, with no period stated. Google is also designing with MediaTek. SK hynix has proposed jointly developing custom HBM for future TPUs; Samsung is seeking a route through Broadcom. Shortages and existing contracts still favour Samsung, SK hynix and Micron, but some long-term contracts already carry price ceilings."}, {"slug": "memory-price-squeeze", "theme": "consumer-tech", "kind": "followup", "headline": "Memory sellers are planning another forty per cent", "gist": "Follow-up to 5 Nov. KB Securities told clients on 20 Nov that Samsung and SK hynix contract prices will rise 40% for DRAM and 30% for NAND in 2027. It expects 2027 DRAM demand growth of 25% against supply growth of 18%, server DRAM demand up 56%, and major customers receiving only about 70% of the volumes they need. Spot prices eased over the past month (DRAM -5%, NAND -20%) while contract prices kept rising; the spot-contract gap is now more than 20%. English text machine-translated from Korean."}, {"slug": "uk-inflation", "theme": "global-economy", "kind": "followup", "headline": "Diesel has never cost more in Britain", "gist": "Follow-up to 22 Oct. UK CPI rose 3.6% in the year to October (from 3.5%), a twelve-month high, released 18 Nov. Motor fuel +33.2% year on year, fastest since July 2022; diesel at a record, petrol dearest since August 2022; transport the largest contributor, 7.5% from 6.6%. Core held at 2.8%, services at 3.7%, food eased to 0.9%, lowest since September 2021; monthly CPI +0.5%. Headline and core both 0.1pp below the Bank's forecast. The Bank raised Bank Rate to 4% on 5 Nov by 8-1 (Mann wanted 0.5pp), and projects CPI around 4.5% in 2027 Q1 and around 5% by mid-2027. Deutsche Bank's Sanjay Raja called it 'some breathing space' but said the worst is yet to come. Next decision 17 Dec."}], "visuals": ["lede illustration, inline SVG: a listing bell with three rings falling away to the right, direct-labelled with Anthropic's $111.50 open, $97.17 first close and $88.91 second-day close, against a dashed grey rule marking the $83 issue price", "dot plot, three dots on one horizontal percentage axis with dotted leaders running back to a vertical 'record close' rule: distance below peak for the Dow (-11%), S&P 500 (-12%) and Nasdaq (-18%), each labelled with its peak date", "shaded table, Nvidia revenue by region for the same quarter filed twice, in-cell proportional bars scaled to the largest figure, teal for the original filing and oxblood for the refiling, Singapore's refiled cell marked 'not shown'", "semicircular arc gauge filled to 70 per cent for the share of requested DRAM volumes customers are expected to receive in 2027, with +40% DRAM and +30% NAND contract-price forecasts as large mono figures beside it"], "watch": [{"text": "Jensen Huang answers three House committees in closed session, agreed for before Thanksgiving", "due": "2026-11-25"}, {"text": "American markets close for Thanksgiving and trade a half session on Friday, ending Anthropic's first full week as a public company", "due": "2026-11-26"}, {"text": "Federal deadline to patch the LiteLLM flaw that turns a limited inference key into an administrator's", "due": "2026-12-02"}, {"text": "American November payrolls, after October's 165,000 surprise", "due": "2026-12-04"}, {"text": "The Federal Reserve decides, with November consumer prices arriving the following morning", "due": "2026-12-09"}, {"text": "The Bank of England decides, with inflation at a twelve-month high and its own forecast pointing at 5 per cent", "due": "2026-12-17"}], "threads_open": [{"slug": "nvidia-huang-exit", "question": "What does Huang tell the three House committees, is a transcript released, does Nvidia name a permanent chief executive or confirm Kress, and does any investigation establish that national security was affected?", "next_check": "2026-12-03"}, {"slug": "nvidia-sec-accounting", "question": "Does the SEC confirm or widen its inquiry, does it concern the switch from billing address to customer headquarters, and does Nvidia restate or add disclosure about where its chips end up?", "next_check": "2026-12-14"}, {"slug": "anthropic-ipo", "question": "Does ANT hold above the $83 issue price, when does the lock-up expire and when does Anthropic first report as a public company, and do the $900bn of cloud commitments get restructured?", "next_check": "2026-12-17"}, {"slug": "ai-selloff-correction", "question": "Does the correction deepen into a bear market, does the Nasdaq reclaim its 2026 gains, and does the VIX fall back below 25?", "next_check": "2026-12-07"}, {"slug": "us-tech-outages", "question": "Are the reported cyberattacks on the FBI and the Department of Agriculture confirmed as attacks, does another major outage follow Clayton's warning, and who replaces Sean Cairncross as national cyber director?", "next_check": "2026-12-07"}, {"slug": "trump-datacentre-tax", "question": "Does any rate, bill or executive action follow the threat, do Google, Amazon or Microsoft pause overseas data-centre commitments, and does India or Australia respond?", "next_check": "2026-12-14"}, {"slug": "google-hbm-direct", "question": "Does Google confirm direct HBM purchasing, which memory maker wins the custom TPU memory, and does Broadcom guide down on the lost bundle?", "next_check": "2027-01-11"}, {"slug": "memory-price-squeeze", "question": "Do 2027 DRAM contract prices actually settle near KB's 40 per cent, does the spot-contract gap close, and do low- and mid-range phone shipments fall far enough to show in Arm's royalties?", "next_check": "2027-01-18"}, {"slug": "uk-inflation", "question": "Does the Bank of England raise again on 17 December, does November CPI pass 3.6 per cent, and does fuel stay the largest contributor?", "next_check": "2026-12-17"}, {"slug": "oil-hormuz", "question": "Do US-Iran talks on reopening the strait actually start, does Washington lift the naval blockade, and does Brent hold near $90 or fall further after a fifth came off in November?", "next_check": "2026-12-07"}, {"slug": "fed-rates", "question": "Does the Fed raise on 9 December after 165,000 October payrolls, do Cook and Hammack dissent again, and does the 10-year yield stay above 5 per cent?", "next_check": "2026-12-09"}, {"slug": "china-ai-export-controls", "question": "After comments closed on 15 November, what does the final catalogue prohibit, do the reported compute and parameter thresholds survive, and does the open-source carve-out hold?", "next_check": "2026-12-10"}, {"slug": "intel-fab28", "question": "Did Fab 28 in Kiryat Gat restart on schedule, did the first-quarter hit stay near $300m, and does the PC correction deepen beyond the guided 20 per cent fall?", "next_check": "2026-12-03"}, {"slug": "oracle-funding-cap", "question": "Does Oracle stick to its $20bn funding cap, and do its five-year credit default swaps narrow from the record 288 basis points now that AI credit has sold off again?", "next_check": "2026-12-10"}, {"slug": "spacex-q3-capex", "question": "Do the SpaceX and Tesla special committees recommend a merger, is it put to Tesla's annual meeting by 6 December, and can SpaceX keep funding capex at nearly four times operating cash flow?", "next_check": "2026-12-07"}, {"slug": "china-market-rescue", "question": "Does the permanent 1 per cent buyback relending facility hold the CSI 300 through the global AI selloff, and does Beijing add a bigger tool?", "next_check": "2026-11-30"}, {"slug": "reddit-ai-referrals", "question": "Does Reddit's logged-in test roll out, do global daily uniques fall by the low double-digit percentage it warned of, and does Google say anything about AI Mode and publisher traffic?", "next_check": "2026-12-10"}, {"slug": "marvell-lumentum", "question": "Do both sets of shareholders approve the all-stock deal, and does Marvell's share price still support the fixed 4.5-share exchange ratio after the chip selloff?", "next_check": "2026-12-14"}, {"slug": "apple-ternus-memory", "question": "Does Apple land December-quarter gross margin inside 45-46 per cent given a further 40 per cent on DRAM contracts, and does it raise prices again?", "next_check": "2027-01-28"}], "threads_closed": ["france-lagarde", "us-inflation", "us-midterms-2026", "binance-hack", "wordpress-upgrade-cve", "cohere-canada"], "publication": "signal"}</script>
+
+</body></html>
