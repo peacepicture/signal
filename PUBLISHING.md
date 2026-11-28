@@ -1,15 +1,28 @@
 # How this site publishes
 
-`markfaizi.dev` is an Azure Static Web App served straight from this repo's
-`main` branch. There is no build step: the repo tree *is* the URL tree, so a
-file at `signal/2026-09-28.html` is served at `markfaizi.dev/signal/2026-09-28`.
-Azure resolves extensionless paths by appending `.html`, so no `.html` ever
-needs to appear in a link.
+`markfaizi.dev` is a Cloudflare Worker serving this repo's `main` branch as
+static assets. The repo tree *is* the URL tree, so a file at
+`signal/2026-09-28.html` is served at `markfaizi.dev/signal/2026-09-28`.
+Cloudflare resolves extensionless paths for HTML, so no `.html` ever needs to
+appear in a link.
+
+Every push to `main` starts a build, which runs two commands in order:
+
+    python3 build.py        # the build command: generates the derived pages
+    npx wrangler deploy     # the deploy command: uploads the tree
+
+Both are set on the build trigger in the Cloudflare dashboard (the Worker →
+Settings → Build). **The build command is not optional.** The derived pages are
+in `.gitignore`, so without it the site deploys with every dated permalink
+intact and every index, archive and the sitemap missing.
 
 ```
 index.html                  markfaizi.dev            CV, edited by hand
 404.html                    (any missing page)
-staticwebapp.config.json    Azure routing + headers
+wrangler.jsonc              Cloudflare routing: asset dir, 404, URL shape
+_headers                    response headers (cache, nosniff, referrer)
+.assetsignore               what must never be served (tools, memory, build.py)
+staticwebapp.config.json    Azure's old routing + headers; kept as a fallback
 favicon.ico                 default icon browsers ask for
 apple-touch-icon.png        default home-screen icon
 site.webmanifest            app name + icons for Android / install
@@ -61,7 +74,8 @@ page and runs:
 
 which checks the page is complete, writes `<slug>/<date>.html`, records the
 embedded memory entry, and runs `build.py`. Then it commits the edition and
-`memory/<slug>.json` and pushes. Azure deploys in about a minute.
+`memory/<slug>.json` and pushes. Cloudflare builds and deploys in about a
+minute.
 
 Each publication's next run needs the previous edition in memory, and the
 publisher runs within hours while the next edition is at least three days away,
@@ -71,7 +85,7 @@ so memory is always current by the time it is read.
 
 `build.py` derives everything else: each section's `index.html` and
 `archive.html`, the head tags and `sitemap.xml`. Those are listed in
-`.gitignore` and rebuilt by the deploy workflow just before upload.
+`.gitignore` and rebuilt by Cloudflare's build command just before upload.
 
 ### Why the permalink matters
 

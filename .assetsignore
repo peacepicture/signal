@@ -1,0 +1,29 @@
+# What must never be served as part of the site.
+#
+# Cloudflare reads this from the asset directory (the repo root) and skips
+# anything it matches, so a request for one of these paths falls through to
+# not_found_handling and gets 404.html. Patterns are .gitignore-style.
+#
+# This replaces the per-route 404s staticwebapp.config.json used on Azure.
+
+# Version control and CI
+.git
+.github
+.gitignore
+.assetsignore
+
+# The publishing machinery, not the site
+build.py
+tools
+memory
+PUBLISHING.md
+
+# Deploy config: read at build time, never served
+wrangler.jsonc
+staticwebapp.config.json
+.wrangler
+
+# Noise
+**/node_modules
+**/__pycache__
+**/.DS_Store

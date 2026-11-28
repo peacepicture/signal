@@ -1,9 +1,16 @@
-# Built by build.py. The deploy workflow runs it before uploading, so these
-# never need committing, and two publications publishing at the same moment
-# cannot collide on them.
+# Built by build.py. Cloudflare runs it as the build command on every push,
+# before `wrangler deploy` uploads the tree, so these never need committing,
+# and two publications publishing at the same moment cannot collide on them.
+#
+# If the build command is ever lost, the symptom is specific: dated permalinks
+# keep working (they are committed) while /signal, /signal/archive and
+# /sitemap.xml 404, because nothing generated them.
 /*/index.html
 /*/archive.html
 /sitemap.xml
 
 # Python bytecode from running the tools
 __pycache__/
+
+# Wrangler's local state
+.wrangler/

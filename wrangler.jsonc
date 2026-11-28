@@ -1,0 +1,32 @@
+// How Cloudflare serves this repo.
+//
+// There is no Worker script: the whole site is static assets, so there is no
+// "main" here. Cloudflare Workers Builds runs `python3 build.py` first (that
+// writes the index, archive and sitemap files kept out of git), then
+// `npx wrangler deploy`, which reads this file and uploads the tree.
+//
+// Keeping this in the repo rather than in the dashboard means a deploy is
+// reproducible: the routing rules live next to the pages they serve.
+{
+  "name": "signal",
+  "compatibility_date": "2026-11-28",
+  "workers_dev": true,
+  "assets": {
+    // The repo tree is the URL tree. .assetsignore keeps the publishing
+    // machinery (build.py, tools/, memory/) out of the upload.
+    "directory": "./",
+
+    // No trailing slashes and no .html anywhere, which is the shape Azure
+    // served and the shape every link already written uses — the CV, the
+    // archives, the canonical tags build.py writes and the permalinks in
+    // emails already sent:
+    //   /signal/2026-11-26  ->  signal/2026-11-26.html
+    //   /signal             ->  signal/index.html   (no redirect hop)
+    // The default, auto-trailing-slash, would 307 /signal to /signal/ instead.
+    "html_handling": "drop-trailing-slash",
+
+    // Anything that matches no file gets 404.html with a 404 status, rather
+    // than Cloudflare's bare error page.
+    "not_found_handling": "404-page"
+  }
+}
