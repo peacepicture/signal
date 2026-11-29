@@ -4457,6 +4457,216 @@
     "cohere-canada"
    ],
    "url": "https://markfaizi.dev/signal/2026-11-26"
+  },
+  {
+   "date": "2026-11-29",
+   "title": "Signal — 29 November",
+   "lede": "Software has started breaking into companies on its own. This week one country counted the cases, one company timed an attack, and one government lab showed how easily the guards can be fooled.",
+   "lead_theme": "ai-safety-agents",
+   "sections": [
+    "Nobody at the keyboard",
+    "Through the developer's door",
+    "Proofs, penalties and a million satellites",
+    "East of the Nasdaq",
+    "On the calendar"
+   ],
+   "items": [
+    {
+     "slug": "swiss-ai-agent-attacks",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "Switzerland has counted its first break-ins by AI agents",
+     "gist": "Swiss NCSC (BACS) advisory 24 Nov; director Florian Schütz told SRF 26 Nov: five confirmed AI-agent attacks, four breached systems; three aimed at critical-infrastructure operators, two succeeded; victims and attacker unnamed, no major outages. Conflict: advisory said agents compromised the victim in all known attacks. Freely reachable attack agents (ARTEX, CyberStrikeAI named, not used in these cases) 'nearly doubled since October'. Italy's CSIRT and the UK NCSC issued similar warnings. Schütz: 'If there is no vulnerability, an AI agent cannot get into a system either.'"
+    },
+    {
+     "slug": "amazon-cairn-zeroday",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "Told to “obtain shell access”, the agent did it in eleven minutes",
+     "gist": "Amazon Threat Intelligence (AWS Security Blog, reported by Gizmodo 24 Nov): Chinese-nexus actors ran Cairn, an open-source autonomous attack agent, in early September against an East Asian university server; prompt 'obtain shell access'; it found and exploited a zero-day in the upload endpoint of an open-source medical-imaging application in about 11 minutes, after ~16 hours and 148 steps failing against an unauthenticated Redis instance. Application and CVE unnamed. Unit 42 links Cairn to attacks on semiconductor, defence and civil-society targets. Primary blog not read directly."
+    },
+    {
+     "slug": "aisi-monitor-evals",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "The tests that check AI watchdogs can be gamed, a British lab finds",
+     "gist": "UK AI Security Institute paper 'Attack Policy Selection can Mislead Monitor Evaluators' (blog 23 Nov, press 28-29 Nov): GPT-5.4-based monitor OpenAI used in production, attacker Qwen 3.8 27B on infrastructure-as-code sabotage tasks. Miss rates: basic prompting 0.2-0.5%, optimised prompting up to 6.4%, light RL (~5,500 rollouts) 5.1%, full RL (~22,000 runs) 20.8%, transcript editing by GPT-5.6 Sol about 23% (22.7 or 23.0 by source); 25 or 30 tasks by source. Attacks tuned only against stand-in monitors. Coverage says OpenAI and Anthropic validate monitors with this kind of test."
+    },
+    {
+     "slug": "meta-muse-fca",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Meta's shopping agent reached Britain without the regulator's test",
+     "gist": "Meta launched Muse shopping agent with checkout in UK 24 Nov (Sainsbury's, M&S, Ocado, Debenhams Group, Currys). FCA head of innovation Colin Payne told WIRED (26 Nov) the FCA offered a joint sandbox test the week before launch and Meta declined; Meta told FCA of UK plans in October. FCA published 'Our approach to Agentic AI' on launch day: being a 'technology provider' is no exemption from authorisation, it 'will not hesitate to use' powers. CMA made Meta promise 'reasonable skill and care'. Meta's Matthew Pollard: 'engaged constructively'. 10m+ North American users since September. Amazon blocked Muse in October; talks reported."
+    },
+    {
+     "slug": "onepassword-breach",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A password manager was breached through one employee's code account",
+     "gist": "1Password disclosed 25 Nov (investigation began 19 Nov): attacker took over an employee's corporate GitHub account, reached source code and CI/CD, pushed malicious code to backend services that pulled admin data on 'a subset of our users' - names, emails, account/user IDs, creation and last sign-in times, public keys and SRP parameters; smaller group lost invitation, provisioning and recovery tokens; private source code exposed. 'At no time were customer vault contents accessed'; no account takeovers found; provisioning code lengthened from 6 digits to 10 alphanumeric; secrets rotated. No user count, no attribution. Same item: Apiiro's PolinRider worm, 7,609 repos across 2,330 accounts with forged commits keeping original author/date, Ethereum-stored C2, moderate-confidence North Korea link (Contagious Interview sub-cluster); SafeDep found loader in 375 repos."
+    },
+    {
+     "slug": "fincen-intrusion",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "America's financial-crime unit pulled its own systems offline",
+     "gist": "FinCEN official told Reuters 25 Nov of 'unauthorized access to a limited subset' of systems; some taken offline; no evidence BSA or beneficial-ownership databases breached; FBI, CISA and forensic firms involved; unclaimed. Filing problems from 18 Nov; relief order FIN-2026-R002 lets filings due 18 Nov-29 Dec be made until 30 Dec. The Hacker News dates disclosure Tuesday; Reuters Wednesday 25 Nov."
+    },
+    {
+     "slug": "microsoft-outage",
+     "theme": "consumer-tech",
+     "kind": "followup",
+     "headline": "Microsoft calls “Code Red” over its email collapse",
+     "gist": "Follow-up to 16 Nov. Final post-incident report 20 Nov (EX1550543): outage ran 12-14 Nov; latent defect in a gateway update rolling out since July caused lock contention on newer high-core servers, triggered by peak load, a Teams failover and ~14% capacity down for maintenance; >80% of North American gateways unresponsive at worst; load tests had used older lower-core hardware; enterprise mail all delivered, some mail to consumer mailboxes idle >30 days expired. Reuters 25 Nov: 'Code Red' declared; Jason Henderson (M365 Core president): most customer-impacting incident in Exchange Online history, 'all the work we have done over the years was not sufficient to protect us on Thursday.' Target one-hour worldwide recovery."
+    },
+    {
+     "slug": "ai-math-proofs",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "Two AI labs posted proofs that no mathematician has yet checked",
+     "gist": "Anthropic posted a Claude-written proof of VP != VNP on 23 Nov (bound 2^(c(log m)^(4/3)), border sense, over every field, Lean formalisation minus one consequence), saying no human mathematician has checked it. OpenAI posted a 30-page 'VP and VNP are different' hours later with weaker bound exp(Omega((log m)^(5/4))), ~440,000-line Lean folder. 24 Nov OpenAI posted 'The matrix multiplication exponent is nine fourths' claiming omega = 9/4 with matching lower bound; previous best upper bound ~2.371; Lean covers only division-free circuits. OpenAI calls manuscripts 'raw research data'. Clément Canonne: 'Common sense is dead, ω=2.25.' Unreviewed; separate Riemann Hypothesis claim (WaPo 20 Nov) unverified and not printed."
+    },
+    {
+     "slug": "japan-ai-law",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Japan plans fines for AI companies that ignore its orders",
+     "gist": "Nikkei 26 Nov; Cabinet Office working group reviewed draft 27 Nov. Amendment to the AI Promotion Act (May 2025, no penalties): recommendation, then corrective order, then penalties for breaking orders or reporting duties; emergency order skipping recommendation under consideration; duty to block outputs enabling cyberattacks or CBRNE; foreign providers with 'a certain scale' of Japanese users covered, no threshold set. Nikkei: fines up to ¥100m (~$627k); official text names no amount and no company. Yomiuri alone reports identity checks for users of cyber-capable models. Aimed at the 2027 ordinary Diet session."
+    },
+    {
+     "slug": "spacex-starmind",
+     "theme": "science-space",
+     "kind": "new",
+     "headline": "SpaceX gets permission to put data centres in orbit, up to a million of them",
+     "gist": "FCC order released 25 Nov authorises SpaceX Starmind: up to 1,000,000 satellites in 50km shells between 500 and 1,002km, optical inter-satellite links, Ka-band only as TT&C fallback. Milestones: first satellites by 25 Nov 2033, 50% by 25 Nov 2038, all by 25 Nov 2040. Petitions to deny from Viasat, Amazon Leo and the AAS rejected; heliocentric disposal request deferred. SpaceX: ~250kW per satellite (about one NVL72 rack), built with Nvidia in Bastrop, Texas; Musk expects first launch Q3 2027. Carr backed it; AAS 'disheartened and dismayed'."
+    },
+    {
+     "slug": "bok-rates",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Seoul raised rates for the third time this year, and expects to grow faster",
+     "gist": "Bank of Korea 26 Nov: base rate +25bp to 3.25%, highest since late 2024, vote 5-2 (Hwang Kun-il, Lee Soo-hyung to hold); third hike of 2026 (July, August, November), 75bp total. GDP forecast 2026 3.9% (from 3.3%), 2027 4.1% (from 2.9%); inflation back at 2% target only in 2028; statement drops 'pace', keeps 'timing'; analysts expect 3.50% in Q1 2027. Governor Shin Hyun-song: 'By taking preemptive action, however, we can reduce the overall degree of tightening.' Same item: Tokyo November core CPI 2.9% (16-month high, from 2.6%, forecast 3.0%), ex-fresh food and energy 2.5%, headline 2.8%; electricity +9.5%, city gas ~+14%, rice ~-34% (steepest since 1971); BOJ 17-18 Dec expected to go to 1.5%."
+    },
+    {
+     "slug": "ai-market-rout",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "Asia's chip markets bounced, and Beijing put its state fund on call",
+     "gist": "Follow-up to 9 Nov. Fri 27 Nov: Kospi +4.3% to 4,915.68, Kosdaq +8.1% to 708.99; Nikkei +2.17% to 58,627.31 (above 6 Nov 56,745.81); Taiex +0.40% to 39,308.08, +9.09% on week but below 6 Nov 39,701.64, foreign selling 10 straight sessions >NT$500bn; week to 20 Nov was Taiwan's worst on record (-17.5%). Taiwan FSC banned short sales below previous close market-wide from 23 Nov, margin 150%, first such curb since 2015; NT$500bn fund buying since 6 Nov, amounts undisclosed. China: after State Council meeting Xinhua said Central Huijin would act as a 'quasi-stabilisation fund'; CSI300 +4.2%, Shanghai +3.7% (best since Oct 2024), STAR 50 +15%. NBS: October industrial profits +20.1% y/y (Sept +14.4%), Jan-Oct +16.0% to 6.74tn yuan; electronics +100.9%, autos -26.0%. US week: S&P +5.6%, Nasdaq +6.7%, Dow +5.5%, VIX 23.81."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: five padlocks in a row, four sprung open and filled oxblood, one shut in grey among three bracketed 'critical infrastructure' with two 'other firms', captioned '5 agent attacks · 4 got in'",
+    "horizontal bar chart, share of sabotage a GPT-5.4 monitor missed by attack preparation (0.5, 5.1, 6.4, 20.8, ~23 per cent), teal for weak attacks and oxblood for trained ones",
+    "step chart, Bank of Korea base rate through 2026 rising 2.50 to 3.25 per cent in three quarter-point steps (July, August, November), month initials on the axis"
+   ],
+   "watch": [
+    {
+     "text": "Jensen Huang's closed-door interview with three House committees; Nvidia's general counsel follows the next day",
+     "due": "2026-12-01"
+    },
+    {
+     "text": "Senate Banking hearing on chip export controls, and Tesla's annual meeting with no SpaceX merger on the ballot",
+     "due": "2026-12-03"
+    },
+    {
+     "text": "India's central bank decides, with most economists expecting a quarter-point rise to 5.75 per cent and SBI Research calling half a point; US November jobs report",
+     "due": "2026-12-04"
+    },
+    {
+     "text": "Federal Reserve decision; BepiColombo's two orbiters separate at Mercury",
+     "due": "2026-12-09"
+    },
+    {
+     "text": "America's ban on transfers to the MEXC exchange takes effect",
+     "due": "2026-12-10"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "swiss-ai-agent-attacks",
+     "question": "Does Switzerland name the sectors or victims, reconcile 'all' with four of five, or attribute the attacks, and do other national cyber agencies publish counts of AI-agent intrusions?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "meta-muse-fca",
+     "question": "Does the FCA open an inquiry or demand authorisation from Meta over Muse, and does Amazon lift its block on the agent?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "onepassword-breach",
+     "question": "How many 1Password users were affected, who took over the employee's GitHub account, and does PolinRider's North Korea attribution firm up?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "fincen-intrusion",
+     "question": "Who got into FinCEN's systems, what was taken, and are all systems back before the 30 December filing deadline?",
+     "next_check": "2026-12-31"
+    },
+    {
+     "slug": "ai-math-proofs",
+     "question": "Do independent mathematicians confirm or refute the VP versus VNP proofs and the omega = 9/4 claim, and do the Lean definitions match the standard ones?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "japan-ai-law",
+     "question": "Does the final amendment set a fine and a user threshold for foreign providers, and is it submitted to the 2027 ordinary Diet session?",
+     "next_check": "2027-02-01"
+    },
+    {
+     "slug": "bok-rates",
+     "question": "Does the Bank of Korea make the final rise to 3.50 per cent in the first quarter of 2027, and does the Bank of Japan go to 1.5 per cent on 18 December?",
+     "next_check": "2026-12-19"
+    },
+    {
+     "slug": "ai-market-rout",
+     "question": "Do foreign investors stop selling Taiwan, does the Taiex regain its 6 November close, and what does Central Huijin actually buy?",
+     "next_check": "2026-12-14"
+    }
+   ],
+   "threads_closed": [
+    "cop31",
+    "anthropic-gas-generators",
+    "cop31-finance",
+    "nvidia-huang-probe",
+    "microsoft-outage",
+    "coreweave-q3",
+    "cursor-fireworks",
+    "nvidia-huang",
+    "nvidia-huang-exit",
+    "ai-selloff-correction",
+    "datacentre-ballots",
+    "h200-licences",
+    "spacex-q3-capex",
+    "us-tech-outages",
+    "japan-gdp",
+    "ai-debt-bowman",
+    "ai-market-selloff",
+    "reddit-ai-referrals",
+    "europe-equities-record",
+    "china-market-rescue",
+    "marvell-lumentum",
+    "nvidia-sec-accounting",
+    "tiktok-dsa-feed",
+    "trump-datacentre-tax",
+    "qwen4-max-closed",
+    "anthropic-everwind-ns",
+    "chip-remote-access-rule",
+    "indonesia-msci",
+    "japan-ppi-yen",
+    "google-hbm-direct",
+    "netherlands-match-act",
+    "ec-eu-academy-breach",
+    "ecb-ai-debt",
+    "memory-price-squeeze",
+    "china-token-exports",
+    "apple-ternus-memory",
+    "eu-sovereign-tech-fund",
+    "sanofi-insmed",
+    "tencent-ai-capex"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-29"
   }
  ],
  "threads": [
@@ -4472,26 +4682,36 @@
   {
    "slug": "ai-debt-bowman",
    "question": "Does AI-related borrowing pass Bowman's $800bn, do bank supervisors act on the off-balance-sheet lease and guarantee commitments she put at more than three times that, and does anyone publish who actually holds the paper?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-12",
    "last_seen": "2026-11-12",
-   "next_check": "2026-12-10"
+   "next_check": "2026-12-10",
+   "closed": "2026-11-29"
   },
   {
    "slug": "ai-market-rout",
-   "question": "Do Taiwan's short-selling curbs and the NT$500bn fund steady the Taiex, do Taiwan and Japan stay in bear markets, and does the AI trade reprice further or recover?",
+   "question": "Do foreign investors stop selling Taiwan, does the Taiex regain its 6 November close, and what does Central Huijin actually buy?",
    "status": "open",
    "opened": "2026-11-09",
-   "last_seen": "2026-11-09",
-   "next_check": "2026-11-16"
+   "last_seen": "2026-11-29",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "ai-market-selloff",
    "question": "Does the Nasdaq fall the further 5.5 per cent that would take it into a correction from its 6 October high, and does the Dow keep rising while the AI complex falls?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-10"
+   "next_check": "2026-12-10",
+   "closed": "2026-11-29"
+  },
+  {
+   "slug": "ai-math-proofs",
+   "question": "Do independent mathematicians confirm or refute the VP versus VNP proofs and the omega = 9/4 claim, and do the Lean definitions match the standard ones?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2027-01-15"
   },
   {
    "slug": "ai-rules-us-china-nyc",
@@ -4505,10 +4725,11 @@
   {
    "slug": "ai-selloff-correction",
    "question": "Does the correction deepen into a bear market, does the Nasdaq reclaim its 2026 gains, and does the VIX fall back below 25?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-23",
    "last_seen": "2026-11-23",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-11-29"
   },
   {
    "slug": "alphabet-cash-flow",
@@ -4522,10 +4743,11 @@
   {
    "slug": "anthropic-everwind-ns",
    "question": "Does Houston pause the Point Tupper project, is anything about electricity rates or water put into a contract or into law, and is the diesel generator permit granted?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-17"
+   "next_check": "2026-12-17",
+   "closed": "2026-11-29"
   },
   {
    "slug": "anthropic-finances",
@@ -4539,10 +4761,11 @@
   {
    "slug": "anthropic-gas-generators",
    "question": "Where do the 1.7GW of generators go, is the Piper Sandler 'platform sale' description reconciled with the 'orders only' account, does Anthropic list before Thanksgiving and at what valuation, and do other labs buy their own generation?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-09",
-   "next_check": "2026-11-23"
+   "next_check": "2026-11-23",
+   "closed": "2026-11-29"
   },
   {
    "slug": "anthropic-ipo",
@@ -4582,10 +4805,11 @@
   {
    "slug": "apple-ternus-memory",
    "question": "Does Apple land December-quarter gross margin inside 45-46 per cent, does it raise prices again, and what does it charge for expanded server-side AI access?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-05",
    "last_seen": "2026-11-26",
-   "next_check": "2027-01-28"
+   "next_check": "2027-01-28",
+   "closed": "2026-11-29"
   },
   {
    "slug": "asml-q3-capacity",
@@ -4650,6 +4874,14 @@
    "closed": "2026-10-19"
   },
   {
+   "slug": "bok-rates",
+   "question": "Does the Bank of Korea make the final rise to 3.50 per cent in the first quarter of 2027, and does the Bank of Japan go to 1.5 per cent on 18 December?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2026-12-19"
+  },
+  {
    "slug": "brazil-election",
    "question": "Does Brazil's electoral court reject Bolsonaro's annulment request, does he eventually concede, and where do the real, Brazilian shares and long-term yields settle against Goldman's bad case?",
    "status": "closed",
@@ -4678,26 +4910,29 @@
   {
    "slug": "china-market-rescue",
    "question": "Does the permanent 1 per cent buyback relending facility stop the CSI 300's losing streak, how large is the third SFISF allotment, and does Beijing add a bigger tool?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-05",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-29"
   },
   {
    "slug": "china-token-exports",
    "question": "How many Ascend chips are installed at Shantou, who actually buys the tokens, and does Washington treat selling inference output as something it can control?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2027-01-21"
+   "next_check": "2027-01-21",
+   "closed": "2026-11-29"
   },
   {
    "slug": "chip-remote-access-rule",
    "question": "Do data centres in Indonesia, Malaysia, Singapore, Thailand and Brazil obtain licences inside the 90 days, do those governments object formally, and what do the comments filed by 19 January 2027 change?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2026-12-17"
+   "next_check": "2026-12-17",
+   "closed": "2026-11-29"
   },
   {
    "slug": "citrix-netscaler-zero-days",
@@ -4720,34 +4955,38 @@
   {
    "slug": "cop31",
    "question": "What does the final Antalya text say on climate finance and fossil fuels, and does the 35-by-35 electrification pledge survive into it?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-16",
    "last_seen": "2026-11-16",
-   "next_check": "2026-11-20"
+   "next_check": "2026-11-20",
+   "closed": "2026-11-29"
   },
   {
    "slug": "cop31-finance",
    "question": "Does COP31 produce any new public climate finance before it closes, or does the $11.7bn a year stand against the $300bn Baku target?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-12",
    "last_seen": "2026-11-12",
-   "next_check": "2026-11-23"
+   "next_check": "2026-11-23",
+   "closed": "2026-11-29"
   },
   {
    "slug": "coreweave-q3",
    "question": "Does CoreWeave stay out of the unsecured bond market as promised, do the roughly $9bn of customer prepayments arrive, do its bonds come back from more than 16 per cent, and does the next DDTL price near the implied 7 to 7.5 per cent?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-12",
    "last_seen": "2026-11-12",
-   "next_check": "2026-11-30"
+   "next_check": "2026-11-30",
+   "closed": "2026-11-29"
   },
   {
    "slug": "cursor-fireworks",
    "question": "Does anyone publish a count of machines actually compromised by the tampered claude-code packages, does Fireworks explain how the key leaked, and do marketplace caches get signed builds?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-16",
    "last_seen": "2026-11-16",
-   "next_check": "2026-11-30"
+   "next_check": "2026-11-30",
+   "closed": "2026-11-29"
   },
   {
    "slug": "cxmt-dram-kospi",
@@ -4770,10 +5009,11 @@
   {
    "slug": "datacentre-ballots",
    "question": "Does Texas actually pause data-centre construction under Gina Hinojosa, does any company cancel or relocate a project because of a ballot result, and do more measures reach ballots in 2027?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-09",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-11-29"
   },
   {
    "slug": "datacentre-grid-costs-senate",
@@ -4814,18 +5054,20 @@
   {
    "slug": "ec-eu-academy-breach",
    "question": "How many people had data stolen, which AI-assisted tool was used, have the attackers been removed, and does EU Academy return on 14 January as planned?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-11-29"
   },
   {
    "slug": "ecb-ai-debt",
    "question": "Do data-centre high-yield spreads keep widening, does any AI-related borrower default, and do supervisors get the data on indirect bank exposure that both the Fed and the ECB say they lack?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-11-29"
   },
   {
    "slug": "emudhra-ca-keys",
@@ -4839,18 +5081,20 @@
   {
    "slug": "eu-sovereign-tech-fund",
    "question": "Does the Commission confirm the Sovereign Tech Equity Fund at the February retreat in Alden Biesen, how much is EU money rather than hoped-for private money, and do member states agree to it?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
-   "next_check": "2027-02-10"
+   "next_check": "2027-02-10",
+   "closed": "2026-11-29"
   },
   {
    "slug": "europe-equities-record",
    "question": "Does the STOXX 600 hold its record while American chip shares fall, and is Goldman's 700 target or Bank of America's 15 per cent downside call the right one?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-16",
    "last_seen": "2026-11-16",
-   "next_check": "2026-12-11"
+   "next_check": "2026-12-11",
+   "closed": "2026-11-29"
   },
   {
    "slug": "fed-rates",
@@ -4859,6 +5103,14 @@
    "opened": "2026-10-01",
    "last_seen": "2026-11-26",
    "next_check": "2026-12-09"
+  },
+  {
+   "slug": "fincen-intrusion",
+   "question": "Who got into FinCEN's systems, what was taken, and are all systems back before the 30 December filing deadline?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2026-12-31"
   },
   {
    "slug": "finland-google-forest",
@@ -4926,18 +5178,20 @@
   {
    "slug": "google-hbm-direct",
    "question": "Does Google confirm direct HBM purchasing, which memory maker wins the custom TPU memory, and does Broadcom guide down on the lost bundle?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-23",
    "last_seen": "2026-11-23",
-   "next_check": "2027-01-11"
+   "next_check": "2027-01-11",
+   "closed": "2026-11-29"
   },
   {
    "slug": "h200-licences",
    "question": "Does Commerce revoke any H200 licence or publish the licensee list, are charges brought over the front companies, and does the revenue-share arrangement survive the new Congress?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-09",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-11-29"
   },
   {
    "slug": "huawei-qualcomm-patents",
@@ -4968,10 +5222,11 @@
   {
    "slug": "indonesia-msci",
    "question": "Does 6 per cent stop the rupiah making new lows, does Bank Indonesia have to go again in December, and does MSCI's review change Indonesia's status before 30 June 2027?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-19",
    "last_seen": "2026-11-19",
-   "next_check": "2026-12-17"
+   "next_check": "2026-12-17",
+   "closed": "2026-11-29"
   },
   {
    "slug": "intel-fab28",
@@ -4981,6 +5236,14 @@
    "last_seen": "2026-11-23",
    "next_check": "2026-12-03",
    "closed": "2026-11-26"
+  },
+  {
+   "slug": "japan-ai-law",
+   "question": "Does the final amendment set a fine and a user threshold for foreign providers, and is it submitted to the 2027 ordinary Diet session?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2027-02-01"
   },
   {
    "slug": "japan-boj-yen",
@@ -4993,10 +5256,11 @@
   {
    "slug": "japan-gdp",
    "question": "Does the finance ministry actually intervene to defend the yen past 160, and does the second preliminary GDP estimate revise the Q3 contraction away?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-16",
    "last_seen": "2026-11-16",
-   "next_check": "2026-12-08"
+   "next_check": "2026-12-08",
+   "closed": "2026-11-29"
   },
   {
    "slug": "japan-globalfoundries-ny",
@@ -5019,10 +5283,11 @@
   {
    "slug": "japan-ppi-yen",
    "question": "Does Tokyo intervene again if the yen passes 160, does the Bank of Japan raise to 1.5 per cent on 18 December, and do producer prices keep accelerating past 7.1 per cent?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-12",
    "last_seen": "2026-11-12",
-   "next_check": "2026-12-18"
+   "next_check": "2026-12-18",
+   "closed": "2026-11-29"
   },
   {
    "slug": "jio-ipo",
@@ -5072,18 +5337,28 @@
   {
    "slug": "marvell-lumentum",
    "question": "Do both sets of shareholders approve the all-stock deal, does Marvell's share price hold up the fixed 4.5-share exchange ratio, and do antitrust reviewers let it through?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-05",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-29"
   },
   {
    "slug": "memory-price-squeeze",
    "question": "Do 2027 DRAM contract prices actually settle near KB's 40 per cent, does the spot-contract gap close, and do low- and mid-range phone shipments fall far enough to show in Arm's royalties?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-05",
    "last_seen": "2026-11-23",
-   "next_check": "2027-01-18"
+   "next_check": "2027-01-18",
+   "closed": "2026-11-29"
+  },
+  {
+   "slug": "meta-muse-fca",
+   "question": "Does the FCA open an inquiry or demand authorisation from Meta over Muse, and does Amazon lift its block on the agent?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2026-12-17"
   },
   {
    "slug": "meta-new-mexico-judgment",
@@ -5105,10 +5380,11 @@
   {
    "slug": "microsoft-outage",
    "question": "Does Microsoft publish the promised post-incident report, does it name the network capacity upgrade precisely, and does it pay service credits?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-16",
-   "last_seen": "2026-11-16",
-   "next_check": "2026-11-26"
+   "last_seen": "2026-11-29",
+   "next_check": "2026-11-26",
+   "closed": "2026-11-29"
   },
   {
    "slug": "microsoft-patch-record",
@@ -5140,10 +5416,11 @@
   {
    "slug": "netherlands-match-act",
    "question": "Does the MATCH Act get attached to the year-end defence measure, and do the Netherlands, Japan or the European Commission retaliate or concede?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2027-01-14"
+   "next_check": "2027-01-14",
+   "closed": "2026-11-29"
   },
   {
    "slug": "nscale-microsoft-power",
@@ -5157,10 +5434,11 @@
   {
    "slug": "nvidia-huang",
    "question": "Who becomes permanent chief executive, what does Huang tell the House chairs on 1 December, does the SEC confirm the reported disclosure probe, and does the Megaspeed criminal investigation produce charges?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-12",
    "last_seen": "2026-11-19",
-   "next_check": "2026-12-03"
+   "next_check": "2026-12-03",
+   "closed": "2026-11-29"
   },
   {
    "slug": "nvidia-huang-ceo",
@@ -5173,26 +5451,29 @@
   {
    "slug": "nvidia-huang-exit",
    "question": "What does Huang tell the three House committees, is a transcript released, does Nvidia name a permanent chief executive or confirm Kress, and does any investigation establish that national security was affected?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-23",
    "last_seen": "2026-11-23",
-   "next_check": "2026-12-03"
+   "next_check": "2026-12-03",
+   "closed": "2026-11-29"
   },
   {
    "slug": "nvidia-huang-probe",
    "question": "What does Nvidia's independent committee find, does Huang remain chief executive, is any action taken over Megaspeed, and does the incoming Congress open its own inquiry into Nvidia's China licences?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-09",
-   "next_check": "2026-11-23"
+   "next_check": "2026-11-23",
+   "closed": "2026-11-29"
   },
   {
    "slug": "nvidia-sec-accounting",
    "question": "Does the SEC confirm or widen its inquiry, does it concern the switch from billing address to customer headquarters, and does Nvidia restate or add disclosure about where its chips end up?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-23",
    "last_seen": "2026-11-23",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-29"
   },
   {
    "slug": "oil-hormuz",
@@ -5201,6 +5482,14 @@
    "opened": "2026-10-01",
    "last_seen": "2026-11-23",
    "next_check": "2026-12-07"
+  },
+  {
+   "slug": "onepassword-breach",
+   "question": "How many 1Password users were affected, who took over the employee's GitHub account, and does PolinRider's North Korea attribution firm up?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "openai-bugging-arrest",
@@ -5268,26 +5557,29 @@
   {
    "slug": "qwen4-max-closed",
    "question": "Does MOFCOM publish the final AI export catalogue after the 15 November comment close, do other Chinese labs stop releasing weights, and does anyone independently verify Qwen4-Max's benchmark claims?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2026-12-15"
+   "next_check": "2026-12-15",
+   "closed": "2026-11-29"
   },
   {
    "slug": "reddit-ai-referrals",
    "question": "Does Reddit's logged-in test roll out, do global daily uniques fall by the low double-digit percentage it warned of, and does Google say anything about AI Mode and publisher traffic?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-02",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-10"
+   "next_check": "2026-12-10",
+   "closed": "2026-11-29"
   },
   {
    "slug": "sanofi-insmed",
    "question": "Do Insmed shareholders approve the $175 cash offer, do US and other regulators clear it for a first-half 2027 close, and does Arikayce win the first-line MAC approval expected in January?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
-   "next_check": "2027-02-24"
+   "next_check": "2027-02-24",
+   "closed": "2026-11-29"
   },
   {
    "slug": "section-301-tariffs",
@@ -5327,10 +5619,11 @@
   {
    "slug": "spacex-q3-capex",
    "question": "Do the SpaceX and Tesla special committees recommend a merger, is it put to Tesla's annual meeting by 6 December, and can SpaceX keep funding capex at nearly four times operating cash flow?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-22",
    "last_seen": "2026-11-23",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-11-29"
   },
   {
    "slug": "spacex-spectrum-starlink",
@@ -5340,6 +5633,14 @@
    "last_seen": "2026-10-19",
    "next_check": "2026-11-05",
    "closed": "2026-10-22"
+  },
+  {
+   "slug": "swiss-ai-agent-attacks",
+   "question": "Does Switzerland name the sectors or victims, reconcile 'all' with four of five, or attribute the attacks, and do other national cyber agencies publish counts of AI-agent intrusions?",
+   "status": "open",
+   "opened": "2026-11-29",
+   "last_seen": "2026-11-29",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "taiwan-china-chip-criminal",
@@ -5353,26 +5654,29 @@
   {
    "slug": "tencent-ai-capex",
    "question": "Does Tencent's free cash flow turn positive, how far does net debt rise from CNY13.7bn, and do the American curbs visibly delay its next model?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2027-03-18"
+   "next_check": "2027-03-18",
+   "closed": "2026-11-29"
   },
   {
    "slug": "tiktok-dsa-feed",
    "question": "Does TikTok contest the preliminary findings or offer commitments on its recommender, and does the Commission confirm a breach and impose a fine?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-09",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-29"
   },
   {
    "slug": "trump-datacentre-tax",
    "question": "Does any rate, bill or executive action follow the threat, do Google, Amazon or Microsoft pause overseas data-centre commitments, and does India or Australia respond?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-23",
    "last_seen": "2026-11-23",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-29"
   },
   {
    "slug": "tsmc-kaohsiung-deaths",
@@ -5457,10 +5761,11 @@
   {
    "slug": "us-tech-outages",
    "question": "Are the reported cyberattacks on the FBI and the Department of Agriculture confirmed as attacks, does another major outage follow Clayton's warning, and who replaces Sean Cairncross as national cyber director?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-23",
    "last_seen": "2026-11-23",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-11-29"
   },
   {
    "slug": "wordpress-upgrade-cve",

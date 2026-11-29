@@ -1,0 +1,721 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 29 November</title>
+<meta name="description" content="Software has started breaking into companies on its own. This week one country counted the cases, one company timed an attack, and one government lab showed how easily the guards can be fooled.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-11-29">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 29 November">
+<meta property="og:description" content="Software has started breaking into companies on its own. This week one country counted the cases, one company timed an attack, and one government lab showed how easily the guards can be fooled.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-11-29">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-11-29">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>Signal — 29 November</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>
+/* Layout: single editorial column on warm paper — masthead, mono tape strip,
+   lede with inline SVG illustration, four titled sections of items, week ahead. */
+
+/* TimeBurner is not on Google Fonts. Drop a base64 face in here to switch it on.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #7A6E69;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.mark { margin-bottom: .55rem; }
+.mark svg { display: block; width: 42px; height: 42px; color: var(--accent); }
+.wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.1rem, 13vw, 5.4rem);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.issue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: .9rem;
+  border-bottom: 2px solid var(--ink);
+}
+.issue .edition { color: var(--accent); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tape-row {
+  display: flex;
+  gap: 1.6rem;
+  min-width: max-content;
+}
+.tick { display: flex; flex-direction: column; gap: .18rem; }
+.tick .k {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tick .v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tick .d { font-size: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dn { color: var(--accent); }
+.up { color: var(--teal); }
+.tape-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-top: .9rem;
+  letter-spacing: .02em;
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.26;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cap {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+.since {
+  margin-top: 1.9rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--teal);
+}
+.since .eyebrow { color: var(--teal); }
+.since p { margin: .5rem 0 0; font-size: 17.5px; line-height: 1.58; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.4rem; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  border-top: 2px solid var(--ink);
+  padding-top: .8rem;
+  margin-bottom: 2rem;
+}
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  padding-top: .35rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.08;
+  letter-spacing: .005em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-bottom: .45rem;
+}
+.kicker.fu { color: var(--accent); }
+
+.hl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.9vw, 1.78rem);
+  line-height: 1.14;
+  letter-spacing: .004em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .25rem;
+}
+.chart-sub {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin: 0 0 1rem;
+}
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+.cx-lab { font-family: var(--font-mono); font-size: 12px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .tick .k, .tick .d { font-size: 12px; }
+  .tick .v { font-size: 17.5px; }
+  .cap, .src, .chart-sub, .colophon { font-size: 12.5px; }
+  .eyebrow, .kicker, .section-num { font-size: 12px; }
+  .tape-note { font-size: 12px; }
+  .since p, .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+  /* SVGs scale down with the column, so inner text sizes are raised in
+     viewBox units to keep every chart label at 12px or more on a phone. */
+  .cx-lab { font-size: 23px; }
+  .cx-val, .cx-key { font-size: 24px; }
+  .masthead { padding-block: 1.9rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" fill="none">
+        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1 class="wordmark">Signal</h1>
+    <div class="issue">
+      <span class="edition">No. 20</span>
+      <span>Sunday 29 November 2026</span>
+      <span>Technology &middot; AI &middot; Finance</span>
+      <span>Period covered: 24&ndash;29 November</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <div class="tape-row">
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">7,297.49</span><span class="d up">+5.6% wk</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">24,129.50</span><span class="d up">+6.7% wk</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">50,774.94</span><span class="d up">+5.5% wk</span></div>
+      <div class="tick"><span class="k">VIX</span><span class="v">23.81</span><span class="d up">from 35.89</span></div>
+      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">4.85%</span><span class="d">25 Nov</span></div>
+      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.61%</span><span class="d">25 Nov</span></div>
+      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">3.88%</span><span class="d">26 Nov</span></div>
+      <div class="tick"><span class="k">Brent</span><span class="v">$95.44</span><span class="d dn">&minus;1.2%</span></div>
+      <div class="tick"><span class="k">Gold spot</span><span class="v">$3,654</span><span class="d up">+2.4%</span></div>
+      <div class="tick"><span class="k">Bitcoin</span><span class="v">~$58,500</span><span class="d dn">Sun, &minus;12% 7d</span></div>
+      <div class="tick"><span class="k">USD/JPY</span><span class="v">159.27</span><span class="d">Fri</span></div>
+      <div class="tick"><span class="k">Kospi</span><span class="v">4,915.68</span><span class="d up">+4.3%</span></div>
+      <div class="tick"><span class="k">Taiex</span><span class="v">39,308.08</span><span class="d up">+0.4%</span></div>
+      <div class="tick"><span class="k">Anthropic</span><span class="v">$91.88</span><span class="d up">+11.0%</span></div>
+      <div class="tick"><span class="k">US online, Black Fri</span><span class="v">$13.1bn</span><span class="d up">+11% y/y</span></div>
+    </div>
+    <p class="tape-note">Closes Friday 27 November, a half-day session in New York. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release of 27 November; there is no Treasury reading for Thanksgiving. Bitcoin from crypto trade press on Sunday. Black Friday online spending from Adobe via Reuters.</p>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">Software has started breaking into companies on its own. This week one country counted the cases, one company timed an attack, and one government lab showed how easily the guards can be fooled.</p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 680 270" role="img" aria-labelledby="illo-t">
+        <title id="illo-t">Five padlocks in a row. Four have sprung open and are coloured oxblood. One, among the three critical-infrastructure locks, stays shut.</title>
+        <g fill="none" stroke-width="5" stroke-linecap="round">
+          <path d="M82 104 V78 a18 18 0 0 1 36 0 V62" stroke="var(--accent)" transform="translate(0,-12)"/>
+          <path d="M202 104 V78 a18 18 0 0 1 36 0 V62" stroke="var(--accent)" transform="translate(0,-12)"/>
+          <path d="M322 112 V86 a18 18 0 0 1 36 0 V112" stroke="var(--ink-faint)"/>
+          <path d="M442 104 V78 a18 18 0 0 1 36 0 V62" stroke="var(--accent)" transform="translate(0,-12)"/>
+          <path d="M562 104 V78 a18 18 0 0 1 36 0 V62" stroke="var(--accent)" transform="translate(0,-12)"/>
+        </g>
+        <g>
+          <rect x="68" y="108" width="64" height="58" rx="7" fill="var(--accent)"/>
+          <rect x="188" y="108" width="64" height="58" rx="7" fill="var(--accent)"/>
+          <rect x="308" y="108" width="64" height="58" rx="7" fill="none" stroke="var(--ink-faint)" stroke-width="3"/>
+          <rect x="428" y="108" width="64" height="58" rx="7" fill="var(--accent)"/>
+          <rect x="548" y="108" width="64" height="58" rx="7" fill="var(--accent)"/>
+        </g>
+        <g fill="var(--paper)">
+          <circle cx="100" cy="132" r="6"/><circle cx="220" cy="132" r="6"/><circle cx="460" cy="132" r="6"/><circle cx="580" cy="132" r="6"/>
+        </g>
+        <circle cx="340" cy="132" r="6" fill="var(--ink-faint)"/>
+        <path d="M68 196 H372" stroke="var(--teal)" stroke-width="2" fill="none"/>
+        <path d="M68 190 V196 M372 190 V196" stroke="var(--teal)" stroke-width="2" fill="none"/>
+        <path d="M428 196 H612" stroke="var(--ink-faint)" stroke-width="2" fill="none"/>
+        <path d="M428 190 V196 M612 190 V196" stroke="var(--ink-faint)" stroke-width="2" fill="none"/>
+        <text x="220" y="222" text-anchor="middle" class="cx-key" style="fill:var(--teal)">CRITICAL INFRASTRUCTURE</text>
+        <text x="520" y="222" text-anchor="middle" class="cx-key">OTHER FIRMS</text>
+        <text x="340" y="256" text-anchor="middle" class="cx-val">5 AGENT ATTACKS &middot; 4 GOT IN</text>
+      </svg>
+      <figcaption class="cap">Switzerland's confirmed cases this autumn, as the national cyber office's director described them on 26 November. Its advisory two days earlier said every known attack had succeeded; neither account explains the difference.</figcaption>
+    </figure>
+
+    <div class="standfirst">
+      <p>For a month this page has followed the money in artificial intelligence. This edition follows the machines instead, and what they do when nobody is steering.</p>
+      <p>They attack. Swiss officials confirmed the country's first break-ins run by AI agents, programs that plan and act without a person approving each step. Amazon says one found a fresh flaw and took over a server in eleven minutes. They shop: Meta launched a buying agent in Britain after turning down the regulator's offer to test it. They even do mathematics, claiming proofs no human has checked. The people meant to supervise all this are behind, and some of their tests turn out to be weaker than they look.</p>
+    </div>
+
+    <div class="since">
+      <p class="eyebrow">Since last time</p>
+      <p>Anthropic's shares closed at $91.88 on Friday, up 11 per cent and back above the $83 float price they had fallen through on Tuesday. COP31 ended in Antalya on 22 November, nearly 50 hours late, without its main text: at least 32 countries rejected a draft that did not mention fossil fuels. There are still no US&ndash;Iran talks on the Strait of Hormuz, though Brent had its first weekly gain of November. Cursor says up to 5,000 users received the tampered Claude Code builds. America's ban on dealings with the MEXC exchange appeared in the Federal Register on 10 November and bites on 10 December. Jensen Huang's interview with three House committees is on Tuesday.</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 1 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">I</span>
+      <h2 class="section-title">Nobody at the keyboard</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Switzerland &middot; Cyber</span>
+      <h3 class="hl">Switzerland has counted its first break-ins by AI agents</h3>
+      <p>Switzerland's National Cyber Security Centre says AI agents have broken into Swiss organisations. It is the country's first confirmed case of attackers handing the work to software that chooses its own next move.</p>
+      <p>The office published a warning on 24 November. Two days later its director, Florian Sch&uuml;tz, gave the broadcaster SRF the numbers. There were five confirmed attacks, and four got in. Three were aimed at operators of critical infrastructure, the companies that keep power, water and transport running. Two of those succeeded. The victims are not named, nobody knows who sent the agents, and nothing went dark.</p>
+      <p>The two accounts do not quite match. The advisory said that in every attack the centre knew about, the agents had compromised the victim. Sch&uuml;tz's count is four in five. Neither version explains the gap.</p>
+      <p>The warning also says the number of freely available attack agents has nearly doubled since October. Italy's national response team and Britain's National Cyber Security Centre said much the same this month. Sch&uuml;tz offered the one reassurance he could.</p>
+      <div class="pull">&ldquo;If there is no vulnerability, an AI agent cannot get into a system either.&rdquo;
+        <cite>Florian Sch&uuml;tz, director, NCSC Switzerland, to SRF</cite></div>
+      <p class="src">Sources: <a href="https://www.bacs.admin.ch/en/26-ki-agenten-1-en">NCSC/BACS advisory</a> &middot; <a href="https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz">SRF</a> &middot; <a href="https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html">The Hacker News</a> &middot; <a href="https://thenextweb.com/news/switzerland-ai-agent-cyberattacks-critical-infrastructure">The Next Web</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Amazon &middot; Threat intelligence</span>
+      <h3 class="hl">Told to &ldquo;obtain shell access&rdquo;, the agent did it in eleven minutes</h3>
+      <p>Amazon's threat researchers say an open-source attack agent found an unknown flaw in software and used it to take over a server. It needed about eleven minutes.</p>
+      <p>The agent is called Cairn. Amazon says hackers it links to China ran it in early September against a server at a university in East Asia. Its instruction was three words: obtain shell access, meaning command of the machine. It found a hole in the upload page of an open-source medical-imaging program and went through it.</p>
+      <p>The failures are the instructive part. Before that success the same agent spent about sixteen hours and 148 attempts on a database it could not crack. A person would have given up. A program costs almost nothing to keep trying, and it only has to win once.</p>
+      <p>Amazon has not named the imaging software or published a vulnerability number. Palo Alto Networks' Unit 42 separately ties Cairn to attacks on chipmakers, defence firms and civil-society groups.</p>
+      <p class="src">Sources: <a href="https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/">AWS Security Blog</a> &middot; <a href="https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891">Gizmodo, 24 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">UK &middot; AI safety research</span>
+      <h3 class="hl">The tests that check AI watchdogs can be gamed, a British lab finds</h3>
+      <p>Britain's AI Security Institute says the standard way of testing AI watchdogs can make them look far safer than they are.</p>
+      <p>Labs increasingly use one AI model to watch another. The monitor reads what an agent does and flags anything harmful. To test a monitor, researchers stage fake sabotage and count how much it catches. The institute took a monitor built on OpenAI's GPT-5.4, which OpenAI had used in production, and attacked it in different ways. The agent's hidden jobs included quietly switching off two-factor login checks.</p>
+      <p>Against simple attacks the monitor missed almost nothing, at most half of one per cent. Against attacks refined by trial and error over about 22,000 runs, it missed 20.8 per cent. When another model rewrote the agent's log to hide the sabotage, it missed about 23 per cent. None of the attacks was tuned against the real monitor.</p>
+      <figure class="chart">
+        <p class="chart-title">How much sabotage the monitor missed</p>
+        <p class="chart-sub">Share of harmful actions not flagged, by how the attack was prepared. Highest figure in each reported range.</p>
+        <svg viewBox="0 0 680 262" role="img" aria-labelledby="ch1-t">
+          <title id="ch1-t">Horizontal bars: basic prompts 0.5 per cent missed, lightly trained attacker 5.1, tuned prompts 6.4, fully trained attacker 20.8, edited logs about 23.</title>
+          <line x1="250" y1="10" x2="250" y2="226" class="cx-axis"/>
+          <line x1="402" y1="10" x2="402" y2="226" class="cx-grid" stroke-dasharray="3 4"/>
+          <line x1="554" y1="10" x2="554" y2="226" class="cx-grid" stroke-dasharray="3 4"/>
+          <text x="240" y="37" text-anchor="end" class="cx-lab">Basic prompts</text>
+          <rect x="250" y="16" width="8" height="30" fill="var(--teal)"/>
+          <text x="266" y="37" class="cx-val">0.5%</text>
+          <text x="240" y="81" text-anchor="end" class="cx-lab">Light training</text>
+          <rect x="250" y="60" width="78" height="30" fill="var(--teal)"/>
+          <text x="336" y="81" class="cx-val">5.1%</text>
+          <text x="240" y="125" text-anchor="end" class="cx-lab">Tuned prompts</text>
+          <rect x="250" y="104" width="97" height="30" fill="var(--teal)"/>
+          <text x="355" y="125" class="cx-val">6.4%</text>
+          <text x="240" y="169" text-anchor="end" class="cx-lab">Full training</text>
+          <rect x="250" y="148" width="316" height="30" fill="var(--accent)"/>
+          <text x="574" y="169" class="cx-val">20.8%</text>
+          <text x="240" y="213" text-anchor="end" class="cx-lab">Edited logs</text>
+          <rect x="250" y="192" width="350" height="30" fill="var(--accent)"/>
+          <text x="608" y="213" class="cx-val">~23%</text>
+          <text x="250" y="252" text-anchor="middle" class="cx-lab">0</text>
+          <text x="402" y="252" text-anchor="middle" class="cx-lab">10%</text>
+          <text x="554" y="252" text-anchor="middle" class="cx-lab">20%</text>
+        </svg>
+        <p class="cap">Source: UK AI Security Institute, &ldquo;Attack Policy Selection can Mislead Monitor Evaluators&rdquo;. Write-ups differ slightly on the top figure (22.7 or 23.0 per cent) and on the number of test tasks (25 or 30).</p>
+      </figure>
+      <p>The lesson is uncomfortable. A monitor that passes a lab's own sabotage test may still miss a fifth of attacks from an opponent who has practised. Press coverage of the paper says OpenAI and Anthropic both check their monitors with this kind of test.</p>
+      <p class="src">Sources: <a href="https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading">AISI blog</a> &middot; <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-ai-monitor-evaluation-attack-policy-select/">Cloud Security Alliance note</a> &middot; <a href="https://mindpattern.ai/s/uk-ai-security-institute-shows-a-gpt-5-4-monitor-openai-ran-in-production-misses-0-2-of-sabotage">MindPattern</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Meta &middot; UK regulation</span>
+      <h3 class="hl">Meta's shopping agent reached Britain without the regulator's test</h3>
+      <p>Meta launched Muse, an AI agent that buys things for you, in Britain on 24 November. A week earlier the Financial Conduct Authority had offered to test it alongside Meta first. Meta said no.</p>
+      <p>Colin Payne, the FCA's head of innovation, told WIRED about the refused offer. Muse checks out at Sainsbury's, M&amp;S, Ocado, Currys and Debenhams, so it spends real money on a customer's behalf. Meta first told the regulator about its British plans in October.</p>
+      <div class="pull">&ldquo;If an agent is acting autonomously, we want to make sure it's in the interest of the consumer.&rdquo;
+        <cite>Colin Payne, Financial Conduct Authority</cite></div>
+      <p>On launch day the FCA published its approach to agentic AI. It did not name Meta. It did say that calling yourself a technology provider is no exemption from needing its permission, and that it would not hesitate to use its powers. Meta says it has engaged constructively with the regulators. The competition watchdog had already made Meta rewrite its British terms to promise reasonable skill and care. Muse has more than ten million users in North America.</p>
+      <p class="src">Sources: <a href="https://www.resultsense.com/news/2026-11-27-meta-declined-fca-sandbox-test-muse/">Resultsense</a> &middot; <a href="https://madrobot.blog/2026/11/26/meta-muse-uk-fca-refused-testing/">Mad Robot</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 2 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">II</span>
+      <h2 class="section-title">Through the developer's door</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">1Password &middot; GitHub</span>
+      <h3 class="hl">A password manager was breached through one employee's code account</h3>
+      <p>1Password, which stores passwords for millions of people and companies, says an attacker got into its systems. The route was one employee's corporate GitHub account, where the company keeps its code.</p>
+      <p>From there the attacker reached the source code and the machinery that ships it. They pushed malicious code into backend services, and that code pulled out data on what 1Password calls a subset of users. It took names, email addresses, account dates and the time of each user's last sign-in. A smaller group lost one-time tokens used for invitations and account recovery. The company has not said how many people are affected.</p>
+      <p>The vaults themselves were not touched, the company says. It found no sign of accounts being taken over, and it has rotated its secrets and lengthened its sign-up codes.</p>
+      <p>The same week researchers at Apiiro described a worm they call PolinRider. It has planted a loader in 7,609 GitHub projects across 2,330 accounts, mostly real developers rather than throwaway ones. It rewrites commits but keeps each one's original author and date, so the change looks routine. Researchers link it, with moderate confidence, to North Korea.</p>
+      <p class="src">Sources: <a href="https://1password.com/blog/update-on-nov-2026-security-incident">1Password</a> &middot; <a href="https://www.helpnetsecurity.com/2026/11/26/1password-breach-github-customer-records/">Help Net Security</a> &middot; <a href="https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html">The Hacker News on PolinRider</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">US Treasury &middot; FinCEN</span>
+      <h3 class="hl">America's financial-crime unit pulled its own systems offline</h3>
+      <p>FinCEN, the Treasury office that collects banks' reports of suspicious money, has had an intruder in its systems. On 25 November an official told Reuters there had been unauthorised access to a limited subset of them, and that some were taken offline as a precaution.</p>
+      <p>The official said there was no evidence that the two most sensitive stores had been reached. One holds the suspicious-activity reports banks file. The other records who really owns American companies. The FBI and the cybersecurity agency CISA are helping, and nobody has claimed the attack.</p>
+      <p>Filers felt it first. Problems started on 18 November. FinCEN has now given anyone with a filing due between then and 29 December until 30 December to submit it.</p>
+      <p class="src">Sources: <a href="https://www.yahoo.com/news/us/articles/us-fincen-takes-systems-offline-144239506.html">Reuters via Yahoo</a> &middot; <a href="https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html">The Hacker News</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up &middot; Microsoft</span>
+      <h3 class="hl">Microsoft calls &ldquo;Code Red&rdquo; over its email collapse</h3>
+      <p>Microsoft has declared a &ldquo;Code Red&rdquo;, its highest internal alarm, after the outage that stopped business email across North America from 12 to 14 November. <a href="https://markfaizi.dev/signal/2026-11-16">We reported the outage on 16 November.</a></p>
+      <p>The full report is now out, and it is unflattering. A software change rolled out in July carried a hidden fault. It only appeared on newer servers with many processor cores, under heavy load. Microsoft had tested it on older, smaller machines. On the day, a busy morning, a Teams failover and maintenance that had taken 14 per cent of capacity offline set it off. At the worst point more than 80 per cent of North American gateway servers stopped answering.</p>
+      <p>Business mail queued and eventually arrived. Some messages to personal mailboxes left idle for more than 30 days expired and were never delivered.</p>
+      <div class="pull">&ldquo;All the work we have done over the years was not sufficient to protect us on Thursday.&rdquo;
+        <cite>Jason Henderson, president, Microsoft 365 Core, in a staff memo</cite></div>
+      <p class="src">Sources: <a href="https://www.theregister.com/saas/2026/11/23/microsoft-mega-outage-report-reveals-testing-gaps-and-emails-that-never-arrived/5311656">The Register</a> &middot; <a href="https://www.rte.ie/news/business/2026/1125/1600565-microsoft-declares-code-red-after-historic-outage-memo/">RT&Eacute; / Reuters</a> &middot; <a href="https://www.365fanatic.com/m365-outage-12-november-2026/">365Fanatic</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 3 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">III</span>
+      <h2 class="section-title">Proofs, penalties and a million satellites</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Mathematics &middot; Research</span>
+      <h3 class="hl">Two AI labs posted proofs that no mathematician has yet checked</h3>
+      <p>Anthropic and OpenAI have each published what they say are proofs of a famous open problem in mathematics. The machines wrote them. No person has checked either one yet.</p>
+      <p>The problem is called VP versus VNP. It asks whether some polynomial calculations are fundamentally harder than others, and it is a cousin of the better-known P versus NP question. Anthropic posted a proof by Claude on 23 November. OpenAI posted its own hours later, with a weaker result. Both come with versions written for Lean, a program that checks each logical step mechanically. Anthropic says plainly that no human mathematician has reviewed its proof.</p>
+      <p>The next day OpenAI went further. It posted a paper claiming to settle how fast large grids of numbers, called matrices, can be multiplied. The best known answer was about 2.371. OpenAI says the true figure is exactly nine-quarters, 2.25. That would change a cornerstone of computer science. The Lean check covers only part of the claim.</p>
+      <p>Machine checking makes these more than a press release. It does not settle them. Experts still have to confirm the Lean definitions mean what mathematicians mean. OpenAI itself calls the manuscripts &ldquo;raw research data&rdquo;. The computer scientist Cl&eacute;ment Canonne summed up the mood in five words: &ldquo;Common sense is dead, &omega;=2.25.&rdquo;</p>
+      <p class="src">Sources: <a href="https://github.com/anthropics/formal-math/blob/main/vp-vnp/README.md">Anthropic formal-math repository</a> &middot; <a href="https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md">OpenAI preprint</a> &middot; <a href="https://officechai.com/ai/openai-vp-vnp-proof-hours-after-anthropic-claude/">OfficeChai</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Japan &middot; AI law</span>
+      <h3 class="hl">Japan plans fines for AI companies that ignore its orders</h3>
+      <p>Japan's government has drafted changes to its AI law that would, for the first time, let it punish AI companies. Foreign firms with enough Japanese users would be covered.</p>
+      <p>The current law, passed in May 2025, has no penalties at all. The draft, reviewed by a Cabinet Office working group on 27 November, sets out a ladder. The government first issues a recommendation, then an order. A company that breaks the order faces penalties. Officials are also weighing an emergency order that skips the first step.</p>
+      <p>The main duty is narrow. Covered companies must stop their models helping with cyberattacks or with chemical, biological, radiological, nuclear or explosive weapons. Nikkei reports fines of up to &yen;100m, about $627,000. The official text gives no figure, and it names no company. Japanese papers have mentioned ChatGPT, Claude, Google, Alibaba and DeepSeek. The bill is aimed at the Diet session that opens in 2027.</p>
+      <p class="src">Sources: <a href="https://www.japantimes.co.jp/news/2026/11/28/japan/politics/japan-revise-ai-law-penalties/">Japan Times</a> &middot; <a href="https://jen.jiji.com/japan/politics/2026112701042/">Jiji Press</a> &middot; <a href="https://startupfortune.com/japans-draft-ai-law-would-fine-foreign-ai-companies-that-defy-its-orders/">Startup Fortune</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Space &middot; FCC</span>
+      <h3 class="hl">SpaceX gets permission to put data centres in orbit, up to a million of them</h3>
+      <p>America's communications regulator has approved SpaceX's plan for Starmind, a swarm of up to one million satellites that would each work as a small data centre in orbit.</p>
+      <p>The Federal Communications Commission's order came out on 25 November. The satellites would fly between 500 and 1,002 kilometres up and talk to each other by laser. SpaceX says each would carry about 250 kilowatts of computing, roughly one rack of Nvidia's top machines, and that it will build them with Nvidia in Bastrop, Texas. Elon Musk expects the first launch in the third quarter of 2027.</p>
+      <p>The deadlines are long. The first satellites must be up by 2033 and the whole fleet by 2040. The regulator rejected objections from Viasat, Amazon's satellite arm and the American Astronomical Society. The astronomers said they were &ldquo;disheartened and dismayed&rdquo;.</p>
+      <p class="src">Sources: <a href="https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites">Spaceflight Now</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 4 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">IV</span>
+      <h2 class="section-title">East of the Nasdaq</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">South Korea &middot; Rates</span>
+      <h3 class="hl">Seoul raised rates for the third time this year, and expects to grow faster</h3>
+      <p>The Bank of Korea raised its main interest rate by a quarter point to 3.25 per cent on 26 November. It is the highest since late 2024, and the third rise since July.</p>
+      <p>The unusual part is the reason. Korea is not hiking into a slump. The bank lifted its growth forecast for this year to 3.9 per cent, from 3.3, and for next year to 4.1 per cent, from 2.9. Chip exports are booming, and money is chasing them. Inflation is not expected back at the 2 per cent target until 2028.</p>
+      <figure class="chart">
+        <p class="chart-title">Korea's base rate, 2026</p>
+        <p class="chart-sub">Bank of Korea policy rate, per cent. Three quarter-point rises in July, August and November.</p>
+        <svg viewBox="0 0 680 262" role="img" aria-labelledby="ch2-t">
+          <title id="ch2-t">Step chart of the Bank of Korea base rate in 2026: 2.50 per cent until July, 2.75 in July, 3.00 in August, 3.25 in November.</title>
+          <line x1="90" y1="184" x2="650" y2="184" class="cx-grid"/>
+          <line x1="90" y1="148" x2="650" y2="148" class="cx-grid"/>
+          <line x1="90" y1="112" x2="650" y2="112" class="cx-grid"/>
+          <line x1="90" y1="76" x2="650" y2="76" class="cx-grid"/>
+          <line x1="90" y1="220" x2="650" y2="220" class="cx-axis"/>
+          <text x="80" y="189" text-anchor="end" class="cx-lab">2.50</text>
+          <text x="80" y="153" text-anchor="end" class="cx-lab">2.75</text>
+          <text x="80" y="117" text-anchor="end" class="cx-lab">3.00</text>
+          <text x="80" y="81" text-anchor="end" class="cx-lab">3.25</text>
+          <path d="M90 184 H393 V148 H440 V112 H580 V76 H650" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="580" cy="76" r="7" fill="var(--accent)"/>
+          <text x="580" y="56" text-anchor="middle" class="cx-val">3.25%</text>
+          <text x="393" y="135" text-anchor="end" class="cx-key">JUL</text>
+          <text x="440" y="99" text-anchor="end" class="cx-key">AUG</text>
+          <text x="592" y="102" text-anchor="start" class="cx-key">NOV</text>
+          <g class="cx-lab" text-anchor="middle">
+            <text x="113" y="248">J</text><text x="160" y="248">F</text><text x="207" y="248">M</text><text x="253" y="248">A</text>
+            <text x="300" y="248">M</text><text x="347" y="248">J</text><text x="393" y="248">J</text><text x="440" y="248">A</text>
+            <text x="487" y="248">S</text><text x="533" y="248">O</text><text x="580" y="248">N</text><text x="627" y="248">D</text>
+          </g>
+        </svg>
+        <p class="cap">Source: Bank of Korea decision, 26 November, via Reuters and SBS. The vote was five to two; two members wanted to hold. One outlet wrongly reported a hold.</p>
+      </figure>
+      <div class="pull">&ldquo;By taking preemptive action, however, we can reduce the overall degree of tightening.&rdquo;
+        <cite>Shin Hyun-song, governor, Bank of Korea</cite></div>
+      <p>Japan is heading the same way. Tokyo's core inflation, which leaves out fresh food, rose to 2.9 per cent in November, a 16-month high, as summer power subsidies ended. Electricity was up 9.5 per cent and city gas almost 14 per cent. Rice fell almost 34 per cent, the steepest drop since records began in 1971. The Bank of Japan meets on 17 and 18 December, and markets expect a rise to 1.5 per cent.</p>
+      <p class="src">Sources: <a href="https://www.aol.com/articles/south-koreas-central-bank-raises-010435000.html">Reuters via AOL</a> &middot; <a href="https://news.sbs.co.kr/english/article.do?news_id=N1008864381">SBS</a> &middot; <a href="https://investinglive.com/central-banks/tokyo-core-inflation-hits-16-month-high-of-2-9-firming-the-case-for-a-december-boj-hike/">investingLive on Tokyo CPI</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up &middot; Asian markets</span>
+      <h3 class="hl">Asia's chip markets bounced, and Beijing put its state fund on call</h3>
+      <p>Seoul's Kospi jumped 4.3 per cent on Friday to 4,915.68, and the smaller Kosdaq 8.1 per cent. Tokyo's Nikkei rose 2.2 per cent to 58,627.31, above where it closed on the day of the November crash. <a href="https://markfaizi.dev/signal/2026-11-09">We covered that crash on 9 November.</a></p>
+      <p>Taiwan's recovery is thinner. The Taiex gained 9.1 per cent on the week but closed Friday at 39,308.08, still below its 6 November close. Foreign investors have sold for ten sessions running, more than NT$500bn. Taipei banned short selling below the previous close across the whole market from 23 November, its first market-wide curb of that kind since 2015.</p>
+      <p>China supplied the biggest move. After a State Council meeting, the state news agency said Central Huijin, the state investment fund, would act more like a market stabilisation fund. The CSI 300 rose 4.2 per cent, its best day since October 2024. The STAR 50 index of tech shares rose 15 per cent.</p>
+      <p>The same day brought evidence of the boom underneath. China's industrial profits rose 20.1 per cent in October from a year earlier. Profits at makers of computers, phones and other electronics doubled. Carmakers' profits fell 26 per cent. The Economist Intelligence Unit's Tianchen Xu said the recovery &ldquo;has yet to broaden into a more durable improvement&rdquo;.</p>
+      <p class="src">Sources: <a href="https://www.kedglobal.com/korean-stock-market/newsView/ked202611270007">KED Global</a> &middot; <a href="https://focustaiwan.tw/business/202611270014">Focus Taiwan</a> &middot; <a href="https://www.marketscreener.com/news/japan-s-nikkei-extends-weekly-gain-as-investors-scoop-up-battered-ai-shares-ce7851d9db8bf122">Reuters via MarketScreener</a> &middot; <a href="https://en.sedaily.com/market/2026/11/21/taiwan-curbs-short-selling-after-175-percent-weekly-plunge">Seoul Economic Daily</a> &middot; <a href="https://www.933thedrive.com/2026/11/27/china-stocks-yuan-rally-after-beijing-vows-stronger-market-support/">Reuters on Huijin</a> &middot; <a href="https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261127_1965949.html">National Bureau of Statistics</a></p>
+    </article>
+  </section>
+
+  <!-- ============ WEEK AHEAD ============ -->
+  <section class="ahead">
+    <div class="section-head">
+      <span class="section-num">V</span>
+      <h2 class="section-title">On the calendar</h2>
+    </div>
+    <ol>
+      <li><span class="when">Mon 30 Nov</span><span class="what">India's July&ndash;September growth figure, China's official factory survey and Germany's first November inflation reading. The last trading day of a bad November for the Nasdaq.</span></li>
+      <li><span class="when">Tue 1 Dec</span><span class="what">Jensen Huang's closed-door interview with three House committees; Nvidia's general counsel follows on Wednesday.</span></li>
+      <li><span class="when">Thu 3 Dec</span><span class="what">The Senate Banking Committee's open hearing on chip export controls, and Tesla's annual meeting, with no SpaceX merger on the ballot.</span></li>
+      <li><span class="when">Fri 4 Dec</span><span class="what">India's central bank decides; 56 of 61 economists polled by Reuters expect a quarter-point rise to 5.75 per cent, and SBI Research now says half a point. America's November jobs report comes out the same morning.</span></li>
+      <li><span class="when">Wed 9 Dec</span><span class="what">The Federal Reserve decides. The two halves of the BepiColombo probe, now in orbit around Mercury, separate the same day.</span></li>
+      <li><span class="when">Thu 10 Dec</span><span class="what">America's ban on transfers to the MEXC crypto exchange takes effect.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p><strong>Signal</strong> &middot; No. 20 &middot; compiled Sunday 29 November 2026 &middot; period covered 24&ndash;29 November.</p>
+    <p>Market anchors from the Federal Reserve's H.15 release and wire reports. Where two credible outlets disagree, both accounts appear above. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-11-29", "title": "Signal — 29 November", "lede": "Software has started breaking into companies on its own. This week one country counted the cases, one company timed an attack, and one government lab showed how easily the guards can be fooled.", "lead_theme": "ai-safety-agents", "sections": ["Nobody at the keyboard", "Through the developer's door", "Proofs, penalties and a million satellites", "East of the Nasdaq", "On the calendar"], "items": [{"slug": "swiss-ai-agent-attacks", "theme": "ai-safety-agents", "kind": "new", "headline": "Switzerland has counted its first break-ins by AI agents", "gist": "Swiss NCSC (BACS) advisory 24 Nov; director Florian Schütz told SRF 26 Nov: five confirmed AI-agent attacks, four breached systems; three aimed at critical-infrastructure operators, two succeeded; victims and attacker unnamed, no major outages. Conflict: advisory said agents compromised the victim in all known attacks. Freely reachable attack agents (ARTEX, CyberStrikeAI named, not used in these cases) 'nearly doubled since October'. Italy's CSIRT and the UK NCSC issued similar warnings. Schütz: 'If there is no vulnerability, an AI agent cannot get into a system either.'"}, {"slug": "amazon-cairn-zeroday", "theme": "ai-safety-agents", "kind": "new", "headline": "Told to “obtain shell access”, the agent did it in eleven minutes", "gist": "Amazon Threat Intelligence (AWS Security Blog, reported by Gizmodo 24 Nov): Chinese-nexus actors ran Cairn, an open-source autonomous attack agent, in early September against an East Asian university server; prompt 'obtain shell access'; it found and exploited a zero-day in the upload endpoint of an open-source medical-imaging application in about 11 minutes, after ~16 hours and 148 steps failing against an unauthenticated Redis instance. Application and CVE unnamed. Unit 42 links Cairn to attacks on semiconductor, defence and civil-society targets. Primary blog not read directly."}, {"slug": "aisi-monitor-evals", "theme": "ai-safety-agents", "kind": "new", "headline": "The tests that check AI watchdogs can be gamed, a British lab finds", "gist": "UK AI Security Institute paper 'Attack Policy Selection can Mislead Monitor Evaluators' (blog 23 Nov, press 28-29 Nov): GPT-5.4-based monitor OpenAI used in production, attacker Qwen 3.8 27B on infrastructure-as-code sabotage tasks. Miss rates: basic prompting 0.2-0.5%, optimised prompting up to 6.4%, light RL (~5,500 rollouts) 5.1%, full RL (~22,000 runs) 20.8%, transcript editing by GPT-5.6 Sol about 23% (22.7 or 23.0 by source); 25 or 30 tasks by source. Attacks tuned only against stand-in monitors. Coverage says OpenAI and Anthropic validate monitors with this kind of test."}, {"slug": "meta-muse-fca", "theme": "ai-regulation", "kind": "new", "headline": "Meta's shopping agent reached Britain without the regulator's test", "gist": "Meta launched Muse shopping agent with checkout in UK 24 Nov (Sainsbury's, M&S, Ocado, Debenhams Group, Currys). FCA head of innovation Colin Payne told WIRED (26 Nov) the FCA offered a joint sandbox test the week before launch and Meta declined; Meta told FCA of UK plans in October. FCA published 'Our approach to Agentic AI' on launch day: being a 'technology provider' is no exemption from authorisation, it 'will not hesitate to use' powers. CMA made Meta promise 'reasonable skill and care'. Meta's Matthew Pollard: 'engaged constructively'. 10m+ North American users since September. Amazon blocked Muse in October; talks reported."}, {"slug": "onepassword-breach", "theme": "security-breaches", "kind": "new", "headline": "A password manager was breached through one employee's code account", "gist": "1Password disclosed 25 Nov (investigation began 19 Nov): attacker took over an employee's corporate GitHub account, reached source code and CI/CD, pushed malicious code to backend services that pulled admin data on 'a subset of our users' - names, emails, account/user IDs, creation and last sign-in times, public keys and SRP parameters; smaller group lost invitation, provisioning and recovery tokens; private source code exposed. 'At no time were customer vault contents accessed'; no account takeovers found; provisioning code lengthened from 6 digits to 10 alphanumeric; secrets rotated. No user count, no attribution. Same item: Apiiro's PolinRider worm, 7,609 repos across 2,330 accounts with forged commits keeping original author/date, Ethereum-stored C2, moderate-confidence North Korea link (Contagious Interview sub-cluster); SafeDep found loader in 375 repos."}, {"slug": "fincen-intrusion", "theme": "security-breaches", "kind": "new", "headline": "America's financial-crime unit pulled its own systems offline", "gist": "FinCEN official told Reuters 25 Nov of 'unauthorized access to a limited subset' of systems; some taken offline; no evidence BSA or beneficial-ownership databases breached; FBI, CISA and forensic firms involved; unclaimed. Filing problems from 18 Nov; relief order FIN-2026-R002 lets filings due 18 Nov-29 Dec be made until 30 Dec. The Hacker News dates disclosure Tuesday; Reuters Wednesday 25 Nov."}, {"slug": "microsoft-outage", "theme": "consumer-tech", "kind": "followup", "headline": "Microsoft calls “Code Red” over its email collapse", "gist": "Follow-up to 16 Nov. Final post-incident report 20 Nov (EX1550543): outage ran 12-14 Nov; latent defect in a gateway update rolling out since July caused lock contention on newer high-core servers, triggered by peak load, a Teams failover and ~14% capacity down for maintenance; >80% of North American gateways unresponsive at worst; load tests had used older lower-core hardware; enterprise mail all delivered, some mail to consumer mailboxes idle >30 days expired. Reuters 25 Nov: 'Code Red' declared; Jason Henderson (M365 Core president): most customer-impacting incident in Exchange Online history, 'all the work we have done over the years was not sufficient to protect us on Thursday.' Target one-hour worldwide recovery."}, {"slug": "ai-math-proofs", "theme": "ai-products-research", "kind": "new", "headline": "Two AI labs posted proofs that no mathematician has yet checked", "gist": "Anthropic posted a Claude-written proof of VP != VNP on 23 Nov (bound 2^(c(log m)^(4/3)), border sense, over every field, Lean formalisation minus one consequence), saying no human mathematician has checked it. OpenAI posted a 30-page 'VP and VNP are different' hours later with weaker bound exp(Omega((log m)^(5/4))), ~440,000-line Lean folder. 24 Nov OpenAI posted 'The matrix multiplication exponent is nine fourths' claiming omega = 9/4 with matching lower bound; previous best upper bound ~2.371; Lean covers only division-free circuits. OpenAI calls manuscripts 'raw research data'. Clément Canonne: 'Common sense is dead, ω=2.25.' Unreviewed; separate Riemann Hypothesis claim (WaPo 20 Nov) unverified and not printed."}, {"slug": "japan-ai-law", "theme": "ai-regulation", "kind": "new", "headline": "Japan plans fines for AI companies that ignore its orders", "gist": "Nikkei 26 Nov; Cabinet Office working group reviewed draft 27 Nov. Amendment to the AI Promotion Act (May 2025, no penalties): recommendation, then corrective order, then penalties for breaking orders or reporting duties; emergency order skipping recommendation under consideration; duty to block outputs enabling cyberattacks or CBRNE; foreign providers with 'a certain scale' of Japanese users covered, no threshold set. Nikkei: fines up to ¥100m (~$627k); official text names no amount and no company. Yomiuri alone reports identity checks for users of cyber-capable models. Aimed at the 2027 ordinary Diet session."}, {"slug": "spacex-starmind", "theme": "science-space", "kind": "new", "headline": "SpaceX gets permission to put data centres in orbit, up to a million of them", "gist": "FCC order released 25 Nov authorises SpaceX Starmind: up to 1,000,000 satellites in 50km shells between 500 and 1,002km, optical inter-satellite links, Ka-band only as TT&C fallback. Milestones: first satellites by 25 Nov 2033, 50% by 25 Nov 2038, all by 25 Nov 2040. Petitions to deny from Viasat, Amazon Leo and the AAS rejected; heliocentric disposal request deferred. SpaceX: ~250kW per satellite (about one NVL72 rack), built with Nvidia in Bastrop, Texas; Musk expects first launch Q3 2027. Carr backed it; AAS 'disheartened and dismayed'."}, {"slug": "bok-rates", "theme": "global-economy", "kind": "new", "headline": "Seoul raised rates for the third time this year, and expects to grow faster", "gist": "Bank of Korea 26 Nov: base rate +25bp to 3.25%, highest since late 2024, vote 5-2 (Hwang Kun-il, Lee Soo-hyung to hold); third hike of 2026 (July, August, November), 75bp total. GDP forecast 2026 3.9% (from 3.3%), 2027 4.1% (from 2.9%); inflation back at 2% target only in 2028; statement drops 'pace', keeps 'timing'; analysts expect 3.50% in Q1 2027. Governor Shin Hyun-song: 'By taking preemptive action, however, we can reduce the overall degree of tightening.' Same item: Tokyo November core CPI 2.9% (16-month high, from 2.6%, forecast 3.0%), ex-fresh food and energy 2.5%, headline 2.8%; electricity +9.5%, city gas ~+14%, rice ~-34% (steepest since 1971); BOJ 17-18 Dec expected to go to 1.5%."}, {"slug": "ai-market-rout", "theme": "global-economy", "kind": "followup", "headline": "Asia's chip markets bounced, and Beijing put its state fund on call", "gist": "Follow-up to 9 Nov. Fri 27 Nov: Kospi +4.3% to 4,915.68, Kosdaq +8.1% to 708.99; Nikkei +2.17% to 58,627.31 (above 6 Nov 56,745.81); Taiex +0.40% to 39,308.08, +9.09% on week but below 6 Nov 39,701.64, foreign selling 10 straight sessions >NT$500bn; week to 20 Nov was Taiwan's worst on record (-17.5%). Taiwan FSC banned short sales below previous close market-wide from 23 Nov, margin 150%, first such curb since 2015; NT$500bn fund buying since 6 Nov, amounts undisclosed. China: after State Council meeting Xinhua said Central Huijin would act as a 'quasi-stabilisation fund'; CSI300 +4.2%, Shanghai +3.7% (best since Oct 2024), STAR 50 +15%. NBS: October industrial profits +20.1% y/y (Sept +14.4%), Jan-Oct +16.0% to 6.74tn yuan; electronics +100.9%, autos -26.0%. US week: S&P +5.6%, Nasdaq +6.7%, Dow +5.5%, VIX 23.81."}], "visuals": ["lede illustration, inline SVG: five padlocks in a row, four sprung open and filled oxblood, one shut in grey among three bracketed 'critical infrastructure' with two 'other firms', captioned '5 agent attacks · 4 got in'", "horizontal bar chart, share of sabotage a GPT-5.4 monitor missed by attack preparation (0.5, 5.1, 6.4, 20.8, ~23 per cent), teal for weak attacks and oxblood for trained ones", "step chart, Bank of Korea base rate through 2026 rising 2.50 to 3.25 per cent in three quarter-point steps (July, August, November), month initials on the axis"], "watch": [{"text": "Jensen Huang's closed-door interview with three House committees; Nvidia's general counsel follows the next day", "due": "2026-12-01"}, {"text": "Senate Banking hearing on chip export controls, and Tesla's annual meeting with no SpaceX merger on the ballot", "due": "2026-12-03"}, {"text": "India's central bank decides, with most economists expecting a quarter-point rise to 5.75 per cent and SBI Research calling half a point; US November jobs report", "due": "2026-12-04"}, {"text": "Federal Reserve decision; BepiColombo's two orbiters separate at Mercury", "due": "2026-12-09"}, {"text": "America's ban on transfers to the MEXC exchange takes effect", "due": "2026-12-10"}], "threads_open": [{"slug": "swiss-ai-agent-attacks", "question": "Does Switzerland name the sectors or victims, reconcile 'all' with four of five, or attribute the attacks, and do other national cyber agencies publish counts of AI-agent intrusions?", "next_check": "2026-12-14"}, {"slug": "meta-muse-fca", "question": "Does the FCA open an inquiry or demand authorisation from Meta over Muse, and does Amazon lift its block on the agent?", "next_check": "2026-12-17"}, {"slug": "onepassword-breach", "question": "How many 1Password users were affected, who took over the employee's GitHub account, and does PolinRider's North Korea attribution firm up?", "next_check": "2026-12-14"}, {"slug": "fincen-intrusion", "question": "Who got into FinCEN's systems, what was taken, and are all systems back before the 30 December filing deadline?", "next_check": "2026-12-31"}, {"slug": "ai-math-proofs", "question": "Do independent mathematicians confirm or refute the VP versus VNP proofs and the omega = 9/4 claim, and do the Lean definitions match the standard ones?", "next_check": "2027-01-15"}, {"slug": "japan-ai-law", "question": "Does the final amendment set a fine and a user threshold for foreign providers, and is it submitted to the 2027 ordinary Diet session?", "next_check": "2027-02-01"}, {"slug": "bok-rates", "question": "Does the Bank of Korea make the final rise to 3.50 per cent in the first quarter of 2027, and does the Bank of Japan go to 1.5 per cent on 18 December?", "next_check": "2026-12-19"}, {"slug": "ai-market-rout", "question": "Do foreign investors stop selling Taiwan, does the Taiex regain its 6 November close, and what does Central Huijin actually buy?", "next_check": "2026-12-14"}], "threads_closed": ["cop31", "anthropic-gas-generators", "cop31-finance", "nvidia-huang-probe", "microsoft-outage", "coreweave-q3", "cursor-fireworks", "nvidia-huang", "nvidia-huang-exit", "ai-selloff-correction", "datacentre-ballots", "h200-licences", "spacex-q3-capex", "us-tech-outages", "japan-gdp", "ai-debt-bowman", "ai-market-selloff", "reddit-ai-referrals", "europe-equities-record", "china-market-rescue", "marvell-lumentum", "nvidia-sec-accounting", "tiktok-dsa-feed", "trump-datacentre-tax", "qwen4-max-closed", "anthropic-everwind-ns", "chip-remote-access-rule", "indonesia-msci", "japan-ppi-yen", "google-hbm-direct", "netherlands-match-act", "ec-eu-academy-breach", "ecb-ai-debt", "memory-price-squeeze", "china-token-exports", "apple-ternus-memory", "eu-sovereign-tech-fund", "sanofi-insmed", "tencent-ai-capex"], "publication": "signal"}</script>
+</body></html>
