@@ -1,0 +1,692 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 30 November</title>
+<meta name="description" content="Bitcoin lost almost a quarter of its value in November. The companies paid to look after it had an even harder time.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-11-30">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 30 November">
+<meta property="og:description" content="Bitcoin lost almost a quarter of its value in November. The companies paid to look after it had an even harder time.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-11-30">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-11-30">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>Signal — 30 November</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>
+/* Layout: single editorial column on warm paper — masthead, mono tape strip,
+   lede with inline SVG illustration, four titled sections of items, week ahead. */
+
+/* TimeBurner is not on Google Fonts. Drop a base64 face in here to switch it on.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #7A6E69;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.mark { margin-bottom: .55rem; }
+.mark svg { display: block; width: 42px; height: 42px; color: var(--accent); }
+.wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.1rem, 13vw, 5.4rem);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.issue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: .9rem;
+  border-bottom: 2px solid var(--ink);
+}
+.issue .edition { color: var(--accent); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tape-row {
+  display: flex;
+  gap: 1.6rem;
+  min-width: max-content;
+}
+.tick { display: flex; flex-direction: column; gap: .18rem; }
+.tick .k {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tick .v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tick .d { font-size: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dn { color: var(--accent); }
+.up { color: var(--teal); }
+.tape-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-top: .9rem;
+  letter-spacing: .02em;
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.26;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cap {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+.since {
+  margin-top: 1.9rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--teal);
+}
+.since .eyebrow { color: var(--teal); }
+.since p { margin: .5rem 0 0; font-size: 17.5px; line-height: 1.58; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.4rem; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  border-top: 2px solid var(--ink);
+  padding-top: .8rem;
+  margin-bottom: 2rem;
+}
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  padding-top: .35rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.08;
+  letter-spacing: .005em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-bottom: .45rem;
+}
+.kicker.fu { color: var(--accent); }
+
+.hl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.9vw, 1.78rem);
+  line-height: 1.14;
+  letter-spacing: .004em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .25rem;
+}
+.chart-sub {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin: 0 0 1rem;
+}
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+.cx-lab { font-family: var(--font-mono); font-size: 12px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .tick .k, .tick .d { font-size: 12px; }
+  .tick .v { font-size: 17.5px; }
+  .cap, .src, .chart-sub, .colophon { font-size: 12.5px; }
+  .eyebrow, .kicker, .section-num { font-size: 12px; }
+  .tape-note { font-size: 12px; }
+  .since p, .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+  /* SVGs scale down with the column, so inner text sizes are raised in
+     viewBox units to keep every chart label at 12px or more on a phone. */
+  .cx-lab { font-size: 23px; }
+  .cx-val, .cx-key { font-size: 24px; }
+  .masthead { padding-block: 1.9rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" fill="none">
+        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1 class="wordmark">Signal</h1>
+    <div class="issue">
+      <span class="edition">No. 21</span>
+      <span>Monday 30 November 2026</span>
+      <span>Technology &middot; AI &middot; Finance</span>
+      <span>Period covered: 26&ndash;30 November</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <div class="tape-row">
+      <div class="tick"><span class="k">Bitcoin</span><span class="v">~$60,400</span><span class="d dn">&minus;23% Nov</span></div>
+      <div class="tick"><span class="k">Ether</span><span class="v">~$1,670</span><span class="d dn">&minus;27% Nov</span></div>
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">7,297.49</span><span class="d up">+1.6% Fri</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">24,129.50</span><span class="d up">+2.3% Fri</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">50,774.94</span><span class="d up">+1.2% Fri</span></div>
+      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">4.85%</span><span class="d">25 Nov</span></div>
+      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.61%</span><span class="d">25 Nov</span></div>
+      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">3.88%</span><span class="d">26 Nov</span></div>
+      <div class="tick"><span class="k">Brent</span><span class="v">$91.48</span><span class="d up">+0.7% Mon</span></div>
+      <div class="tick"><span class="k">Gold spot</span><span class="v">~$3,640</span><span class="d up">Fri</span></div>
+      <div class="tick"><span class="k">USD/JPY</span><span class="v">159.54</span><span class="d">Mon</span></div>
+      <div class="tick"><span class="k">Kospi</span><span class="v">5,094.41</span><span class="d up">+3.6% Mon</span></div>
+      <div class="tick"><span class="k">Nikkei 225</span><span class="v">59,465.29</span><span class="d up">+1.3% Mon</span></div>
+      <div class="tick"><span class="k">China factory PMI</span><span class="v">49.4</span><span class="d">Nov</span></div>
+    </div>
+    <p class="tape-note">US closes Friday 27 November, a half-day session. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release of 27 November, the latest published. Asian closes and Brent from AP on Monday. Bitcoin and ether on Monday morning from crypto trade press; November changes are provisional until the month closes, and sources put bitcoin's fall between 23 and 25 per cent. Gold quotes on Friday ranged from $3,637 to $3,679.</p>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">Bitcoin lost almost a quarter of its value in November. The companies paid to look after it had an even harder time.</p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 680 280" role="img" aria-labelledby="illo-t">
+        <title id="illo-t">A coin drawn as a circle with a wedge of about a quarter pulled out and coloured oxblood, labelled minus 23 per cent in November.</title>
+        <path d="M300 140 L399.2 127.5 A100 100 0 1 1 300 40 Z" fill="var(--paper-2)" stroke="var(--ink-faint)" stroke-width="3"/>
+        <circle cx="300" cy="140" r="78" fill="none" stroke="var(--rule)" stroke-width="2" stroke-dasharray="4 6"/>
+        <text x="262" y="182" text-anchor="middle" style="font-family:var(--font-display);font-size:72px;font-weight:700;fill:var(--ink-faint)">&#8383;</text>
+        <path d="M322 116 L322 16 A100 100 0 0 1 421.2 3.5 Z" transform="translate(4,14)" fill="var(--accent)"/>
+        <line x1="436" y1="52" x2="466" y2="52" stroke="var(--accent)" stroke-width="2"/>
+        <text x="476" y="60" class="cx-val" style="fill:var(--accent)">&minus;23%</text>
+        <text x="476" y="92" class="cx-key">NOVEMBER</text>
+        <text x="300" y="268" text-anchor="middle" class="cx-val">$77,500 &rarr; $60,400</text>
+      </svg>
+      <figcaption class="cap">Bitcoin's November, drawn to scale: the wedge is the share of the coin's dollar value that went. Month-start and Monday-morning prices from crypto trade press; the month is not closed and estimates of the fall run from 23 to 25 per cent.</figcaption>
+    </figure>
+
+    <div class="standfirst">
+      <p>This edition is about the people who hold things for you, and what happened when they were tested.</p>
+      <p>In crypto the test was brutal. Bitcoin had its second-worst November on record. Binance reopened withdrawals a month after thieves took $6.3bn, and customers pulled $3.6bn out on the first day. The biggest corporate holder of bitcoin now sits about $13bn below what it paid. In Britain, the department that pays benefits to millions shut its websites after a deliberate attack. In Japan, one marketing tool leaked customer records from 570 companies. Elsewhere the news was calmer. Inflation fell faster than expected in France and Spain, and Europe chose its next central banker.</p>
+    </div>
+
+    <div class="since">
+      <p class="eyebrow">Since last time</p>
+      <p>Jensen Huang gives his closed-door interview to three House committees on Tuesday. Reuters reported that the Justice Department never formally investigated him before President Trump pressed Nvidia's board to reinstate him; the attorney general's &ldquo;no evidence&rdquo; view rested on separate inquiries into other firms. The Washington Post reported that Nvidia gave $25m towards the White House ballroom and asked not to be named. OPEC+ met on Sunday, left its output targets alone and put off setting 2027 quotas until June. America's ban on transfers to the MEXC exchange is confirmed in the Federal Register to take effect on 10 December. India's growth figure and Germany's first November inflation reading were due on Monday and had not appeared when this went to press.</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 1 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">I</span>
+      <h2 class="section-title">A quarter off the coin</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Crypto &middot; Markets</span>
+      <h3 class="hl">Bitcoin's biggest buyers became its sellers</h3>
+      <p>Bitcoin traded at about $60,400 on Monday morning. It began November near $77,500.</p>
+      <p>That is a fall of roughly 23 per cent, though some trackers make it closer to 25. On Coinglass data it is the second-worst November on record, behind 2018. Ether, the second-largest coin, did worse, losing about 27 per cent.</p>
+      <p>The people who drove bitcoin up are now the people selling it. Exchange-traded funds let ordinary investors own bitcoin through a brokerage account. Last week they lost $1.64bn as savers took money out. BlackRock's fund accounted for about $1.34bn of that. Crypto Briefing counts more than $5.5bn of withdrawals in November, a record. Other outlets count less, between $3.6bn and $5.8bn, but every tally points the same way.</p>
+      <p>The pain is sharpest at Strategy, the software company that turned itself into a bitcoin store. Its filing of 23 November shows 851,305 coins bought at an average of $75,446 each. At Monday's price that pile is worth about $13bn less than Strategy paid. It still bought another 457 coins in the week to 22 November. Crypto trade press reports that the index firm MSCI drops Strategy and Japan's Metaplanet from its indexes from Monday, which means funds that track those indexes must sell.</p>
+      <p class="src">Sources: <a href="https://www.kucoin.com/news/insight/BTC/6b0c0a9cfe5fdf0007d5e591">KuCoin, 29 Nov</a> &middot; <a href="https://www.kucoin.com/news/flash/bitcoin-s-november-2026-return-hits-25-22-second-worst-on-record">KuCoin on Coinglass data</a> &middot; <a href="https://www.tradingview.com/news/cryptobriefing:58de688d7094b:0-bitcoin-etfs-bleed-1-64-billion-in-a-week-as-november-outflows-set-a-record/">Crypto Briefing on ETF flows</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/0001050446/000119312526470961/mstr-20261123.htm">Strategy 8-K, 23 Nov</a> &middot; <a href="https://www.cryptotimes.io/2026/11/30/strategy-metaplanet-exit-msci-indexes-today-saylor-says-not-that-important/">The Crypto Times on MSCI</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Binance &middot; Security</span>
+      <h3 class="hl">A month after the largest crypto theft ever, Binance opened its doors and $3.6bn walked out</h3>
+      <p>Binance, the world's largest crypto exchange, has let customers withdraw their money again. On the first day they took out $3.64bn more than they put in.</p>
+      <p>On 29 October thieves took about $6.3bn from the exchange. The FBI blames North Korea. Binance froze withdrawals while it worked out who had lost what. Last week it said the freeze was fully lifted, although a few networks remain paused. Accounts differ on whether the announcement came on Thursday or Friday.</p>
+      <p>Binance says it covered more than $6.34bn of losses from its own money: its treasury, a user protection fund and the insurance fund that backs its futures trading. Investigators have frozen more than $2.7bn of the stolen coins. In mid-November the Justice Department won permission to seize more than $1.2bn. About $1.9bn is still loose.</p>
+      <p>The outflow is the real verdict. Binance made its customers whole, and many of them used the moment to leave.</p>
+      <p class="src">Sources: <a href="https://thenextweb.com/news/binance-withdrawals-reopen-6-3bn-hack-recovery-complete">The Next Web</a> &middot; <a href="https://thenationalnews.com/future/technology/2026/11/27/binance-lifts-crypto-withdrawal-freeze-after-completing-63bn-heist-recovery-work">The National, 27 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Stablecoins &middot; South Korea</span>
+      <h3 class="hl">Seoul wants only banks to issue digital won, as a Trump-linked dollar token wobbles</h3>
+      <p>South Korea's financial regulator has published a draft law that would let only bank-led groups issue a stablecoin tied to the won.</p>
+      <p>A stablecoin is a token meant to be worth exactly one unit of a currency, always. The Financial Services Commission's draft, released on 24 November, says issuers must hold reserves worth at least 100 per cent of the coins they sell, and at least &#8361;5bn of capital. It also caps any big shareholder of a crypto exchange at 20 per cent, which would force changes at several Korean exchanges. The bill now goes to the National Assembly.</p>
+      <p>The case for caution arrived on Saturday. USD1, a dollar stablecoin from World Liberty Financial, the crypto venture backed by President Trump's family, fell as low as 94 cents against another dollar token on Binance shortly after 2am New York time. It was back near 99.7 cents within two hours. World Liberty's own token hit a record low the same day, and the project sold about $20m of ether to pay down a loan.</p>
+      <p>Six cents sounds small. For a coin whose only promise is to be worth a dollar, it is the whole promise.</p>
+      <p class="src">Sources: <a href="https://www.blockhead.co/2026/11/26/south-koreas-draft-crypto-law-caps-exchange-owners-at-20/">Blockhead on the Korean draft</a> &middot; <a href="https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602">The Block on USD1, 28 Nov</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 2 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">II</span>
+      <h2 class="section-title">Locked out of the counter</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">UK &middot; Government</span>
+      <h3 class="hl">Britain's benefits office shut its websites after a deliberate attack</h3>
+      <p>The Department for Work and Pensions took almost all its online services offline on Friday after spotting suspicious activity the night before. On Saturday it confirmed a deliberate attack.</p>
+      <p>The department makes about 2.5m payments a day. Nobody can now start a new claim for Universal Credit or for PIP, the disability benefit, online. Existing claimants cannot report a change, such as a new job or a new address. Tell Us Once, the service that informs every office of a death at once, is also down.</p>
+      <p>By Sunday the department's internal systems were working again. The public still could not get in, and there was no date for that. Extra phone staff start on Monday. The department says nobody will lose money for missing an online update.</p>
+      <p>Regular benefit and pension payments are meant to continue. Some claimants told the BBC theirs had not arrived. The National Cyber Security Centre is investigating, and the data watchdog is in touch. No attacker has been named. Downing Street called the incident &ldquo;live and ongoing&rdquo;.</p>
+      <p class="src">Sources: <a href="https://www.insurancebusinessmag.com/uk/news/cyber/department-for-work-and-pensions-offline-after-cyber-incident-599107.aspx">Insurance Business, 27 Nov</a> &middot; <a href="https://www.yahoo.com/news/world/articles/dwp-deploys-extra-staff-services-192041637.html">BBC via Yahoo, 29 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Japan &middot; Data breach</span>
+      <h3 class="hl">One marketing tool leaked customers from 570 Japanese companies</h3>
+      <p>New Balance Japan said on 26 November that up to 3.74m records from its online shop were exposed. It is the latest of 570 Japanese companies caught in a single breach.</p>
+      <p>They all used KARTE, a tool from the Tokyo firm PLAID that tracks what shoppers do on a website and tailors what they see. An intruder got into KARTE and, through it, into its clients' data. For New Balance that meant customer numbers, gender, birth dates and the last item bought. About 120,000 records included a scrambled email address. Names, cards and passwords were not taken.</p>
+      <figure class="chart">
+        <p class="chart-title">Records exposed through one supplier</p>
+        <p class="chart-sub">Selected KARTE clients. Each square's area is proportional to the records the company says may have been exposed. Oxblood: disclosed in the past week.</p>
+        <svg viewBox="0 0 680 280" role="img" aria-labelledby="ch1-t">
+          <title id="ch1-t">Five squares sized by records exposed: ZOZO 29.1 million, DHC 19.11 million, SMBC 14 million, World 9.32 million, New Balance Japan 3.74 million.</title>
+          <line x1="10" y1="186" x2="670" y2="186" class="cx-axis"/>
+          <rect x="20" y="56" width="130" height="130" fill="var(--teal)"/>
+          <rect x="190" y="80.7" width="105.3" height="105.3" fill="var(--teal)"/>
+          <rect x="335.3" y="95.8" width="90.2" height="90.2" fill="var(--teal)"/>
+          <rect x="465.5" y="112.5" width="73.5" height="73.5" fill="var(--accent)"/>
+          <rect x="579" y="139.4" width="46.6" height="46.6" fill="var(--accent)"/>
+          <g class="cx-key" text-anchor="middle">
+            <text x="85" y="214">ZOZO</text>
+            <text x="242.7" y="214">DHC</text>
+            <text x="380.4" y="214">SMBC</text>
+            <text x="502.3" y="214">WORLD</text>
+          </g>
+          <text x="668" y="214" text-anchor="end" class="cx-key">NEW</text>
+          <text x="668" y="238" text-anchor="end" class="cx-key">BALANCE</text>
+          <g class="cx-val" text-anchor="middle">
+            <text x="85" y="266">29.1m</text>
+            <text x="242.7" y="266">19.1m</text>
+            <text x="380.4" y="266">14m</text>
+            <text x="502.3" y="266">9.3m</text>
+          </g>
+          <text x="668" y="266" text-anchor="end" class="cx-val">3.7m</text>
+        </svg>
+        <p class="cap">Figures are each company's own upper estimate and overlap, because one shopper can appear at several retailers. Sources: company statements via ShiftDelete, Secureblink and Japan Cyber Watch.</p>
+      </figure>
+      <p>The list keeps growing. Mizuho Bank disclosed 33,224 customer numbers last week, and the clothing group World up to 9.32m records. Separately, the web host GMO Pepabo said up to 516,564 customers were exposed in an unrelated breach, including 105,608 passwords kept in plain text. The lesson is the one Britain is learning too: you can secure your own front door and still be robbed through a supplier's.</p>
+      <p class="src">Sources: <a href="https://shiftdelete.net/en/new-balance-japan-data-breach-karte-plaid">ShiftDelete</a> &middot; <a href="https://www.secureblink.com/threat-feeds/new-balance-japan-breach-3-74-million-records-exposed-via-karte/">Secureblink</a> &middot; <a href="https://japancyberwatch.com/articles/japan-cyber-week-2026-11-28">Japan Cyber Watch, 28 Nov</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 3 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">III</span>
+      <h2 class="section-title">Where the chips cannot go</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">China &middot; AI models</span>
+      <h3 class="hl">China's leading AI labs are falling behind their own timetables</h3>
+      <p>Two of China's best-known AI labs are running months late, Reuters reported on 26 November, because they cannot get enough American chips.</p>
+      <p>Z.AI missed its planned November release of GLM-5.5, a model with about 3 trillion parameters, the internal settings a model learns. People familiar with its plans told Reuters it could slip to early 2027 or later. Moonshot, maker of the Kimi models, may now go a year or more between releases, putting Kimi K4 around mid-2027. Reuters reports it dropped a $150m deal for access to Nvidia's newest chips through Indonesia.</p>
+      <p>There is a second squeeze. Some Chinese labs have trained models on the answers of American ones, a shortcut called distillation. Anthropic says it has seen nearly 200m conversations with Claude linked to suspected distillation campaigns, and the American labs are now blocking them.</p>
+      <p>China's answer is to build at home. China Telecom released Xing4.1-Preview this weekend, a model with 285 billion parameters trained only on 8,192 of Huawei's Ascend chips, with its weights free to download. It has published no full test results yet. Huawei also says it has designed a memory chip with twice the data connections of the best Samsung and SK hynix sell. It will present the design in February. Bloomberg notes that it is unclear how far Huawei has really got.</p>
+      <p class="src">Sources: <a href="https://www.dailymaverick.co.za/article/2026-11-26-us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-sources-say/">Reuters via Daily Maverick, 26 Nov</a> &middot; <a href="https://www.trendforce.com/news/2026/11/27/news-distillation-crackdown-u-s-curbs-hit-chinas-ai-roadmaps-z-ai-moonshot-face-potential-model-delays/">TrendForce</a> &middot; <a href="https://www.aiaffairs.com/government/china-telecom-xing4-1-preview-huawei-ascend-chips/">AI Affairs on Xing4.1</a> &middot; <a href="https://nglobenews.com/en/article/china-telecom-xing41-285b-ascend-model-2026-11-28">NGlobe News</a> &middot; <a href="https://www.thestar.com.my/tech/tech-news/2026/11/27/huawei-teases-next-gen-ai-memory-chip-to-take-on-samsung-hynix">Bloomberg via The Star</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up &middot; Nvidia &middot; South-east Asia</span>
+      <h3 class="hl">Nvidia stopped sending servers to four south-east Asian countries</h3>
+      <p>Nvidia has told partners including Dell and Supermicro to stop shipping its AI servers to Malaysia, Singapore, Thailand and Indonesia &ldquo;for an unspecified period&rdquo;. Some customers were told their orders &ldquo;cannot be shipped&rdquo;.</p>
+      <p>The pause follows the American rule, <a href="https://markfaizi.dev/signal/2026-11-26">which we covered on 26 November</a>, that treats renting chips to Chinese firms from abroad as a kind of export. Those four countries now need a licence. The Institute for Progress, a Washington think tank, estimates that remote data centres like theirs supply about 24 per cent of China's AI computing power.</p>
+      <p>Nvidia has not commented. The FT and the Wall Street Journal both reported the halt, and outlets disagree on which broke it.</p>
+      <p class="src">Sources: <a href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/">TechCrunch, 26 Nov</a> &middot; <a href="https://technode.global/2026/11/27/nvidia-said-to-halt-server-shipments-to-four-se-asian-countries-amid-tighter-us-export-controls-report/">TNGlobal, 27 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Belgium &middot; Data centres</span>
+      <h3 class="hl">Wallonia ordered Google's builders off a &euro;1bn site</h3>
+      <p>About 300 workers have stopped building Google's roughly &euro;1bn data centre at Farciennes, in southern Belgium, on orders from the regional government.</p>
+      <p>The quarrel is about water. Data centres need cooling, and Google planned to draw on the River Sambre. In August the Walloon minister Fran&ccedil;ois Desquesnes refused an amended permit that covered it. Construction carried on anyway until the authorities stepped in. Google confirmed the stop on 29 November.</p>
+      <div class="pull">&ldquo;We have halted works consistent with the direction from local authorities and pending additional guidance.&rdquo;
+        <cite>Google</cite></div>
+      <p>Google's appeal goes to Belgium's Council of State, the top administrative court, on 7 January. Greenpeace has filed its own urgent legal action. Europe wants more data centres. Its towns increasingly want a say over the rivers that cool them.</p>
+      <p class="src">Sources: <a href="https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row">The Next Web</a> &middot; <a href="https://www.scmp.com/news/world/europe/article/3376094/belgium-orders-google-stop-work-data-centre-lacking-proper-permits">SCMP</a> &middot; <a href="https://thehill.com/policy/technology/6247546-google-stops-construction-on-belgium-data-center-over-permit-dispute/">The Hill</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 4 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">IV</span>
+      <h2 class="section-title">Cooler prices, a new governor</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Eurozone &middot; Inflation</span>
+      <h3 class="hl">French and Spanish inflation fell further than anyone forecast</h3>
+      <p>Consumer prices in France rose 2.9 per cent in the year to November, down from 3.4 per cent. Economists had expected 3.2.</p>
+      <p>Spain fell harder, to 4.1 per cent from 4.9, against a forecast of 4.6. Prices in Spain actually dropped 0.6 per cent in the month. Cheaper fuel did most of the work, helped by discounts of up to 20 cents a litre at the pump. Spain's core rate, which strips out food and energy, fell to 2.6 per cent from 3.1.</p>
+      <figure class="chart">
+        <p class="chart-title">Two countries, one direction</p>
+        <p class="chart-sub">Annual consumer price inflation, per cent, October and November 2026. Dashed line: the ECB's 2 per cent target.</p>
+        <svg viewBox="0 0 680 270" role="img" aria-labelledby="ch2-t">
+          <title id="ch2-t">Slope chart: Spain's inflation fell from 4.9 to 4.1 per cent and France's from 3.4 to 2.9 between October and November, both above the dashed 2 per cent target line.</title>
+          <line x1="200" y1="30" x2="200" y2="236" class="cx-axis"/>
+          <line x1="480" y1="30" x2="480" y2="236" class="cx-axis"/>
+          <line x1="120" y1="230" x2="560" y2="230" stroke="var(--teal)" stroke-width="2" stroke-dasharray="6 6"/>
+          <text x="560" y="220" text-anchor="end" class="cx-key" style="fill:var(--teal)">2% TARGET</text>
+          <line x1="200" y1="56" x2="480" y2="104" stroke="var(--accent)" stroke-width="4"/>
+          <line x1="200" y1="146" x2="480" y2="176" stroke="var(--ink-soft)" stroke-width="4"/>
+          <circle cx="200" cy="56" r="7" fill="var(--accent)"/><circle cx="480" cy="104" r="7" fill="var(--accent)"/>
+          <circle cx="200" cy="146" r="7" fill="var(--ink-soft)"/><circle cx="480" cy="176" r="7" fill="var(--ink-soft)"/>
+          <text x="186" y="61" text-anchor="end" class="cx-val">SPAIN 4.9</text>
+          <text x="186" y="151" text-anchor="end" class="cx-val">FRANCE 3.4</text>
+          <text x="494" y="109" class="cx-val" style="fill:var(--accent)">4.1</text>
+          <text x="494" y="181" class="cx-val">2.9</text>
+          <text x="200" y="262" text-anchor="middle" class="cx-key">OCT</text>
+          <text x="480" y="262" text-anchor="middle" class="cx-key">NOV</text>
+        </svg>
+        <p class="cap">National consumer price indices, flash estimates published 27 November, via TipRanks and Admiral Markets. France's harmonised European measure fell to 3.2 per cent from 3.7.</p>
+      </figure>
+      <p>This matters for the whole euro area, where inflation was 4.0 per cent in October, twice the European Central Bank's target. Economists expect the euro-area figure on Tuesday to come in at 3.9. Markets still put the chance of an ECB rate rise on 17 December above 90 per cent, according to trading-platform estimates. Two good months for France and Spain will make that a harder call.</p>
+      <p class="src">Sources: <a href="https://www.tipranks.com/news/the-fly-forex/euro-shrugs-off-sharper-drop-in-french-and-spanish-inflation">TipRanks</a> &middot; <a href="https://admiralmarkets.com/analytics/traders-blog/spain-inflation-november-2026">Admiral Markets on Spain</a> &middot; <a href="https://admiralmarkets.com/analytics/traders-blog/eurozone-inflation-november-2026-flash-preview">Admiral Markets, euro-area preview</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up &middot; ECB</span>
+      <h3 class="hl">The Dutch stood aside, and Europe has its next central banker</h3>
+      <p>Euro-area governments have agreed to recommend Pablo Hern&aacute;ndez de Cos as the next president of the European Central Bank. The Netherlands dropped Klaas Knot, its own candidate, at the summit on 26 November.</p>
+      <p>Christine Lagarde leaves on 7 February, before her term ends. <a href="https://markfaizi.dev/signal/2026-11-16">On 16 November we reported</a> that Paris and Berlin were close to backing de Cos. He is a former governor of the Bank of Spain and now runs the Bank for International Settlements, the central banks' own bank in Basel. The Dutch prime minister, Rob Jetten, said he supported &ldquo;a consensus decision&rdquo;. The same package recommends the French economist Laurence Boone and the German economist Markus Brunnermeier for the bank's executive board.</p>
+      <p>The European Parliament and the ECB's own governing council are consulted next. Formal appointment is due in December. The job runs for eight years and cannot be renewed.</p>
+      <p class="src">Sources: <a href="https://en.ilsole24ore.com/art/the-eu-summit-in-brussels-on-the-eu-budget-has-begun-AJB1uHTC">Il Sole 24 Ore</a> &middot; <a href="https://jbiznews.com/hernandez-de-cos-wins-eurozone-backing-for-ecb-presidency-with-formal-appointment-still-ahead/">JBizNews</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">China &middot; Japan &middot; Factories</span>
+      <h3 class="hl">Asia's factories slowed while its stock markets surged</h3>
+      <p>China's official survey of factory managers read 49.4 in November. Any reading below 50 means activity shrank, and this is the second month in a row.</p>
+      <p>The detail is mixed. Output rose back above 50, to 50.5, but new orders stayed at 49.4. High-tech manufacturers, at 50.9, were the bright spot. Services fell to 49.7, from 50.0.</p>
+      <p>Japan's factories had a worse October. Industrial output fell 1.6 per cent from September, and output of chipmaking equipment dropped 7.5 per cent. Shops did better: retail sales rose 3.6 per cent on the year, lifted by a 14.8 per cent jump in car sales.</p>
+      <p>Investors looked past all of it. Seoul's Kospi rose 3.6 per cent on Monday to 5,094.41. Tokyo's Nikkei rose 1.3 per cent.</p>
+      <p class="src">Sources: <a href="https://www.euronews.com/2026/11/30/chinas-factory-activity-contracts-for-a-second-consecutive-month">Euronews</a> &middot; <a href="https://www.chinadaily.com.cn/a/202611/30/WS6b0cea25e4b03ebf8519f636.html">China Daily</a> &middot; <a href="https://chipdispatch.com/articles/japan-s-factory-output-falls-1-6-as-chip-equipment-slumps-7-5">Chip Dispatch</a> &middot; <a href="https://finimize.com/content/japans-factories-slipped-even-as-stores-stayed-busy">Finimize</a> &middot; <a href="https://www.clickorlando.com/business/2026/11/30/asian-markets-advance-following-last-weeks-rally-on-wall-street/">AP, 30 Nov</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Switzerland &middot; Deals</span>
+      <h3 class="hl">Clariant is buying Ashland, and selling a business to pay for it</h3>
+      <p>The Swiss chemicals group Clariant agreed on Monday to buy the American firm Ashland for $74 a share in cash. Including debt, the deal values Ashland at $4.7bn.</p>
+      <p>Ashland makes ingredients for medicines, cosmetics and household goods. Clariant wants to move towards those steadier, higher-margin products. To pay for it, the private equity firm CD&amp;R will put in about CHF1.4&ndash;1.5bn for a 30 per cent stake in Clariant. Clariant will also sell its adsorbents unit, which makes materials that soak up impurities, to Minerals Technologies for $957m.</p>
+      <p>The price is 12.1 times Ashland's annual operating earnings, or 8.4 times once promised savings are counted. The deal should close towards the end of 2027.</p>
+      <p class="src">Sources: <a href="https://www.globenewswire.com/news-release/2026/11/30/3411636/0/en/clariant-to-become-a-global-consumer-solutions-leader-through-the-acquisition-of-ashland-and-the-divestment-of-adsorbents.html">Clariant release</a> &middot; <a href="https://www.swissinfo.ch/eng/clariants-$4.7-billion-ashland-deal-brings-cd&amp;r-as-new-investor/92459182">Swissinfo</a></p>
+    </article>
+  </section>
+
+  <!-- ============ WEEK AHEAD ============ -->
+  <section class="ahead">
+    <div class="section-head">
+      <span class="section-num">V</span>
+      <h2 class="section-title">Diary</h2>
+    </div>
+    <ol>
+      <li><span class="when">Tue 1 Dec</span><span class="what">Euro-area inflation for November, forecast at 3.9 per cent. Jensen Huang's closed-door interview with three House committees; Nvidia's general counsel follows on Wednesday.</span></li>
+      <li><span class="when">Thu 3 Dec</span><span class="what">The Senate Banking Committee's public hearing on chip export controls. Tesla's annual meeting, with no SpaceX merger on the ballot.</span></li>
+      <li><span class="when">Fri 4 Dec</span><span class="what">India's central bank decides, with most economists expecting a quarter-point rise to 5.75 per cent. America's November jobs report.</span></li>
+      <li><span class="when">Wed 9 Dec</span><span class="what">The Federal Reserve decides, with markets expecting a rise.</span></li>
+      <li><span class="when">Thu 10 Dec</span><span class="what">America's ban on transfers to the MEXC crypto exchange takes effect.</span></li>
+      <li><span class="when">Thu 17 Dec</span><span class="what">The ECB and the Bank of England both decide; the Bank of Japan follows on Friday.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p><strong>Signal</strong> &middot; No. 21 &middot; compiled Monday 30 November 2026 &middot; period covered 26&ndash;30 November.</p>
+    <p>Market anchors from the Federal Reserve's H.15 release and wire reports. Where two credible outlets disagree, both accounts appear above. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-11-30", "title": "Signal — 30 November", "lede": "Bitcoin lost almost a quarter of its value in November. The companies paid to look after it had an even harder time.", "lead_theme": "crypto", "sections": ["A quarter off the coin", "Locked out of the counter", "Where the chips cannot go", "Cooler prices, a new governor", "Diary"], "items": [{"slug": "bitcoin-november-slide", "theme": "crypto", "kind": "new", "headline": "Bitcoin's biggest buyers became its sellers", "gist": "BTC about $60,400 Mon 30 Nov morning from about $77,500 at start of November, roughly -23% (KuCoin/Coinglass provisional -25.22%, second-worst November on record behind 2018 -36.5%); ETH about $1,667, -27%. Spot BTC ETFs -$1.64bn week to 27 Nov (IBIT about -$1.34bn); November outflows more than $5.5bn per Crypto Briefing (record; prior record -$4.51bn June 2026), other tallies $3.59bn-$5.8bn. ETH ETFs -$286.77m, ninth straight weekly outflow. Strategy 8-K 23 Nov: bought 457 BTC for $29.6m at $64,898 avg (16-22 Nov), holds 851,305 BTC at $75,446 avg cost, about $13bn under cost at $60.4k. MSCI removal of Strategy and Metaplanet effective 30 Nov per crypto trade press; Saylor 'not that important' (headline only)."}, {"slug": "binance-hack", "theme": "crypto", "kind": "new", "headline": "A month after the largest crypto theft ever, Binance opened its doors and $3.6bn walked out", "gist": "Theft 29 Oct 2026 about $6.3bn (some say $6.36bn/$6.4bn), FBI blames North Korea. Binance said withdrawals 'fully lifted' (26 or 27 Nov by source), some networks paused; covered more than $6.34bn from treasury, user protection fund and futures insurance fund; more than $2.7bn frozen; DOJ won approval to seize more than $1.2bn (reported 12 Nov); about $1.9bn unfrozen; first-day net outflows $3.64bn (TNW, The National)."}, {"slug": "stablecoin-rules", "theme": "crypto", "kind": "new", "headline": "Seoul wants only banks to issue digital won, as a Trump-linked dollar token wobbles", "gist": "Korea FSC draft Digital Asset Basic Act released 24 Nov: only bank-majority consortiums may issue won stablecoins, 100%+ reserves, KRW5bn capital, 20% cap on major exchange shareholders; goes to National Assembly. World Liberty Financial's USD1 fell as low as $0.94 vs USDT on Binance shortly after 2am ET Sat 28 Nov, back near $0.997 by 4am; WLFI record low $0.0158; project sold about $20m ETH to pay down Dolomite loan (The Block). BOJ's Kamiyama 27 Nov called for stablecoin reserve rules."}, {"slug": "dwp-cyberattack", "theme": "security-breaches", "kind": "new", "headline": "Britain's benefits office shut its websites after a deliberate attack", "gist": "UK DWP detected suspicious activity evening Thu 26 Nov, took almost all online services offline Fri 27 Nov (new Universal Credit and PIP claims, change reporting, Tell Us Once); confirmed deliberate attack Sat 28 Nov; Sun 29 Nov internal systems back, external access blocked, no timeline; extra phone staff from Mon; no sanctions for missed updates. About 2.5m payments a day said to continue but some claimants told BBC payments missing. NCSC and Government Cyber Coordination Centre investigating, ICO in contact; no attacker named, ransomware not mentioned; No 10: 'live and ongoing'."}, {"slug": "japan-karte-breach", "theme": "security-breaches", "kind": "new", "headline": "One marketing tool leaked customers from 570 Japanese companies", "gist": "Unauthorised access to PLAID's KARTE marketing platform; PLAID says 570 Japanese companies affected. New Balance Japan statement 26 Nov: up to about 3.74m online-store records (customer number, gender, birth date, last product), about 120,000 with hashed email; no names, cards, passwords. Others: ZOZO about 29.1m, DHC 19.11m, SMBC about 14m, World up to 9.32m, Mizuho Bank 33,224 customer numbers (26-27 Nov). Separate: GMO Pepabo (Lolipop!) up to 516,564 customers incl 105,608 plaintext Basic-auth pairs (27 Nov); AXA General Insurance about 494,000 via contractor."}, {"slug": "china-ai-lab-delays", "theme": "ai-products-research", "kind": "new", "headline": "China's leading AI labs are falling behind their own timetables", "gist": "Reuters exclusive 26 Nov: Z.AI missed planned November release of GLM-5.5 (about 3tn parameters), could slip to Q1 2027 or later; Moonshot's gap between releases could stretch to 12+ months, Kimi K4 about mid-2027, reportedly dropped $150m Blackwell-access deal via Indonesia; Anthropic says nearly 200m Claude exchanges linked to suspected distillation campaigns. China Telecom open-sourced Xing4.1-Preview (27-29 Nov): 285B MoE, ~17B active, 1M context, trained on 8,192 Ascend 910C with MindSpore, Apache 2.0, no full benchmarks. Huawei ISSCC Feb 2027 paper claims HBM with twice the data-pin density of Samsung/SK hynix (Bloomberg 26 Nov)."}, {"slug": "bis-remote-access", "theme": "ai-infrastructure", "kind": "followup", "headline": "Nvidia stopped sending servers to four south-east Asian countries", "gist": "Follow-up to 26 Nov. Nvidia told partners including Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia 'for an unspecified period'; customers told orders 'cannot be shipped' (TechCrunch 26 Nov, TNGlobal 27 Nov; FT and WSJ both credited). Institute for Progress estimates such remote data centres supply about 24% of China's AI compute. Nvidia no comment."}, {"slug": "google-belgium-datacentre", "theme": "ai-infrastructure", "kind": "new", "headline": "Wallonia ordered Google's builders off a €1bn site", "gist": "Walloon authorities ordered about 300 workers to stop at Google's roughly EUR1bn Farciennes data centre; minister François Desquesnes refused an amended permit in August covering River Sambre water cooling; Google confirmed halt 29 Nov: 'We have halted works consistent with the direction from local authorities and pending additional guidance.' Google appeal at Council of State 7 Jan 2027; Greenpeace filed urgent legal action."}, {"slug": "euro-inflation-nov", "theme": "global-economy", "kind": "new", "headline": "French and Spanish inflation fell further than anyone forecast", "gist": "Flash 27 Nov: France CPI 2.9% from 3.4% (consensus 3.2), HICP 3.2% from 3.7%; Spain CPI 4.1% from 4.9% (forecast 4.6), core 2.6% from 3.1%, -0.6% m/m, fuel discounts up to 20 cents. Euro-area October 4.0% (core 2.6%, energy 21.0%); November flash due 1 Dec, consensus 3.9%. ECB deposit rate 2.50%; reported odds of a 25bp rise on 17 Dec about 91-93% (secondary). Germany flash due 30 Nov, not seen at press time; S&P reportedly moved France A+ outlook to negative (single source, not printed)."}, {"slug": "france-lagarde", "theme": "global-economy", "kind": "followup", "headline": "The Dutch stood aside, and Europe has its next central banker", "gist": "Follow-up to 16 Nov. At the 26 Nov summit euro-area states agreed to recommend Pablo Hernández de Cos as ECB president; Netherlands dropped Klaas Knot (PM Rob Jetten backs 'a consensus decision'); package recommends Laurence Boone and Markus Brunnermeier for the Executive Board. Costa: 'The euro area Member States have agreed to recommend Pablo Hernández de Cos as President of the ECB.' Parliament and Governing Council consulted next; formal appointment December; Lagarde leaves 7 Feb 2027; eight-year non-renewable term."}, {"slug": "asia-factories-nov", "theme": "global-economy", "kind": "new", "headline": "Asia's factories slowed while its stock markets surged", "gist": "China NBS 30 Nov: manufacturing PMI 49.4 (from 49.3, consensus 49.4), second month below 50; production 50.5, new orders 49.4, high-tech 50.9; non-manufacturing 49.7 unchanged, services 49.7 from 50.0, composite 50.0. Japan October industrial production -1.6% m/m (Sept +2.0%), -1.1% y/y, chip equipment -7.5%; METI survey +3.9% Nov, -1.1% Dec; retail sales +3.6% y/y, autos +14.8%. Mon 30 Nov (AP): Kospi +3.6% to 5,094.41, Nikkei +1.3% to 59,465.29, Brent +0.7% $91.48, USD/JPY 159.54."}, {"slug": "clariant-ashland", "theme": "deals-corporate", "kind": "new", "headline": "Clariant is buying Ashland, and selling a business to pay for it", "gist": "Announced 30 Nov: Clariant to buy Ashland for $74/share cash, EV $4.7bn, 12.1x EBITDA or 8.4x with synergies; CD&R to invest about CHF1.4-1.5bn for 30% of Clariant; Adsorbents sold to Minerals Technologies for $957m; close expected toward end-2027. CEO Conrad Keijzer: 'The combination creates a stronger, higher-margin and more resilient company.'"}], "visuals": ["lede illustration, inline SVG: a coin drawn as a circle with a bitcoin sign and a 23 per cent wedge pulled out in oxblood, labelled '-23% November' and '$77,500 -> $60,400'", "proportional-area squares, records exposed through the KARTE breach at five companies (ZOZO 29.1m, DHC 19.1m, SMBC 14m, World 9.3m, New Balance 3.7m), teal for earlier disclosures and oxblood for the past week's", "slope chart, October to November inflation for Spain (4.9 to 4.1) and France (3.4 to 2.9) with a dashed teal 2 per cent target line"], "watch": [{"text": "Euro-area November inflation, forecast 3.9 per cent; Jensen Huang's closed-door House interview, Nvidia's general counsel the next day", "due": "2026-12-01"}, {"text": "Senate Banking hearing on chip export controls; Tesla's annual meeting", "due": "2026-12-03"}, {"text": "India's central bank decides, quarter-point rise to 5.75 per cent expected; US November jobs report", "due": "2026-12-04"}, {"text": "Federal Reserve decision", "due": "2026-12-09"}, {"text": "America's ban on transfers to MEXC takes effect", "due": "2026-12-10"}, {"text": "ECB and Bank of England decide; Bank of Japan the next day", "due": "2026-12-17"}], "threads_open": [{"slug": "bitcoin-november-slide", "question": "Does bitcoin hold $55,000-60,000 into December, do spot ETF outflows stop, and does Strategy keep buying or sell coins below its $75,446 average cost?", "next_check": "2026-12-14"}, {"slug": "binance-hack", "question": "How much of the stolen $6.3bn is recovered or seized, do outflows from Binance continue, and are any North Korean operators charged?", "next_check": "2026-12-14"}, {"slug": "dwp-cyberattack", "question": "When do DWP's online services return, was claimant data taken, who was behind it, and were benefit payments actually missed?", "next_check": "2026-12-07"}, {"slug": "japan-karte-breach", "question": "How many records in total were exposed through KARTE, who was the intruder, and does Japan's privacy commission act against PLAID?", "next_check": "2026-12-21"}, {"slug": "google-belgium-datacentre", "question": "What does Belgium's Council of State decide on Google's Farciennes permit appeal on 7 January, and does Greenpeace's urgent action succeed?", "next_check": "2027-01-07"}, {"slug": "euro-inflation-nov", "question": "Does euro-area November inflation come in at or below 3.9 per cent, and does the ECB still raise rates on 17 December?", "next_check": "2026-12-17"}, {"slug": "france-lagarde", "question": "Is Hernández de Cos formally appointed in December, and who replaces him at the BIS?", "next_check": "2026-12-18"}], "threads_closed": ["swiss-ai-agent-attacks", "onepassword-breach", "meta-muse-fca", "china-ai-export-controls", "japan-boj-yen"], "publication": "signal"}</script>
+
+</body></html>

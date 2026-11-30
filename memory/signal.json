@@ -4667,6 +4667,181 @@
     "tencent-ai-capex"
    ],
    "url": "https://markfaizi.dev/signal/2026-11-29"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Signal — 30 November",
+   "lede": "Bitcoin lost almost a quarter of its value in November. The companies paid to look after it had an even harder time.",
+   "lead_theme": "crypto",
+   "sections": [
+    "A quarter off the coin",
+    "Locked out of the counter",
+    "Where the chips cannot go",
+    "Cooler prices, a new governor",
+    "Diary"
+   ],
+   "items": [
+    {
+     "slug": "bitcoin-november-slide",
+     "theme": "crypto",
+     "kind": "new",
+     "headline": "Bitcoin's biggest buyers became its sellers",
+     "gist": "BTC about $60,400 Mon 30 Nov morning from about $77,500 at start of November, roughly -23% (KuCoin/Coinglass provisional -25.22%, second-worst November on record behind 2018 -36.5%); ETH about $1,667, -27%. Spot BTC ETFs -$1.64bn week to 27 Nov (IBIT about -$1.34bn); November outflows more than $5.5bn per Crypto Briefing (record; prior record -$4.51bn June 2026), other tallies $3.59bn-$5.8bn. ETH ETFs -$286.77m, ninth straight weekly outflow. Strategy 8-K 23 Nov: bought 457 BTC for $29.6m at $64,898 avg (16-22 Nov), holds 851,305 BTC at $75,446 avg cost, about $13bn under cost at $60.4k. MSCI removal of Strategy and Metaplanet effective 30 Nov per crypto trade press; Saylor 'not that important' (headline only)."
+    },
+    {
+     "slug": "binance-hack",
+     "theme": "crypto",
+     "kind": "new",
+     "headline": "A month after the largest crypto theft ever, Binance opened its doors and $3.6bn walked out",
+     "gist": "Theft 29 Oct 2026 about $6.3bn (some say $6.36bn/$6.4bn), FBI blames North Korea. Binance said withdrawals 'fully lifted' (26 or 27 Nov by source), some networks paused; covered more than $6.34bn from treasury, user protection fund and futures insurance fund; more than $2.7bn frozen; DOJ won approval to seize more than $1.2bn (reported 12 Nov); about $1.9bn unfrozen; first-day net outflows $3.64bn (TNW, The National)."
+    },
+    {
+     "slug": "stablecoin-rules",
+     "theme": "crypto",
+     "kind": "new",
+     "headline": "Seoul wants only banks to issue digital won, as a Trump-linked dollar token wobbles",
+     "gist": "Korea FSC draft Digital Asset Basic Act released 24 Nov: only bank-majority consortiums may issue won stablecoins, 100%+ reserves, KRW5bn capital, 20% cap on major exchange shareholders; goes to National Assembly. World Liberty Financial's USD1 fell as low as $0.94 vs USDT on Binance shortly after 2am ET Sat 28 Nov, back near $0.997 by 4am; WLFI record low $0.0158; project sold about $20m ETH to pay down Dolomite loan (The Block). BOJ's Kamiyama 27 Nov called for stablecoin reserve rules."
+    },
+    {
+     "slug": "dwp-cyberattack",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Britain's benefits office shut its websites after a deliberate attack",
+     "gist": "UK DWP detected suspicious activity evening Thu 26 Nov, took almost all online services offline Fri 27 Nov (new Universal Credit and PIP claims, change reporting, Tell Us Once); confirmed deliberate attack Sat 28 Nov; Sun 29 Nov internal systems back, external access blocked, no timeline; extra phone staff from Mon; no sanctions for missed updates. About 2.5m payments a day said to continue but some claimants told BBC payments missing. NCSC and Government Cyber Coordination Centre investigating, ICO in contact; no attacker named, ransomware not mentioned; No 10: 'live and ongoing'."
+    },
+    {
+     "slug": "japan-karte-breach",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "One marketing tool leaked customers from 570 Japanese companies",
+     "gist": "Unauthorised access to PLAID's KARTE marketing platform; PLAID says 570 Japanese companies affected. New Balance Japan statement 26 Nov: up to about 3.74m online-store records (customer number, gender, birth date, last product), about 120,000 with hashed email; no names, cards, passwords. Others: ZOZO about 29.1m, DHC 19.11m, SMBC about 14m, World up to 9.32m, Mizuho Bank 33,224 customer numbers (26-27 Nov). Separate: GMO Pepabo (Lolipop!) up to 516,564 customers incl 105,608 plaintext Basic-auth pairs (27 Nov); AXA General Insurance about 494,000 via contractor."
+    },
+    {
+     "slug": "china-ai-lab-delays",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "China's leading AI labs are falling behind their own timetables",
+     "gist": "Reuters exclusive 26 Nov: Z.AI missed planned November release of GLM-5.5 (about 3tn parameters), could slip to Q1 2027 or later; Moonshot's gap between releases could stretch to 12+ months, Kimi K4 about mid-2027, reportedly dropped $150m Blackwell-access deal via Indonesia; Anthropic says nearly 200m Claude exchanges linked to suspected distillation campaigns. China Telecom open-sourced Xing4.1-Preview (27-29 Nov): 285B MoE, ~17B active, 1M context, trained on 8,192 Ascend 910C with MindSpore, Apache 2.0, no full benchmarks. Huawei ISSCC Feb 2027 paper claims HBM with twice the data-pin density of Samsung/SK hynix (Bloomberg 26 Nov)."
+    },
+    {
+     "slug": "bis-remote-access",
+     "theme": "ai-infrastructure",
+     "kind": "followup",
+     "headline": "Nvidia stopped sending servers to four south-east Asian countries",
+     "gist": "Follow-up to 26 Nov. Nvidia told partners including Dell and Supermicro to pause AI server shipments to Malaysia, Singapore, Thailand and Indonesia 'for an unspecified period'; customers told orders 'cannot be shipped' (TechCrunch 26 Nov, TNGlobal 27 Nov; FT and WSJ both credited). Institute for Progress estimates such remote data centres supply about 24% of China's AI compute. Nvidia no comment."
+    },
+    {
+     "slug": "google-belgium-datacentre",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Wallonia ordered Google's builders off a €1bn site",
+     "gist": "Walloon authorities ordered about 300 workers to stop at Google's roughly EUR1bn Farciennes data centre; minister François Desquesnes refused an amended permit in August covering River Sambre water cooling; Google confirmed halt 29 Nov: 'We have halted works consistent with the direction from local authorities and pending additional guidance.' Google appeal at Council of State 7 Jan 2027; Greenpeace filed urgent legal action."
+    },
+    {
+     "slug": "euro-inflation-nov",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "French and Spanish inflation fell further than anyone forecast",
+     "gist": "Flash 27 Nov: France CPI 2.9% from 3.4% (consensus 3.2), HICP 3.2% from 3.7%; Spain CPI 4.1% from 4.9% (forecast 4.6), core 2.6% from 3.1%, -0.6% m/m, fuel discounts up to 20 cents. Euro-area October 4.0% (core 2.6%, energy 21.0%); November flash due 1 Dec, consensus 3.9%. ECB deposit rate 2.50%; reported odds of a 25bp rise on 17 Dec about 91-93% (secondary). Germany flash due 30 Nov, not seen at press time; S&P reportedly moved France A+ outlook to negative (single source, not printed)."
+    },
+    {
+     "slug": "france-lagarde",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "The Dutch stood aside, and Europe has its next central banker",
+     "gist": "Follow-up to 16 Nov. At the 26 Nov summit euro-area states agreed to recommend Pablo Hernández de Cos as ECB president; Netherlands dropped Klaas Knot (PM Rob Jetten backs 'a consensus decision'); package recommends Laurence Boone and Markus Brunnermeier for the Executive Board. Costa: 'The euro area Member States have agreed to recommend Pablo Hernández de Cos as President of the ECB.' Parliament and Governing Council consulted next; formal appointment December; Lagarde leaves 7 Feb 2027; eight-year non-renewable term."
+    },
+    {
+     "slug": "asia-factories-nov",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Asia's factories slowed while its stock markets surged",
+     "gist": "China NBS 30 Nov: manufacturing PMI 49.4 (from 49.3, consensus 49.4), second month below 50; production 50.5, new orders 49.4, high-tech 50.9; non-manufacturing 49.7 unchanged, services 49.7 from 50.0, composite 50.0. Japan October industrial production -1.6% m/m (Sept +2.0%), -1.1% y/y, chip equipment -7.5%; METI survey +3.9% Nov, -1.1% Dec; retail sales +3.6% y/y, autos +14.8%. Mon 30 Nov (AP): Kospi +3.6% to 5,094.41, Nikkei +1.3% to 59,465.29, Brent +0.7% $91.48, USD/JPY 159.54."
+    },
+    {
+     "slug": "clariant-ashland",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Clariant is buying Ashland, and selling a business to pay for it",
+     "gist": "Announced 30 Nov: Clariant to buy Ashland for $74/share cash, EV $4.7bn, 12.1x EBITDA or 8.4x with synergies; CD&R to invest about CHF1.4-1.5bn for 30% of Clariant; Adsorbents sold to Minerals Technologies for $957m; close expected toward end-2027. CEO Conrad Keijzer: 'The combination creates a stronger, higher-margin and more resilient company.'"
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: a coin drawn as a circle with a bitcoin sign and a 23 per cent wedge pulled out in oxblood, labelled '-23% November' and '$77,500 -> $60,400'",
+    "proportional-area squares, records exposed through the KARTE breach at five companies (ZOZO 29.1m, DHC 19.1m, SMBC 14m, World 9.3m, New Balance 3.7m), teal for earlier disclosures and oxblood for the past week's",
+    "slope chart, October to November inflation for Spain (4.9 to 4.1) and France (3.4 to 2.9) with a dashed teal 2 per cent target line"
+   ],
+   "watch": [
+    {
+     "text": "Euro-area November inflation, forecast 3.9 per cent; Jensen Huang's closed-door House interview, Nvidia's general counsel the next day",
+     "due": "2026-12-01"
+    },
+    {
+     "text": "Senate Banking hearing on chip export controls; Tesla's annual meeting",
+     "due": "2026-12-03"
+    },
+    {
+     "text": "India's central bank decides, quarter-point rise to 5.75 per cent expected; US November jobs report",
+     "due": "2026-12-04"
+    },
+    {
+     "text": "Federal Reserve decision",
+     "due": "2026-12-09"
+    },
+    {
+     "text": "America's ban on transfers to MEXC takes effect",
+     "due": "2026-12-10"
+    },
+    {
+     "text": "ECB and Bank of England decide; Bank of Japan the next day",
+     "due": "2026-12-17"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "bitcoin-november-slide",
+     "question": "Does bitcoin hold $55,000-60,000 into December, do spot ETF outflows stop, and does Strategy keep buying or sell coins below its $75,446 average cost?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "binance-hack",
+     "question": "How much of the stolen $6.3bn is recovered or seized, do outflows from Binance continue, and are any North Korean operators charged?",
+     "next_check": "2026-12-14"
+    },
+    {
+     "slug": "dwp-cyberattack",
+     "question": "When do DWP's online services return, was claimant data taken, who was behind it, and were benefit payments actually missed?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "japan-karte-breach",
+     "question": "How many records in total were exposed through KARTE, who was the intruder, and does Japan's privacy commission act against PLAID?",
+     "next_check": "2026-12-21"
+    },
+    {
+     "slug": "google-belgium-datacentre",
+     "question": "What does Belgium's Council of State decide on Google's Farciennes permit appeal on 7 January, and does Greenpeace's urgent action succeed?",
+     "next_check": "2027-01-07"
+    },
+    {
+     "slug": "euro-inflation-nov",
+     "question": "Does euro-area November inflation come in at or below 3.9 per cent, and does the ECB still raise rates on 17 December?",
+     "next_check": "2026-12-17"
+    },
+    {
+     "slug": "france-lagarde",
+     "question": "Is Hernández de Cos formally appointed in December, and who replaces him at the BIS?",
+     "next_check": "2026-12-18"
+    }
+   ],
+   "threads_closed": [
+    "swiss-ai-agent-attacks",
+    "onepassword-breach",
+    "meta-muse-fca",
+    "china-ai-export-controls",
+    "japan-boj-yen"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-11-30"
   }
  ],
  "threads": [
@@ -4840,20 +5015,27 @@
   },
   {
    "slug": "binance-hack",
-   "question": "Does the commissioned independent review publish, is any of the roughly $3bn still held by the attackers recovered, and does any regulator act against THORChain or Wasabi for processing the funds?",
-   "status": "closed",
+   "question": "How much of the stolen $6.3bn is recovered or seized, do outflows from Binance continue, and are any North Korean operators charged?",
+   "status": "open",
    "opened": "2026-11-02",
-   "last_seen": "2026-11-09",
-   "next_check": "2026-11-23",
-   "closed": "2026-11-23"
+   "last_seen": "2026-11-30",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "bis-remote-access",
    "question": "How many overseas data centres apply within the 90-day window, how does BIS treat applications carrying a presumption of denial, and does the 60-day comment period loosen the 12m TPP threshold?",
    "status": "open",
    "opened": "2026-11-26",
-   "last_seen": "2026-11-26",
+   "last_seen": "2026-11-30",
    "next_check": "2027-02-16"
+  },
+  {
+   "slug": "bitcoin-november-slide",
+   "question": "Does bitcoin hold $55,000-60,000 into December, do spot ETF outflows stop, and does Strategy keep buying or sell coins below its $75,446 average cost?",
+   "status": "open",
+   "opened": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "boc-rate-hike",
@@ -4893,10 +5075,11 @@
   {
    "slug": "china-ai-export-controls",
    "question": "Comments on Announcement No. 48 closed on 15 November with no final catalogue published; do the 10^26 FLOP and 2-trillion-parameter thresholds survive, and does the open-weight carve-out hold?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-19",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-11-30"
   },
   {
    "slug": "china-growth",
@@ -5052,6 +5235,14 @@
    "closed": "2026-10-19"
   },
   {
+   "slug": "dwp-cyberattack",
+   "question": "When do DWP's online services return, was claimant data taken, who was behind it, and were benefit payments actually missed?",
+   "status": "open",
+   "opened": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "next_check": "2026-12-07"
+  },
+  {
    "slug": "ec-eu-academy-breach",
    "question": "How many people had data stolen, which AI-assisted tool was used, have the attackers been removed, and does EU Academy return on 14 January as planned?",
    "status": "closed",
@@ -5086,6 +5277,14 @@
    "last_seen": "2026-11-26",
    "next_check": "2027-02-10",
    "closed": "2026-11-29"
+  },
+  {
+   "slug": "euro-inflation-nov",
+   "question": "Does euro-area November inflation come in at or below 3.9 per cent, and does the ECB still raise rates on 17 December?",
+   "status": "open",
+   "opened": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "next_check": "2026-12-17"
   },
   {
    "slug": "europe-equities-record",
@@ -5132,12 +5331,11 @@
   },
   {
    "slug": "france-lagarde",
-   "question": "Is de Cos confirmed as ECB president at or before the 26 November summit, who takes the chief economist and markets seats after nominations close on 18 November, and does Berlin maintain its denial?",
-   "status": "closed",
+   "question": "Is Hernández de Cos formally appointed in December, and who replaces him at the BIS?",
+   "status": "open",
    "opened": "2026-11-02",
-   "last_seen": "2026-11-16",
-   "next_check": "2026-11-26",
-   "closed": "2026-11-23"
+   "last_seen": "2026-11-30",
+   "next_check": "2026-12-18"
   },
   {
    "slug": "france-oat-spread",
@@ -5156,6 +5354,14 @@
    "last_seen": "2026-10-29",
    "next_check": "2026-11-05",
    "closed": "2026-11-05"
+  },
+  {
+   "slug": "google-belgium-datacentre",
+   "question": "What does Belgium's Council of State decide on Google's Farciennes permit appeal on 7 January, and does Greenpeace's urgent action succeed?",
+   "status": "open",
+   "opened": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "next_check": "2027-01-07"
   },
   {
    "slug": "google-cloud-london-outage",
@@ -5248,10 +5454,11 @@
   {
    "slug": "japan-boj-yen",
    "question": "Does the Bank of Japan raise to 1.50 per cent on 18 December, does the yen hold 160 without further intervention, and does Q4 growth recover?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-19",
    "last_seen": "2026-11-19",
-   "next_check": "2026-12-19"
+   "next_check": "2026-12-19",
+   "closed": "2026-11-30"
   },
   {
    "slug": "japan-gdp",
@@ -5279,6 +5486,14 @@
    "last_seen": "2026-10-19",
    "next_check": "2026-10-30",
    "closed": "2026-10-22"
+  },
+  {
+   "slug": "japan-karte-breach",
+   "question": "How many records in total were exposed through KARTE, who was the intruder, and does Japan's privacy commission act against PLAID?",
+   "status": "open",
+   "opened": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "next_check": "2026-12-21"
   },
   {
    "slug": "japan-ppi-yen",
@@ -5355,10 +5570,11 @@
   {
    "slug": "meta-muse-fca",
    "question": "Does the FCA open an inquiry or demand authorisation from Meta over Muse, and does Amazon lift its block on the agent?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2026-12-17"
+   "next_check": "2026-12-17",
+   "closed": "2026-11-30"
   },
   {
    "slug": "meta-new-mexico-judgment",
@@ -5486,10 +5702,11 @@
   {
    "slug": "onepassword-breach",
    "question": "How many 1Password users were affected, who took over the employee's GitHub account, and does PolinRider's North Korea attribution firm up?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-30"
   },
   {
    "slug": "openai-bugging-arrest",
@@ -5637,10 +5854,11 @@
   {
    "slug": "swiss-ai-agent-attacks",
    "question": "Does Switzerland name the sectors or victims, reconcile 'all' with four of five, or attribute the attacks, and do other national cyber agencies publish counts of AI-agent intrusions?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-11-30"
   },
   {
    "slug": "taiwan-china-chip-criminal",
