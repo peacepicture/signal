@@ -4842,6 +4842,164 @@
     "japan-boj-yen"
    ],
    "url": "https://markfaizi.dev/signal/2026-11-30"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "Signal — 3 December",
+   "lede": "A bankrupt chatbot company sold the app that holds 21 million Americans' conversations this week. The cash came to about $1.18 an account.",
+   "lead_theme": "consumer-tech",
+   "sections": [
+    "What the chatbot heard",
+    "Faster than the defenders",
+    "Chips under oath",
+    "Where the growth went",
+    "Dates to keep"
+   ],
+   "items": [
+    {
+     "slug": "character-ai-sale",
+     "theme": "consumer-tech",
+     "kind": "new",
+     "headline": "Character.AI found a buyer for its app, and for everything users told it",
+     "gist": "Chapter 11 (filed Oct 2026, D. Del., Judge Brendan Shannon). Section 363 auction 1 Dec; sale notice 2 Dec: Smirks and Pangs Acquisition LLC (Delaware, formed 13 Nov, backed by Octave Fund I) wins platform assets with $24.7m cash, >$32m total incl. non-cash; opened at $10m stalking-horse with $350k breakup fee; backup bidder Immersive Holdings. Gets website, apps, brand, models, user accounts and chats. Disney $20m non-exclusive perpetual IP licence, no user data. 21m+ US accounts, 2.1m minors; company says under-18 accounts will not transfer and calls it 'not a sale of user data to a data buyer'. 42 AGs led by Rob Bonta object; purchase agreement does not bind buyer to privacy policy. Losing $8-9m a month. Sale hearing 7-8 Dec; close expected ~31 Dec. Chatbot safety laws in CA, CO, NY, CT start 1 Jan 2027. CEO Colin Adams."
+    },
+    {
+     "slug": "gemini-schools-suit",
+     "theme": "consumer-tech",
+     "kind": "new",
+     "headline": "Parents in eight states sued to switch Gemini off in classrooms",
+     "gist": "Class action filed Tue 1 Dec in Texas federal court by parents from eight states; seeks no damages, wants Gemini removed from Google school products or parental control. Says Chromebooks in 80% of US classrooms, 150m+ students use Google classroom products, Gemini switched on in schools in August without notice. Google (Jose Castaneda) says schools control tools; in Nov made Gemini off by default for student accounts but AI summaries stay with search. NYC and LA one-year generative AI moratoriums since September."
+    },
+    {
+     "slug": "eu-nudifier-ban",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Europe made it illegal to sell an app that undresses people",
+     "gist": "AI Act amendment (AI omnibus, MEPs approved 16 June 2026, 423-57-174) bans AI nudification and non-consensual sexual deepfakes and AI CSAM tools from 2 Dec 2026; fines up to EUR35m or 7% of global turnover; enforced by national market surveillance authorities; 81 MEPs warned several states lack a designated authority. Same date ends transition for labelling outputs of pre-Aug-2026 GPAI models. Trigger: Grok ~3m sexualised images in 11 days in January (CCDH). Quote Michael McNamara MEP."
+    },
+    {
+     "slug": "aisi-zero-energy",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "Britain built its toughest hacking test, and an AI broke it in a working day",
+     "gist": "UK AISI Zero Energy range (5 months to build, with SpecterOps, NCSC-reviewed): GPT-6.2 Astra solved 12/12 runs, fastest 5h18m ~$50, median 15.4h $168; GPT-6 Astra 11/11 finished runs, median 42.6h $429; GPT-5.6 Sol failed all. Pre-release tests 10-13 Nov with cyber safeguards off; a missed router misconfiguration gave internal reach from start. AISI CEO Henry de Zoete: models 'blew through them the first time we tested'. NCSC deputy CTO Peter Haigh: organisations 'must respond now'; pre-2026 risk analyses out of date; open models likely Astra-level in 2027."
+    },
+    {
+     "slug": "amazon-ergo",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "Amazon gave away a trillion-parameter model anyone can download",
+     "gist": "AWS re:Invent 1-2 Dec: Ergo open-weight coding model on Hugging Face, 1.1T params, 55B active, 1M context; Bedrock $1/$3 per million input/output tokens; 400+ tok/s on Trainium3, 2,200 tok/s turbo on Trainium3SR (limited preview). Licence free except model-as-a-service resellers with >$20m revenue need written agreement. Kimi K3.1 Pro beats it on DeepSWE (77.9 v 74.2) and Terminal-Bench 4.0 (63.3 v 46.2); Artificial Analysis index 38, second among open models behind Kimi K3.1 Pro 47; Amazon internal coding 65.4 v Claude Opus 5.5 85.3, GPT-6 Astra 80.8. Matt Wood: US lacked a competitive open-weight model."
+    },
+    {
+     "slug": "nvidia-huang-ceo",
+     "theme": "ai-infrastructure",
+     "kind": "followup",
+     "headline": "Huang answered Congress for half a day and left its chairmen unconvinced",
+     "gist": "Tue 1 Dec closed-door transcribed interview with three House committees, 11+ hours (some reports 12); transcript expected. Written statement denied selling restricted chips to customers believed to divert; lawmakers say he accepted some chips were diverted. Mast: 'recanted', answers mostly 'I don't recall'/'I don't know'; Moolenaar: 'national security credibility has taken a serious hit', 'I do not find credible' on Megaspeed; Meeks: 'We need to know if our national security is for sale or was for sale', asked about deleted messages with Trump and ballroom donations; Khanna doubted he did not know Alice Huang's husband. GC Tim Teter Wed 2 Dec; Senate Banking public hearing Thu 3 Dec. NVDA -3% to $151.72 on 2 Dec, SOX -2.59% to 9,626.80. Rubio said Nvidia pledged cooperation (single secondary source, not printed)."
+    },
+    {
+     "slug": "china-nvidia-budgets",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "China's tech giants are moving their Nvidia budgets home",
+     "gist": "Reuters exclusive 2 Dec (four sources): Tencent considering moving up to half of a planned >=CNY30bn ($4.2bn) 2027 Nvidia budget to domestic suppliers (Enflame, Huawei largest); Alibaba redirecting part of a larger overseas Nvidia budget to T-Head; ByteDance to own chips, Huawei, Cambricon. Trigger: BIS remote-access rule. No amounts decided; SMIC capacity limits; Tencent total capex expected to fall in 2027; Alibaba's Eddie Wu said 19 Nov it may lower 20GW target."
+    },
+    {
+     "slug": "india-inflation",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "India grew 7.9 per cent, which makes Friday's rate rise easier",
+     "gist": "MoSPI 30 Nov: real GDP +7.9% y/y in Jul-Sep 2026 (RBI est 7.2%; year-ago 8.1%); H1 7.9%; nominal +12.5% to Rs89.84 lakh crore; construction 9.8, manufacturing 9.3, secondary 9.6, tertiary 8.8, trade/hotels/transport 6.9, primary 1.2, agriculture 2.1, mining -5.2. RBI forecasts Q3 6.9, Q4 6.8. October CPI 6.09%. RBI MPC decision Fri 4 Dec, Union Bank expects +25bp to 5.75%."
+    },
+    {
+     "slug": "accenture-jio-venture",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Ambani and Accenture will sell AI-run back offices to the West",
+     "gist": "Announced 2-3 Dec: Accenture and Jio Platforms 50:50 venture, $240m each, $480m; autonomous operations software for telecom, retail/commerce, energy; tested in Reliance companies first; sells initially to US and Europe; operations from mid-to-late 2027; CEO Senthil Ramani (Accenture chief offerings and products officer)."
+    },
+    {
+     "slug": "salesforce-q3-fy27",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Salesforce beat every number except the one for next quarter",
+     "gist": "Q3 FY27 reported 2 Dec: revenue $11.63bn +13% (est $11.47bn), adj EPS $4.14 (est $3.44), net income $2.03bn, FCF $1.47bn (est $1.94bn). Q4 guide revenue $12.14-12.29bn (est $12.34bn, +8-10%), EPS $3.39-3.41 (est $3.55), cRPO +9% (est 11%). Shares -10%+ after hours; -27% YTD before the drop. Benioff: 'exceptional', 'incredible acceleration' in AI adoption."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: 21 speech bubbles in a grid, one per million US Character.AI accounts, two dashed teal for under-18 accounts, beside an oxblood price tag reading '$24.7m cash bid, $1.18 each'",
+    "lollipop chart on an hours axis 0-48, hours to break into AISI's Zero Energy range: GPT-6.2 Astra fastest 5.3h and median 15.4h in oxblood, GPT-6 Astra median 42.6h in teal, GPT-5.6 Sol as a dashed 'never got in' line",
+    "diverging horizontal bars from zero, India real growth by sector Jul-Sep 2026 (construction 9.8, manufacturing 9.3, services 8.8, trade/hotels/transport 6.9, agriculture 2.1 in teal; mining -5.2 in oxblood) with a dashed GDP 7.9% reference line"
+   ],
+   "watch": [
+    {
+     "text": "Jensen Huang before the Senate Banking Committee in public; Tesla's annual meeting",
+     "due": "2026-12-03"
+    },
+    {
+     "text": "India's central bank decides, quarter-point rise to 5.75 per cent expected; US November jobs report",
+     "due": "2026-12-04"
+    },
+    {
+     "text": "Delaware sale hearing on Character.AI",
+     "due": "2026-12-07"
+    },
+    {
+     "text": "Federal Reserve decision; November CPI the next day",
+     "due": "2026-12-09"
+    },
+    {
+     "text": "First Anthropic lock-up expiry, about 303m shares",
+     "due": "2026-12-15"
+    },
+    {
+     "text": "ECB and Bank of England decide; Bank of Japan the next day",
+     "due": "2026-12-17"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "character-ai-sale",
+     "question": "Does Judge Shannon approve the Smirks and Pangs sale on 7-8 December, and does he bind the buyer to Character.AI's privacy promises as the attorneys general want?",
+     "next_check": "2026-12-08"
+    },
+    {
+     "slug": "gemini-schools-suit",
+     "question": "Does the Texas court act on the parents' Gemini suit, and do more districts drop Google's AI features?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "china-nvidia-budgets",
+     "question": "How much of their 2027 Nvidia budgets do Tencent, Alibaba and ByteDance actually move to Chinese chips, and how hard does Washington enforce the remote-access rule?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "nvidia-huang-ceo",
+     "question": "What does the Senate Banking hearing on 3 December establish, what does the House transcript show, does the independent-director committee conclude, and is anyone charged over Megaspeed?",
+     "next_check": "2026-12-07"
+    },
+    {
+     "slug": "india-inflation",
+     "question": "Does the RBI raise 25bp to 5.75 per cent on 4 December, and does November CPI stay above 6 per cent?",
+     "next_check": "2026-12-04"
+    },
+    {
+     "slug": "oil-hormuz",
+     "question": "Do mine strikes in the Strait of Hormuz keep Brent above $95, do US-Iran talks start, and does OPEC+ settle 2027 quotas before June?",
+     "next_check": "2026-12-14"
+    }
+   ],
+   "threads_closed": [
+    "euro-inflation-nov",
+    "france-lagarde",
+    "mexc-fincen",
+    "fincen-intrusion",
+    "bok-rates",
+    "japan-karte-breach",
+    "japan-ai-law"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-03"
   }
  ],
  "threads": [
@@ -5058,10 +5216,11 @@
   {
    "slug": "bok-rates",
    "question": "Does the Bank of Korea make the final rise to 3.50 per cent in the first quarter of 2027, and does the Bank of Japan go to 1.5 per cent on 18 December?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2026-12-19"
+   "next_check": "2026-12-19",
+   "closed": "2026-12-03"
   },
   {
    "slug": "brazil-election",
@@ -5071,6 +5230,14 @@
    "last_seen": "2026-10-26",
    "next_check": "2026-11-09",
    "closed": "2026-10-29"
+  },
+  {
+   "slug": "character-ai-sale",
+   "question": "Does Judge Shannon approve the Smirks and Pangs sale on 7-8 December, and does he bind the buyer to Character.AI's privacy promises as the attorneys general want?",
+   "status": "open",
+   "opened": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "next_check": "2026-12-08"
   },
   {
    "slug": "china-ai-export-controls",
@@ -5098,6 +5265,14 @@
    "last_seen": "2026-11-26",
    "next_check": "2026-12-14",
    "closed": "2026-11-29"
+  },
+  {
+   "slug": "china-nvidia-budgets",
+   "question": "How much of their 2027 Nvidia budgets do Tencent, Alibaba and ByteDance actually move to Chinese chips, and how hard does Washington enforce the remote-access rule?",
+   "status": "open",
+   "opened": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "next_check": "2027-01-15"
   },
   {
    "slug": "china-token-exports",
@@ -5281,10 +5456,11 @@
   {
    "slug": "euro-inflation-nov",
    "question": "Does euro-area November inflation come in at or below 3.9 per cent, and does the ECB still raise rates on 17 December?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-30",
    "last_seen": "2026-11-30",
-   "next_check": "2026-12-17"
+   "next_check": "2026-12-17",
+   "closed": "2026-12-03"
   },
   {
    "slug": "europe-equities-record",
@@ -5306,10 +5482,11 @@
   {
    "slug": "fincen-intrusion",
    "question": "Who got into FinCEN's systems, what was taken, and are all systems back before the 30 December filing deadline?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2026-12-31"
+   "next_check": "2026-12-31",
+   "closed": "2026-12-03"
   },
   {
    "slug": "finland-google-forest",
@@ -5332,10 +5509,11 @@
   {
    "slug": "france-lagarde",
    "question": "Is Hernández de Cos formally appointed in December, and who replaces him at the BIS?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-02",
    "last_seen": "2026-11-30",
-   "next_check": "2026-12-18"
+   "next_check": "2026-12-18",
+   "closed": "2026-12-03"
   },
   {
    "slug": "france-oat-spread",
@@ -5345,6 +5523,14 @@
    "last_seen": "2026-10-29",
    "next_check": "2026-11-13",
    "closed": "2026-11-02"
+  },
+  {
+   "slug": "gemini-schools-suit",
+   "question": "Does the Texas court act on the parents' Gemini suit, and do more districts drop Google's AI features?",
+   "status": "open",
+   "opened": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "next_check": "2027-01-15"
   },
   {
    "slug": "gmo-ransomware",
@@ -5419,10 +5605,10 @@
   },
   {
    "slug": "india-inflation",
-   "question": "Does the RBI raise 25bp to 5.75 per cent on 2-4 December, and does November CPI come in near the 6.3 per cent Union Bank expects?",
+   "question": "Does the RBI raise 25bp to 5.75 per cent on 4 December, and does November CPI stay above 6 per cent?",
    "status": "open",
    "opened": "2026-11-16",
-   "last_seen": "2026-11-16",
+   "last_seen": "2026-12-03",
    "next_check": "2026-12-04"
   },
   {
@@ -5446,10 +5632,11 @@
   {
    "slug": "japan-ai-law",
    "question": "Does the final amendment set a fine and a user threshold for foreign providers, and is it submitted to the 2027 ordinary Diet session?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2027-02-01"
+   "next_check": "2027-02-01",
+   "closed": "2026-12-03"
   },
   {
    "slug": "japan-boj-yen",
@@ -5490,10 +5677,11 @@
   {
    "slug": "japan-karte-breach",
    "question": "How many records in total were exposed through KARTE, who was the intruder, and does Japan's privacy commission act against PLAID?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-30",
    "last_seen": "2026-11-30",
-   "next_check": "2026-12-21"
+   "next_check": "2026-12-21",
+   "closed": "2026-12-03"
   },
   {
    "slug": "japan-ppi-yen",
@@ -5588,10 +5776,11 @@
   {
    "slug": "mexc-fincen",
    "question": "When does the FinCEN order reach the Federal Register and so take effect, what happens to American customers' balances at MEXC, and do other jurisdictions follow?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-09",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-12-03"
   },
   {
    "slug": "microsoft-outage",
@@ -5658,11 +5847,11 @@
   },
   {
    "slug": "nvidia-huang-ceo",
-   "question": "What does Huang tell the three House committees on 1 December and what does the Senate Banking hearing on 3 December establish; what does the independent-director committee conclude about his conduct; does the DOJ charge anyone over Megaspeed; and does the share price hold above $150?",
+   "question": "What does the Senate Banking hearing on 3 December establish, what does the House transcript show, does the independent-director committee conclude, and is anyone charged over Megaspeed?",
    "status": "open",
    "opened": "2026-11-26",
-   "last_seen": "2026-11-26",
-   "next_check": "2026-12-04"
+   "last_seen": "2026-12-03",
+   "next_check": "2026-12-07"
   },
   {
    "slug": "nvidia-huang-exit",
@@ -5693,11 +5882,11 @@
   },
   {
    "slug": "oil-hormuz",
-   "question": "Do US-Iran talks on reopening the strait actually start, does Washington lift the naval blockade, and does Brent hold near $90 or fall further after a fifth came off in November?",
+   "question": "Do mine strikes in the Strait of Hormuz keep Brent above $95, do US-Iran talks start, and does OPEC+ settle 2027 quotas before June?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-11-23",
-   "next_check": "2026-12-07"
+   "last_seen": "2026-12-03",
+   "next_check": "2026-12-14"
   },
   {
    "slug": "onepassword-breach",

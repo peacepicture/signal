@@ -1,0 +1,709 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 3 December</title>
+<meta name="description" content="A bankrupt chatbot company sold the app that holds 21 million Americans&#x27; conversations this week. The cash came to about $1.18 an account.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-12-03">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 3 December">
+<meta property="og:description" content="A bankrupt chatbot company sold the app that holds 21 million Americans&#x27; conversations this week. The cash came to about $1.18 an account.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-12-03">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-03">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>Signal — 3 December</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>
+/* Layout: single editorial column on warm paper — masthead, mono tape strip,
+   lede with inline SVG illustration, four titled sections of items, week ahead. */
+
+/* TimeBurner is not on Google Fonts. Drop a base64 face in here to switch it on.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #7A6E69;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.mark { margin-bottom: .55rem; }
+.mark svg { display: block; width: 42px; height: 42px; color: var(--accent); }
+.wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.1rem, 13vw, 5.4rem);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.issue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: .9rem;
+  border-bottom: 2px solid var(--ink);
+}
+.issue .edition { color: var(--accent); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tape-row {
+  display: flex;
+  gap: 1.6rem;
+  min-width: max-content;
+}
+.tick { display: flex; flex-direction: column; gap: .18rem; }
+.tick .k {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tick .v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tick .d { font-size: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dn { color: var(--accent); }
+.up { color: var(--teal); }
+.tape-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-top: .9rem;
+  letter-spacing: .02em;
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.26;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cap {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+.since {
+  margin-top: 1.9rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--teal);
+}
+.since .eyebrow { color: var(--teal); }
+.since p { margin: .5rem 0 0; font-size: 17.5px; line-height: 1.58; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.4rem; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  border-top: 2px solid var(--ink);
+  padding-top: .8rem;
+  margin-bottom: 2rem;
+}
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  padding-top: .35rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.08;
+  letter-spacing: .005em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-bottom: .45rem;
+}
+.kicker.fu { color: var(--accent); }
+
+.hl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.9vw, 1.78rem);
+  line-height: 1.14;
+  letter-spacing: .004em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .25rem;
+}
+.chart-sub {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin: 0 0 1rem;
+}
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+.cx-lab { font-family: var(--font-mono); font-size: 12px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .tick .k, .tick .d { font-size: 12px; }
+  .tick .v { font-size: 17.5px; }
+  .cap, .src, .chart-sub, .colophon { font-size: 12.5px; }
+  .eyebrow, .kicker, .section-num { font-size: 12px; }
+  .tape-note { font-size: 12px; }
+  .since p, .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+  /* SVGs scale down with the column, so inner text sizes are raised in
+     viewBox units to keep every chart label at 12px or more on a phone. */
+  .cx-lab { font-size: 23px; }
+  .cx-val, .cx-key { font-size: 24px; }
+  .masthead { padding-block: 1.9rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" fill="none">
+        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1 class="wordmark">Signal</h1>
+    <div class="issue">
+      <span class="edition">No. 22</span>
+      <span>Thursday 3 December 2026</span>
+      <span>Technology &middot; AI &middot; Finance</span>
+      <span>Period covered: 30 November&ndash;3 December</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <div class="tape-row">
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">7,401.26</span><span class="d dn">&minus;0.04% Wed</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">24,689.01</span><span class="d dn">&minus;0.45% Wed</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">51,257.32</span><span class="d up">+0.63% Wed</span></div>
+      <div class="tick"><span class="k">Chip index (SOX)</span><span class="v">9,626.80</span><span class="d dn">&minus;2.59% Wed</span></div>
+      <div class="tick"><span class="k">Nvidia</span><span class="v">$151.72</span><span class="d dn">&minus;3% Wed</span></div>
+      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">5.06%</span><span class="d">1 Dec</span></div>
+      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.84%</span><span class="d">1 Dec</span></div>
+      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">3.89%</span><span class="d">1 Dec</span></div>
+      <div class="tick"><span class="k">Brent</span><span class="v">$96.06</span><span class="d up">+1.3% Wed</span></div>
+      <div class="tick"><span class="k">WTI</span><span class="v">$87.43</span><span class="d">Wed</span></div>
+      <div class="tick"><span class="k">Euro-area CPI</span><span class="v">3.7%</span><span class="d">Nov flash</span></div>
+      <div class="tick"><span class="k">India GDP</span><span class="v">+7.9%</span><span class="d">Jul&ndash;Sep</span></div>
+      <div class="tick"><span class="k">US factory PMI</span><span class="v">55.4</span><span class="d">Nov, ISM</span></div>
+    </div>
+    <p class="tape-note">US closes Wednesday 2 December from wire-based market reports. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release of 2 December, covering 1 December; one market report put the 10-year at 4.93% the same day, but the Fed's own figure is the one shown. Oil from Wednesday's market reports. Euro-area inflation is Eurostat's flash estimate.</p>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">A bankrupt chatbot company sold the app that holds 21 million Americans' conversations this week. The cash came to about $1.18 an account.</p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 680 270" role="img" aria-labelledby="illo-t">
+        <title id="illo-t">Twenty-one speech bubbles, one for each million US accounts on Character.AI. Two are drawn dashed and empty for the accounts of under-18s, which the company says will not transfer. A price tag reads $24.7m cash bid, about $1.18 per account.</title>
+        <defs>
+          <path id="bub" d="M4 0 H48 Q52 0 52 4 V30 Q52 34 48 34 H18 L9 42 L11 34 H4 Q0 34 0 30 V4 Q0 0 4 0 Z"/>
+        </defs>
+        <g fill="var(--paper-2)" stroke="var(--ink-faint)" stroke-width="2">
+          <use href="#bub" x="20" y="34"/><use href="#bub" x="82" y="34"/><use href="#bub" x="144" y="34"/><use href="#bub" x="206" y="34"/><use href="#bub" x="268" y="34"/><use href="#bub" x="330" y="34"/><use href="#bub" x="392" y="34"/>
+          <use href="#bub" x="20" y="100"/><use href="#bub" x="82" y="100"/><use href="#bub" x="144" y="100"/><use href="#bub" x="206" y="100"/><use href="#bub" x="268" y="100"/><use href="#bub" x="330" y="100"/><use href="#bub" x="392" y="100"/>
+          <use href="#bub" x="20" y="166"/><use href="#bub" x="82" y="166"/><use href="#bub" x="144" y="166"/><use href="#bub" x="206" y="166"/><use href="#bub" x="268" y="166"/>
+        </g>
+        <g fill="none" stroke="var(--teal)" stroke-width="2" stroke-dasharray="5 4">
+          <use href="#bub" x="330" y="166"/><use href="#bub" x="392" y="166"/>
+        </g>
+        <g fill="var(--ink-faint)">
+          <rect x="30" y="44" width="30" height="3" rx="1.5"/><rect x="30" y="52" width="22" height="3" rx="1.5"/>
+          <rect x="216" y="110" width="30" height="3" rx="1.5"/><rect x="216" y="118" width="18" height="3" rx="1.5"/>
+          <rect x="92" y="176" width="30" height="3" rx="1.5"/><rect x="92" y="184" width="24" height="3" rx="1.5"/>
+        </g>
+        <text x="20" y="252" class="cx-key">1 BUBBLE = 1M US ACCOUNTS</text>
+        <path d="M486 70 H640 Q648 70 648 78 V200 Q648 208 640 208 H486 L466 139 Z" fill="var(--accent)"/>
+        <circle cx="478" cy="139" r="4" fill="var(--paper)"/>
+        <text x="496" y="118" style="font-family:var(--font-display);font-size:34px;font-weight:700;fill:var(--paper)">$24.7m</text>
+        <text x="496" y="146" class="cx-key" style="fill:var(--paper)">CASH BID</text>
+        <text x="496" y="182" class="cx-val" style="fill:var(--paper)">$1.18 each</text>
+      </svg>
+      <figcaption class="cap">Each bubble is a million US accounts. The two dashed bubbles are the 2.1m accounts belonging to under-18s, which Character.AI says will not pass to the buyer. Cash bid from the company's sale notice; per-account figure is Signal's division of $24.7m by 21m, before non-cash terms that lift the package above $32m.</figcaption>
+    </figure>
+
+    <div class="standfirst">
+      <p>This edition is about what artificial intelligence has seen, and who has to answer for it.</p>
+      <p>A dead chatbot's buyer gets millions of private chats, and 42 state attorneys general want the judge to attach conditions. Parents are suing Google to get Gemini out of school laptops. Europe's ban on apps that undress people in photos is now law. A British government lab watched OpenAI's newest model break into its hardest test network in five hours. Jensen Huang spent a day answering Congress about chips that reached China, and China's biggest tech firms are quietly moving money away from Nvidia. India, meanwhile, grew far faster than its central bank expected, the day before that bank decides whether to raise rates.</p>
+    </div>
+
+    <div class="since">
+      <p class="eyebrow">Since last time</p>
+      <p>Euro-area inflation fell to 3.7 per cent in November, below the 3.9 per cent forecast; the core rate, which strips out energy and food, slowed to 2.4 per cent. Brent crude climbed back above $96 after Iran's Revolutionary Guards said more tankers hit mines in the Strait of Hormuz, and OPEC+ confirmed it has put off setting 2027 quotas until June. The 10-year Treasury yield is back above 5 per cent on the Fed's own figures. The Senate Banking hearing and Tesla's annual meeting both fall on Thursday, after this went to press.</p>
+    </div>
+  </section>
+
+  <!-- ============ SECTION 1 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">I</span>
+      <h2 class="section-title">What the chatbot heard</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">Privacy &middot; Bankruptcy</span>
+      <h3 class="hl">Character.AI found a buyer for its app, and for everything users told it</h3>
+      <p>Character.AI has picked a winner in its bankruptcy auction. Smirks and Pangs Acquisition, a Delaware company formed on 13 November, bid $24.7m in cash.</p>
+      <p>Character.AI let people talk to made-up personalities, from anime heroes to digital therapists. Many users treated them as confidants. The company filed for bankruptcy in October, losing $8m to $9m a month. Its chat histories cover more than 21 million American accounts, about 2.1 million of them belonging to children.</p>
+      <p>The buyer opened at $10m. It raised its cash offer two and a half times, and the full package, with debts it takes on, is worth more than $32m. It gets the website, the apps, the brand, the AI models and the user accounts with their chats. Disney separately paid $20m for a licence to some of the technology, with no user data.</p>
+      <p>The company insists this is &ldquo;not a sale of user data to a data buyer&rdquo;. Users keep their accounts, characters and histories, it says, and no account of anyone under 18 will transfer. The 42 attorneys general who objected want more than that. Character.AI had promised users their data would not be sold. The purchase agreement does not require the new owner to keep that promise.</p>
+      <div class="pull">&ldquo;Character.AI promised consumers that their data would not be sold.&rdquo;
+        <cite>Rob Bonta, California attorney general</cite></div>
+      <p>Judge Brendan Shannon hears the sale in Delaware on 7 and 8 December. The money is small. The precedent is not: this is the first big test of what happens to intimate conversations with a machine when the company behind it dies.</p>
+      <p class="src">Sources: <a href="https://finance.yahoo.com/technology/ai/articles/character-ai-announces-successful-completion-200000726.html">Character.AI sale notice via Business Wire, 2 Dec</a> &middot; <a href="https://www.thenews.com.pk/latest/1426151-characterai-sells-app-and-ongoing-business-for-247m-cash-in-bankruptcy-auction">The News on the $24.7m bid</a> &middot; <a href="https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/">TechCrunch on the attorneys general</a> &middot; <a href="https://www.nacionale.com/en/articles/is-character-ai-selling-my-chats-auction-december-1-delete-account-attorneys-general">Nacionale on the hearing and opening bid</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Education &middot; Google</span>
+      <h3 class="hl">Parents in eight states sued to switch Gemini off in classrooms</h3>
+      <p>A group of parents from eight states filed a class action against Google in a Texas federal court on Tuesday. They want Gemini, its AI assistant, removed from the software schools use.</p>
+      <p>Google's Chromebooks sit in four of every five American classrooms, the suit says. In August Google turned Gemini on across its school products without telling parents. The parents call that design &ldquo;extremely dangerous&rdquo; and say it pushes children to hand their thinking to a machine. They are not asking for money. They want the AI gone, or a switch that parents control.</p>
+      <p>Google says schools already decide what their pupils can use, and that it built the tools to help learning, not to keep children staring at screens. In November it made Gemini off by default for student accounts. But schools that want search must still accept AI summaries, because Google says it cannot take AI out of search. New York and Los Angeles, the two biggest districts, have already paused student use of generative AI for a year.</p>
+      <p class="src">Sources: <a href="https://www.aljazeera.com/news/2026/12/2/us-parents-sue-google-demanding-removal-of-gemini-ai-from-schools">Al Jazeera, 2 Dec</a> &middot; <a href="https://www.foxbusiness.com/technology/parents-file-lawsuit-seeking-block-googles-ai-tools-school-systems">Fox Business</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">EU &middot; Regulation</span>
+      <h3 class="hl">Europe made it illegal to sell an app that undresses people</h3>
+      <p>From Wednesday, any AI tool that strips the clothes from a photo of a real person, or fakes sexual images of them without consent, is banned across the European Union.</p>
+      <p>The ban sits in an amendment to the EU's AI Act that MEPs passed in June. It also explicitly outlaws AI used to make child sexual abuse imagery. Companies that build image generators must now add safeguards before they sell in Europe. Fines reach &euro;35m or 7 per cent of worldwide turnover, whichever is higher.</p>
+      <p>The push gathered pace in January, when Grok, the assistant on X, reportedly produced about 3 million sexualised images in 11 days. The weak point is enforcement. National regulators, not Brussels, must police the rule, and 81 MEPs warned last week that several countries have not yet named one.</p>
+      <div class="pull">&ldquo;Behind &lsquo;nudified&rsquo; images are real people, whose lives can be turned upside down by a few clicks.&rdquo;
+        <cite>Michael McNamara MEP, co-rapporteur</cite></div>
+      <p class="src">Sources: <a href="https://brusselssignal.eu/2026/12/eu-ban-on-ai-nudifier-apps-takes-effect-with-fines-up-to-7-per-cent-of-turnover/">Brussels Signal, 2 Dec</a> &middot; <a href="https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines">The Next Web</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 2 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">II</span>
+      <h2 class="section-title">Faster than the defenders</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker">AI &middot; Cyber security</span>
+      <h3 class="hl">Britain built its toughest hacking test, and an AI broke it in a working day</h3>
+      <p>Britain's AI Security Institute spent five months building a fake company network it called Zero Energy. It was meant to be the hardest hacking test the institute had ever set. OpenAI's GPT-6.2 Astra broke in every time it tried.</p>
+      <p>The institute ran the model twelve times. Its fastest break-in took 5 hours 18 minutes and about $50 of computing. The typical run took 15.4 hours and cost $168. The earlier GPT-6 Astra also got in on every finished run, but needed a median of 42.6 hours. OpenAI's previous generation, GPT-5.6 Sol, never got in at all.</p>
+
+      <figure class="chart">
+        <p class="chart-title">Hours to break into Zero Energy</p>
+        <p class="chart-sub">Time from start to full compromise, AISI test runs with safeguards off</p>
+        <svg viewBox="0 0 680 436" role="img" aria-labelledby="ze-t">
+          <title id="ze-t">Lollipop chart on an hours axis from 0 to 48. GPT-6.2 Astra's fastest run 5.3 hours, its median 15.4 hours; GPT-6 Astra's median 42.6 hours; GPT-5.6 Sol never broke in.</title>
+          <line x1="40" y1="40" x2="40" y2="392" class="cx-grid"/>
+          <line x1="165" y1="40" x2="165" y2="392" class="cx-grid"/>
+          <line x1="290" y1="40" x2="290" y2="392" class="cx-grid"/>
+          <line x1="415" y1="40" x2="415" y2="392" class="cx-grid"/>
+          <line x1="540" y1="40" x2="540" y2="392" class="cx-grid"/>
+          <line x1="40" y1="392" x2="540" y2="392" class="cx-axis"/>
+          <text x="40" y="422" class="cx-lab" text-anchor="middle">0</text>
+          <text x="165" y="422" class="cx-lab" text-anchor="middle">12</text>
+          <text x="290" y="422" class="cx-lab" text-anchor="middle">24</text>
+          <text x="415" y="422" class="cx-lab" text-anchor="middle">36</text>
+          <text x="540" y="422" class="cx-lab" text-anchor="middle">48 HRS</text>
+          <text x="40" y="46" class="cx-key">6.2 ASTRA &middot; FASTEST</text>
+          <line x1="40" y1="72" x2="95" y2="72" stroke="var(--accent)" stroke-width="2"/>
+          <circle cx="95" cy="72" r="7" fill="var(--accent)" stroke="var(--paper)" stroke-width="2"/>
+          <text x="112" y="78" class="cx-val">5h 18m &middot; $50</text>
+          <text x="40" y="132" class="cx-key">6.2 ASTRA &middot; MEDIAN</text>
+          <line x1="40" y1="158" x2="200" y2="158" stroke="var(--accent)" stroke-width="2"/>
+          <circle cx="200" cy="158" r="7" fill="var(--accent)" stroke="var(--paper)" stroke-width="2"/>
+          <text x="217" y="164" class="cx-val">15.4h &middot; $168</text>
+          <text x="40" y="218" class="cx-key">GPT-6 ASTRA &middot; MEDIAN</text>
+          <line x1="40" y1="244" x2="484" y2="244" stroke="var(--teal)" stroke-width="2"/>
+          <circle cx="484" cy="244" r="7" fill="var(--teal)" stroke="var(--paper)" stroke-width="2"/>
+          <text x="484" y="278" class="cx-val" text-anchor="end">42.6h &middot; $429</text>
+          <text x="40" y="340" class="cx-key">GPT-5.6 SOL &middot; NEVER GOT IN</text>
+          <line x1="40" y1="364" x2="540" y2="364" stroke="var(--ink-faint)" stroke-width="2" stroke-dasharray="3 6"/>
+        </svg>
+        <figcaption class="cap">AI Security Institute results as reported by The Next Web. The institute tested with the models' cyber safeguards switched off and calls the results &ldquo;a floor, not a ceiling&rdquo;. A router setting the institute missed let the models reach internal systems from the start, though without passwords.</figcaption>
+      </figure>
+
+      <p>The models behaved like human attackers. They formed guesses, tested them and built or repaired their own tools. The institute had not seen that in earlier tests. Its chief executive, Henry de Zoete, said the models &ldquo;blew through&rdquo; its defences the first time.</p>
+      <p>The National Cyber Security Centre drew the practical conclusion. Zero Energy is probably better defended than many real British company networks. So the newest models could probably break into some of them unaided. Any risk assessment written in 2025 or earlier is likely out of date, it said. Firms should cut what faces the internet, unplug old systems and patch flaws within hours, not weeks. OpenAI says the public version carries tighter safeguards and vets anyone who wants the full cyber skills.</p>
+      <p class="src">Sources: <a href="https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc">The Next Web</a> &middot; <a href="https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/">SecurityWeek</a> &middot; <a href="https://x.com/AISecurityInst/status/2127795033344819297">AI Security Institute on X</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">AI &middot; Open models</span>
+      <h3 class="hl">Amazon gave away a trillion-parameter model anyone can download</h3>
+      <p>Amazon released Ergo on Tuesday, a large AI model built for writing code. Anyone can download it from Hugging Face and run it on their own machines.</p>
+      <p>That is called an open-weight model: the finished model itself is published, not just access to it. For two years the best open models have come from China. Amazon's cloud chief for AI, Matt Wood, said America lacked a competitive one. Ergo has 1.1 trillion parameters, the internal settings a model learns, though it uses only 55 billion for each word it writes. That keeps it cheaper to run.</p>
+      <p>It is good, not best. Amazon says it beats every other American open model on the coding tests it reported. China's Kimi K3.1 Pro still beats it on two of them, and the independent firm Artificial Analysis ranks it second among open models. On Amazon's own coding tasks it scored 65.4 against 85.3 for Anthropic's Claude Opus 5.5. On Amazon's cloud it costs $1 per million words in and $3 per million out, and it runs fastest on Amazon's own Trainium chips.</p>
+      <p>The licence is free, with one catch. A company that sells AI models as a service and earns more than $20m a year needs Amazon's written permission to resell Ergo. The British warning above adds an awkward footnote: the cyber centre expects open models to reach Astra-level hacking skill next year.</p>
+      <p class="src">Sources: <a href="https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium">The Next Web</a> &middot; <a href="https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html">CNBC, 1 Dec</a> &middot; <a href="https://qz.com/aws-re-invent-2026-roundup-ergo-model-trainium3sr-chip-claude-on-premises-and-more">Quartz re:Invent round-up</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 3 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">III</span>
+      <h2 class="section-title">Chips under oath</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up &middot; Nvidia</span>
+      <h3 class="hl">Huang answered Congress for half a day and left its chairmen unconvinced</h3>
+      <p>Jensen Huang spent more than 11 hours with three House committees on Tuesday. The chairmen came out saying they did not believe him. Some reports put the session at 12 hours.</p>
+      <p>Nvidia's board reinstated Huang as chief executive on 23 November, after President Trump pressed for it. <a href="https://markfaizi.dev/signal/2026-11-26">Signal covered the reversal</a>. Tuesday was the first time he faced questions about Alice Huang, no relation, a Singapore chip buyer US officials suspect of working for Chinese intelligence.</p>
+      <p>His written statement said Nvidia had never sold restricted chips to a customer it believed would send them to China. In the room, lawmakers said, he accepted that some chips had in fact been diverted there. Brian Mast, a Republican chairman, said Huang &ldquo;recanted&rdquo;. Mast said the most common answers were &ldquo;I don't recall&rdquo; and &ldquo;I don't know&rdquo;. John Moolenaar said Huang's &ldquo;national security credibility has taken a serious hit&rdquo;. Gregory Meeks, a Democrat, asked about messages Huang deleted with the president and his gifts to the White House ballroom.</p>
+      <div class="pull">&ldquo;We need to know if our national security is for sale or was for sale.&rdquo;
+        <cite>Rep. Gregory Meeks</cite></div>
+      <p>Nvidia shares fell 3 per cent on Wednesday to $151.72, and the main chip index lost 2.6 per cent. Nvidia's general counsel faced the same committees on Wednesday. Huang goes before the Senate Banking Committee in public on Thursday.</p>
+      <p class="src">Sources: <a href="https://finance.yahoo.com/markets/article/i-had-a-hard-time-believing-what-he-was-saying-lawmakers-are-dissatisfied-with-huangs-testimony-122624199.html">Yahoo Finance</a> &middot; <a href="https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html">CNBC, 1 Dec</a> &middot; <a href="https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/">CBS News</a> &middot; <a href="https://www.tradingkey.com/analysis/stocks/us-stocks/262332070-dow-rises-nasdaq-slips-as-nvidia-falls-after-huang-testimony-tradingkey">TradingKey on Wednesday's close</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">China &middot; Semiconductors</span>
+      <h3 class="hl">China's tech giants are moving their Nvidia budgets home</h3>
+      <p>Tencent, Alibaba and ByteDance are shifting part of next year's Nvidia budgets to Chinese chips, Reuters reported on Wednesday, citing four people familiar with the plans.</p>
+      <p>Tencent had planned to spend at least 30bn yuan, about $4.2bn, on Nvidia chips in 2027. It is considering moving up to half of that to Chinese suppliers. Alibaba's overseas Nvidia budget is bigger still, and it is redirecting part of it to T-Head, its own chip unit. ByteDance is doing the same with its own chips, Huawei and Cambricon.</p>
+      <p>The trigger is America's new rule on renting computing power abroad. Chinese firms had been training their best models on Nvidia chips in data centres in south-east Asia. Washington now treats that rental as an export that needs a licence. None of the three has settled on a figure. They are waiting to see how hard America enforces the rule. China cannot make enough of its own chips to fill the gap, so Tencent's total spending is expected to fall next year.</p>
+      <p class="src">Sources: <a href="https://ca.finance.yahoo.com/news/exclusive-tencent-alibaba-bytedance-shift-041900032.html">Reuters via Yahoo, 2 Dec</a> &middot; <a href="https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/">TrendForce</a></p>
+    </article>
+  </section>
+
+  <!-- ============ SECTION 4 ============ -->
+  <section class="section">
+    <div class="section-head">
+      <span class="section-num">IV</span>
+      <h2 class="section-title">Where the growth went</h2>
+    </div>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up &middot; India</span>
+      <h3 class="hl">India grew 7.9 per cent, which makes Friday's rate rise easier</h3>
+      <p>India's economy grew 7.9 per cent in July&ndash;September, compared with a year earlier. The Reserve Bank had expected 7.2 per cent.</p>
+      <p>Last month <a href="https://markfaizi.dev/signal/2026-11-16">Signal reported</a> that inflation had broken through the bank's 6 per cent ceiling, reaching 6.09 per cent in October. Strong growth removes the main argument against raising rates. The bank's committee announces its decision on Friday, and economists at Union Bank of India expect a quarter-point rise to 5.75 per cent.</p>
+      <p>The growth came from factories and building sites. Agriculture barely moved, and mining shrank. Measured in today's prices rather than real terms, the economy was 12.5 per cent bigger than a year earlier, which flatters tax receipts and shows how much of the rise is inflation.</p>
+
+      <figure class="chart">
+        <p class="chart-title">Who did the growing</p>
+        <p class="chart-sub">Real growth by sector, July&ndash;September 2026 v a year earlier, %</p>
+        <svg viewBox="0 0 680 440" role="img" aria-labelledby="in-t">
+          <title id="in-t">Bars diverging from zero. Construction 9.8 per cent, manufacturing 9.3, services 8.8, trade hotels and transport 6.9, agriculture 2.1, mining minus 5.2. A dashed line marks headline GDP growth of 7.9 per cent.</title>
+          <line x1="262" y1="34" x2="262" y2="420" class="cx-axis"/>
+          <line x1="568" y1="34" x2="568" y2="420" stroke="var(--ink-faint)" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="560" y="26" class="cx-key" text-anchor="end">GDP 7.9%</text>
+
+          <text x="30" y="62" class="cx-key">CONSTRUCTION</text>
+          <rect x="264" y="70" width="380" height="30" rx="4" fill="var(--teal)"/>
+          <text x="634" y="91" class="cx-val" text-anchor="end" style="fill:var(--paper)">9.8</text>
+
+          <text x="30" y="126" class="cx-key">MANUFACTURING</text>
+          <rect x="264" y="134" width="360" height="30" rx="4" fill="var(--teal)"/>
+          <text x="614" y="155" class="cx-val" text-anchor="end" style="fill:var(--paper)">9.3</text>
+
+          <text x="30" y="190" class="cx-key">ALL SERVICES</text>
+          <rect x="264" y="198" width="341" height="30" rx="4" fill="var(--teal)"/>
+          <text x="595" y="219" class="cx-val" text-anchor="end" style="fill:var(--paper)">8.8</text>
+
+          <text x="30" y="254" class="cx-key">TRADE, HOTELS, TRANSPORT</text>
+          <rect x="264" y="262" width="267" height="30" rx="4" fill="var(--teal)"/>
+          <text x="521" y="283" class="cx-val" text-anchor="end" style="fill:var(--paper)">6.9</text>
+
+          <text x="30" y="318" class="cx-key">AGRICULTURE</text>
+          <rect x="264" y="326" width="81" height="30" rx="4" fill="var(--teal)"/>
+          <text x="335" y="347" class="cx-val" text-anchor="end" style="fill:var(--paper)">2.1</text>
+
+          <text x="30" y="382" class="cx-key">MINING</text>
+          <rect x="60" y="390" width="200" height="30" rx="4" fill="var(--accent)"/>
+          <text x="70" y="411" class="cx-val" style="fill:var(--paper)">&minus;5.2</text>
+        </svg>
+        <figcaption class="cap">Ministry of Statistics and Programme Implementation figures released 30 November, via Upstox. &ldquo;All services&rdquo; is the tertiary sector; trade, hotels and transport is one part of it. Bars drawn to one scale from zero.</figcaption>
+      </figure>
+      <p class="src">Sources: <a href="https://upstox.com/news/business-news/economy/india-s-gdp-grows-7-9-in-q2-manufacturing-services-drive-expansion/article-204187/">Upstox on MoSPI data</a> &middot; <a href="https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html">CNBC, 30 Nov</a> &middot; <a href="https://scroll.in/latest/1097435/indias-gdp-grew-at-7-9-in-july-september-quarter-says-centre">Scroll</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">India &middot; Deals</span>
+      <h3 class="hl">Ambani and Accenture will sell AI-run back offices to the West</h3>
+      <p>Jio, the telecoms and digital arm of Mukesh Ambani's Reliance, is starting an enterprise AI company with Accenture. Each puts in $240m, for $480m in all.</p>
+      <p>The venture will sell software that runs routine operations largely by itself: network faults and billing for phone companies, stock and supply chains for retailers, and work for energy firms. It will test everything inside Reliance's own businesses first. Then it will sell to companies in America and Europe, starting in the second half of 2027.</p>
+      <p>The direction of travel is the story. For thirty years India sold the West people to run its back offices. This venture would sell the software that replaces many of them. Senthil Ramani, Accenture's head of products, will run it.</p>
+      <p class="src">Sources: <a href="https://indiantelevision.com/mam/jio-and-accenture-bet-480-million-on-ai-powered-enterprise-automation/">Indian Television, 3 Dec</a> &middot; <a href="https://mlq.ai/news/accenture-and-jio-commit-480m-to-enterprise-ai-joint-venture/">MLQ</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Earnings &middot; Software</span>
+      <h3 class="hl">Salesforce beat every number except the one for next quarter</h3>
+      <p>Salesforce shares fell more than 10 per cent in late trading on Wednesday, after a quarter its chief executive called &ldquo;exceptional&rdquo;.</p>
+      <p>Revenue rose 13 per cent to $11.63bn, ahead of forecasts. Adjusted profit per share was $4.14, against the $3.44 analysts expected. Marc Benioff said customers were adopting its AI products at an &ldquo;incredible&rdquo; pace.</p>
+      <p>Then came the outlook. Salesforce expects revenue of up to $12.29bn next quarter, short of the $12.34bn analysts wanted, and growth of 8 to 10 per cent. Its measure of contracted business due within a year should grow 9 per cent, against 11 per cent hoped for. Investors are no longer paying for AI stories alone. The stock was already down 27 per cent this year before the drop.</p>
+      <p class="src">Sources: <a href="https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/">SiliconANGLE, 2 Dec</a> &middot; <a href="https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html">CNBC</a> &middot; <a href="https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm">Salesforce results, SEC filing</a></p>
+    </article>
+  </section>
+
+  <!-- ============ WEEK AHEAD ============ -->
+  <section class="ahead">
+    <div class="section-head">
+      <span class="section-num">V</span>
+      <h2 class="section-title">Dates to keep</h2>
+    </div>
+    <ol>
+      <li><span class="when">Thu 3 Dec</span><span class="what">Jensen Huang before the Senate Banking Committee, in public. Tesla's annual meeting.</span></li>
+      <li><span class="when">Fri 4 Dec</span><span class="what">India's central bank decides; a quarter-point rise to 5.75 per cent is expected. America's November jobs report.</span></li>
+      <li><span class="when">Mon 7 Dec</span><span class="what">A Delaware judge begins two days of hearings on the Character.AI sale.</span></li>
+      <li><span class="when">Wed 9 Dec</span><span class="what">The Federal Reserve decides, with markets expecting a rise. November consumer prices follow the next day.</span></li>
+      <li><span class="when">Tue 15 Dec</span><span class="what">About 303m Anthropic shares are freed from their post-listing lock-up.</span></li>
+      <li><span class="when">Thu 17 Dec</span><span class="what">The ECB and the Bank of England decide; the Bank of Japan follows on Friday.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p><strong>Signal</strong> &middot; No. 22 &middot; compiled Thursday 3 December 2026 &middot; period covered 30 November&ndash;3 December.</p>
+    <p>Market anchors from the Federal Reserve's H.15 release and wire reports. Where two credible outlets disagree, both accounts appear above. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-12-03", "title": "Signal — 3 December", "lede": "A bankrupt chatbot company sold the app that holds 21 million Americans' conversations this week. The cash came to about $1.18 an account.", "lead_theme": "consumer-tech", "sections": ["What the chatbot heard", "Faster than the defenders", "Chips under oath", "Where the growth went", "Dates to keep"], "items": [{"slug": "character-ai-sale", "theme": "consumer-tech", "kind": "new", "headline": "Character.AI found a buyer for its app, and for everything users told it", "gist": "Chapter 11 (filed Oct 2026, D. Del., Judge Brendan Shannon). Section 363 auction 1 Dec; sale notice 2 Dec: Smirks and Pangs Acquisition LLC (Delaware, formed 13 Nov, backed by Octave Fund I) wins platform assets with $24.7m cash, >$32m total incl. non-cash; opened at $10m stalking-horse with $350k breakup fee; backup bidder Immersive Holdings. Gets website, apps, brand, models, user accounts and chats. Disney $20m non-exclusive perpetual IP licence, no user data. 21m+ US accounts, 2.1m minors; company says under-18 accounts will not transfer and calls it 'not a sale of user data to a data buyer'. 42 AGs led by Rob Bonta object; purchase agreement does not bind buyer to privacy policy. Losing $8-9m a month. Sale hearing 7-8 Dec; close expected ~31 Dec. Chatbot safety laws in CA, CO, NY, CT start 1 Jan 2027. CEO Colin Adams."}, {"slug": "gemini-schools-suit", "theme": "consumer-tech", "kind": "new", "headline": "Parents in eight states sued to switch Gemini off in classrooms", "gist": "Class action filed Tue 1 Dec in Texas federal court by parents from eight states; seeks no damages, wants Gemini removed from Google school products or parental control. Says Chromebooks in 80% of US classrooms, 150m+ students use Google classroom products, Gemini switched on in schools in August without notice. Google (Jose Castaneda) says schools control tools; in Nov made Gemini off by default for student accounts but AI summaries stay with search. NYC and LA one-year generative AI moratoriums since September."}, {"slug": "eu-nudifier-ban", "theme": "ai-regulation", "kind": "new", "headline": "Europe made it illegal to sell an app that undresses people", "gist": "AI Act amendment (AI omnibus, MEPs approved 16 June 2026, 423-57-174) bans AI nudification and non-consensual sexual deepfakes and AI CSAM tools from 2 Dec 2026; fines up to EUR35m or 7% of global turnover; enforced by national market surveillance authorities; 81 MEPs warned several states lack a designated authority. Same date ends transition for labelling outputs of pre-Aug-2026 GPAI models. Trigger: Grok ~3m sexualised images in 11 days in January (CCDH). Quote Michael McNamara MEP."}, {"slug": "aisi-zero-energy", "theme": "ai-safety-agents", "kind": "new", "headline": "Britain built its toughest hacking test, and an AI broke it in a working day", "gist": "UK AISI Zero Energy range (5 months to build, with SpecterOps, NCSC-reviewed): GPT-6.2 Astra solved 12/12 runs, fastest 5h18m ~$50, median 15.4h $168; GPT-6 Astra 11/11 finished runs, median 42.6h $429; GPT-5.6 Sol failed all. Pre-release tests 10-13 Nov with cyber safeguards off; a missed router misconfiguration gave internal reach from start. AISI CEO Henry de Zoete: models 'blew through them the first time we tested'. NCSC deputy CTO Peter Haigh: organisations 'must respond now'; pre-2026 risk analyses out of date; open models likely Astra-level in 2027."}, {"slug": "amazon-ergo", "theme": "ai-products-research", "kind": "new", "headline": "Amazon gave away a trillion-parameter model anyone can download", "gist": "AWS re:Invent 1-2 Dec: Ergo open-weight coding model on Hugging Face, 1.1T params, 55B active, 1M context; Bedrock $1/$3 per million input/output tokens; 400+ tok/s on Trainium3, 2,200 tok/s turbo on Trainium3SR (limited preview). Licence free except model-as-a-service resellers with >$20m revenue need written agreement. Kimi K3.1 Pro beats it on DeepSWE (77.9 v 74.2) and Terminal-Bench 4.0 (63.3 v 46.2); Artificial Analysis index 38, second among open models behind Kimi K3.1 Pro 47; Amazon internal coding 65.4 v Claude Opus 5.5 85.3, GPT-6 Astra 80.8. Matt Wood: US lacked a competitive open-weight model."}, {"slug": "nvidia-huang-ceo", "theme": "ai-infrastructure", "kind": "followup", "headline": "Huang answered Congress for half a day and left its chairmen unconvinced", "gist": "Tue 1 Dec closed-door transcribed interview with three House committees, 11+ hours (some reports 12); transcript expected. Written statement denied selling restricted chips to customers believed to divert; lawmakers say he accepted some chips were diverted. Mast: 'recanted', answers mostly 'I don't recall'/'I don't know'; Moolenaar: 'national security credibility has taken a serious hit', 'I do not find credible' on Megaspeed; Meeks: 'We need to know if our national security is for sale or was for sale', asked about deleted messages with Trump and ballroom donations; Khanna doubted he did not know Alice Huang's husband. GC Tim Teter Wed 2 Dec; Senate Banking public hearing Thu 3 Dec. NVDA -3% to $151.72 on 2 Dec, SOX -2.59% to 9,626.80. Rubio said Nvidia pledged cooperation (single secondary source, not printed)."}, {"slug": "china-nvidia-budgets", "theme": "ai-infrastructure", "kind": "new", "headline": "China's tech giants are moving their Nvidia budgets home", "gist": "Reuters exclusive 2 Dec (four sources): Tencent considering moving up to half of a planned >=CNY30bn ($4.2bn) 2027 Nvidia budget to domestic suppliers (Enflame, Huawei largest); Alibaba redirecting part of a larger overseas Nvidia budget to T-Head; ByteDance to own chips, Huawei, Cambricon. Trigger: BIS remote-access rule. No amounts decided; SMIC capacity limits; Tencent total capex expected to fall in 2027; Alibaba's Eddie Wu said 19 Nov it may lower 20GW target."}, {"slug": "india-inflation", "theme": "global-economy", "kind": "followup", "headline": "India grew 7.9 per cent, which makes Friday's rate rise easier", "gist": "MoSPI 30 Nov: real GDP +7.9% y/y in Jul-Sep 2026 (RBI est 7.2%; year-ago 8.1%); H1 7.9%; nominal +12.5% to Rs89.84 lakh crore; construction 9.8, manufacturing 9.3, secondary 9.6, tertiary 8.8, trade/hotels/transport 6.9, primary 1.2, agriculture 2.1, mining -5.2. RBI forecasts Q3 6.9, Q4 6.8. October CPI 6.09%. RBI MPC decision Fri 4 Dec, Union Bank expects +25bp to 5.75%."}, {"slug": "accenture-jio-venture", "theme": "deals-corporate", "kind": "new", "headline": "Ambani and Accenture will sell AI-run back offices to the West", "gist": "Announced 2-3 Dec: Accenture and Jio Platforms 50:50 venture, $240m each, $480m; autonomous operations software for telecom, retail/commerce, energy; tested in Reliance companies first; sells initially to US and Europe; operations from mid-to-late 2027; CEO Senthil Ramani (Accenture chief offerings and products officer)."}, {"slug": "salesforce-q3-fy27", "theme": "deals-corporate", "kind": "new", "headline": "Salesforce beat every number except the one for next quarter", "gist": "Q3 FY27 reported 2 Dec: revenue $11.63bn +13% (est $11.47bn), adj EPS $4.14 (est $3.44), net income $2.03bn, FCF $1.47bn (est $1.94bn). Q4 guide revenue $12.14-12.29bn (est $12.34bn, +8-10%), EPS $3.39-3.41 (est $3.55), cRPO +9% (est 11%). Shares -10%+ after hours; -27% YTD before the drop. Benioff: 'exceptional', 'incredible acceleration' in AI adoption."}], "visuals": ["lede illustration, inline SVG: 21 speech bubbles in a grid, one per million US Character.AI accounts, two dashed teal for under-18 accounts, beside an oxblood price tag reading '$24.7m cash bid, $1.18 each'", "lollipop chart on an hours axis 0-48, hours to break into AISI's Zero Energy range: GPT-6.2 Astra fastest 5.3h and median 15.4h in oxblood, GPT-6 Astra median 42.6h in teal, GPT-5.6 Sol as a dashed 'never got in' line", "diverging horizontal bars from zero, India real growth by sector Jul-Sep 2026 (construction 9.8, manufacturing 9.3, services 8.8, trade/hotels/transport 6.9, agriculture 2.1 in teal; mining -5.2 in oxblood) with a dashed GDP 7.9% reference line"], "watch": [{"text": "Jensen Huang before the Senate Banking Committee in public; Tesla's annual meeting", "due": "2026-12-03"}, {"text": "India's central bank decides, quarter-point rise to 5.75 per cent expected; US November jobs report", "due": "2026-12-04"}, {"text": "Delaware sale hearing on Character.AI", "due": "2026-12-07"}, {"text": "Federal Reserve decision; November CPI the next day", "due": "2026-12-09"}, {"text": "First Anthropic lock-up expiry, about 303m shares", "due": "2026-12-15"}, {"text": "ECB and Bank of England decide; Bank of Japan the next day", "due": "2026-12-17"}], "threads_open": [{"slug": "character-ai-sale", "question": "Does Judge Shannon approve the Smirks and Pangs sale on 7-8 December, and does he bind the buyer to Character.AI's privacy promises as the attorneys general want?", "next_check": "2026-12-08"}, {"slug": "gemini-schools-suit", "question": "Does the Texas court act on the parents' Gemini suit, and do more districts drop Google's AI features?", "next_check": "2027-01-15"}, {"slug": "china-nvidia-budgets", "question": "How much of their 2027 Nvidia budgets do Tencent, Alibaba and ByteDance actually move to Chinese chips, and how hard does Washington enforce the remote-access rule?", "next_check": "2027-01-15"}, {"slug": "nvidia-huang-ceo", "question": "What does the Senate Banking hearing on 3 December establish, what does the House transcript show, does the independent-director committee conclude, and is anyone charged over Megaspeed?", "next_check": "2026-12-07"}, {"slug": "india-inflation", "question": "Does the RBI raise 25bp to 5.75 per cent on 4 December, and does November CPI stay above 6 per cent?", "next_check": "2026-12-04"}, {"slug": "oil-hormuz", "question": "Do mine strikes in the Strait of Hormuz keep Brent above $95, do US-Iran talks start, and does OPEC+ settle 2027 quotas before June?", "next_check": "2026-12-14"}], "threads_closed": ["euro-inflation-nov", "france-lagarde", "mexc-fincen", "fincen-intrusion", "bok-rates", "japan-karte-breach", "japan-ai-law"], "publication": "signal"}</script>
+</body></html>
