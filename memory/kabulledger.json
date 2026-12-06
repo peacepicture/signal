@@ -1201,9 +1201,110 @@
     "topic": "The denominator: what GDP is and why it is held at fixed 2015 prices; what output per person is and what it is not (production spread on paper, not income, and nobody receives the $342); the division itself, 1.030 over 1.066 giving a 3.4% fall so an economy can grow while every share shrinks; why the denominator grew 6.6% — not births but more than 6m returns from Iran and Pakistan since 2024, taking the Bank's series from 42.6m to 47.3m to 50.4m; what a returning worker does to a household, counted once as a share and once in a labour market offering 1.9 days of work a week, about 300 afghanis a day buying 9.6 kg of the cheapest flour against a 1,650-afghani 49 kg sack in Kabul, with the Tehran remittance stopped and remittances down from 17.8% to a projected 14.1% of GDP; why the growth itself does not hire, agriculture giving 2.6 of the 3.0 points while services shrank 0.7 and agriculture employs 46% of Afghans by the day; and the honest part — no census since 1979, the Bank's own series jumping 42.6m to 47.3m in one year, the agriculture ministry assuming 37.2m and the IPC about 50.5m, so swapping denominators moves output per head by more than a third and the $342 is a marker rather than a measurement, while the three-year direction is reliable because the method is constant"
    },
    "url": "https://markfaizi.dev/kabulledger/2026-11-22"
+  },
+  {
+   "date": "2026-12-06",
+   "title": "Kabul Ledger — 6 December",
+   "lede": "For two weeks in November, dollars got dearer in Kabul. On Tuesday the central bank sold twenty million of them to make them cheap again.",
+   "lead_theme": "money-banking",
+   "sections": [
+    "The Week",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "afghani-slide",
+     "theme": "money-banking",
+     "kind": "new",
+     "headline": "The afghani slips, and the central bank sells $20 million",
+     "gist": "Kabul dealer buying rate 65.40 on 14 Nov, 66.90 on 28 Nov; Xinhua ~67.90 on 30 Nov (Xinhua also said 63.50 'a couple of weeks earlier', which conflicts with Pajhwok and was not used). DAB announced 30 Nov a $20m auction for Tue 1 Dec; bidders (money changers, banks, licensed providers) must deposit the afghani equivalent in cash at DAB before the sale. 5 Dec: dealer 66.50, DAB posted 66.31. WFP: Sept inflation 7.8% y/y, highest since 2022 (food +8.9%); Oct avg rate 64.9. WB: AFN 71.6 Apr 2025 -> 64.2 Mar 2026; REER down ~11% Mar-Aug 2026. No official explanation for the slide."
+    },
+    {
+     "slug": "pakistan-detentions",
+     "theme": "returnees-labour",
+     "kind": "new",
+     "headline": "Most Afghans leaving Pakistan are never deported. They go anyway.",
+     "gist": "UNHCR-IOM Pakistan Flash Update 121 (26 Nov, read via Pakera): 92,260 arrests 1 Jan-21 Nov 2026, 50,609 (55%) in Balochistan, KP 17,690, Sindh 10,512, Punjab 7,762, Islamabad 5,234. 2026 returns from Pakistan 837,818 of which 91,460 deported (~11%). Since 15 Sept 2023: 2,769,755 returns incl. 284,397 deported; up 10,797 from 2,758,958 at 7 Nov (~770/day). 197 released from Pakistani prisons returned via Torkham (MoRR, 3 Dec). IOM survey (Aug 2026, assisted returnees): 69% aged 14+ had not worked in previous 30 days; IOM says not generalisable."
+    },
+    {
+     "slug": "uzbek-trade",
+     "theme": "trade-transit",
+     "kind": "new",
+     "headline": "Uzbekistan is now the shop Afghanistan buys from",
+     "gist": "Deputy minister Shokhrukh Gulomov, Tashkent forum 1 Dec: Uzbek exports to Afghanistan ~$2bn in 2026 vs $1.6bn 2025. Statistics committee preliminary Jan-Oct 2026: trade ~$1.78bn (+34.2%), Uzbek exports $1.58bn, imports from Afghanistan $202m (~8:1). Conflict: chamber of commerce 9-month $1.38bn vs stat committee 2.4% share of $65.4bn = ~$1.57bn. Al Jazeera: trade $674m 2021 -> $1.68bn 2025. Pakistan foreign ministry 20 Nov: borders stay closed; Torkham clearing agents (Mujib Shinwari) appealed in Peshawar 1 Dec. Water lever: Qosh-Tepa could take up to a third of Amu Darya; Uzbek water minister Khamraev 19 Nov: Afghanistan 'also has the right'; heavy withdrawals not expected before 2030."
+    },
+    {
+     "slug": "hunger-figures",
+     "theme": "aid",
+     "kind": "followup",
+     "headline": "The hunger monitor with the lower count may go quiet",
+     "gist": "FEWS NET emailed aid officials 24 Nov that its December food security update will not be published; Reuters 25 Nov: more than half of field staff to lose jobs by year-end, 30-day notices ~1 Dec, 20% notified in Oct, ~200 staff; Chemonics covering costs unreimbursed. State Dept: no intention to close, deliverables funded through April 2027. July 24 email had ordered a halt to Afghanistan/Somalia/Yemen reports, lifted in September. FEWS NET Afghanistan seasonal monitor 4 Dec: rain 1 Oct-25 Nov below 55% of average across most of country (CHIRPS); irrigated winter wheat sowing underway; above-average rain forecast to 10 Dec could extend sowing to end-December; very strong El Nino, wetter Dec-Feb likely. IPC 19.2m v FEWS NET 9-10m gap unchanged."
+    }
+   ],
+   "visuals": [
+    "afghanis per dollar at seven dates from four publishers, dated rows on a horizontal rate scale joined in time order, late-November slide in ochre",
+    "the dollar auction as a flow: bidders' afghani cash into the central bank vault, dollars out to Sarai Shahzada and importers, frozen reserves abroad crossed off",
+    "Uzbekistan-Afghanistan trade Jan-Oct 2026 as unit tiles, each $50m: 32 lapis squares south against 4 ochre north"
+   ],
+   "watch": [
+    {
+     "text": "Whether Da Afghanistan Bank has to keep selling: larger or more frequent auctions than $20m, or the rate back near 65",
+     "due": "2026-12-27"
+    },
+    {
+     "text": "December rain on the wheat: FEWS NET expects average or better early-December rain and a wet El Nino winter after an autumn below 55% of normal; does sowing finish by end-December",
+     "due": "2027-01-10"
+    },
+    {
+     "text": "Whether FEWS NET publishes an Afghanistan outlook early in 2027 or the IPC's 19.2m becomes the only forecast",
+     "due": "2027-02-28"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "afghani-slide",
+     "question": "Does the afghani settle back near 65 or keep weakening into winter, do DAB auctions get larger or more frequent, and does anyone official explain the late-November slide? Is the source of DAB's auction dollars ever disclosed?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "uzbek-trade",
+     "question": "Does Uzbek full-year 2026 data confirm ~$2bn of exports to Afghanistan, does any Afghan export line to Uzbekistan grow beyond ~$200m, and does Qosh-Tepa water become a bargaining point in trade talks?",
+     "next_check": "2027-01-24"
+    },
+    {
+     "slug": "pakistan-detentions",
+     "question": "Next UNHCR-IOM Pakistan flash updates: do arrests (92,260 to 21 Nov) and returns (~770/day) ease through winter? Read the primary PDF rather than a secondary report; deportation counts differ between the Pakistan updates (91,460 for 2026) and the UNHCR Afghanistan portal (Pakistan 71,300 to 7 Nov)",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "hunger-figures",
+     "question": "Is FEWS NET funded past April 2027 and does it publish an Afghanistan outlook early in 2027? Does the IPC 19.2m or the FEWS NET 9-10m prove closer as winter market data land, and do December rains rescue rain-fed wheat sowing?",
+     "next_check": "2027-01-17"
+    }
+   ],
+   "threads_closed": [
+    "opium-economy",
+    "russia-trade",
+    "ghazni-industry"
+   ],
+   "explainer": {
+    "area": "plumbing",
+    "topic": "Sale day at the central bank: how Da Afghanistan Bank defends the afghani without interest-rate tools or its frozen reserves (Swiss trust ~$4.2bn) — weekly-ish dollar auctions ($16m July, $20m 1 Dec) where bidders must deposit afghanis in cash beforehand, so each sale both adds dollars and pulls notes into the vault in an economy where 396bn of 591bn AFN broad money is cash (about two-thirds v about a tenth in rich economies); why a sum equal to ~0.3% of currency in circulation moves a thin cash market around Sarai Shahzada (signal and expectations); and the limit — auction dollars must be physically available in Kabul and so depend on shrinking aid (~$2bn 2023 to ~$570m 2026) and remittances (15.7% to 14.1% of GDP), while 7.8% inflation cut the real exchange rate ~11% Mar-Aug: an auction smooths a fortnight but cannot replace an inflow"
+   },
+   "url": "https://markfaizi.dev/kabulledger/2026-12-06"
   }
  ],
  "threads": [
+  {
+   "slug": "afghani-slide",
+   "question": "Does the afghani settle back near 65 or keep weakening into winter, do DAB auctions get larger or more frequent, and does anyone official explain the late-November slide? Is the source of DAB's auction dollars ever disclosed?",
+   "status": "open",
+   "opened": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "next_check": "2026-12-20"
+  },
   {
    "slug": "azizi-energy",
    "question": "Three weeks on, still no contract text, no second source for the 75% state share and 15% royalty, no construction and no commissioned megawatt. Does the $275m appear as capital spending? Note Xinhua and Amu both carried the 4 November signing without the revenue-share figures, and Amu says the ministry summary did not specify the state's share",
@@ -1277,10 +1378,11 @@
   {
    "slug": "ghazni-industry",
    "question": "Do Afghan manufacturers get the electricity, industrial land and import tariffs they asked for? The seven special economic zones approved on 11 November are the new test alongside the Shorandam cement plant's later phases",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-08",
    "last_seen": "2026-11-22",
-   "next_check": "2027-01-17"
+   "next_check": "2027-01-17",
+   "closed": "2026-12-06"
   },
   {
    "slug": "herat-exports-west",
@@ -1293,11 +1395,11 @@
   },
   {
    "slug": "hunger-figures",
-   "question": "Does the IPC's 19.2m or FEWS NET's 9-10m prove closer once December and January market data land? Does FEWS NET publish a November or December update and does it ever address the gap? Does the 2026 appeal, around a third funded, move before the worst of the winter, and is a 2027 appeal published?",
+   "question": "Is FEWS NET funded past April 2027 and does it publish an Afghanistan outlook early in 2027? Does the IPC 19.2m or the FEWS NET 9-10m prove closer as winter market data land, and do December rains rescue rain-fed wheat sowing?",
    "status": "open",
    "opened": "2026-10-04",
-   "last_seen": "2026-11-22",
-   "next_check": "2026-12-20"
+   "last_seen": "2026-12-06",
+   "next_check": "2027-01-17"
   },
   {
    "slug": "iran-deportations",
@@ -1353,10 +1455,11 @@
   {
    "slug": "opium-economy",
    "question": "UNODC has still published no satellite dates, coordinates or error margins, and the interior ministry no eradication data, four weeks after the 29 October survey put poppy at 43,300 ha. Does the 2027 planting season expand, and does $500/kg hold?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-01",
    "last_seen": "2026-11-22",
-   "next_check": "2026-12-06"
+   "next_check": "2026-12-06",
+   "closed": "2026-12-06"
   },
   {
    "slug": "pakistan-border-closure",
@@ -1369,11 +1472,11 @@
   },
   {
    "slug": "pakistan-detentions",
-   "question": "Reconcile the series before using them. UNHCR-IOM Pakistan Flash Update #119 (16 Nov, covering to 7 Nov) gives 796 arrests in 1-7 November, 809 deportations within 4,662 returns, and 2,758,958 cumulative returns since 15 Sept 2023. The UNHCR portal as of 7 Nov gives 1,409,580 returns in 2026 and 637,570 deportations (Iran 564,800, Pakistan 71,300) — but a joint update through 17 October gave 85,821 Pakistan deportations, a higher number for an earlier date. Different counts, do not blend",
+   "question": "Next UNHCR-IOM Pakistan flash updates: do arrests (92,260 to 21 Nov) and returns (~770/day) ease through winter? Read the primary PDF rather than a secondary report; deportation counts differ between the Pakistan updates (91,460 for 2026) and the UNHCR Afghanistan portal (Pakistan 71,300 to 7 Nov)",
    "status": "open",
    "opened": "2026-10-25",
-   "last_seen": "2026-11-22",
-   "next_check": "2026-12-13"
+   "last_seen": "2026-12-06",
+   "next_check": "2026-12-20"
   },
   {
    "slug": "pine-nuts",
@@ -1396,10 +1499,11 @@
   {
    "slug": "russia-trade",
    "question": "Fifteen memorandums worth $103m were signed in Kabul on 12 November during a visit by Russian Deputy PM Alexei Overchuk with about 70 business representatives: Russian medicines, wheat, flour and cooking oil in, Afghan pomegranates out, plus an energy MoU with no financial detail. Bilateral trade was over $349m in the first eight months of 2026 per Overchuk. No company named, no timetable, no payment mechanism. Does any of it become a shipment? Note Inteco's May 2025 oil agreement has never been confirmed as drilling",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-11",
    "last_seen": "2026-11-22",
-   "next_check": "2027-01-10"
+   "next_check": "2027-01-10",
+   "closed": "2026-12-06"
   },
   {
    "slug": "russia-trade-mission",
@@ -1450,6 +1554,14 @@
    "last_seen": "2026-11-15",
    "next_check": "2027-01-10",
    "closed": "2026-11-22"
+  },
+  {
+   "slug": "uzbek-trade",
+   "question": "Does Uzbek full-year 2026 data confirm ~$2bn of exports to Afghanistan, does any Afghan export line to Uzbekistan grow beyond ~$200m, and does Qosh-Tepa water become a bargaining point in trade talks?",
+   "status": "open",
+   "opened": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "next_check": "2027-01-24"
   },
   {
    "slug": "water-security",

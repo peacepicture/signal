@@ -1,0 +1,663 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Kabul Ledger — 6 December</title>
+<meta name="description" content="For two weeks in November, dollars got dearer in Kabul. On Tuesday the central bank sold twenty million of them to make them cheap again.">
+<link rel="canonical" href="https://markfaizi.dev/kabulledger/2026-12-06">
+<link rel="icon" href="/assets/kabulledger/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/kabulledger/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/kabulledger/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EEEAE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Kabul Ledger · markfaizi.dev">
+<meta property="og:title" content="Kabul Ledger — 6 December">
+<meta property="og:description" content="For two weeks in November, dollars got dearer in Kabul. On Tuesday the central bank sold twenty million of them to make them cheap again.">
+<meta property="og:url" content="https://markfaizi.dev/kabulledger/2026-12-06">
+<meta property="og:image" content="https://markfaizi.dev/assets/kabulledger/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kabul Ledger: a weekly reading of Afghanistan&#x27;s economy, at markfaizi.dev/kabulledger.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-06">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kabul Ledger — 6 December</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Spectral:ital,wght@0,400;0,600;1,300;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: single measured column on sand paper; full-bleed mono tape under the masthead;
+   figures break the measure inside their own scrollers. */
+
+/* TimeBurner is not on a permitted font host. Drop its base64 payload in here to
+   switch the display face on; the stack below carries the same mood meanwhile.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,PASTE_WOFF2_BASE64_HERE") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper: #EEEAE1;
+  --ink: #16130E;
+  --lapis: #1F4E9C;
+  --ochre: #A8701E;
+  --card: #F7F4EE;
+  --rule: #CFC7B7;
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader",Georgia,"Times New Roman",serif;
+  --font-editorial: "Spectral",Georgia,"Times New Roman",serif;
+  --font-mono: "IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --measure: 62ch;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+    --card: #211E19; --rule: #3A342B; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+  --card: #211E19; --rule: #3A342B; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 1.25rem; line-height: 1.62;
+  font-weight: 400; -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.wrap {
+  max-width: 50rem; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+p { margin: 0 0 1.1em; max-width: var(--measure); }
+a { color: var(--lapis); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:focus-visible, .hit:focus-visible { outline: 2px solid var(--lapis); outline-offset: 2px; }
+strong { font-weight: 600; }
+
+/* ---------- masthead ---------- */
+.mast { padding-block: 2.6rem 1.1rem; }
+.mast h1 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(2.5rem, 9.4vw, 4.6rem); line-height: 0.94;
+  letter-spacing: -0.022em; margin: 0 0 0.5rem; text-transform: uppercase;
+  text-wrap: balance;
+}
+.mast h1 .of { display: block; font-size: 0.36em; letter-spacing: 0.3em; font-weight: 500; opacity: 0.66; margin-bottom: 0.5rem; }
+.dateline {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: baseline;
+  font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.07em;
+  text-transform: uppercase; border-top: 1px solid var(--ink); padding-top: 0.6rem;
+}
+.dateline .n { color: var(--lapis); }
+
+/* ---------- tape ---------- */
+.tape-band { border-block: 1px solid var(--rule); background: var(--card); margin-top: 1.4rem; }
+.tape {
+  display: flex; gap: 0; overflow-x: auto; scrollbar-width: thin;
+  padding-block: 0.85rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  max-width: 50rem; margin: 0 auto;
+}
+.tape .t {
+  flex: 0 0 auto; min-width: 0; padding: 0 1.15rem;
+  border-left: 1px solid var(--rule); font-family: var(--font-mono);
+}
+.tape .t:first-child { border-left: 0; padding-left: 0; }
+.tape .k { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; white-space: nowrap; }
+.tape .v { display: block; font-size: 1.0625rem; font-weight: 600; white-space: nowrap; margin-top: 0.16rem; }
+.tape .v.dn { color: var(--ochre); }
+.tape .v.up { color: var(--lapis); }
+
+/* ---------- lede ---------- */
+.lede-block { padding-block: 2.4rem 0.6rem; }
+p.lede {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 400;
+  font-size: clamp(1.42rem, 3.1vw, 2rem); line-height: 1.36;
+  max-width: 38ch; margin: 0 0 1.3rem; text-wrap: pretty;
+}
+.standfirst { max-width: var(--measure); }
+.sincebox {
+  border-left: 3px solid var(--ochre); background: var(--card);
+  padding: 1rem 1.1rem 0.4rem; margin: 1.8rem 0 0; max-width: var(--measure);
+}
+.sincebox h3 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; margin: 0 0 0.6rem; color: var(--ochre); font-weight: 600;
+}
+.sincebox p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.75rem; }
+
+/* ---------- sections ---------- */
+section { padding-block: 2.6rem 0.4rem; }
+.sechead { display: flex; align-items: baseline; gap: 0.75rem; border-top: 2px solid var(--ink); padding-top: 0.7rem; margin-bottom: 1.6rem; }
+.sechead .num {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 600;
+  font-size: 1.55rem; line-height: 1; color: var(--ochre);
+}
+.sechead h2 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.015em; font-size: clamp(1.3rem, 3.6vw, 1.65rem); margin: 0; line-height: 1.05;
+}
+.sechead .sub {
+  margin-left: auto; font-family: var(--font-mono); font-size: 0.75rem;
+  letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; white-space: nowrap;
+}
+
+/* ---------- items ---------- */
+article.item { padding-bottom: 2.2rem; }
+article.item + article.item { border-top: 1px solid var(--rule); padding-top: 1.9rem; }
+.kicker {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); font-weight: 600; margin-bottom: 0.45rem;
+}
+.kicker.fu { color: var(--lapis); }
+article.item h3 {
+  font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em;
+  font-size: clamp(1.56rem, 4.5vw, 2.05rem); line-height: 1.1; margin: 0 0 0.85rem;
+  text-wrap: balance; max-width: 32ch;
+}
+.srcline {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5;
+  letter-spacing: 0.02em; opacity: 0.82; max-width: var(--measure); margin: 0;
+}
+.srcline b { font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+
+/* ---------- figures ---------- */
+figure { margin: 1.7rem 0; }
+.figscroll { overflow-x: auto; scrollbar-width: thin; }
+.fig-svg { display: block; width: 100%; min-width: 30rem; max-width: 100%; height: auto; color: var(--ink); }
+.figcard { background: var(--card); border: 1px solid var(--rule); padding: 1rem 1rem 0.6rem; }
+figcaption {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.55;
+  margin-top: 0.7rem; opacity: 0.85; max-width: 60ch;
+}
+figcaption b { letter-spacing: 0.09em; text-transform: uppercase; font-weight: 600; opacity: 0.72; }
+.fig-svg .ax { font-family: var(--font-mono); font-size: 13px; opacity: 0.72; }
+.fig-svg .axt { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.66; }
+.fig-svg .lb { font-family: var(--font-mono); font-size: 13.5px; font-weight: 600; }
+.fig-svg .lbv { font-family: var(--font-mono); font-size: 15px; font-weight: 600; }
+.fig-svg .dgl { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.09em; font-weight: 600; }
+.fig-svg .dgt { font-family: var(--font-mono); font-size: 13px; }
+.fig-svg .dgs { font-family: var(--font-mono); font-size: 14.5px; font-weight: 600; }
+.fig-svg .dgb { font-family: var(--font-display); font-size: 34px; font-weight: 700; }
+.fig-svg .dgb2 { font-family: var(--font-display); font-size: 44px; font-weight: 700; }
+.fig-svg .dgeq { font-family: var(--font-display); font-size: 38px; font-weight: 700; opacity: 0.7; }
+.fig-svg .hit { cursor: crosshair; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; margin: 0.2rem 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.legend i { width: 1.1rem; height: 0; border-top-width: 3px; border-top-style: solid; display: inline-block; }
+#tip {
+  position: absolute; pointer-events: none; opacity: 0; transition: opacity 0.1s;
+  background: var(--ink); color: var(--paper); font-family: var(--font-mono);
+  font-size: 0.75rem; line-height: 1.5; padding: 0.45rem 0.6rem; border-radius: 3px;
+  z-index: 20; white-space: nowrap;
+}
+details.tbl { margin-top: 0.8rem; }
+details.tbl summary { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; opacity: 0.75; }
+details.tbl .tw { overflow-x: auto; margin-top: 0.7rem; }
+table { border-collapse: collapse; font-family: var(--font-mono); font-size: 0.75rem; }
+th, td { text-align: right; padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { border-bottom: 1px solid var(--ink); font-weight: 600; }
+
+/* ---------- explainer ---------- */
+.explainer { background: var(--card); border-block: 1px solid var(--rule); }
+.explainer .inner {
+  max-width: 62rem; margin: 0 auto; padding-block: 2.6rem 1rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.explainer h3 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.02; letter-spacing: -0.015em;
+  margin: 0 0 0.8rem;
+}
+p.standfirst-ex {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.28rem;
+  line-height: 1.44; max-width: 42ch; margin-bottom: 1.8rem;
+}
+.cols { columns: 2; column-gap: 2.6rem; column-rule: 1px solid var(--rule); }
+.cols p { max-width: none; }
+.cols h4 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); margin: 1.4rem 0 0.5rem;
+  break-after: avoid; font-weight: 600;
+}
+.cols h4:first-child { margin-top: 0; }
+.cols figure { column-span: all; break-inside: avoid; margin: 2rem 0 2.2rem; }
+blockquote.pull {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.3rem;
+  line-height: 1.42; border-left: 3px solid var(--lapis); margin: 1.5rem 0;
+  padding-left: 1rem; color: var(--ink); break-inside: avoid;
+}
+
+/* ---------- numbers ---------- */
+.nums { display: grid; gap: 1.2rem; }
+.numrow { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; gap: 0.4rem 1.6rem; align-items: start; border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+.numrow:first-child { border-top: 0; padding-top: 0; }
+.numrow .big {
+  font-family: var(--font-display); font-weight: 700; line-height: 0.98;
+  font-size: clamp(2.1rem, 7vw, 3rem); letter-spacing: -0.02em; color: var(--lapis);
+}
+.numrow .unit { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; margin-top: 0.35rem; display: block; }
+.numrow .say { font-size: 1.06rem; line-height: 1.58; }
+.numrow .say p { margin-bottom: 0.6em; max-width: 52ch; }
+.numrow .say p:last-child { margin-bottom: 0; }
+
+/* ---------- watch ---------- */
+.watch { display: grid; gap: 1.5rem; }
+.watchitem { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0 1rem; }
+.watchitem .no { font-family: var(--font-editorial); font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--ochre); line-height: 1.1; }
+.watchitem h4 { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 0 0 0.4rem; line-height: 1.16; letter-spacing: 0.005em; }
+.watchitem p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.5em; }
+
+/* ---------- colophon ---------- */
+.colophon { border-top: 2px solid var(--ink); margin-top: 2.6rem; padding-block: 1.6rem 3rem; }
+.colophon h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 0.7rem; color: var(--ochre); font-weight: 600; }
+.colophon p { font-size: 1.06rem; line-height: 1.56; }
+.colophon .fine { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.6; opacity: 0.8; max-width: 70ch; }
+.colophon .fine a { word-break: break-word; }
+
+@media (max-width: 860px) {
+  .cols { columns: 1; column-rule: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 1.1875rem; line-height: 1.62; }
+  :root { --measure: 100%; }
+  .tape .k, .legend, figcaption, .srcline, table, th, td,
+  details.tbl summary, .colophon .fine, .kicker, .sechead .sub,
+  .sincebox h3, .cols h4, .numrow .unit, .colophon h4 { font-size: 0.8125rem; }
+  .tape .v { font-size: 1.125rem; }
+  .numrow { grid-template-columns: 1fr; }
+  .watchitem { grid-template-columns: 1.8rem 1fr; }
+  .fig-svg { min-width: 26rem; }
+  .explainer .inner, .mast { padding-block-start: 1.9rem; }
+  p.standfirst-ex { font-size: 1.18rem; }
+  blockquote.pull { font-size: 1.18rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tip { transition: none; }
+}
+/* ---------- unit tiles ---------- */
+.tilefig { display: grid; gap: 1rem; padding-bottom: 0.4rem; }
+.tilerow { display: grid; grid-template-columns: minmax(0, 15rem) 1fr; gap: 0.4rem 1.2rem; align-items: start; }
+.tilelab .tk { display: block; font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.04em; }
+.tilelab .tv { display: block; font-family: var(--font-display); font-weight: 700; font-size: 1.6rem; line-height: 1.1; }
+.tiles { display: flex; flex-wrap: wrap; gap: 3px; padding-top: 0.3rem; }
+.tiles i { width: 22px; height: 22px; border-radius: 2px; display: block; }
+@media (max-width: 560px) { #fxfig .fig-svg { min-width: 740px; } .explainer .figscroll .fig-svg { min-width: 900px; } .figscroll { padding-bottom: 6px; } .tilerow { grid-template-columns: 1fr; } .tiles i { width: 18px; height: 18px; } .fig-svg .ax, .fig-svg .dgt { font-size: 14px; } }
+</style>
+</head>
+<body>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<header class="wrap mast">
+  <h1><span class="of">The</span>Kabul Ledger</h1>
+  <div class="dateline">
+    <span>Sunday 6 December 2026</span>
+    <span class="n">The fortnight to 6 December</span>
+    <span>Afghanistan&rsquo;s economy, weekly</span>
+  </div>
+</header>
+
+<div class="tape-band">
+  <div class="tape">
+    <div class="t"><span class="k">AFN / USD, 5 Dec</span><span class="v">66.50</span></div>
+    <div class="t"><span class="k">Late-Nov low</span><span class="v dn">67.90</span></div>
+    <div class="t"><span class="k">Auction, 1 Dec</span><span class="v">$20m</span></div>
+    <div class="t"><span class="k">Inflation, Sep</span><span class="v dn">7.8%</span></div>
+    <div class="t"><span class="k">Flour, 49 kg</span><span class="v">1,650</span></div>
+    <div class="t"><span class="k">Diesel, litre</span><span class="v">83</span></div>
+    <div class="t"><span class="k">Back from Pakistan, 2026</span><span class="v">837,818</span></div>
+    <div class="t"><span class="k">Autumn rain v avg</span><span class="v dn">&lt;55%</span></div>
+  </div>
+</div>
+
+<div class="wrap lede-block">
+  <p class="lede">For two weeks in November, dollars got dearer in Kabul. On Tuesday the central bank sold twenty million of them to make them cheap again.</p>
+  <div class="standfirst">
+    <p>The afghani is the one number in Afghanistan that usually behaves. It slipped about four percent in the second half of November, from roughly 65.4 to the dollar to nearly 68. Da Afghanistan Bank answered the way it always does, with an auction. By Saturday the rate was back to 66.5.</p>
+    <p>That small wobble is a fair guide to the rest of the week. Nearly every item below turns on something Afghanistan needs and does not control: dollars that arrive from outside, a northern neighbour that now supplies its shops, a police campaign across the eastern border, and a hunger monitor paid for in Washington. This edition&rsquo;s explainer opens up the auction itself &mdash; what the central bank actually does on sale day, and why it can only do it with money it can physically hand over.</p>
+  </div>
+
+  <div class="sincebox">
+    <h3>Since last time</h3>
+    <p>No outlet has confirmed that Islam Qala, the main crossing into Iran, now runs round the clock, as both governments agreed on 18 November. The only report from the crossing since was of 27 lorries of fuel and mattresses turned back on 25 November for failing quality checks.</p>
+    <p>Kandahar has not yet sent back the foreign investment policy or the fixed customs tax, both submitted on 9 November, and no land has been named for the seven economic zones. UNODC and the interior ministry are still at an impasse over this year&rsquo;s poppy count, with no new data from either side.</p>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="sechead">
+    <span class="num">I</span>
+    <h2>The Week</h2>
+    <span class="sub">Three new, one follow-up</span>
+  </div>
+
+  <article class="item">
+    <p class="kicker">Money</p>
+    <h3>The afghani slips, and the central bank sells $20 million</h3>
+    <p>Da Afghanistan Bank announced on Monday 30 November that it would auction $20 million the next day. The aim, Xinhua reported, was to steady the currency after recent swings. The agency put the rate that day at about 67.90 afghanis to the dollar.</p>
+    <p>That is not a crash. It is, though, a clear turn. In mid-November a Kabul money changer was buying dollars at 65.40. On 28 November the same dealer quoted 66.90. For a currency that rose by about an eighth between April 2025 and March 2026, four percent in a fortnight is a sharp move.</p>
+    <p>The auction appears to have worked, at least for now. Pajhwok&rsquo;s weekly market survey on Saturday had the dealer buying at 66.50, and the central bank&rsquo;s own posted rate was 66.31. The two figures suggest the slide stopped rather than reversed.</p>
+    <p>Nobody official has said why the afghani weakened. Three pressures are visible. Aid, which arrives as dollars that must be sold, is under a third of its 2023 level. Winter lifts the import bill for fuel and flour. And prices inside the country are rising at 7.8 percent a year, the fastest since 2022, which quietly erodes what an afghani is worth at home.</p>
+    <p>For a household, the rate matters through the shop counter. Almost everything a Kabul family buys in a sack or a can was imported and paid for in dollars somewhere along the way. A cheaper afghani shows up in flour and cooking oil within weeks.</p>
+
+    <figure>
+      <div class="figcard">
+        <div class="figscroll" id="fxfig">
+<svg viewBox="0 0 820 400" role="img" aria-label="Afghanis per US dollar at seven dates. The afghani strengthened from 71.6 in April 2025 to 64.2 in March 2026, held near 65 into mid-November, slipped to about 67.9 on 30 November, and recovered to 66.5 by 5 December after a central bank auction." class="fig-svg">
+<line x1="230.0" y1="22" x2="230.0" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="230.0" y="358" class="ax" text-anchor="middle" fill="currentColor">63</text>
+<line x1="291.1" y1="22" x2="291.1" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="291.1" y="358" class="ax" text-anchor="middle" fill="currentColor">64</text>
+<line x1="352.2" y1="22" x2="352.2" y2="336" stroke="currentColor" stroke-opacity="0.3" stroke-width="1"/>
+<text x="352.2" y="358" class="ax" text-anchor="middle" fill="currentColor">65</text>
+<line x1="413.3" y1="22" x2="413.3" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="413.3" y="358" class="ax" text-anchor="middle" fill="currentColor">66</text>
+<line x1="474.4" y1="22" x2="474.4" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="474.4" y="358" class="ax" text-anchor="middle" fill="currentColor">67</text>
+<line x1="535.6" y1="22" x2="535.6" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="535.6" y="358" class="ax" text-anchor="middle" fill="currentColor">68</text>
+<line x1="596.7" y1="22" x2="596.7" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="596.7" y="358" class="ax" text-anchor="middle" fill="currentColor">69</text>
+<line x1="657.8" y1="22" x2="657.8" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="657.8" y="358" class="ax" text-anchor="middle" fill="currentColor">70</text>
+<line x1="718.9" y1="22" x2="718.9" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="718.9" y="358" class="ax" text-anchor="middle" fill="currentColor">71</text>
+<line x1="780.0" y1="22" x2="780.0" y2="336" stroke="currentColor" stroke-opacity="0.12" stroke-width="1"/>
+<text x="780.0" y="358" class="ax" text-anchor="middle" fill="currentColor">72</text>
+<text x="230" y="392" class="axt" fill="currentColor">&#8592; stronger afghani</text>
+<text x="780" y="392" class="axt" text-anchor="end" fill="currentColor">weaker afghani &#8594;</text>
+<line x1="755.6" y1="44" x2="303.3" y2="90" stroke="var(--lapis)" stroke-width="2" stroke-opacity="0.8"/>
+<line x1="303.3" y1="90" x2="346.1" y2="136" stroke="var(--lapis)" stroke-width="2" stroke-opacity="0.8"/>
+<line x1="346.1" y1="136" x2="376.7" y2="182" stroke="var(--lapis)" stroke-width="2" stroke-opacity="0.8"/>
+<line x1="376.7" y1="182" x2="468.3" y2="228" stroke="var(--ochre)" stroke-width="2" stroke-opacity="0.8"/>
+<line x1="468.3" y1="228" x2="529.4" y2="274" stroke="var(--ochre)" stroke-width="2" stroke-opacity="0.8"/>
+<line x1="529.4" y1="274" x2="443.9" y2="320" stroke="var(--ochre)" stroke-width="2" stroke-opacity="0.8"/>
+<text x="18" y="49" class="lb" fill="currentColor">Apr 2025</text>
+<text x="122" y="49" class="ax" fill="currentColor">World Bank</text>
+<circle cx="755.6" cy="44" r="6.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="742.6" y="49" class="lbv" text-anchor="end" fill="currentColor">71.6</text>
+<rect class="hit" tabindex="0" data-tip="Apr 2025 &middot; 71.60 afghanis per dollar &middot; World Bank" x="10" y="24" width="800" height="40" fill="transparent"/>
+<text x="18" y="95" class="lb" fill="currentColor">Mar 2026</text>
+<text x="122" y="95" class="ax" fill="currentColor">World Bank</text>
+<circle cx="303.3" cy="90" r="6.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="316.3" y="95" class="lbv" fill="currentColor">64.2</text>
+<rect class="hit" tabindex="0" data-tip="Mar 2026 &middot; 64.20 afghanis per dollar &middot; World Bank" x="10" y="70" width="800" height="40" fill="transparent"/>
+<text x="18" y="141" class="lb" fill="currentColor">Oct 2026 avg</text>
+<text x="122" y="141" class="ax" fill="currentColor">WFP</text>
+<circle cx="346.1" cy="136" r="6.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="359.1" y="141" class="lbv" fill="currentColor">64.9</text>
+<rect class="hit" tabindex="0" data-tip="Oct 2026 avg &middot; 64.90 afghanis per dollar &middot; WFP" x="10" y="116" width="800" height="40" fill="transparent"/>
+<text x="18" y="187" class="lb" fill="currentColor">14 Nov</text>
+<text x="122" y="187" class="ax" fill="currentColor">Kabul dealer</text>
+<circle cx="376.7" cy="182" r="6.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="389.7" y="187" class="lbv" fill="currentColor">65.40</text>
+<rect class="hit" tabindex="0" data-tip="14 Nov &middot; 65.40 afghanis per dollar &middot; Kabul dealer" x="10" y="162" width="800" height="40" fill="transparent"/>
+<text x="18" y="233" class="lb" fill="currentColor">28 Nov</text>
+<text x="122" y="233" class="ax" fill="currentColor">Kabul dealer</text>
+<circle cx="468.3" cy="228" r="6.5" fill="var(--ochre)" stroke="var(--card)" stroke-width="2"/>
+<text x="481.3" y="233" class="lbv" fill="currentColor">66.90</text>
+<rect class="hit" tabindex="0" data-tip="28 Nov &middot; 66.90 afghanis per dollar &middot; Kabul dealer" x="10" y="208" width="800" height="40" fill="transparent"/>
+<text x="18" y="279" class="lb" fill="currentColor">30 Nov</text>
+<text x="122" y="279" class="ax" fill="currentColor">Xinhua</text>
+<circle cx="529.4" cy="274" r="6.5" fill="var(--ochre)" stroke="var(--card)" stroke-width="2"/>
+<text x="542.4" y="279" class="lbv" fill="currentColor">67.90</text>
+<rect class="hit" tabindex="0" data-tip="30 Nov &middot; 67.90 afghanis per dollar &middot; Xinhua" x="10" y="254" width="800" height="40" fill="transparent"/>
+<text x="18" y="325" class="lb" fill="currentColor">5 Dec</text>
+<text x="122" y="325" class="ax" fill="currentColor">Kabul dealer</text>
+<circle cx="443.9" cy="320" r="6.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="456.9" y="325" class="lbv" fill="currentColor">66.50</text>
+<rect class="hit" tabindex="0" data-tip="5 Dec &middot; 66.50 afghanis per dollar &middot; Kabul dealer" x="10" y="300" width="800" height="40" fill="transparent"/>
+<text x="599.4" y="256" class="dgt" fill="var(--ochre)">auction, 1 Dec</text>
+</svg>
+        </div>
+      </div>
+      <figcaption><b>Afghanis per US dollar.</b> Further right means a weaker afghani. The late-November slide is in ochre. These are seven readings from four publishers, some monthly averages and some single quotes from one Kabul dealer, so read the shape rather than any one point.</figcaption>
+      <details class="tbl"><summary>Show the figures</summary><div class="tw"><table>
+        <thead><tr><th>Date</th><th>AFN per $</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 2025</td><td>71.6</td><td>World Bank, Nov 2026 update</td></tr>
+          <tr><td>Mar 2026</td><td>64.2</td><td>World Bank, Nov 2026 update</td></tr>
+          <tr><td>Oct 2026, average</td><td>64.9</td><td>WFP market monitor</td></tr>
+          <tr><td>14 Nov 2026</td><td>65.40</td><td>Pajhwok, Kabul dealer</td></tr>
+          <tr><td>28 Nov 2026</td><td>66.90</td><td>Pajhwok, Kabul dealer</td></tr>
+          <tr><td>30 Nov 2026</td><td>67.90</td><td>Xinhua</td></tr>
+          <tr><td>5 Dec 2026</td><td>66.50</td><td>Pajhwok, Kabul dealer (DAB posted 66.31)</td></tr>
+        </tbody></table></div></details>
+    </figure>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://english.news.cn/20261130/75d97ddae9a34107a9633bf670815fec/c.html">Xinhua, 30 Nov</a> &middot; <a href="https://pajhwok.com/2026/12/05/fuel-cooking-oil-prices-down-gold-up-in-kabul/">Pajhwok, 5 Dec</a> &middot; <a href="https://amu.tv/257381/">WFP via Amu TV, 23 Nov</a> &middot; <a href="https://thedocs.worldbank.org/en/doc/f2bc573d321cea645142da37660c6d78-0280012026/original/Fall-ADU-November-2026-Full-Final.pdf">World Bank, Nov 2026</a></p>
+  </article>
+
+  <article class="item">
+    <p class="kicker">Returnees</p>
+    <h3>Most Afghans leaving Pakistan are never deported. They go anyway.</h3>
+    <p>Pakistani police arrested 92,260 Afghans between 1 January and 21 November. That figure comes from the latest joint update by the UN refugee agency and the International Organization for Migration, dated 26 November. More than half the arrests, 50,609, were in Balochistan.</p>
+    <p>Over the same months, 837,818 Afghans went back across the border. Only 91,460 of them were formally deported. The other nine in ten left without a deportation order, which is not the same as leaving by choice. When arrests run at hundreds a week, people pack before the police reach their street.</p>
+    <p>The flow has not stopped for winter. Between 7 and 21 November the agencies&rsquo; running total since September 2023 rose by 10,797, to 2,769,755. That is roughly 770 people a day. On Thursday the refugees ministry reported 197 more, released from Pakistani prisons and sent home through Torkham.</p>
+    <p>What they come home to is a labour market already full. An IOM survey of returnees it had assisted found that 69 percent of those aged 14 and over had not worked at all in the previous 30 days. IOM itself warns that its sample cannot stand for every returnee. The World Bank&rsquo;s reading is blunter: at current growth, new workers are absorbed through fewer days of work and lower wages, not through new jobs.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://pakera.pk/afghan-nationals-arrested-pakistan-2026-92260-balochistan-unhcr-iom/">UNHCR-IOM Flash Update 121, via Pakera</a> &middot; <a href="https://pajhwok.com/2026/12/03/197-afghans-released-from-pakistani-prisons-return-home/">Pajhwok, 3 Dec</a> &middot; <a href="https://amu.tv/253341/">IOM survey via Amu TV</a> &middot; <a href="https://thedocs.worldbank.org/en/doc/f2bc573d321cea645142da37660c6d78-0280012026/original/Fall-ADU-November-2026-Full-Final.pdf">World Bank, Nov 2026</a></p>
+  </article>
+
+  <article class="item">
+    <p class="kicker">Trade</p>
+    <h3>Uzbekistan is now the shop Afghanistan buys from</h3>
+    <p>Uzbekistan expects to sell Afghanistan nearly $2 billion of goods this year. Shokhrukh Gulomov, a deputy trade minister, gave the figure at a business forum in Tashkent on Tuesday. Last year&rsquo;s exports were $1.6 billion, already enough to make Afghanistan one of Uzbekistan&rsquo;s five biggest markets.</p>
+    <p>Preliminary official statistics put trade between the two at about $1.78 billion in the first ten months, up 34 percent. Of that, $1.58 billion went south and only $202 million came north. Afghanistan buys almost eight dollars from Uzbekistan for every dollar it sells there.</p>
+    <p>The figures are not perfectly tidy. Uzbekistan&rsquo;s chamber of commerce gives $1.38 billion for the first nine months, while the statistics committee&rsquo;s own share for that period works out at about $1.57 billion. Both show the same direction, and both make this Afghanistan&rsquo;s fastest-growing supply line.</p>
+
+    <figure>
+      <div class="figcard">
+<div class="tilefig" role="img" aria-label="January to October 2026: Uzbekistan sold Afghanistan 1.58 billion dollars of goods, about 32 squares of 50 million, and bought 202 million dollars, about 4 squares."><div class="tilerow"><div class="tilelab"><span class="tk">Uzbekistan &rarr; Afghanistan</span><span class="tv">$1.58bn</span></div><div class="tiles" data-tip="Uzbekistan &rarr; Afghanistan: $1.58bn" tabindex="0"><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i><i style="background:var(--lapis)"></i></div></div><div class="tilerow"><div class="tilelab"><span class="tk">Afghanistan &rarr; Uzbekistan</span><span class="tv">$202m</span></div><div class="tiles" data-tip="Afghanistan &rarr; Uzbekistan: $202m" tabindex="0"><i style="background:var(--ochre)"></i><i style="background:var(--ochre)"></i><i style="background:var(--ochre)"></i><i style="background:var(--ochre)"></i></div></div></div>
+      </div>
+      <figcaption><b>Trade with Uzbekistan, January to October 2026.</b> Each square is $50 million. Preliminary figures from Uzbekistan&rsquo;s statistics committee, as reported by Trend and Khaama Press.</figcaption>
+    </figure>
+
+    <p>The reason is no mystery. Pakistan&rsquo;s crossings have been shut to trade since October 2025, and on 20 November its foreign ministry said they would stay that way. Customs agents in Peshawar pleaded on Tuesday for a reopening. Meanwhile the lorries go to Termez instead, over the bridge the last Soviet column crossed in 1989.</p>
+    <p>There is a catch, and it is water. Afghanistan&rsquo;s Qosh-Tepa canal could eventually take up to a third of the Amu Darya&rsquo;s flow, the river Uzbek farms depend on. On 19 November Uzbekistan&rsquo;s water minister said Afghanistan &ldquo;also has the right&rdquo; to the river, while noting that heavy withdrawals are not expected before 2030. The bigger customer is learning it also holds the tap.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://www.khaama.com/uzbekistan-exports-afghanistan-2-billion-2026/">Khaama Press, 2 Dec</a> &middot; <a href="https://stat.uz/en/press-center/news-of-committee/70803-zbekistonning-tash-i-savdo-ajlanmasi-9-ojda-65-4-mlrd-dollarga-etdi-4">Uzbek statistics committee</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/4/where-soviet-tanks-once-rolled-uzbekistan-and-afghanistan-forge-new-ties">Al Jazeera, 4 Dec</a> &middot; <a href="https://www.khaama.com/torkham-border-reopening-afghanistan-pakistan/">Khaama Press, 2 Dec</a></p>
+  </article>
+
+  <article class="item">
+    <p class="kicker fu">Follow-up</p>
+    <h3>The hunger monitor with the lower count may go quiet</h3>
+    <p>FEWS NET, the American famine early-warning network, told aid officials on 24 November that it would not publish its December food security update. Reuters reported that more than half its field staff will lose their jobs by the end of the year, because the State Department has not confirmed funding.</p>
+    <p>Two weeks ago we reported that <a href="https://markfaizi.dev/kabulledger/2026-11-22">two forecasts of this winter&rsquo;s hunger in Afghanistan sat ten million people apart</a>. The UN-backed IPC expects 19.2 million to need help. FEWS NET expects a peak of 9 to 10 million. The second of those two voices is now short of money.</p>
+    <p>The State Department says it does not intend to close the network and that its work is funded until April 2027. Reuters also reported that in July the department ordered it to stop publishing on Afghanistan, Somalia and Yemen, an order lifted in September.</p>
+    <p>FEWS NET did still publish one Afghan report this week, and it was not cheerful. Between 1 October and 25 November most of the country received less than 55 percent of its normal rain. Farmers are sowing irrigated wheat with river and well water. Forecasters expect a very strong El Ni&ntilde;o to bring a wetter winter, and rain due in early December could stretch sowing to the end of the month.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://www.yahoo.com/news/us/articles/exclusive-us-famine-monitor-halt-202148061.html">Reuters, 25 Nov</a> &middot; <a href="https://fews.net/asia/afghanistan/seasonal-monitor/december-2026">FEWS NET seasonal monitor, 4 Dec</a></p>
+  </article>
+</section>
+
+<div class="explainer">
+  <div class="inner">
+    <div class="sechead">
+      <span class="num">II</span>
+      <h2>How It Works</h2>
+      <span class="sub">The explainer</span>
+    </div>
+    <h3>Sale Day at the Central Bank</h3>
+    <p class="standfirst-ex">Afghanistan&rsquo;s central bank has almost none of the tools central banks use. It defends its currency with one: it sells dollars for cash, in a room, to the highest bidder.</p>
+
+    <div class="cols">
+      <h4>What a normal central bank does</h4>
+      <p>Most central banks steer their currency at a distance. They raise or cut interest rates, and money moves towards or away from the country. They buy and sell foreign currency electronically, from reserves held in New York or Frankfurt. Few people ever see the transaction.</p>
+      <p>Da Afghanistan Bank can do almost none of that. The World Bank describes its policy tools as &ldquo;very limited&rdquo;. There is no meaningful interest rate to move, because there is almost no credit market to steer: private lending is about 32 billion afghanis, roughly 2 percent of the economy&rsquo;s annual output. Most of the reserves on its books sit abroad, frozen since 2021. A Swiss trust set up to manage half of them holds about $4.2 billion and has never paid out a cent.</p>
+
+      <h4>So it holds an auction</h4>
+      <p>What it can do is sell dollars it physically holds in Kabul. Every so often, at times weekly, it announces a sum &mdash; $16 million in July, $20 million on Tuesday. Money changers, banks and licensed dealers bid for them in afghanis.</p>
+      <p>The rule that matters is in the small print. Bidders must deposit the full afghani amount at the central bank, in cash, before the sale. That detail does two jobs at once. It puts dollars into the market, which pushes their price down. And it pulls afghani banknotes off the street and into the bank&rsquo;s vault.</p>
+      <p>The second job matters more than it sounds. Afghanistan runs on cash. Of the 591 billion afghanis that make up the country&rsquo;s broad money supply, 396 billion are notes in circulation &mdash; about two-thirds. In most rich economies, physical cash is about a tenth. So taking notes out of circulation is a direct way to make afghanis scarcer.</p>
+
+      <figure>
+        <div class="figscroll">
+<svg viewBox="0 0 1000 470" role="img" aria-label="How a dollar auction works. Money changers and banks deposit afghani notes in cash at Da Afghanistan Bank before the sale. The bank sells twenty million dollars to the best bids. The afghani notes stay in the bank's vault, out of circulation, while the dollars go to Kabul's money market and on to importers of fuel, flour and cooking oil. The reserves the bank holds abroad have been frozen since 2021 and cannot feed the auction." class="fig-svg">
+<defs>
+<marker id="aL" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--lapis)"/></marker>
+<marker id="aO" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="var(--ochre)"/></marker>
+<marker id="aI" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker>
+</defs>
+<!-- bidders -->
+<rect x="20" y="60" width="220" height="130" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="38" y="90" class="dgl" fill="currentColor">BIDDERS</text>
+<text x="38" y="118" class="dgt" fill="currentColor">money changers, banks,</text>
+<text x="38" y="138" class="dgt" fill="currentColor">licensed dealers</text>
+<text x="38" y="170" class="dgs" fill="var(--lapis)">hold afghani notes</text>
+<!-- DAB -->
+<rect x="390" y="40" width="250" height="200" rx="3" fill="none" stroke="currentColor" stroke-width="2.5"/>
+<text x="410" y="70" class="dgl" fill="currentColor">DA AFGHANISTAN BANK</text>
+<text x="410" y="96" class="dgs" fill="var(--ochre)">sells $20m</text>
+<text x="410" y="116" class="dgt" fill="currentColor">to the best bids</text>
+<rect x="410" y="140" width="210" height="80" rx="2" fill="var(--lapis)" fill-opacity="0.12" stroke="var(--lapis)" stroke-width="1"/>
+<text x="424" y="166" class="dgl" fill="var(--lapis)">THE VAULT</text>
+<text x="424" y="188" class="dgt" fill="currentColor">afghanis parked here:</text>
+<text x="424" y="207" class="dgt" fill="currentColor">out of circulation</text>
+<!-- market -->
+<rect x="770" y="60" width="210" height="130" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="788" y="90" class="dgl" fill="currentColor">SARAI SHAHZADA</text>
+<text x="788" y="118" class="dgt" fill="currentColor">Kabul's money market</text>
+<text x="788" y="170" class="dgs" fill="var(--ochre)">dollars on sale</text>
+<!-- importers -->
+<rect x="770" y="300" width="210" height="110" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
+<text x="788" y="330" class="dgl" fill="currentColor">IMPORTERS</text>
+<text x="788" y="356" class="dgt" fill="currentColor">fuel, flour, cooking oil</text>
+<text x="788" y="376" class="dgt" fill="currentColor">paid for in Tashkent,</text>
+<text x="788" y="395" class="dgt" fill="currentColor">Almaty, Bandar Abbas</text>
+<!-- arrows -->
+<line x1="240" y1="100" x2="386" y2="100" stroke="var(--lapis)" stroke-width="2.5" marker-end="url(#aL)"/>
+<text x="250" y="88" class="dgt" fill="var(--lapis)">1 afghani cash</text>
+<text x="250" y="124" class="dgt" fill="var(--lapis)">deposited first</text>
+<line x1="640" y1="110" x2="766" y2="110" stroke="var(--ochre)" stroke-width="2.5" marker-end="url(#aO)"/>
+<text x="650" y="98" class="dgt" fill="var(--ochre)">2 dollars out</text>
+<line x1="875" y1="190" x2="875" y2="296" stroke="var(--ochre)" stroke-width="2.5" marker-end="url(#aO)"/>
+<text x="885" y="250" class="dgt" fill="var(--ochre)">3 sold on</text>
+<!-- frozen reserves -->
+<rect x="20" y="300" width="300" height="110" rx="3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.7"/>
+<text x="38" y="330" class="dgl" fill="currentColor" opacity="0.8">RESERVES HELD ABROAD</text>
+<text x="38" y="356" class="dgt" fill="currentColor" opacity="0.8">billions, frozen since 2021;</text>
+<text x="38" y="376" class="dgt" fill="currentColor" opacity="0.8">a Swiss trust holds</text>
+<text x="38" y="395" class="dgt" fill="currentColor" opacity="0.8">about $4.2bn, unspent</text>
+<path d="M320,350 C420,350 470,300 500,246" fill="none" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 5" opacity="0.6" marker-end="url(#aI)"/>
+<g stroke="var(--ochre)" stroke-width="3.5"><line x1="400" y1="300" x2="428" y2="328"/><line x1="428" y1="300" x2="400" y2="328"/></g>
+<text x="345" y="380" class="dgt" fill="currentColor">cannot be wired in</text>
+<text x="20" y="455" class="dgt" fill="currentColor" opacity="0.75">Scale: $20m is about 1.3bn afghanis, roughly a third of one percent of the 396bn in circulation.</text>
+</svg>
+
+        </div>
+        <figcaption><b>How the auction moves the rate.</b> Afghani notes go in and stay in the vault; dollars come out and flow through Kabul&rsquo;s money market to importers. The reserves frozen abroad cannot join the sale. Money-supply figures are for August 2026, from the World Bank.</figcaption>
+      </figure>
+
+      <h4>Why such a small sum works</h4>
+      <p>Twenty million dollars is about 1.3 billion afghanis, a third of one percent of the cash in circulation. That would be a rounding error in most currency markets. Kabul&rsquo;s is different. It is a crowded bazaar of dealers around Sarai Shahzada, by the Kabul river, trading in cash with little credit behind them.</p>
+      <p>In a market like that, the signal counts as much as the money. A dealer who knows the central bank will sell dollars every week has little reason to hoard them, betting on a rise. The auction puts a lid on expectations. This week the lid held: from about 67.9 on the eve of the sale, the rate was back to 66.5 by Saturday.</p>
+      <blockquote class="pull">The auction does not create dollars. It only moves them from the central bank&rsquo;s vault to the importer&rsquo;s counter a little faster.</blockquote>
+
+      <h4>Where the limit is</h4>
+      <p>The central bank does not publish where its auction dollars come from. What is clear is that they must be dollars it can hand over in Kabul, because it cannot reach the frozen money. That ties the auction to the flows that bring dollars in: aid, which the UN converts into afghanis to pay its staff and suppliers, and remittances from Afghans working abroad.</p>
+      <p>Both are shrinking. Humanitarian funding has fallen from about $2 billion in 2023 to roughly $570 million this year. The World Bank projects remittances dropping from 15.7 percent of the economy to 14.1 percent, as deported workers stop sending wages home. An auction can smooth a fortnight. It cannot replace an inflow.</p>
+      <p>There is also a slower squeeze that no auction touches. Prices inside Afghanistan are rising at 7.8 percent a year, while the exchange rate barely moved until November. The World Bank calculates that the afghani lost about 11 percent of its value in real terms between March and August &mdash; it bought less at home even while it held steady against the dollar. Hold a currency still while prices climb, and the pressure builds until something gives.</p>
+      <p>That is how to read the November wobble. It may be nothing more than winter demand. But a central bank defending its currency with cash it can count is a bank whose options are counted too.</p>
+    </div>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="sechead">
+    <span class="num">III</span>
+    <h2>By the Numbers</h2>
+    <span class="sub">What each one means</span>
+  </div>
+  <div class="nums">
+    <div class="numrow">
+      <div><span class="big">67.90</span><span class="unit">Afghanis per dollar, 30 Nov</span></div>
+      <div class="say"><p>About four percent weaker than in mid-November. It sounds small. But it feeds through to the price of imported flour and cooking oil within weeks, and it arrived in the weeks when households buy their winter stocks.</p></div>
+    </div>
+    <div class="numrow">
+      <div><span class="big">9 in 10</span><span class="unit">Of 2026 returns from Pakistan without a deportation order</span></div>
+      <div class="say"><p>837,818 Afghans went back; 91,460 were formally deported. The official deportation count therefore understates the push by roughly nine times. When journalists cite &ldquo;deportations&rdquo; alone, they are describing the visible tenth.</p></div>
+    </div>
+    <div class="numrow">
+      <div><span class="big">&lt;55%</span><span class="unit">Of normal rain, most of the country, 1 Oct&ndash;25 Nov</span></div>
+      <div class="say"><p>This is an estimate from satellite rainfall data, not rain gauges, which Afghanistan has few of. A dry autumn matters because it decides how much rain-fed wheat goes in. Irrigated fields can still be sown; the rain-fed hills depend on December.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sechead">
+    <span class="num">IV</span>
+    <h2>What to Watch</h2>
+    <span class="sub">Coming weeks</span>
+  </div>
+  <div class="watch">
+    <div class="watchitem">
+      <span class="no">1</span>
+      <div>
+        <h4>Whether the central bank has to keep selling</h4>
+        <p>One auction steadied the rate. If Da Afghanistan Bank announces larger or more frequent sales before the new year, the November slide was not just a blip. Watch for a rate back near 65, or for weekly auctions creeping above $20 million.</p>
+      </div>
+    </div>
+    <div class="watchitem">
+      <span class="no">2</span>
+      <div>
+        <h4>December rain on the wheat fields</h4>
+        <p>FEWS NET expects average or better rain in most regions in early December and a wet winter under El Ni&ntilde;o. If it comes, sowing runs to the end of the month and the dry autumn is forgotten. If it does not, next spring&rsquo;s harvest &mdash; this year&rsquo;s main source of growth &mdash; starts behind.</p>
+      </div>
+    </div>
+    <div class="watchitem">
+      <span class="no">3</span>
+      <div>
+        <h4>Whether FEWS NET keeps an Afghanistan desk</h4>
+        <p>Its next Afghan outlook would usually appear early in the new year, with the lean season at its worst. If it does not appear, the IPC&rsquo;s 19.2 million becomes the only forecast left, and the argument over how many Afghans will go hungry this winter will have been settled by a budget line rather than by evidence.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap colophon">
+  <h4>On the numbers in this edition</h4>
+  <p>Afghanistan has not held a census since 1979. Nearly every national figure here is an estimate built from thin material: irregular household surveys, phone polls, market visits in a sample of provinces, satellite imagery and customs paperwork. Rainfall is estimated from satellites. Return counts are border tallies of movements, not unique people. Where two credible sources disagree, as they do on Uzbek trade this week, we give both and say so. We never present an estimate as a measurement.</p>
+  <p class="fine">The Kabul Ledger is written weekly for readers outside Afghanistan. Half of it is news and half of it teaches, on the view that someone who follows it for six months should understand how the country&rsquo;s economy works rather than merely being up to date. Figures as published on 6 December 2026. Exchange rates: Kabul dealer buying rates from Pajhwok&rsquo;s weekly survey; Da Afghanistan Bank posted 66.31 on 5 December; the 30 November rate of 67.90 is Xinhua&rsquo;s. Kabul prices from Pajhwok, 5 December. Inflation from WFP&rsquo;s October market monitor as reported by Amu TV. Returns and arrests from UNHCR-IOM Pakistan Flash Update 121, read through a secondary report. This edition is archived at markfaizi.dev/kabulledger/2026-12-06.</p>
+</footer>
+
+<script>
+(function () {
+  var tip = document.getElementById('tip');
+  if (!tip) return;
+  function show(el) {
+    tip.textContent = el.getAttribute('data-tip');
+    tip.style.opacity = '1';
+    var r = el.getBoundingClientRect();
+    var t = tip.getBoundingClientRect();
+    var x = r.left + r.width / 2 + window.scrollX - t.width / 2;
+    x = Math.max(8, Math.min(x, window.innerWidth - t.width - 8));
+    tip.style.left = x + 'px';
+    tip.style.top = (r.top + window.scrollY - t.height - 6) + 'px';
+  }
+  function hide() { tip.style.opacity = '0'; }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tip]'), function (h) {
+    h.addEventListener('mouseenter', function () { show(h); });
+    h.addEventListener('focus', function () { show(h); });
+    h.addEventListener('mouseleave', hide);
+    h.addEventListener('blur', hide);
+  });
+})();
+</script>
+
+<script type="application/json" id="edition-memory">{"date": "2026-12-06", "title": "Kabul Ledger — 6 December", "lede": "For two weeks in November, dollars got dearer in Kabul. On Tuesday the central bank sold twenty million of them to make them cheap again.", "lead_theme": "money-banking", "sections": ["The Week", "How It Works", "By the Numbers", "What to Watch"], "items": [{"slug": "afghani-slide", "theme": "money-banking", "kind": "new", "headline": "The afghani slips, and the central bank sells $20 million", "gist": "Kabul dealer buying rate 65.40 on 14 Nov, 66.90 on 28 Nov; Xinhua ~67.90 on 30 Nov (Xinhua also said 63.50 'a couple of weeks earlier', which conflicts with Pajhwok and was not used). DAB announced 30 Nov a $20m auction for Tue 1 Dec; bidders (money changers, banks, licensed providers) must deposit the afghani equivalent in cash at DAB before the sale. 5 Dec: dealer 66.50, DAB posted 66.31. WFP: Sept inflation 7.8% y/y, highest since 2022 (food +8.9%); Oct avg rate 64.9. WB: AFN 71.6 Apr 2025 -> 64.2 Mar 2026; REER down ~11% Mar-Aug 2026. No official explanation for the slide."}, {"slug": "pakistan-detentions", "theme": "returnees-labour", "kind": "new", "headline": "Most Afghans leaving Pakistan are never deported. They go anyway.", "gist": "UNHCR-IOM Pakistan Flash Update 121 (26 Nov, read via Pakera): 92,260 arrests 1 Jan-21 Nov 2026, 50,609 (55%) in Balochistan, KP 17,690, Sindh 10,512, Punjab 7,762, Islamabad 5,234. 2026 returns from Pakistan 837,818 of which 91,460 deported (~11%). Since 15 Sept 2023: 2,769,755 returns incl. 284,397 deported; up 10,797 from 2,758,958 at 7 Nov (~770/day). 197 released from Pakistani prisons returned via Torkham (MoRR, 3 Dec). IOM survey (Aug 2026, assisted returnees): 69% aged 14+ had not worked in previous 30 days; IOM says not generalisable."}, {"slug": "uzbek-trade", "theme": "trade-transit", "kind": "new", "headline": "Uzbekistan is now the shop Afghanistan buys from", "gist": "Deputy minister Shokhrukh Gulomov, Tashkent forum 1 Dec: Uzbek exports to Afghanistan ~$2bn in 2026 vs $1.6bn 2025. Statistics committee preliminary Jan-Oct 2026: trade ~$1.78bn (+34.2%), Uzbek exports $1.58bn, imports from Afghanistan $202m (~8:1). Conflict: chamber of commerce 9-month $1.38bn vs stat committee 2.4% share of $65.4bn = ~$1.57bn. Al Jazeera: trade $674m 2021 -> $1.68bn 2025. Pakistan foreign ministry 20 Nov: borders stay closed; Torkham clearing agents (Mujib Shinwari) appealed in Peshawar 1 Dec. Water lever: Qosh-Tepa could take up to a third of Amu Darya; Uzbek water minister Khamraev 19 Nov: Afghanistan 'also has the right'; heavy withdrawals not expected before 2030."}, {"slug": "hunger-figures", "theme": "aid", "kind": "followup", "headline": "The hunger monitor with the lower count may go quiet", "gist": "FEWS NET emailed aid officials 24 Nov that its December food security update will not be published; Reuters 25 Nov: more than half of field staff to lose jobs by year-end, 30-day notices ~1 Dec, 20% notified in Oct, ~200 staff; Chemonics covering costs unreimbursed. State Dept: no intention to close, deliverables funded through April 2027. July 24 email had ordered a halt to Afghanistan/Somalia/Yemen reports, lifted in September. FEWS NET Afghanistan seasonal monitor 4 Dec: rain 1 Oct-25 Nov below 55% of average across most of country (CHIRPS); irrigated winter wheat sowing underway; above-average rain forecast to 10 Dec could extend sowing to end-December; very strong El Nino, wetter Dec-Feb likely. IPC 19.2m v FEWS NET 9-10m gap unchanged."}], "visuals": ["afghanis per dollar at seven dates from four publishers, dated rows on a horizontal rate scale joined in time order, late-November slide in ochre", "the dollar auction as a flow: bidders' afghani cash into the central bank vault, dollars out to Sarai Shahzada and importers, frozen reserves abroad crossed off", "Uzbekistan-Afghanistan trade Jan-Oct 2026 as unit tiles, each $50m: 32 lapis squares south against 4 ochre north"], "watch": [{"text": "Whether Da Afghanistan Bank has to keep selling: larger or more frequent auctions than $20m, or the rate back near 65", "due": "2026-12-27"}, {"text": "December rain on the wheat: FEWS NET expects average or better early-December rain and a wet El Nino winter after an autumn below 55% of normal; does sowing finish by end-December", "due": "2027-01-10"}, {"text": "Whether FEWS NET publishes an Afghanistan outlook early in 2027 or the IPC's 19.2m becomes the only forecast", "due": "2027-02-28"}], "threads_open": [{"slug": "afghani-slide", "question": "Does the afghani settle back near 65 or keep weakening into winter, do DAB auctions get larger or more frequent, and does anyone official explain the late-November slide? Is the source of DAB's auction dollars ever disclosed?", "next_check": "2026-12-20"}, {"slug": "uzbek-trade", "question": "Does Uzbek full-year 2026 data confirm ~$2bn of exports to Afghanistan, does any Afghan export line to Uzbekistan grow beyond ~$200m, and does Qosh-Tepa water become a bargaining point in trade talks?", "next_check": "2027-01-24"}, {"slug": "pakistan-detentions", "question": "Next UNHCR-IOM Pakistan flash updates: do arrests (92,260 to 21 Nov) and returns (~770/day) ease through winter? Read the primary PDF rather than a secondary report; deportation counts differ between the Pakistan updates (91,460 for 2026) and the UNHCR Afghanistan portal (Pakistan 71,300 to 7 Nov)", "next_check": "2026-12-20"}, {"slug": "hunger-figures", "question": "Is FEWS NET funded past April 2027 and does it publish an Afghanistan outlook early in 2027? Does the IPC 19.2m or the FEWS NET 9-10m prove closer as winter market data land, and do December rains rescue rain-fed wheat sowing?", "next_check": "2027-01-17"}], "threads_closed": ["opium-economy", "russia-trade", "ghazni-industry"], "explainer": {"area": "plumbing", "topic": "Sale day at the central bank: how Da Afghanistan Bank defends the afghani without interest-rate tools or its frozen reserves (Swiss trust ~$4.2bn) — weekly-ish dollar auctions ($16m July, $20m 1 Dec) where bidders must deposit afghanis in cash beforehand, so each sale both adds dollars and pulls notes into the vault in an economy where 396bn of 591bn AFN broad money is cash (about two-thirds v about a tenth in rich economies); why a sum equal to ~0.3% of currency in circulation moves a thin cash market around Sarai Shahzada (signal and expectations); and the limit — auction dollars must be physically available in Kabul and so depend on shrinking aid (~$2bn 2023 to ~$570m 2026) and remittances (15.7% to 14.1% of GDP), while 7.8% inflation cut the real exchange rate ~11% Mar-Aug: an auction smooths a fortnight but cannot replace an inflow"}, "publication": "kabulledger"}</script>
+</body>
+</html>
