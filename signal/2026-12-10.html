@@ -1,0 +1,645 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 10 December</title>
+<meta name="description" content="AI labs have found cracks in some of the mathematics that keeps the internet private. Now America&#x27;s codebreakers want to see the next ones first.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-12-10">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 10 December">
+<meta property="og:description" content="AI labs have found cracks in some of the mathematics that keeps the internet private. Now America&#x27;s codebreakers want to see the next ones first.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-12-10">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-10">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>Signal — 10 December</title>
+<meta name="claude:search" content="Signal, a twice-weekly digest of technology, AI and finance news laid out like a printed newspaper. This edition covers 4 to 10 December 2026: an NSA warning that AI found weaknesses in some encryption, bitcoin's fall, a Federal Reserve rate rise, falling US jobs, China's export surge, cheap oil despite Hormuz attacks, and where AI money is still going. Warm paper, oxblood and teal, charts drawn inline.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>
+/* VOICE work: a newspaper edition, read on a phone
+   IDEA a printed broadsheet front page
+   PICTURE an elliptic curve with a fracture through it
+   COLOUR warm-grey paper, ink, oxblood lead, deep teal support
+   TYPE TimeBurner stack for titles + Newsreader body, Bodoni italic lede, Plex Mono data
+   LAYOUT one reading column; tape strip scrolls sideways on its own */
+
+/* TimeBurner is not on Google Fonts. Drop a base64 face in here to switch it on.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #7A6E69;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.mark { margin-bottom: .55rem; }
+.mark svg { display: block; width: 42px; height: 42px; color: var(--accent); }
+.wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.1rem, 13vw, 5.4rem);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.issue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: .9rem;
+  border-bottom: 2px solid var(--ink);
+}
+.issue .edition { color: var(--accent); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tape-row {
+  display: flex;
+  gap: 1.6rem;
+  min-width: max-content;
+}
+.tick { display: flex; flex-direction: column; gap: .18rem; }
+.tick .k {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tick .v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tick .d { font-size: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dn { color: var(--accent); }
+.up { color: var(--teal); }
+.tape-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-top: .9rem;
+  letter-spacing: .02em;
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.26;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cap {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+.since {
+  margin-top: 1.9rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--teal);
+}
+.since .eyebrow { color: var(--teal); }
+.since p { margin: .5rem 0 0; font-size: 17.5px; line-height: 1.58; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.4rem; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  border-top: 2px solid var(--ink);
+  padding-top: .8rem;
+  margin-bottom: 2rem;
+}
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  padding-top: .35rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.08;
+  letter-spacing: .005em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-bottom: .45rem;
+}
+.kicker.fu { color: var(--accent); }
+
+.hl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.9vw, 1.78rem);
+  line-height: 1.14;
+  letter-spacing: .004em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .25rem;
+}
+.chart-sub {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin: 0 0 1rem;
+}
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+.cx-lab { font-family: var(--font-mono); font-size: 12px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .tick .k, .tick .d { font-size: 12px; }
+  .tick .v { font-size: 17.5px; }
+  .cap, .src, .chart-sub, .colophon { font-size: 12.5px; }
+  .eyebrow, .kicker, .section-num { font-size: 12px; }
+  .tape-note { font-size: 12px; }
+  .since p, .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+  /* SVGs scale down with the column, so inner text sizes are raised in
+     viewBox units to keep every chart label at 12px or more on a phone. */
+  .cx-lab { font-size: 23px; }
+  .cx-val, .cx-key { font-size: 24px; }
+  .masthead { padding-block: 1.9rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" fill="none">
+        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1 class="wordmark">Signal</h1>
+    <div class="issue">
+      <span class="edition">No. 23</span>
+      <span>Thursday 10 December 2026</span>
+      <span>Technology &middot; AI &middot; Finance</span>
+      <span>Period covered: 4&ndash;10 December</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <div class="tape-row">
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">7,258.07</span><span class="d up">+0.01% Wed</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">24,063.38</span><span class="d up">+0.16% Wed</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">50,735.17</span><span class="d dn">&minus;0.01% Wed</span></div>
+      <div class="tick"><span class="k">Fed target</span><span class="v">4.00&ndash;4.25%</span><span class="d up">+0.25 Wed</span></div>
+      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">3.89%</span><span class="d">8 Dec, pre-rise</span></div>
+      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">5.01%</span><span class="d">8 Dec</span></div>
+      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.83%</span><span class="d">8 Dec</span></div>
+      <div class="tick"><span class="k">Bitcoin</span><span class="v">$50,170</span><span class="d up">+5.6% Wed</span></div>
+      <div class="tick"><span class="k">Brent</span><span class="v">~$90</span><span class="d dn">2-wk low Tue</span></div>
+      <div class="tick"><span class="k">US payrolls</span><span class="v">&minus;6,000</span><span class="d">Nov</span></div>
+      <div class="tick"><span class="k">US jobless rate</span><span class="v">4.0%</span><span class="d">Nov</span></div>
+      <div class="tick"><span class="k">USD/JPY</span><span class="v">161+</span><span class="d">Wed</span></div>
+      <div class="tick"><span class="k">India repo</span><span class="v">6.00%</span><span class="d up">+0.50 Fri 4</span></div>
+    </div>
+    <p class="tape-note">US closes Wednesday 9 December from Reuters' market wrap. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release, latest data 8 December, so before Wednesday's rise; a market report put the 10-year at about 4.94% after the decision. Bitcoin is the late-Wednesday quote. Brent from Tuesday's Reuters oil report.</p>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">AI labs have found cracks in some of the mathematics that keeps the internet private. Now America's codebreakers want to see the next ones first.</p>
+
+    <figure class="figure">
+      <svg viewBox="30 0 470 260" role="img" aria-labelledby="illo-t" style="max-width:520px;margin:0 auto">
+        <title id="illo-t">An elliptic curve, the shape behind much of today's encryption, drawn in teal with an oxblood fracture running through it. Beside it, the families of cryptography the NSA's advisory told organisations to move away from.</title>
+        <line x1="40" y1="130" x2="490" y2="130" stroke="var(--rule)" stroke-width="1.5"/>
+        <line x1="190" y1="18" x2="190" y2="244" stroke="var(--rule)" stroke-width="1.5"/>
+        <path d="M470.0 38.3 L466.8 40.6 L463.6 42.9 L460.4 45.1 L457.3 47.3 L454.1 49.4 L451.0 51.6 L447.8 53.7 L444.7 55.8 L441.6 57.8 L438.5 59.8 L435.4 61.8 L432.3 63.8 L429.2 65.8 L426.1 67.7 L423.1 69.5 L420.0 71.4 L417.0 73.2 L414.0 75.0 L411.0 76.8 L407.9 78.5 L404.9 80.2 L402.0 81.8 L399.0 83.5 L396.0 85.0 L393.1 86.6 L390.1 88.1 L387.2 89.5 L384.2 90.9 L381.3 92.3 L378.4 93.6 L375.5 94.9 L372.6 96.1 L369.7 97.3 L366.9 98.4 L364.0 99.4 L361.2 100.4 L358.3 101.3 L355.5 102.1 L352.7 102.9 L349.9 103.5 L347.1 104.1 L344.3 104.6 L341.6 105.1 L338.8 105.4 L336.0 105.7 L333.3 105.9 L330.6 106.0 L327.8 106.0 L325.1 105.9 L322.4 105.8 L319.8 105.6 L317.1 105.4 L314.4 105.1 L311.8 104.7 L309.1 104.3 L306.5 103.8 L303.9 103.3 L301.2 102.8 L298.6 102.2 L296.1 101.7 L293.5 101.1 L290.9 100.4 L288.4 99.8 L285.8 99.2 L283.3 98.5 L280.8 97.8 L278.2 97.2 L275.7 96.5 L273.3 95.8 L270.8 95.2 L268.3 94.5 L265.9 93.8 L263.4 93.2 L261.0 92.5 L258.6 91.9 L256.2 91.3 L253.8 90.6 L251.4 90.0 L249.0 89.4 L246.6 88.8 L244.3 88.2 L242.0 87.6 L239.6 87.1 L237.3 86.5 L235.0 86.0 L232.7 85.5 L230.4 84.9 L228.2 84.4 L225.9 84.0 L223.7 83.5 L221.5 83.0 L219.2 82.6 L217.0 82.1 L214.8 81.7 L212.7 81.3 L210.5 80.9 L208.3 80.6 L206.2 80.2 L204.1 79.9 L202.0 79.6 L199.8 79.2 L197.8 79.0 L195.7 78.7 L193.6 78.4 L191.6 78.2 L189.5 77.9 L187.5 77.7 L185.5 77.5 L183.5 77.3 L181.5 77.2 L179.5 77.0 L177.5 76.9 L175.6 76.7 L173.7 76.6 L171.7 76.6 L169.8 76.5 L167.9 76.4 L166.1 76.4 L164.2 76.3 L162.3 76.3 L160.5 76.3 L158.7 76.4 L156.9 76.4 L155.1 76.4 L153.3 76.5 L151.5 76.6 L149.7 76.7 L148.0 76.8 L146.3 76.9 L144.6 77.1 L142.9 77.2 L141.2 77.4 L139.5 77.6 L137.9 77.8 L136.2 78.1 L134.6 78.3 L133.0 78.5 L131.4 78.8 L129.8 79.1 L128.3 79.4 L126.7 79.7 L125.2 80.1 L123.7 80.4 L122.2 80.8 L120.7 81.1 L119.2 81.5 L117.8 81.9 L116.3 82.4 L114.9 82.8 L113.5 83.3 L112.1 83.7 L110.8 84.2 L109.4 84.7 L108.1 85.2 L106.8 85.8 L105.5 86.3 L104.2 86.9 L102.9 87.5 L101.7 88.1 L100.5 88.7 L99.2 89.3 L98.1 89.9 L96.9 90.6 L95.7 91.3 L94.6 92.0 L93.5 92.7 L92.4 93.4 L91.3 94.1 L90.3 94.9 L89.2 95.6 L88.2 96.4 L87.2 97.2 L86.2 98.1 L85.3 98.9 L84.4 99.7 L83.5 100.6 L82.6 101.5 L81.7 102.4 L80.9 103.3 L80.0 104.3 L79.3 105.2 L78.5 106.2 L77.7 107.2 L77.0 108.2 L76.3 109.3 L75.7 110.3 L75.0 111.4 L74.4 112.5 L73.9 113.7 L73.3 114.8 L72.8 116.0 L72.3 117.3 L71.9 118.5 L71.5 119.9 L71.1 121.2 L70.8 122.6 L70.5 124.2 L70.3 125.8 L70.1 127.6 L70.0 130.0 L70.1 132.4 L70.3 134.2 L70.5 135.8 L70.8 137.4 L71.1 138.8 L71.5 140.1 L71.9 141.5 L72.3 142.7 L72.8 144.0 L73.3 145.2 L73.9 146.3 L74.4 147.5 L75.0 148.6 L75.7 149.7 L76.3 150.7 L77.0 151.8 L77.7 152.8 L78.5 153.8 L79.3 154.8 L80.0 155.7 L80.9 156.7 L81.7 157.6 L82.6 158.5 L83.5 159.4 L84.4 160.3 L85.3 161.1 L86.2 161.9 L87.2 162.8 L88.2 163.6 L89.2 164.4 L90.3 165.1 L91.3 165.9 L92.4 166.6 L93.5 167.3 L94.6 168.0 L95.7 168.7 L96.9 169.4 L98.1 170.1 L99.2 170.7 L100.5 171.3 L101.7 171.9 L102.9 172.5 L104.2 173.1 L105.5 173.7 L106.8 174.2 L108.1 174.8 L109.4 175.3 L110.8 175.8 L112.1 176.3 L113.5 176.7 L114.9 177.2 L116.3 177.6 L117.8 178.1 L119.2 178.5 L120.7 178.9 L122.2 179.2 L123.7 179.6 L125.2 179.9 L126.7 180.3 L128.3 180.6 L129.8 180.9 L131.4 181.2 L133.0 181.5 L134.6 181.7 L136.2 181.9 L137.9 182.2 L139.5 182.4 L141.2 182.6 L142.9 182.8 L144.6 182.9 L146.3 183.1 L148.0 183.2 L149.7 183.3 L151.5 183.4 L153.3 183.5 L155.1 183.6 L156.9 183.6 L158.7 183.6 L160.5 183.7 L162.3 183.7 L164.2 183.7 L166.1 183.6 L167.9 183.6 L169.8 183.5 L171.7 183.4 L173.7 183.4 L175.6 183.3 L177.5 183.1 L179.5 183.0 L181.5 182.8 L183.5 182.7 L185.5 182.5 L187.5 182.3 L189.5 182.1 L191.6 181.8 L193.6 181.6 L195.7 181.3 L197.8 181.0 L199.8 180.8 L202.0 180.4 L204.1 180.1 L206.2 179.8 L208.3 179.4 L210.5 179.1 L212.7 178.7 L214.8 178.3 L217.0 177.9 L219.2 177.4 L221.5 177.0 L223.7 176.5 L225.9 176.0 L228.2 175.6 L230.4 175.1 L232.7 174.5 L235.0 174.0 L237.3 173.5 L239.6 172.9 L242.0 172.4 L244.3 171.8 L246.6 171.2 L249.0 170.6 L251.4 170.0 L253.8 169.4 L256.2 168.7 L258.6 168.1 L261.0 167.5 L263.4 166.8 L265.9 166.2 L268.3 165.5 L270.8 164.8 L273.3 164.2 L275.7 163.5 L278.2 162.8 L280.8 162.2 L283.3 161.5 L285.8 160.8 L288.4 160.2 L290.9 159.6 L293.5 158.9 L296.1 158.3 L298.6 157.8 L301.2 157.2 L303.9 156.7 L306.5 156.2 L309.1 155.7 L311.8 155.3 L314.4 154.9 L317.1 154.6 L319.8 154.4 L322.4 154.2 L325.1 154.1 L327.8 154.0 L330.6 154.0 L333.3 154.1 L336.0 154.3 L338.8 154.6 L341.6 154.9 L344.3 155.4 L347.1 155.9 L349.9 156.5 L352.7 157.1 L355.5 157.9 L358.3 158.7 L361.2 159.6 L364.0 160.6 L366.9 161.6 L369.7 162.7 L372.6 163.9 L375.5 165.1 L378.4 166.4 L381.3 167.7 L384.2 169.1 L387.2 170.5 L390.1 171.9 L393.1 173.4 L396.0 175.0 L399.0 176.5 L402.0 178.2 L404.9 179.8 L407.9 181.5 L411.0 183.2 L414.0 185.0 L417.0 186.8 L420.0 188.6 L423.1 190.5 L426.1 192.3 L429.2 194.2 L432.3 196.2 L435.4 198.2 L438.5 200.2 L441.6 202.2 L444.7 204.2 L447.8 206.3 L451.0 208.4 L454.1 210.6 L457.3 212.7 L460.4 214.9 L463.6 217.1 L466.8 219.4 L470.0 221.7" fill="none" stroke="var(--teal)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M262 10 L250 52 L276 78 L246 118 L282 150 L254 188 L288 220 L270 252" fill="none" stroke="var(--paper)" stroke-width="12" stroke-linejoin="miter"/>
+        <path d="M262 10 L250 52 L276 78 L246 118 L282 150 L254 188 L288 220 L270 252" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linejoin="miter"/>
+        <circle cx="408" cy="80" r="7" fill="var(--accent)"/>
+        </svg>
+      <figcaption class="cap"><span style="color:var(--accent);font-weight:600">Named in the NSA advisory:</span> DSA &middot; EdDSA &middot; curves below P-384 &middot; old Diffie-Hellman groups &middot; pairing-based. <span style="color:var(--teal);font-weight:600">Bitcoin&rsquo;s curve:</span> not named, not cleared. An elliptic curve. Points on curves like this one guard bank logins, messaging apps and bitcoin wallets. Advisory list from the NSA's notice of 2 December, as reported.</figcaption>
+    </figure>
+
+    <div class="standfirst">
+      <p>For most people, AI still means chatbots. This week it meant something stranger. Software found weaknesses in encryption that people have trusted for decades. The NSA told the government to change its locks. Bitcoin lost nearly a third of its value in four days. And a machine appears to have answered a question in geometry that has stood since 1904.</p>
+      <p>The older machinery kept turning. The Federal Reserve raised interest rates again, in the same week America lost jobs. China sold the world 30 per cent more than a year earlier. Mines kept hitting tankers in the Gulf, and oil got cheaper anyway. The money for AI still flows, but it has started to choose: Broadcom tripled its AI sales, while forecasts for the firms that rent out computing were cut by 40 per cent.</p>
+    </div>
+
+    <div class="since">
+      <p class="eyebrow">Since last time</p>
+      <p><strong>Nvidia.</strong> Jensen Huang spent about three hours before the Senate Banking Committee on 3 December. Senators of both parties called him naive. Nvidia's general counsel, Tim Teter, had told the House of a confidential condition China set in 2020 for approving its Mellanox purchase; CBS reported on 7 December that it bars Nvidia from moving critical technology to America. Nvidia says it has always obeyed export rules. <a href="https://markfaizi.dev/signal/2026-12-03">Our 3 December edition</a>.</p>
+      <p><strong>India.</strong> The Reserve Bank raised its main rate by half a point to 6 per cent on 4 December, double the expected step, after October inflation passed 6 per cent. The vote was 5&ndash;1.</p>
+      <p><strong>Character.AI.</strong> The court hearing on selling the chatbot app and its users' chats moved to 14 December. <strong>Britain's benefits office</strong> brought Universal Credit back online on 2 December; it has not said who attacked it.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s1">
+    <div class="section-head"><span class="section-num">01</span><h2 class="section-title" id="s1">Cracks in the cipher</h2></div>
+
+    <article class="item">
+      <span class="kicker">Security &middot; Crypto</span>
+      <h3 class="hl">A warning about codebreaking knocked a third off bitcoin</h3>
+      <p>On the evening of 2 December the National Security Agency said AI companies had privately reported "recent discoveries that impact the security of some cryptographic systems currently in use". It told operators of national-security systems to speed their move to post-quantum cryptography. That means new locks designed to resist future quantum computers, and now apparently AI as well.</p>
+      <p>The advisory named older methods to drop, including DSA, EdDSA and elliptic curves smaller than P-384. A joint statement from the NSA, CISA and the White House said the advances posed no "immediate and widespread threat". Nine tech companies, Google, Microsoft and OpenAI among them, still urged everyone to switch "as soon as possible". Anthropic and OpenAI later said their researchers had found weaknesses in the underlying maths, but that NIST's new standards were not affected.</p>
+      <p>Bitcoin's wallets rest on an elliptic curve called secp256k1. Nobody official named it. Nobody cleared it either. That silence did the damage. Bitcoin was about $58,900 on Thursday morning, Sydney time. By the small hours of Sunday it touched $40,703, a fall of 30.9 per cent. Rumours did the rest: one claim that OpenAI had made a deeper breakthrough was flatly denied by its own researchers. About 7.2 million coins, a third of all bitcoin, sit at addresses whose public keys are already visible. Those would be first in line if the curve ever fell. Bitcoin's developers say they know of no working attack and will draft post-quantum proposals by the end of January.</p>
+
+      <div class="chart">
+        <p class="chart-title">Four days, one warning</p>
+        <p class="chart-sub">Bitcoin price, US$. The first three points are Kraken quotes in Sydney time; the last is late Wednesday US time. Axis starts at $35,000.</p>
+        <svg viewBox="0 0 680 300" role="img" aria-labelledby="wf-t">
+          <title id="wf-t">Waterfall chart. Bitcoin started at about $58,866 on Thursday 3 December, fell $10,166 to $48,700 by Saturday, fell another $7,997 to a low of $40,703 on Sunday, then recovered $9,467 to about $50,170 by Wednesday 9 December.</title>
+          <line x1="60" y1="250" x2="660" y2="250" class="cx-axis"/>
+          <line x1="60" y1="94.4" x2="660" y2="94.4" class="cx-grid"/>
+          <line x1="60" y1="172.2" x2="660" y2="172.2" class="cx-grid"/>
+          <text x="54" y="98" class="cx-lab" text-anchor="end">55k</text>
+          <text x="54" y="176" class="cx-lab" text-anchor="end">45k</text>
+          <rect x="80" y="64.4" width="100" height="185.6" fill="var(--ink-faint)"/>
+          <line x1="180" y1="64.4" x2="220" y2="64.4" stroke="var(--ink-faint)" stroke-dasharray="4 4"/>
+          <rect x="220" y="64.4" width="100" height="79" fill="var(--accent)"/>
+          <line x1="320" y1="143.4" x2="360" y2="143.4" stroke="var(--ink-faint)" stroke-dasharray="4 4"/>
+          <rect x="360" y="143.4" width="100" height="62.2" fill="var(--accent)"/>
+          <line x1="460" y1="205.6" x2="500" y2="205.6" stroke="var(--ink-faint)" stroke-dasharray="4 4"/>
+          <rect x="500" y="132" width="100" height="73.6" fill="var(--teal)"/>
+          <text x="130" y="54" class="cx-val" text-anchor="middle">$58,866</text>
+          <text x="270" y="54" class="cx-val" text-anchor="middle">&minus;10,166</text>
+          <text x="410" y="133" class="cx-val" text-anchor="middle">&minus;7,997</text>
+          <text x="550" y="122" class="cx-val" text-anchor="middle">+9,467</text>
+          <text x="410" y="230" class="cx-val" text-anchor="middle">$40,703</text>
+          <text x="550" y="230" class="cx-val" text-anchor="middle">$50,170</text>
+          <text x="130" y="276" class="cx-lab" text-anchor="middle">Thu 3</text>
+          <text x="270" y="276" class="cx-lab" text-anchor="middle">Sat 5</text>
+          <text x="410" y="276" class="cx-lab" text-anchor="middle">Sun 6 low</text>
+          <text x="550" y="276" class="cx-lab" text-anchor="middle">Wed 9</text>
+        </svg>
+      </div>
+
+      <p class="src">Sources: <a href="https://ai-checker.webcoda.com.au/articles/bitcoin-ai-encryption-warning-claims-traced-2026">AI Checker, claims and Kraken prices traced</a> &middot; <a href="https://river.com/content/nsa-cryptography-warning">River, on the NSA statements</a> &middot; <a href="https://finance.yahoo.com/economy/policy/articles/trading-day-fed-fires-engines-220856171.html">Reuters, Wednesday close</a> &middot; Earlier slide: <a href="https://markfaizi.dev/signal/2026-11-30">Signal, 30 November</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">AI policy</span>
+      <h3 class="hl">America's codebreakers want first look at whatever AI finds next</h3>
+      <p>The NSA is weighing the strictest curbs on cryptography research since the 1990s, Reuters reported on 6 December. Staff at AI companies doing sensitive codebreaking work might need government security clearance. Commercial users might be barred from asking models to hunt for weaknesses. And the agency would get the first look at any big discovery.</p>
+      <p>Google, OpenAI and Anthropic have already paused such research at the NSA's request, Reuters' sources say. Google stopped in November; Anthropic has been on hold since October. Nobody knows yet who would enforce the rules, or how a clearance requirement would work for foreign researchers on American payrolls.</p>
+      <p>OpenAI and Anthropic pushed back in a joint statement: "American labs are not the only research labs." The privacy researcher Christopher Soghoian put it more bluntly. "There is no way to maintain a monopoly over math." The deeper worry is older than AI. The NSA both protects American codes and breaks other people's. A weakness it sees first may be fixed, or it may be used.</p>
+      <blockquote class="pull">&ldquo;The problem with the NSA is you never know whether it is the sword or the shield calling the shots.&rdquo;<cite>Christopher Soghoian, to Reuters</cite></blockquote>
+      <p class="src">Sources: <a href="https://www.koreajoongangdaily.com/business/nsa-weighs-curbs-on-ai-codebreaking/13009515">Reuters, via Korea JoongAng Daily</a> &middot; <a href="https://bsc.news/news/nsa-ai-cryptography-research-restrictions-bitcoin">BSC News</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Research</span>
+      <h3 class="hl">A machine may have answered the last open part of a 1904 puzzle</h3>
+      <p>OpenAI says one of its unreleased models has disproved the smooth four-dimensional Poincar&eacute; conjecture. On 4 December it posted six manuscripts and a machine-checkable proof. The claim: there are four-dimensional shapes that look exactly like a sphere from the outside, yet cannot be smoothly reshaped into one. Mathematicians call them exotic spheres. OpenAI says there are infinitely many.</p>
+      <p>Henri Poincar&eacute; asked the original question in 1904. Grigori Perelman settled the three-dimensional case in the early 2000s; Michael Freedman settled a looser four-dimensional version in 1982. The smooth version was the last piece left. Stanford's Ciprian Manolescu told Nature he was excited. Hamburg's Paul Wedrich said, "We've just started to look at the details."</p>
+      <p>Caution is warranted. No outside mathematician has checked all six papers. The computer proof covers only the existence of one exotic sphere, not the "infinitely many". OpenAI itself calls the papers "raw research data". Nature also reported that Anthropic's Levent Alp&ouml;ge reached similar results and chose not to post them. One researcher's count puts 32 of the 100 most-studied open problems as resolved, or claimed, since May.</p>
+      <p class="src">Sources: <a href="https://thenextweb.com/news/openai-smooth-4d-poincare-conjecture-disproof">The Next Web</a> &middot; <a href="https://www.nature.com/articles/d41586-026-03994-0">Nature</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Breach</span>
+      <h3 class="hl">DoorDash leaked 274 million email addresses and will not say how many people</h3>
+      <p>DoorDash said on 3 December that attackers "using AI tools" had exploited a flaw and got into its systems. It said names, email addresses, phone numbers and delivery addresses were taken, but not passwords or card numbers. It has not said how many people that covers.</p>
+      <p>Others counted for it. Have I Been Pwned, the breach-checking service, loaded 273.9 million unique email addresses from the haul and confirmed they were genuine. About 120 million had never appeared in a breach before. A new ransomware group called The Cabal claimed the attack on 4 December. It says it does not negotiate. DoorDash said it had notified everyone affected; Bleeping Computer found no customer who had received a notice.</p>
+      <p class="src">Sources: <a href="https://bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses">Bleeping Computer</a> &middot; <a href="https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/">TechCrunch</a></p>
+    </article>
+  </section>
+
+  <section class="section" aria-labelledby="s2">
+    <div class="section-head"><span class="section-num">02</span><h2 class="section-title" id="s2">Dearer money, thinner payrolls</h2></div>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">The Fed raised rates without a single dissent, and pencilled in two more</h3>
+      <p>The Federal Reserve raised its main interest rate by a quarter point on Wednesday, to a range of 4 to 4.25 per cent. The vote was 12&ndash;0. That settles the question we left open in November, when the minutes showed almost every official leaning towards a rise. <a href="https://markfaizi.dev/signal/2026-11-19">Our 19 November edition</a> has the background.</p>
+      <p>The surprise was the forecasts. The middle official now expects rates of about 4.6 per cent by the end of 2027: two more rises. Eight of eighteen pencilled in three. Inflation, on the Fed's preferred measure, should fall from 3.7 per cent this year to 2.4 per cent next, but not reach the 2 per cent target until 2028.</p>
+      <p>Chair Kevin Warsh called the rises "removing accommodation", a gentle phrase for making borrowing dearer. He would not promise a move in January. Markets shrugged. Stocks closed flat, and the 10-year Treasury yield slipped to about 4.94 per cent. The gap between two-year and ten-year yields shrank to its narrowest in two years. That is how bond traders say they expect the economy to slow.</p>
+      <p class="src">Sources: <a href="https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf">Federal Reserve statement, 9 December</a> &middot; <a href="https://www.mufgresearch.com/rates/december-2026-fomc-recap/">MUFG recap</a> &middot; <a href="https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html">Reuters instant view</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">US economy</span>
+      <h3 class="hl">American employers shed 6,000 jobs in November</h3>
+      <p>Economists expected a gain of 90,000. Instead the count fell by 6,000. The government cut 12,000 jobs and private firms added a mere 6,000. Earlier months looked worse on a second look, too. September's gain was revised from 60,000 to just 3,000. Together, September and October lost 78,000 jobs from the first count.</p>
+      <p>The odd part is that unemployment fell, to 4 per cent. Fewer people are being laid off, and new claims for jobless benefits are at the lowest of this cycle. Firms are simply not hiring. Delivery couriers lost 21,900 jobs, having gained 18,000 in October. Hospitals and factories still added staff. Wages rose 3 per cent on a year ago, below the 3.3 per cent rise in core prices. For most workers, that is a pay cut in disguise.</p>
+      <p class="src">Sources: <a href="https://foxbusiness.com/economy/us-jobs-report-november-2026">Fox Business, on the BLS report</a> &middot; core prices from <a href="https://markfaizi.dev/signal/2026-11-26">Signal, 26 November</a></p>
+    </article>
+  </section>
+
+  <section class="section" aria-labelledby="s3">
+    <div class="section-head"><span class="section-num">03</span><h2 class="section-title" id="s3">Ships, mines and surpluses</h2></div>
+
+    <article class="item">
+      <span class="kicker">China &middot; Trade</span>
+      <h3 class="hl">China sold the world 30 per cent more than a year ago</h3>
+      <p>China's exports in November were 30.2 per cent higher than a year earlier, customs data showed on 7 December. Shipments to America rose 40 per cent, to $47.4bn, despite the tariffs. Imports grew even faster, by 41.8 per cent. China's trade surplus for the month was $117.5bn.</p>
+      <p>Since January the surplus has reached $1.16 trillion. Last year's record was $1.19 trillion, and December has yet to be counted. Europe feels it most. Germany's foreign minister, Johann Wadephul, says the EU runs a deficit with China of about $1.1bn a day, and called it "not sustainable". Brussels is drafting caps or tariffs on Chinese chemicals, furniture and machinery for early 2027. EU leaders meet Xi Jinping at the G20 on 14 and 15 December.</p>
+      <p class="src">Sources: <a href="https://www.freemalaysiatoday.com/category/business/2026/12/08/china-on-cusp-of-record-trade-surplus-as-latest-data-top-forecasts">Bloomberg, via Free Malaysia Today</a> &middot; <a href="https://news.bgov.com/international-trade/eu-plans-to-hit-china-with-more-import-curbs-in-early-2027">Bloomberg, on EU curbs</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">Tankers keep hitting mines. Oil keeps getting cheaper.</h3>
+      <p>On Monday Iran's Revolutionary Guards said four oil tankers had hit sea mines in the Strait of Hormuz and caught fire. A gas tanker leaving the strait was struck by an unknown projectile. Brent crude still fell for a fourth day, to just under $90 a barrel, its lowest in two weeks. Last week we asked whether mine strikes would keep oil above $95. <a href="https://markfaizi.dev/signal/2026-12-03">They did not</a>.</p>
+      <p>The world simply has more oil than it needs. OPEC+ says it will keep its output quotas unchanged into 2027. Saudi Aramco cut its January prices for Asian buyers to multi-decade lows, to defend its share of the market. China's crude imports are back to pre-war levels. The IEA expects a surplus this quarter and big stock builds next year. Rystad Energy puts the 2027 glut at up to 5 million barrels a day.</p>
+      <p>One thing would change that. Analysts at ANZ note that Iran has so far hit ships in the Oman lane. If strikes reached Fujairah, where tankers swap cargoes at sea, the risk to supply would jump. America's emergency reserve, meanwhile, holds 267 million barrels, the least since records began in 1982.</p>
+      <p class="src">Sources: <a href="https://www.brecorder.com/news/40452589/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk">Reuters, via Business Recorder</a> &middot; <a href="https://ukrmedia.news/en/economics/global-oil-prices-brent-below-90-forecasts-2027/">UkrMedia, forecasts</a> &middot; <a href="https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains">Al-Monitor</a></p>
+    </article>
+  </section>
+
+  <section class="section" aria-labelledby="s4">
+    <div class="section-head"><span class="section-num">04</span><h2 class="section-title" id="s4">Who still gets the money</h2></div>
+
+    <article class="item">
+      <span class="kicker">Chips &middot; AI infrastructure</span>
+      <h3 class="hl">Broadcom's AI sales more than tripled. Forecasts for the AI landlords fell by 40 per cent.</h3>
+      <p>Broadcom sold $22.3bn of AI chips in the three months to early November, up 245 per cent on a year earlier. Total revenue was $35.4bn. It expects $38.7bn next quarter, well above forecasts, and announced a $20bn share buyback. Its shares rose about 3 per cent after hours on Wednesday.</p>
+      <p>Broadcom designs custom chips for the biggest tech firms, who can pay for them. The smaller companies that build data centres and rent out the computing, known as neoclouds, are a different story. Bloomberg Intelligence now expects them to spend $754.8bn from 2027 to 2030, down from $1.27 trillion. The reasons are ordinary: loans are harder to get, power is scarce, and towns are saying no. Anti-data-centre candidates won seats in November's midterms. Gartner expects 80 per cent of neoclouds to be swallowed or shut by 2030.</p>
+
+      <div class="chart">
+        <p class="chart-title">The forecast that lost $515bn</p>
+        <p class="chart-sub">Neocloud spending forecast for 2027&ndash;2030, US$, Bloomberg Intelligence</p>
+        <svg viewBox="0 0 680 170" role="img" aria-labelledby="gb-t">
+          <title id="gb-t">Two bars. The earlier forecast of $1.27 trillion is drawn as a dashed outline across the full width. The new forecast of $754.8 billion is a solid oxblood bar reaching about 59 per cent of it.</title>
+          <text x="20" y="30" class="cx-key">EARLIER FORECAST</text>
+          <rect x="20" y="42" width="640" height="34" fill="none" stroke="var(--ink-faint)" stroke-width="2" stroke-dasharray="6 5"/>
+          <text x="650" y="66" class="cx-val" text-anchor="end">$1.27tn</text>
+          <text x="20" y="110" class="cx-key">NOW</text>
+          <rect x="20" y="122" width="380" height="34" fill="var(--accent)"/>
+          <text x="412" y="146" class="cx-val">$754.8bn</text>
+        </svg>
+      </div>
+      <p class="src">Sources: <a href="https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html">Investing.com, via Yahoo Finance</a> &middot; <a href="https://www.datacenterdynamics.com/en/news/bloomberg-intelligence-revises-neocloud-spending-forecasts-down-by-40/">DatacenterDynamics</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Deals</span>
+      <h3 class="hl">Tesla and SpaceX could not agree a price, so Musk's companies stay apart</h3>
+      <p>Tesla said in a filing on 7 December that merger talks with SpaceX were over. The two boards' special committees were "unable to reach agreement on the terms, including, among other things, with respect to valuation". The committees existed to keep Elon Musk, who runs both, out of the haggling. Before the market opened, Tesla's shares were down about 8 per cent and SpaceX's, listed since June, up about 2 per cent.</p>
+      <p>Musk had argued in October that combining them made sense "as we are pretty much in the superintelligence singularity". The obstacles were not only price. A merger would reportedly have forced Tesla to sell its China business, because SpaceX holds American defence contracts. The two still share Terafab, a chipmaking project.</p>
+      <p class="src">Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm">Tesla 8-K</a> &middot; <a href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/">TechCrunch</a> &middot; <a href="https://www.morningstar.com/news/dow-jones/202612072723/tesla-shares-sink-after-spacex-merger-called-off">Dow Jones, via Morningstar</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Space</span>
+      <h3 class="hl">Bezos let outside investors into Blue Origin for the first time</h3>
+      <p>Blue Origin has raised more than $10bn, valuing Jeff Bezos's rocket company at more than $140bn. Until now he paid for it alone: about $30bn since 2000, by the Wall Street Journal's count, including $2bn in this round. Coatue led. Amazon, Nvidia and OpenAI joined, with Fidelity, Goldman Sachs and JPMorgan.</p>
+      <p>The money goes on flying the New Glenn rocket more often, a communications network for data centres, and Project Sunrise, a plan for data centres in orbit. Chief executive Dave Limp says those could pay within three to five years. New Glenn first has to fly again. It has not since April, when it missed its intended orbit. Amazon has booked 120 more launches anyway, bringing its total to 144.</p>
+      <p class="src">Source: <a href="https://www.geekwire.com/2026/blue-origin-raises-10b-in-its-first-outside-funding-round-with-amazon-among-the-investors/">GeekWire</a></p>
+    </article>
+  </section>
+
+  <section class="ahead" aria-labelledby="wa">
+    <div class="section-head"><span class="section-num">05</span><h2 class="section-title" id="wa">The next seven days</h2></div>
+    <ol>
+      <li><span class="when">Thu 10 Dec</span><span class="what">US consumer prices for November, the first reading since the Fed's rise. Still no annual rate for all items, because October 2025 was never collected.</span></li>
+      <li><span class="when">Mon 14 Dec</span><span class="what">Delaware hearing on the Character.AI sale, now two days. EU leaders meet Xi Jinping at the G20 on 14&ndash;15 December.</span></li>
+      <li><span class="when">Tue 15 Dec</span><span class="what">First Anthropic lock-up expires, freeing about 303 million shares.</span></li>
+      <li><span class="when">Thu 17 Dec</span><span class="what">The ECB and the Bank of England decide; the Bank of Japan ends its meeting a day later, with a rise to 1.5 per cent expected.</span></li>
+      <li><span class="when">Fri 18 Dec</span><span class="what">Minutes of India's half-point rise.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p><strong>Signal</strong> is compiled twice a week from public reporting and primary releases. Compiled Thursday 10 December 2026, before the US November CPI release. Figures are as reported by the sources linked beside them; where outlets disagreed, the text says so. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-12-10", "title": "Signal — 10 December", "lede": "AI labs have found cracks in some of the mathematics that keeps the internet private. Now America's codebreakers want to see the next ones first.", "lead_theme": "security-breaches", "sections": ["Cracks in the cipher", "Dearer money, thinner payrolls", "Ships, mines and surpluses", "Who still gets the money", "The next seven days"], "items": [{"slug": "nsa-crypto-warning", "theme": "security-breaches", "kind": "new", "headline": "A warning about codebreaking knocked a third off bitcoin", "gist": "NSA advisory evening 2 Dec (PP-26-4956 per one source): AI companies privately reported 'recent discoveries that impact the security of some cryptographic systems currently in use'; NSS operators told to accelerate post-quantum migration; named DSA, EdDSA, curves other than P-384/P-521, deprecated DH groups, pairing-based. NSA/CISA/ONCD: no 'immediate and widespread threat'. Nine firms incl Google, Microsoft, OpenAI urged NIST PQC 'as soon as possible'. Anthropic and OpenAI said weaknesses in underlying maths, NIST standards unaffected. secp256k1 not named. BTC (Kraken, Sydney time) ~$58,866 Thu 3 Dec -> $48,700 Sat 5 -> low $40,703 Sun 6 (-30.9%); ~$50,170 late Wed 9 Dec (+5.6% day). OpenAI denied Shkreli P=BQP claim. ~7.2m BTC (35.6%) behind exposed public keys; nine bitcoin developers to draft PQ proposals by end Jan 2027. Chrome to stop trusting P-256 CA keys from 15 Mar 2027 (no reason given)."}, {"slug": "nsa-ai-crypto-curbs", "theme": "ai-regulation", "kind": "new", "headline": "America's codebreakers want first look at whatever AI finds next", "gist": "Reuters 6 Dec (two sources): NSA weighing clearance requirement for AI-industry staff doing sensitive cryptography work, limits on commercial users finding weaknesses, NSA first look at significant findings; strictest since 1990s; unclear enforcement/agency. Google paused in Nov, Anthropic on hold since Oct, OpenAI paused, at NSA request. OpenAI/Anthropic joint statement: 'American labs are not the only research labs.' Soghoian: 'no way to maintain a monopoly over math', 'sword or the shield'."}, {"slug": "poincare-4d-disproof", "theme": "ai-products-research", "kind": "new", "headline": "A machine may have answered the last open part of a 1904 puzzle", "gist": "OpenAI posted six manuscripts plus Lean formalisation 4 Dec claiming an unreleased model disproved the smooth 4D Poincare conjecture (infinitely many exotic 4-spheres). Lean covers only existence of one. No outside full check; Manolescu excited, Wedrich 'just started'. Nature: Anthropic's Levent Alpoge reached similar results, did not post. DeepMind Formal Conjectures marked solved 7 Dec. Binder: 32 of 100 most-studied problems resolved or claimed since May."}, {"slug": "doordash-breach", "theme": "security-breaches", "kind": "new", "headline": "DoorDash leaked 274 million email addresses and will not say how many people", "gist": "DoorDash disclosed 3 Dec attackers 'using AI tools' exploited a flaw; names, emails, phones, delivery addresses taken, no passwords/cards. HIBP loaded 273.9m unique emails, verified; ~120.5m new to HIBP. The Cabal ransomware group claimed 4 Dec, 6.9m-row sample. No user count from DoorDash; no customer notices found."}, {"slug": "fed-rates", "theme": "rates-bonds", "kind": "followup", "headline": "The Fed raised rates without a single dissent, and pencilled in two more", "gist": "9 Dec: +25bp to 4.00-4.25%, 12-0. Median dot end-2027 4.625% (two more hikes), 8 of 18 see three; PCE 3.7% 2026 -> 2.4% 2027, target 2028; long run ~3.5%. Warsh: 'removing accommodation', no January signal. S&P 7,258.07 flat, 10y ~4.94% after; 2s10s flattest in two years. H.15 8 Dec: 10y 5.01, 2y 4.83, EFFR 3.89."}, {"slug": "us-jobs-nov", "theme": "us-macro", "kind": "new", "headline": "American employers shed 6,000 jobs in November", "gist": "BLS 4 Dec: payrolls -6,000 vs +90,000 expected; private +6k, government -12k; Sept revised 60k->3k, Oct 165k->144k, -78k combined; unemployment 4.0% (4.1 exp); AHE +3% y/y; couriers -21,900; claims 181k cycle low; participation 61.8%."}, {"slug": "china-trade-surplus", "theme": "global-economy", "kind": "new", "headline": "China sold the world 30 per cent more than a year ago", "gist": "Customs 7 Dec: Nov exports +30.2% y/y, imports +41.8%, surplus $117.5bn (Bloomberg est $120.7bn); to US +40.2% to $47.4bn; Jan-Nov surplus $1.16tn vs last year's record $1.19tn. Wadephul: EU deficit ~$1.1bn/day 'not sustainable'. EU drafting caps/tariffs on chemicals, furniture, machinery for early 2027; EU-Xi talks at G20 14-15 Dec."}, {"slug": "oil-hormuz", "theme": "oil-energy-war", "kind": "followup", "headline": "Tankers keep hitting mines. Oil keeps getting cheaper.", "gist": "Mon 7 Dec IRGC said four tankers hit mines in Hormuz; UKMTO: LNG tanker hit by projectile NE of Khasab. Brent fourth daily fall to ~$89.6-90.1 on 8 Dec, two-week low; WTI ~$81-82. OPEC+ keeps quotas into 2027; Aramco cut Jan Asia OSPs to multi-decade lows; China Nov crude imports 12.24m bpd, pre-war level; SPR 267.1m bbl, lowest since 1982; IEA surplus this quarter; Rystad 2027 glut up to 5m bpd. ANZ: risk jumps if strikes reach Fujairah."}, {"slug": "broadcom-neocloud", "theme": "ai-infrastructure", "kind": "new", "headline": "Broadcom's AI sales more than tripled. Forecasts for the AI landlords fell by 40 per cent.", "gist": "Broadcom Q4 FY26 (9 Dec): revenue $35.4bn +97%, AI semis $22.3bn +245%, Q1 guide $38.7bn (cons $36.98bn), Q1 AI $26bn, $20bn buyback, +2.85% after hours. Bloomberg Intelligence cut neocloud 2027-2030 capex forecast to $754.8bn from $1.27tn; Gartner: 80% of neoclouds not independent by 2030."}, {"slug": "tesla-spacex-merger", "theme": "deals-corporate", "kind": "new", "headline": "Tesla and SpaceX could not agree a price, so Musk's companies stay apart", "gist": "Tesla 8-K 7 Dec: special committees 'unable to reach agreement on the terms, including... valuation'; committee dissolved. Premarket TSLA -8.3% to $376.50, SpaceX +1.8% to $134.25 (other reports -9% to -10%+). Merger would reportedly have forced sale of Tesla China. Terafab joint project continues."}, {"slug": "blue-origin-raise", "theme": "science-space", "kind": "new", "headline": "Bezos let outside investors into Blue Origin for the first time", "gist": "Announced ~7 Dec: >$10bn first outside round at >$140bn valuation; Coatue led with Bezos ($2bn; ~$30bn total since 2000 per WSJ); Amazon, Nvidia, OpenAI, Fidelity, Goldman, JPMorgan in. Uses: New Glenn cadence, TeraWave network, Project Sunrise orbital data centres (Limp: 3-5 years). Amazon +120 launches, 144 total. New Glenn grounded since April failure; return targeted end-January."}], "visuals": ["lede illustration, inline SVG: an elliptic curve in teal with an oxblood zigzag fracture through it, list of algorithms named by the NSA in the caption", "waterfall chart, bitcoin price Thu 3 Dec $58,866 to Sun 6 low $40,703 (two oxblood drops) and teal recovery to $50,170 Wed 9 Dec", "ghost bar, neocloud 2027-2030 spending forecast: dashed outline $1.27tn earlier vs solid oxblood $754.8bn now"], "watch": [{"text": "US November CPI, first since the Fed's rise", "due": "2026-12-10"}, {"text": "Character.AI sale hearing; EU leaders meet Xi at the G20", "due": "2026-12-14"}, {"text": "First Anthropic lock-up expiry, about 303m shares", "due": "2026-12-15"}, {"text": "ECB and Bank of England decide; Bank of Japan the next day, 1.5 per cent expected", "due": "2026-12-17"}, {"text": "Minutes of India's half-point rise", "due": "2026-12-18"}], "threads_open": [{"slug": "nsa-ai-crypto-curbs", "question": "Does the NSA formalise clearance or first-look rules for AI cryptography research, and which agency enforces them?", "next_check": "2027-01-15"}, {"slug": "nsa-crypto-warning", "question": "Is secp256k1 or P-256 confirmed weakened, does bitcoin hold above $40,000, and do bitcoin developers publish post-quantum proposals by end-January?", "next_check": "2027-01-31"}, {"slug": "character-ai-sale", "question": "Does Judge Shannon approve the Smirks and Pangs sale at the 14-15 December hearing, and with what privacy conditions?", "next_check": "2026-12-15"}, {"slug": "fed-rates", "question": "Does the Fed raise again in January or pause, and do November and December CPI support two more rises in 2027?", "next_check": "2027-01-27"}, {"slug": "oil-hormuz", "question": "Do mine strikes spread to Fujairah, does Brent fall below $85 on the surplus, and do US-Iran talks start?", "next_check": "2027-01-07"}, {"slug": "poincare-4d-disproof", "question": "Do independent topologists confirm OpenAI's exotic 4-sphere construction, and does Alpoge publish?", "next_check": "2027-01-15"}], "threads_closed": ["india-inflation", "dwp-cyberattack", "nvidia-huang-ceo", "us-inflation", "bitcoin-november-slide", "ai-market-rout"], "publication": "signal"}</script>
+</body></html>

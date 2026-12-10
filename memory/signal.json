@@ -5000,6 +5000,166 @@
     "japan-ai-law"
    ],
    "url": "https://markfaizi.dev/signal/2026-12-03"
+  },
+  {
+   "date": "2026-12-10",
+   "title": "Signal — 10 December",
+   "lede": "AI labs have found cracks in some of the mathematics that keeps the internet private. Now America's codebreakers want to see the next ones first.",
+   "lead_theme": "security-breaches",
+   "sections": [
+    "Cracks in the cipher",
+    "Dearer money, thinner payrolls",
+    "Ships, mines and surpluses",
+    "Who still gets the money",
+    "The next seven days"
+   ],
+   "items": [
+    {
+     "slug": "nsa-crypto-warning",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A warning about codebreaking knocked a third off bitcoin",
+     "gist": "NSA advisory evening 2 Dec (PP-26-4956 per one source): AI companies privately reported 'recent discoveries that impact the security of some cryptographic systems currently in use'; NSS operators told to accelerate post-quantum migration; named DSA, EdDSA, curves other than P-384/P-521, deprecated DH groups, pairing-based. NSA/CISA/ONCD: no 'immediate and widespread threat'. Nine firms incl Google, Microsoft, OpenAI urged NIST PQC 'as soon as possible'. Anthropic and OpenAI said weaknesses in underlying maths, NIST standards unaffected. secp256k1 not named. BTC (Kraken, Sydney time) ~$58,866 Thu 3 Dec -> $48,700 Sat 5 -> low $40,703 Sun 6 (-30.9%); ~$50,170 late Wed 9 Dec (+5.6% day). OpenAI denied Shkreli P=BQP claim. ~7.2m BTC (35.6%) behind exposed public keys; nine bitcoin developers to draft PQ proposals by end Jan 2027. Chrome to stop trusting P-256 CA keys from 15 Mar 2027 (no reason given)."
+    },
+    {
+     "slug": "nsa-ai-crypto-curbs",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "America's codebreakers want first look at whatever AI finds next",
+     "gist": "Reuters 6 Dec (two sources): NSA weighing clearance requirement for AI-industry staff doing sensitive cryptography work, limits on commercial users finding weaknesses, NSA first look at significant findings; strictest since 1990s; unclear enforcement/agency. Google paused in Nov, Anthropic on hold since Oct, OpenAI paused, at NSA request. OpenAI/Anthropic joint statement: 'American labs are not the only research labs.' Soghoian: 'no way to maintain a monopoly over math', 'sword or the shield'."
+    },
+    {
+     "slug": "poincare-4d-disproof",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "A machine may have answered the last open part of a 1904 puzzle",
+     "gist": "OpenAI posted six manuscripts plus Lean formalisation 4 Dec claiming an unreleased model disproved the smooth 4D Poincare conjecture (infinitely many exotic 4-spheres). Lean covers only existence of one. No outside full check; Manolescu excited, Wedrich 'just started'. Nature: Anthropic's Levent Alpoge reached similar results, did not post. DeepMind Formal Conjectures marked solved 7 Dec. Binder: 32 of 100 most-studied problems resolved or claimed since May."
+    },
+    {
+     "slug": "doordash-breach",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "DoorDash leaked 274 million email addresses and will not say how many people",
+     "gist": "DoorDash disclosed 3 Dec attackers 'using AI tools' exploited a flaw; names, emails, phones, delivery addresses taken, no passwords/cards. HIBP loaded 273.9m unique emails, verified; ~120.5m new to HIBP. The Cabal ransomware group claimed 4 Dec, 6.9m-row sample. No user count from DoorDash; no customer notices found."
+    },
+    {
+     "slug": "fed-rates",
+     "theme": "rates-bonds",
+     "kind": "followup",
+     "headline": "The Fed raised rates without a single dissent, and pencilled in two more",
+     "gist": "9 Dec: +25bp to 4.00-4.25%, 12-0. Median dot end-2027 4.625% (two more hikes), 8 of 18 see three; PCE 3.7% 2026 -> 2.4% 2027, target 2028; long run ~3.5%. Warsh: 'removing accommodation', no January signal. S&P 7,258.07 flat, 10y ~4.94% after; 2s10s flattest in two years. H.15 8 Dec: 10y 5.01, 2y 4.83, EFFR 3.89."
+    },
+    {
+     "slug": "us-jobs-nov",
+     "theme": "us-macro",
+     "kind": "new",
+     "headline": "American employers shed 6,000 jobs in November",
+     "gist": "BLS 4 Dec: payrolls -6,000 vs +90,000 expected; private +6k, government -12k; Sept revised 60k->3k, Oct 165k->144k, -78k combined; unemployment 4.0% (4.1 exp); AHE +3% y/y; couriers -21,900; claims 181k cycle low; participation 61.8%."
+    },
+    {
+     "slug": "china-trade-surplus",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "China sold the world 30 per cent more than a year ago",
+     "gist": "Customs 7 Dec: Nov exports +30.2% y/y, imports +41.8%, surplus $117.5bn (Bloomberg est $120.7bn); to US +40.2% to $47.4bn; Jan-Nov surplus $1.16tn vs last year's record $1.19tn. Wadephul: EU deficit ~$1.1bn/day 'not sustainable'. EU drafting caps/tariffs on chemicals, furniture, machinery for early 2027; EU-Xi talks at G20 14-15 Dec."
+    },
+    {
+     "slug": "oil-hormuz",
+     "theme": "oil-energy-war",
+     "kind": "followup",
+     "headline": "Tankers keep hitting mines. Oil keeps getting cheaper.",
+     "gist": "Mon 7 Dec IRGC said four tankers hit mines in Hormuz; UKMTO: LNG tanker hit by projectile NE of Khasab. Brent fourth daily fall to ~$89.6-90.1 on 8 Dec, two-week low; WTI ~$81-82. OPEC+ keeps quotas into 2027; Aramco cut Jan Asia OSPs to multi-decade lows; China Nov crude imports 12.24m bpd, pre-war level; SPR 267.1m bbl, lowest since 1982; IEA surplus this quarter; Rystad 2027 glut up to 5m bpd. ANZ: risk jumps if strikes reach Fujairah."
+    },
+    {
+     "slug": "broadcom-neocloud",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Broadcom's AI sales more than tripled. Forecasts for the AI landlords fell by 40 per cent.",
+     "gist": "Broadcom Q4 FY26 (9 Dec): revenue $35.4bn +97%, AI semis $22.3bn +245%, Q1 guide $38.7bn (cons $36.98bn), Q1 AI $26bn, $20bn buyback, +2.85% after hours. Bloomberg Intelligence cut neocloud 2027-2030 capex forecast to $754.8bn from $1.27tn; Gartner: 80% of neoclouds not independent by 2030."
+    },
+    {
+     "slug": "tesla-spacex-merger",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Tesla and SpaceX could not agree a price, so Musk's companies stay apart",
+     "gist": "Tesla 8-K 7 Dec: special committees 'unable to reach agreement on the terms, including... valuation'; committee dissolved. Premarket TSLA -8.3% to $376.50, SpaceX +1.8% to $134.25 (other reports -9% to -10%+). Merger would reportedly have forced sale of Tesla China. Terafab joint project continues."
+    },
+    {
+     "slug": "blue-origin-raise",
+     "theme": "science-space",
+     "kind": "new",
+     "headline": "Bezos let outside investors into Blue Origin for the first time",
+     "gist": "Announced ~7 Dec: >$10bn first outside round at >$140bn valuation; Coatue led with Bezos ($2bn; ~$30bn total since 2000 per WSJ); Amazon, Nvidia, OpenAI, Fidelity, Goldman, JPMorgan in. Uses: New Glenn cadence, TeraWave network, Project Sunrise orbital data centres (Limp: 3-5 years). Amazon +120 launches, 144 total. New Glenn grounded since April failure; return targeted end-January."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: an elliptic curve in teal with an oxblood zigzag fracture through it, list of algorithms named by the NSA in the caption",
+    "waterfall chart, bitcoin price Thu 3 Dec $58,866 to Sun 6 low $40,703 (two oxblood drops) and teal recovery to $50,170 Wed 9 Dec",
+    "ghost bar, neocloud 2027-2030 spending forecast: dashed outline $1.27tn earlier vs solid oxblood $754.8bn now"
+   ],
+   "watch": [
+    {
+     "text": "US November CPI, first since the Fed's rise",
+     "due": "2026-12-10"
+    },
+    {
+     "text": "Character.AI sale hearing; EU leaders meet Xi at the G20",
+     "due": "2026-12-14"
+    },
+    {
+     "text": "First Anthropic lock-up expiry, about 303m shares",
+     "due": "2026-12-15"
+    },
+    {
+     "text": "ECB and Bank of England decide; Bank of Japan the next day, 1.5 per cent expected",
+     "due": "2026-12-17"
+    },
+    {
+     "text": "Minutes of India's half-point rise",
+     "due": "2026-12-18"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "nsa-ai-crypto-curbs",
+     "question": "Does the NSA formalise clearance or first-look rules for AI cryptography research, and which agency enforces them?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "nsa-crypto-warning",
+     "question": "Is secp256k1 or P-256 confirmed weakened, does bitcoin hold above $40,000, and do bitcoin developers publish post-quantum proposals by end-January?",
+     "next_check": "2027-01-31"
+    },
+    {
+     "slug": "character-ai-sale",
+     "question": "Does Judge Shannon approve the Smirks and Pangs sale at the 14-15 December hearing, and with what privacy conditions?",
+     "next_check": "2026-12-15"
+    },
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise again in January or pause, and do November and December CPI support two more rises in 2027?",
+     "next_check": "2027-01-27"
+    },
+    {
+     "slug": "oil-hormuz",
+     "question": "Do mine strikes spread to Fujairah, does Brent fall below $85 on the surplus, and do US-Iran talks start?",
+     "next_check": "2027-01-07"
+    },
+    {
+     "slug": "poincare-4d-disproof",
+     "question": "Do independent topologists confirm OpenAI's exotic 4-sphere construction, and does Alpoge publish?",
+     "next_check": "2027-01-15"
+    }
+   ],
+   "threads_closed": [
+    "india-inflation",
+    "dwp-cyberattack",
+    "nvidia-huang-ceo",
+    "us-inflation",
+    "bitcoin-november-slide",
+    "ai-market-rout"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-10"
   }
  ],
  "threads": [
@@ -5024,10 +5184,11 @@
   {
    "slug": "ai-market-rout",
    "question": "Do foreign investors stop selling Taiwan, does the Taiex regain its 6 November close, and what does Central Huijin actually buy?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-09",
    "last_seen": "2026-11-29",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-12-10"
   },
   {
    "slug": "ai-market-selloff",
@@ -5190,10 +5351,11 @@
   {
    "slug": "bitcoin-november-slide",
    "question": "Does bitcoin hold $55,000-60,000 into December, do spot ETF outflows stop, and does Strategy keep buying or sell coins below its $75,446 average cost?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-30",
    "last_seen": "2026-11-30",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-12-10"
   },
   {
    "slug": "boc-rate-hike",
@@ -5233,11 +5395,11 @@
   },
   {
    "slug": "character-ai-sale",
-   "question": "Does Judge Shannon approve the Smirks and Pangs sale on 7-8 December, and does he bind the buyer to Character.AI's privacy promises as the attorneys general want?",
+   "question": "Does Judge Shannon approve the Smirks and Pangs sale at the 14-15 December hearing, and with what privacy conditions?",
    "status": "open",
    "opened": "2026-12-03",
-   "last_seen": "2026-12-03",
-   "next_check": "2026-12-08"
+   "last_seen": "2026-12-10",
+   "next_check": "2026-12-15"
   },
   {
    "slug": "china-ai-export-controls",
@@ -5412,10 +5574,11 @@
   {
    "slug": "dwp-cyberattack",
    "question": "When do DWP's online services return, was claimant data taken, who was behind it, and were benefit payments actually missed?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-30",
    "last_seen": "2026-11-30",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-12-10"
   },
   {
    "slug": "ec-eu-academy-breach",
@@ -5473,11 +5636,11 @@
   },
   {
    "slug": "fed-rates",
-   "question": "Does the Fed raise on 9 December with core PCE at a three-year high and no annual CPI, do any governors dissent, and does the 10-year yield go back above 5 per cent after touching 4.91 on 24 November?",
+   "question": "Does the Fed raise again in January or pause, and do November and December CPI support two more rises in 2027?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-11-26",
-   "next_check": "2026-12-09"
+   "last_seen": "2026-12-10",
+   "next_check": "2027-01-27"
   },
   {
    "slug": "fincen-intrusion",
@@ -5606,10 +5769,11 @@
   {
    "slug": "india-inflation",
    "question": "Does the RBI raise 25bp to 5.75 per cent on 4 December, and does November CPI stay above 6 per cent?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-16",
    "last_seen": "2026-12-03",
-   "next_check": "2026-12-04"
+   "next_check": "2026-12-04",
+   "closed": "2026-12-10"
   },
   {
    "slug": "indonesia-msci",
@@ -5828,6 +5992,22 @@
    "closed": "2026-11-29"
   },
   {
+   "slug": "nsa-ai-crypto-curbs",
+   "question": "Does the NSA formalise clearance or first-look rules for AI cryptography research, and which agency enforces them?",
+   "status": "open",
+   "opened": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "next_check": "2027-01-15"
+  },
+  {
+   "slug": "nsa-crypto-warning",
+   "question": "Is secp256k1 or P-256 confirmed weakened, does bitcoin hold above $40,000, and do bitcoin developers publish post-quantum proposals by end-January?",
+   "status": "open",
+   "opened": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "next_check": "2027-01-31"
+  },
+  {
    "slug": "nscale-microsoft-power",
    "question": "Does Nscale's New York listing go ahead after losing Microsoft at Loughton, does it find alternative power for the Essex site, and does Microsoft ever comment on the record?",
    "status": "closed",
@@ -5848,10 +6028,11 @@
   {
    "slug": "nvidia-huang-ceo",
    "question": "What does the Senate Banking hearing on 3 December establish, what does the House transcript show, does the independent-director committee conclude, and is anyone charged over Megaspeed?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-12-03",
-   "next_check": "2026-12-07"
+   "next_check": "2026-12-07",
+   "closed": "2026-12-10"
   },
   {
    "slug": "nvidia-huang-exit",
@@ -5882,11 +6063,11 @@
   },
   {
    "slug": "oil-hormuz",
-   "question": "Do mine strikes in the Strait of Hormuz keep Brent above $95, do US-Iran talks start, and does OPEC+ settle 2027 quotas before June?",
+   "question": "Do mine strikes spread to Fujairah, does Brent fall below $85 on the surplus, and do US-Iran talks start?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-12-03",
-   "next_check": "2026-12-14"
+   "last_seen": "2026-12-10",
+   "next_check": "2027-01-07"
   },
   {
    "slug": "onepassword-breach",
@@ -5959,6 +6140,14 @@
    "last_seen": "2026-10-12",
    "next_check": "2027-01-12",
    "closed": "2026-10-19"
+  },
+  {
+   "slug": "poincare-4d-disproof",
+   "question": "Do independent topologists confirm OpenAI's exotic 4-sphere construction, and does Alpoge publish?",
+   "status": "open",
+   "opened": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "next_check": "2027-01-15"
   },
   {
    "slug": "qwen4-max-closed",
@@ -6151,10 +6340,11 @@
   {
    "slug": "us-inflation",
    "question": "Does the Fed raise on 9 December, does core PCE keep climbing past 3.3 per cent, and when can an annual CPI rate be published again?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-15",
    "last_seen": "2026-11-26",
-   "next_check": "2026-12-10"
+   "next_check": "2026-12-10",
+   "closed": "2026-12-10"
   },
   {
    "slug": "us-midterms-2026",
