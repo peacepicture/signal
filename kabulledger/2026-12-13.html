@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Kabul Ledger — 13 December</title>
+<meta name="description" content="A landlocked country lives on its neighbours’ goodwill. This week Pakistan withdrew a little more of it, and Turkmenistan offered a little more power.">
+<link rel="canonical" href="https://markfaizi.dev/kabulledger/2026-12-13">
+<link rel="icon" href="/assets/kabulledger/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/kabulledger/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/kabulledger/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EEEAE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Kabul Ledger · markfaizi.dev">
+<meta property="og:title" content="Kabul Ledger — 13 December">
+<meta property="og:description" content="A landlocked country lives on its neighbours’ goodwill. This week Pakistan withdrew a little more of it, and Turkmenistan offered a little more power.">
+<meta property="og:url" content="https://markfaizi.dev/kabulledger/2026-12-13">
+<meta property="og:image" content="https://markfaizi.dev/assets/kabulledger/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kabul Ledger: a weekly reading of Afghanistan&#x27;s economy, at markfaizi.dev/kabulledger.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-13">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kabul Ledger — 13 December</title>
+<meta name="claude:search" content="A weekly editorial digest of Afghanistan's economy laid out like a magazine, with a masthead, a strip of key indicators, news items with sources, an explainer with diagrams and charts, figures explained in plain English and a watch list. This edition covers the closed Pakistan border, electricity imports, trade with India and Iran, and the rice harvest.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Spectral:ital,wght@0,400;0,600;1,300;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: single measured column on sand paper; full-bleed mono tape under the masthead;
+   figures break the measure inside their own scrollers. This week: dumbbell rows, island-grid schematic, share-by-price block chart. */
+
+/* TimeBurner is not on a permitted font host. Drop its base64 payload in here to
+   switch the display face on; the stack below carries the same mood meanwhile.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,PASTE_WOFF2_BASE64_HERE") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper: #EEEAE1;
+  --ink: #16130E;
+  --lapis: #1F4E9C;
+  --ochre: #A8701E;
+  --card: #F7F4EE;
+  --rule: #CFC7B7;
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader",Georgia,"Times New Roman",serif;
+  --font-editorial: "Spectral",Georgia,"Times New Roman",serif;
+  --font-mono: "IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --measure: 62ch;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+    --card: #211E19; --rule: #3A342B; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+  --card: #211E19; --rule: #3A342B; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 1.25rem; line-height: 1.62;
+  font-weight: 400; -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.wrap {
+  max-width: 50rem; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+p { margin: 0 0 1.1em; max-width: var(--measure); }
+a { color: var(--lapis); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:focus-visible, .hit:focus-visible { outline: 2px solid var(--lapis); outline-offset: 2px; }
+strong { font-weight: 600; }
+
+/* ---------- masthead ---------- */
+.mast { padding-block: 2.6rem 1.1rem; }
+.mast h1 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(2.5rem, 9.4vw, 4.6rem); line-height: 0.94;
+  letter-spacing: -0.022em; margin: 0 0 0.5rem; text-transform: uppercase;
+  text-wrap: balance;
+}
+.mast h1 .of { display: block; font-size: 0.36em; letter-spacing: 0.3em; font-weight: 500; opacity: 0.66; margin-bottom: 0.5rem; }
+.dateline {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: baseline;
+  font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.07em;
+  text-transform: uppercase; border-top: 1px solid var(--ink); padding-top: 0.6rem;
+}
+.dateline .n { color: var(--lapis); }
+
+/* ---------- tape ---------- */
+.tape-band { border-block: 1px solid var(--rule); background: var(--card); margin-top: 1.4rem; }
+.tape {
+  display: flex; gap: 0; overflow-x: auto; scrollbar-width: thin;
+  padding-block: 0.85rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  max-width: 50rem; margin: 0 auto;
+}
+.tape .t {
+  flex: 0 0 auto; min-width: 0; padding: 0 1.15rem;
+  border-left: 1px solid var(--rule); font-family: var(--font-mono);
+}
+.tape .t:first-child { border-left: 0; padding-left: 0; }
+.tape .k { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; white-space: nowrap; }
+.tape .v { display: block; font-size: 1.0625rem; font-weight: 600; white-space: nowrap; margin-top: 0.16rem; }
+.tape .v.dn { color: var(--ochre); }
+.tape .v.up { color: var(--lapis); }
+
+/* ---------- lede ---------- */
+.lede-block { padding-block: 2.4rem 0.6rem; }
+p.lede {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 400;
+  font-size: clamp(1.42rem, 3.1vw, 2rem); line-height: 1.36;
+  max-width: 38ch; margin: 0 0 1.3rem; text-wrap: pretty;
+}
+.standfirst { max-width: var(--measure); }
+.sincebox {
+  border-left: 3px solid var(--ochre); background: var(--card);
+  padding: 1rem 1.1rem 0.4rem; margin: 1.8rem 0 0; max-width: var(--measure);
+}
+.sincebox h3 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; margin: 0 0 0.6rem; color: var(--ochre); font-weight: 600;
+}
+.sincebox p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.75rem; }
+
+/* ---------- sections ---------- */
+section { padding-block: 2.6rem 0.4rem; }
+.sechead { display: flex; align-items: baseline; gap: 0.75rem; border-top: 2px solid var(--ink); padding-top: 0.7rem; margin-bottom: 1.6rem; }
+.sechead .num {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 600;
+  font-size: 1.55rem; line-height: 1; color: var(--ochre);
+}
+.sechead h2 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.015em; font-size: clamp(1.3rem, 3.6vw, 1.65rem); margin: 0; line-height: 1.05;
+}
+.sechead .sub {
+  margin-left: auto; font-family: var(--font-mono); font-size: 0.75rem;
+  letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; white-space: nowrap;
+}
+
+/* ---------- items ---------- */
+article.item { padding-bottom: 2.2rem; }
+article.item + article.item { border-top: 1px solid var(--rule); padding-top: 1.9rem; }
+.kicker {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); font-weight: 600; margin-bottom: 0.45rem;
+}
+.kicker.fu { color: var(--lapis); }
+article.item h3 {
+  font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em;
+  font-size: clamp(1.56rem, 4.5vw, 2.05rem); line-height: 1.1; margin: 0 0 0.85rem;
+  text-wrap: balance; max-width: 32ch;
+}
+.srcline {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5;
+  letter-spacing: 0.02em; opacity: 0.82; max-width: var(--measure); margin: 0;
+}
+.srcline b { font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+
+/* ---------- figures ---------- */
+figure { margin: 1.7rem 0; }
+.figscroll { overflow-x: auto; scrollbar-width: thin; }
+.fig-svg { display: block; width: 100%; min-width: 30rem; max-width: 100%; height: auto; color: var(--ink); }
+.figcard { background: var(--card); border: 1px solid var(--rule); padding: 1rem 1rem 0.6rem; }
+figcaption {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.55;
+  margin-top: 0.7rem; opacity: 0.85; max-width: 60ch;
+}
+figcaption b { letter-spacing: 0.09em; text-transform: uppercase; font-weight: 600; opacity: 0.72; }
+.fig-svg .ax { font-family: var(--font-mono); font-size: 13px; opacity: 0.72; }
+.fig-svg .axt { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.66; }
+.fig-svg .lb { font-family: var(--font-mono); font-size: 13.5px; font-weight: 600; }
+.fig-svg .lbv { font-family: var(--font-mono); font-size: 15px; font-weight: 600; }
+.fig-svg .dgl { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.09em; font-weight: 600; }
+.fig-svg .dgt { font-family: var(--font-mono); font-size: 13px; }
+.fig-svg .dgs { font-family: var(--font-mono); font-size: 14.5px; font-weight: 600; }
+.fig-svg .dgb { font-family: var(--font-display); font-size: 34px; font-weight: 700; }
+.fig-svg .dgb2 { font-family: var(--font-display); font-size: 44px; font-weight: 700; }
+.fig-svg .dgeq { font-family: var(--font-display); font-size: 38px; font-weight: 700; opacity: 0.7; }
+.fig-svg .hit { cursor: crosshair; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; margin: 0.2rem 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.legend i { width: 1.1rem; height: 0; border-top-width: 3px; border-top-style: solid; display: inline-block; }
+#tip {
+  position: absolute; pointer-events: none; opacity: 0; transition: opacity 0.1s;
+  background: var(--ink); color: var(--paper); font-family: var(--font-mono);
+  font-size: 0.75rem; line-height: 1.5; padding: 0.45rem 0.6rem; border-radius: 3px;
+  z-index: 20; white-space: nowrap;
+}
+details.tbl { margin-top: 0.8rem; }
+details.tbl summary { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; opacity: 0.75; }
+details.tbl .tw { overflow-x: auto; margin-top: 0.7rem; }
+table { border-collapse: collapse; font-family: var(--font-mono); font-size: 0.75rem; }
+th, td { text-align: right; padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { border-bottom: 1px solid var(--ink); font-weight: 600; }
+
+/* ---------- explainer ---------- */
+.explainer { background: var(--card); border-block: 1px solid var(--rule); }
+.explainer .inner {
+  max-width: 62rem; margin: 0 auto; padding-block: 2.6rem 1rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.explainer h3 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.02; letter-spacing: -0.015em;
+  margin: 0 0 0.8rem;
+}
+p.standfirst-ex {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.28rem;
+  line-height: 1.44; max-width: 42ch; margin-bottom: 1.8rem;
+}
+.cols { columns: 2; column-gap: 2.6rem; column-rule: 1px solid var(--rule); }
+.cols p { max-width: none; }
+.cols h4 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); margin: 1.4rem 0 0.5rem;
+  break-after: avoid; font-weight: 600;
+}
+.cols h4:first-child { margin-top: 0; }
+.cols figure { column-span: all; break-inside: avoid; margin: 2rem 0 2.2rem; }
+blockquote.pull {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.3rem;
+  line-height: 1.42; border-left: 3px solid var(--lapis); margin: 1.5rem 0;
+  padding-left: 1rem; color: var(--ink); break-inside: avoid;
+}
+
+/* ---------- numbers ---------- */
+.nums { display: grid; gap: 1.2rem; }
+.numrow { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; gap: 0.4rem 1.6rem; align-items: start; border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+.numrow:first-child { border-top: 0; padding-top: 0; }
+.numrow .big {
+  font-family: var(--font-display); font-weight: 700; line-height: 0.98;
+  font-size: clamp(2.1rem, 7vw, 3rem); letter-spacing: -0.02em; color: var(--lapis);
+}
+.numrow .unit { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; margin-top: 0.35rem; display: block; }
+.numrow .say { font-size: 1.06rem; line-height: 1.58; }
+.numrow .say p { margin-bottom: 0.6em; max-width: 52ch; }
+.numrow .say p:last-child { margin-bottom: 0; }
+
+/* ---------- watch ---------- */
+.watch { display: grid; gap: 1.5rem; }
+.watchitem { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0 1rem; }
+.watchitem .no { font-family: var(--font-editorial); font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--ochre); line-height: 1.1; }
+.watchitem h4 { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 0 0 0.4rem; line-height: 1.16; letter-spacing: 0.005em; }
+.watchitem p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.5em; }
+
+/* ---------- colophon ---------- */
+.colophon { border-top: 2px solid var(--ink); margin-top: 2.6rem; padding-block: 1.6rem 3rem; }
+.colophon h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 0.7rem; color: var(--ochre); font-weight: 600; }
+.colophon p { font-size: 1.06rem; line-height: 1.56; }
+.colophon .fine { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.6; opacity: 0.8; max-width: 70ch; }
+.colophon .fine a { word-break: break-word; }
+
+@media (max-width: 860px) {
+  .cols { columns: 1; column-rule: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 1.1875rem; line-height: 1.62; }
+  :root { --measure: 100%; }
+  .tape .k, .legend, figcaption, .srcline, table, th, td,
+  details.tbl summary, .colophon .fine, .kicker, .sechead .sub,
+  .sincebox h3, .cols h4, .numrow .unit, .colophon h4 { font-size: 0.8125rem; }
+  .tape .v { font-size: 1.125rem; }
+  .numrow { grid-template-columns: 1fr; }
+  .watchitem { grid-template-columns: 1.8rem 1fr; }
+  .fig-svg { min-width: 26rem; }
+  .explainer .inner, .mast { padding-block-start: 1.9rem; }
+  p.standfirst-ex { font-size: 1.18rem; }
+  blockquote.pull { font-size: 1.18rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tip { transition: none; }
+}
+@media (max-width: 560px) {
+  #shfig .fig-svg, #mkfig .fig-svg { min-width: 700px; }
+  #isfig .fig-svg { min-width: 760px; }
+  .figscroll { padding-bottom: 6px; }
+  .fig-svg .ax, .fig-svg .dgt { font-size: 14px; }
+}
+</style>
+</head>
+<body>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<header class="wrap mast">
+  <h1><span class="of">The</span>Kabul Ledger</h1>
+  <div class="dateline">
+    <span>Sunday 13 December 2026</span>
+    <span class="n">The week to 13 December</span>
+    <span>Afghanistan&rsquo;s economy, weekly</span>
+  </div>
+</header>
+
+<div class="tape-band">
+  <div class="tape">
+    <div class="t"><span class="k">AFN / USD, 12 Dec</span><span class="v dn">67.10</span></div>
+    <div class="t"><span class="k">A week earlier</span><span class="v">66.50</span></div>
+    <div class="t"><span class="k">Pakistan&rsquo;s share of imports</span><span class="v dn">0.3%</span></div>
+    <div class="t"><span class="k">Power imported</span><span class="v">~80%</span></div>
+    <div class="t"><span class="k">Exports to India</span><span class="v up">$600m+</span></div>
+    <div class="t"><span class="k">Rice harvest</span><span class="v up">501,067 t</span></div>
+    <div class="t"><span class="k">Petrol, litre</span><span class="v dn">78</span></div>
+    <div class="t"><span class="k">Returns, 21 Mar&ndash;29 Nov</span><span class="v">1.47m</span></div>
+  </div>
+</div>
+
+<div class="wrap lede-block">
+  <p class="lede">A landlocked country lives on its neighbours&rsquo; goodwill. This week Pakistan withdrew a little more of it, and Turkmenistan offered a little more power.</p>
+  <div class="standfirst">
+    <p>Afghanistan touches six countries and controls none of the roads, wires or ports that its economy runs through. For fourteen months the busiest door, Pakistan, has been shut to trade. On Friday Islamabad said it would stay shut. Three days earlier its jets struck Zaranj, the border town that faces Iran on one of the two routes Afghan imports now depend on.</p>
+    <p>The rest of the week ran the same way. Turkmenistan talked about selling more electricity. India buys more Afghan goods than ever, by way of an Iranian port. The good news came from the fields, where the rice crop grew by an eighth. This edition&rsquo;s explainer follows the electricity: how a country that makes only a fifth of its own power keeps the lights on, and why the answer is a wire rather than a power station.</p>
+  </div>
+
+  <div class="sincebox">
+    <h3>Since last time</h3>
+    <p>The central bank&rsquo;s $20 million sale on 1 December held the afghani for a week, and no longer. A Kabul dealer was buying dollars at 67.10 on Saturday, against 66.50 a week earlier. We found no new auction announced. Petrol rose from 76 to 78 afghanis a litre and cooking gas from 63 to 65 a kilo; a sack of flour held at 1,650.</p>
+    <p>On the wheat, the GEOGLAM crop monitor reports that winter sowing began &ldquo;under favourable conditions&rdquo; and forecasts above-average rain. No measured December rainfall has been published yet. Nothing more has been published on the seven special economic zones or the foreign investment policy, so we are dropping both until they move.</p>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="sechead">
+    <span class="num">I</span>
+    <h2>The Week</h2>
+    <span class="sub">Four new stories</span>
+  </div>
+
+  <article class="item">
+    <p class="kicker">Trade &middot; Borders</p>
+    <h3>Pakistan keeps the border shut, and strikes the town that faces Iran</h3>
+    <p>Pakistan&rsquo;s government told its Senate on Friday that the crossings into Afghanistan &ldquo;will stay closed until security improves.&rdquo; They have been closed to trade since a night of fighting on 11&ndash;12 October 2025. No date was offered.</p>
+    <p>The week explained why. On 5 December gunmen attacked a workers&rsquo; camp at Reko Diq, a giant copper and gold mine in Pakistan&rsquo;s Balochistan province run by Canada&rsquo;s Barrick. Eight or nine people were killed, depending on the account. A Baloch separatist group claimed it. Pakistan blamed India, and said the plotters had help inside Afghanistan.</p>
+    <p>On the night of 7&ndash;8 December Pakistani aircraft struck what Islamabad called a militant complex in Nimroz province, at Zaranj. Pakistan said more than three dozen militants died. The Taliban said it lost three guards. Hours later Afghanistan&rsquo;s defence ministry claimed a strike on an intelligence site in Noshki, inside Balochistan; local officials there said two drones were brought down and nobody was hurt. None of these figures can be checked.</p>
+    <p>Zaranj matters for a plain reason. It sits on the Afghan side of the Milak crossing into Iran, one of the routes that replaced Pakistan. The World Bank&rsquo;s figures show how complete that replacement has been. Pakistan supplied a fifth of Afghanistan&rsquo;s imports in April to September last year. In the same months this year it supplied 0.3 percent. Central Asia&rsquo;s share rose to 42 percent, and Iran&rsquo;s stood at a third.</p>
+    <p>On Pakistan&rsquo;s side the trade is down to a trickle. Only 330 containers worth $19.1 million have crossed at Torkham since July, Pakistan&rsquo;s commerce ministry told senators, mostly UN supplies and goods in transit. The shutdown has an Afghan cost the averages hide: Pakistan used to supply about 72 percent of the country&rsquo;s imported medicine by weight, and imports of finished medicines fell 34 percent this year.</p>
+    <p>We found no report that traffic through Milak stopped. But the World Bank names a reopened Pakistan border as the Afghan economy&rsquo;s main upside, and further trouble on the corridors as a risk that could cut next year&rsquo;s growth to about 1.2 percent. This week moved both the wrong way.</p>
+
+    <figure>
+      <div class="figcard">
+        <div class="figscroll" id="shfig">
+<svg viewBox="0 0 760 250" role="img" aria-label="Share of Afghanistan's imports by source, April to September. Pakistan fell from 20.1 percent in 2025 to 0.3 percent in 2026. Central Asia rose from 27.2 to 42.2 percent. Iran supplied 32.7 percent in 2026." class="fig-svg">
+<g stroke="currentColor" stroke-opacity="0.13">
+<line x1="200" y1="30" x2="200" y2="210"/><line x1="306" y1="30" x2="306" y2="210"/><line x1="412" y1="30" x2="412" y2="210"/><line x1="518" y1="30" x2="518" y2="210"/><line x1="624" y1="30" x2="624" y2="210"/><line x1="730" y1="30" x2="730" y2="210"/>
+</g>
+<g class="ax" fill="currentColor" text-anchor="middle">
+<text x="200" y="234">0%</text><text x="306" y="234">10%</text><text x="412" y="234">20%</text><text x="518" y="234">30%</text><text x="624" y="234">40%</text><text x="730" y="234">50%</text>
+</g>
+<text x="18" y="75" class="lb" fill="currentColor">Pakistan</text>
+<line x1="413.1" y1="70" x2="203.2" y2="70" stroke="var(--ochre)" stroke-width="3"/>
+<circle cx="413.1" cy="70" r="7" fill="var(--card)" stroke="currentColor" stroke-opacity="0.55" stroke-width="2.5"/>
+<circle cx="203.2" cy="70" r="7.5" fill="var(--ochre)" stroke="var(--card)" stroke-width="2"/>
+<text x="428" y="64" class="ax" fill="currentColor">20.1</text>
+<text x="218" y="60" class="lbv" fill="currentColor">0.3</text>
+<rect class="hit" tabindex="0" data-tip="Pakistan &middot; 20.1% (Apr&ndash;Sep 2025) &rarr; 0.3% (Apr&ndash;Sep 2026)" x="10" y="48" width="740" height="44" fill="transparent"/>
+<text x="18" y="135" class="lb" fill="currentColor">Central Asia</text>
+<line x1="488.3" y1="130" x2="647.3" y2="130" stroke="var(--lapis)" stroke-width="3"/>
+<circle cx="488.3" cy="130" r="7" fill="var(--card)" stroke="currentColor" stroke-opacity="0.55" stroke-width="2.5"/>
+<circle cx="647.3" cy="130" r="7.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="474" y="135" class="ax" text-anchor="end" fill="currentColor">27.2</text>
+<text x="662" y="135" class="lbv" fill="currentColor">42.2</text>
+<rect class="hit" tabindex="0" data-tip="Central Asia &middot; 27.2% (Apr&ndash;Sep 2025) &rarr; 42.2% (Apr&ndash;Sep 2026)" x="10" y="108" width="740" height="44" fill="transparent"/>
+<text x="18" y="195" class="lb" fill="currentColor">Iran</text>
+<circle cx="546.6" cy="190" r="7.5" fill="var(--lapis)" stroke="var(--card)" stroke-width="2"/>
+<text x="561" y="195" class="lbv" fill="currentColor">32.7</text>
+<text x="608" y="195" class="ax" fill="currentColor">2026 only</text>
+<rect class="hit" tabindex="0" data-tip="Iran &middot; 32.7% (Apr&ndash;Sep 2026); 2025 share not given" x="10" y="168" width="740" height="44" fill="transparent"/>
+</svg>
+        </div>
+        <div class="legend"><span><i style="border-top-color:currentColor;opacity:.55"></i>Hollow dot: Apr&ndash;Sep 2025</span><span><i style="border-top-color:var(--lapis)"></i>Solid dot: Apr&ndash;Sep 2026</span></div>
+        <figcaption><b>One door closes, two open.</b> Share of Afghanistan&rsquo;s imports by source, April to September of each year. World Bank, Afghanistan Development Update, November 2026, as cited by The Thursday Times; the Bank gives no 2025 figure for Iran.</figcaption>
+      </div>
+    </figure>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://thursdaytimes.com/2026/12/11/analysis/what-it-would-take-to-reopen-the-afghan-border-to-trade/">The Thursday Times, 11 Dec</a> &middot; <a href="https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php">Long War Journal, 10 Dec</a> &middot; <a href="https://aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says">Al Jazeera, 8 Dec</a> &middot; <a href="https://pakera.pk/pakistan-afghanistan-border-closed-one-year-trade-october-2026/">Pakera</a></p>
+  </article>
+
+  <article class="item">
+    <p class="kicker">Energy</p>
+    <h3>Turkmenistan offers more electricity, if the wires can carry it</h3>
+    <p>Afghanistan&rsquo;s state power company spent Thursday on a video call with Turkmenistan&rsquo;s. Abdul Haq Hamkar, who runs Da Afghanistan Breshna Sherkat (DABS), asked Turkmenenergo for more power and a faster build of a new high-voltage line. Nobody signed anything, and no volumes were published.</p>
+    <p>The ask is easy to understand. Afghanistan imports about four-fifths of its electricity, and Turkmenistan supplies roughly a fifth of those imports, mostly to the north and west. Peak demand reached 1,500 megawatts in the last fiscal year. Even so, only about a third of Afghans are connected to the grid at all.</p>
+    <p>The line in question runs 711 kilometres from Kerki, in Turkmenistan, to Kabul. A Turkmen official said in October it could carry up to 800 megawatts, about half the country&rsquo;s peak. Its final section, into the Arghandi substation outside the capital, is scheduled for June 2027. A smaller job, finishing the Nur-ul-Jihad substation in Herat, would let the west take more Turkmen power sooner.</p>
+    <p>The same week, a Kabul committee recommended a joint economic commission with Turkmenistan. It now awaits a decision higher up. Kabul residents know what is at stake. In February a single damaged line between Naibabad and Pul-e-Khumri, carrying Uzbek power, cut electricity to the capital and twelve provinces in a snowstorm. The explainer below sets out why one broken wire can do that.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://www.trend.az/casia/turkmenistan/4256094.html">Trend, 10 Dec</a> &middot; <a href="https://timesca.com/turkmenistan-looks-to-expand-electricity-exports-to-afghanistan/">Times of Central Asia, 11 Dec</a> &middot; <a href="https://timesca.com/afghanistan-moves-toward-joint-economic-panel-with-turkmenistan/">Times of Central Asia, 8 Dec</a> &middot; <a href="https://dawatmedia24.com/afghanistan-news/uzbekistan-power-cut-plunges-kabul-and-12-afghan-provinces-into-darkness/">DawatMedia24, Feb 2026</a></p>
+  </article>
+
+  <article class="item">
+    <p class="kicker">Trade</p>
+    <h3>India is buying more Afghan goods, by way of an Iranian port</h3>
+    <p>Afghanistan sells more than $600 million of goods a year to India, its commerce minister said this week. In 2021 the figure was about $350 million. Imports from India have tripled over the same years, from about $100 million to $300 million.</p>
+    <p>Nooruddin Azizi was not boasting. He told News18 the growth was &ldquo;not what we want,&rdquo; and told WION that India had issued few visas to Afghan traders in two years, against its promises. A UN monitoring team now ranks India as the largest buyer of Afghan exports, ahead of Uzbekistan and Iran. Afghanistan&rsquo;s exports are mostly fruit, nuts and medicinal plants.</p>
+    <p>The awkward part is the route. With Pakistan shut, goods go by air or through Chabahar, a port on Iran&rsquo;s Gulf of Oman coast. Azizi wants Chabahar kept open &ldquo;forever,&rdquo; a pointed request given the conflict in Iran and its standoff with Washington.</p>
+    <p>Iran, meanwhile, opened trade offices in Kabul on Wednesday. Its trade envoy, Mehdi Jalali, said the two countries share a $9 billion economy: $5 billion of goods and $4 billion of engineering, technical and labour services. Hold that figure loosely. A report quoting Afghanistan&rsquo;s own agriculture minister puts bilateral trade at $2.7 billion. Neither government publishes how it counts.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://pajhwok.com/2026/12/09/afghanistans-exports-to-india-exceed-600m-azizi/">Pajhwok, 9 Dec</a> &middot; <a href="https://www.ariananews.af/azizi-calls-for-chabahar-port-to-remain-open-permanently-for-afghanistan-india-trade/">Ariana News, 8 Dec</a> &middot; <a href="https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php">UN Monitoring Team via Long War Journal, 7 Dec</a> &middot; <a href="https://www.presstv.co.uk/Detail/2026/12/09/782756/iran-afghanistan-shared-economy-hits-9-billion-official">Press TV, 9 Dec</a></p>
+  </article>
+
+  <article class="item">
+    <p class="kicker">Water &middot; Harvest</p>
+    <h3>A bigger rice crop, and ten million dollars for the canals that grow it</h3>
+    <p>Afghan farmers grew 501,067 tonnes of rice this year, the agriculture ministry said on Saturday. That is 12 percent more than last year&rsquo;s 447,000 tonnes. The crop came from 142,462 hectares in 18 provinces, led by Kunduz and Takhar in the irrigated north-east.</p>
+    <p>The ministry credits more land, better seed and enough water. Rice is a thirsty crop that needs irrigation, so the last of those matters most. This is a ministry figure; no independent estimate has been published.</p>
+    <p>Two days earlier, in Abu Dhabi, the UAE&rsquo;s aid agency and the Aga Khan Foundation signed a $10 million agreement to repair irrigation channels and protect villages from floods and drought. It aims to reach 150,000 people, mostly rural. It did not say where.</p>
+    <p>Ten million dollars sounds modest, and it is. But the World Bank counted only $26 million of aid for water and sanitation across all of Afghanistan in 2024, down from $129 million in 2011. Measured against that, one Gulf agreement is a large share of the year&rsquo;s money. It is also tiny next to the problem: the Bank estimates the country loses about 4.9 billion cubic metres of stored water every year, <a href="https://markfaizi.dev/kabulledger/2026-11-22">as we reported in November</a>.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://pajhwok.com/2026/12/12/paddy-production-increases-by-12pc-in-afghanistan/">Pajhwok, 12 Dec</a> &middot; <a href="https://emaratalyoum.com/local-section/other/EC7VCBSHZ5MTTF6254HCPGZLZI">WAM via Emarat Al Youm, 10 Dec</a> &middot; <a href="https://thedocs.worldbank.org/en/doc/f2bc573d321cea645142da37660c6d78-0280012026/original/Fall-ADU-November-2026-Full-Final.pdf">World Bank, Nov 2026</a></p>
+  </article>
+</section>
+
+<div class="explainer">
+  <div class="inner">
+    <div class="sechead">
+      <span class="num">II</span>
+      <h2>How It Works</h2>
+      <span class="sub">The explainer</span>
+    </div>
+    <h3>Electricity on Loan from the Neighbours</h3>
+    <p class="standfirst-ex">Four-fifths of Afghanistan&rsquo;s power is made in other countries. It arrives on a handful of wires, into grids that cannot share it, from sellers who have winters of their own.</p>
+
+    <div class="cols">
+      <h4>Buying power like flour</h4>
+      <p>Afghanistan makes about 250 megawatts of electricity itself, from its own dams and plants. It imports roughly 800 megawatts more from Uzbekistan, Tajikistan, Turkmenistan and Iran.</p>
+      <p>An electricity import works like any other import, with one difference. Flour can be stored, rerouted and bought from someone else next month. Electricity cannot be stored at grid scale. It must be made at the moment it is used, and it can travel only along a wire that already exists.</p>
+      <p>So each supplier is tied to the buyer by a few physical lines. DABS signs a contract with each neighbour for a volume and a price, and pays for what flows. The 2021 prices, the latest full set we could find, ran from 3.7 US cents a kilowatt-hour for Turkmen power to 5.9 cents for Iranian. The bill comes to roughly $250&ndash;280 million a year, about $5 for every Afghan.</p>
+
+      <figure>
+        <div class="figcard">
+          <div class="figscroll" id="isfig">
+<svg viewBox="0 0 820 450" role="img" aria-label="Schematic of Afghanistan's grid as four separate systems. The north-east system, which serves Kabul, is fed from Uzbekistan and Tajikistan through a single 220 kilovolt link at Naibabad to Pul-e-Khumri. The Herat zone is fed from Iran and Turkmenistan. A north-western system takes Turkmen power. The south-east system has no import link. The systems are not joined to each other." class="fig-svg">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker><marker id="aro" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="14" markerHeight="14" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="var(--ochre)"/></marker></defs>
+<g fill="none" stroke="currentColor" stroke-width="1.5">
+<rect x="60" y="16" width="200" height="44" rx="3" stroke-dasharray="4 3"/>
+<rect x="320" y="16" width="200" height="44" rx="3" stroke-dasharray="4 3"/>
+<rect x="580" y="16" width="200" height="44" rx="3" stroke-dasharray="4 3"/>
+<rect x="10" y="230" width="110" height="44" rx="3" stroke-dasharray="4 3"/>
+</g>
+<g class="dgl" fill="currentColor" text-anchor="middle">
+<text x="160" y="43">TURKMENISTAN</text><text x="420" y="43">UZBEKISTAN</text><text x="680" y="43">TAJIKISTAN</text><text x="65" y="257">IRAN</text>
+</g>
+<rect x="160" y="110" width="200" height="76" rx="4" fill="var(--lapis)" fill-opacity="0.10" stroke="var(--lapis)" stroke-width="1.5"/>
+<text x="260" y="140" class="dgs" text-anchor="middle" fill="currentColor">North-west</text>
+<text x="260" y="163" class="dgt" text-anchor="middle" fill="currentColor">Turkmen-fed</text>
+<rect x="160" y="216" width="200" height="90" rx="4" fill="var(--lapis)" fill-opacity="0.10" stroke="var(--lapis)" stroke-width="1.5"/>
+<text x="260" y="248" class="dgs" text-anchor="middle" fill="currentColor">Herat zone</text>
+<text x="260" y="271" class="dgt" text-anchor="middle" fill="currentColor">Iran + Turkmenistan</text>
+<rect x="420" y="150" width="380" height="156" rx="4" fill="var(--lapis)" fill-opacity="0.16" stroke="var(--lapis)" stroke-width="2"/>
+<text x="610" y="190" class="dgs" text-anchor="middle" fill="currentColor">North-east system</text>
+<text x="610" y="214" class="dgt" text-anchor="middle" fill="currentColor">Kabul, the north and east</text>
+<text x="610" y="236" class="dgt" text-anchor="middle" fill="currentColor">the capital&rsquo;s region</text>
+<circle cx="610" cy="272" r="7" fill="currentColor"/><text x="624" y="277" class="dgt" fill="currentColor">Kabul</text>
+<rect x="420" y="352" width="380" height="76" rx="4" fill="currentColor" fill-opacity="0.05" stroke="currentColor" stroke-opacity="0.5" stroke-width="1.5"/>
+<text x="610" y="384" class="dgs" text-anchor="middle" fill="currentColor">South-east</text>
+<text x="610" y="407" class="dgt" text-anchor="middle" fill="currentColor">Kandahar: local plants, no import link</text>
+<g stroke="currentColor" stroke-width="2" marker-end="url(#ar)">
+<line x1="160" y1="60" x2="220" y2="108"/>
+<path d="M255 60 L385 100 L385 252 L364 252" fill="none"/>
+<line x1="120" y1="252" x2="158" y2="258"/>
+<line x1="680" y1="60" x2="680" y2="148"/>
+</g>
+<path d="M420 60 L420 96 L520 96 L520 148" fill="none" stroke="var(--ochre)" stroke-width="4" marker-end="url(#aro)"/>
+<text x="532" y="92" class="dgt" fill="var(--ochre)">one 220 kV link</text>
+<text x="532" y="112" class="dgt" fill="var(--ochre)">Naibabad&ndash;Pul-e-Khumri</text>
+<g class="dgl" fill="currentColor" fill-opacity="0.75" text-anchor="middle">
+<text x="403" y="300">&times;</text><text x="260" y="203">&times;</text><text x="610" y="334">&times;</text>
+</g>
+<text x="160" y="345" class="dgt" fill="currentColor" fill-opacity="0.8">&times; = not joined: power</text>
+<text x="160" y="366" class="dgt" fill="currentColor" fill-opacity="0.8">cannot cross between systems</text>
+</svg>
+          </div>
+          <figcaption><b>Four grids, not one.</b> Schematic, not to scale. Afghanistan&rsquo;s network is several separate systems, each fed by different neighbours; a surplus in Herat cannot reach Kabul. Kabul&rsquo;s system hangs largely on Uzbek and Tajik supply. Based on the network as described by Renewable Watch (2022), DABS statements and the Times of Central Asia.</figcaption>
+        </div>
+      </figure>
+
+      <h4>Four islands, not one grid</h4>
+      <p>Here is the part most outsiders miss. Afghanistan does not have a national grid. It has several separate ones. The north-east system, which serves Kabul, draws on Uzbekistan and Tajikistan. The Herat zone in the west runs on Iranian and Turkmen power. A north-western system takes Turkmen supply. The south, around Kandahar, has local plants and no import line.</p>
+      <p>These systems are not joined. Each was built to plug into a different neighbour, so power cannot flow from one to another. When the Uzbek line through Naibabad and Pul-e-Khumri failed in a February snowstorm, Kabul and twelve provinces lost most of their supply. Spare Turkmen power in Herat could not help. There was no wire.</p>
+      <blockquote class="pull">A country that imports its electricity also imports its supplier&rsquo;s weather, its supplier&rsquo;s politics and its supplier&rsquo;s winter.</blockquote>
+
+      <h4>The seller&rsquo;s winter</h4>
+      <p>Afghan demand peaks in winter, when days are short and families heat and light their homes. That is exactly when the neighbours need their own power most. In the winter of 2022&ndash;23 Uzbekistan halted exports to meet demand at home, leaving large parts of Afghanistan dark. Tajikistan&rsquo;s power comes from hydro dams, and its reservoirs run low in winter.</p>
+      <p>A buyer with one supplier on each wire has no one else to call. So every winter brings the same round of calls, like Thursday&rsquo;s, asking each neighbour for a little more.</p>
+
+      <figure>
+        <div class="figcard">
+          <div class="figscroll" id="mkfig">
+<svg viewBox="0 0 800 360" role="img" aria-label="Afghanistan's electricity imports in 2021. Block width shows each supplier's share of kilowatt-hours and height shows its price. Uzbekistan 40.5 percent at 5.0 cents, Tajikistan 24 percent at 4.4 cents, Turkmenistan 20.5 percent at 3.7 cents, Iran 15 percent at 5.9 cents. Iran supplied 15 percent of the power but about 19 percent of the cost." class="fig-svg">
+<g stroke="currentColor" stroke-opacity="0.13">
+<line x1="60" y1="40" x2="760" y2="40"/><line x1="60" y1="120" x2="760" y2="120"/><line x1="60" y1="200" x2="760" y2="200"/>
+</g>
+<g class="ax" fill="currentColor" text-anchor="end">
+<text x="50" y="285">0&cent;</text><text x="50" y="205">2&cent;</text><text x="50" y="125">4&cent;</text><text x="50" y="45">6&cent;</text>
+</g>
+<rect x="60" y="80" width="281.5" height="200" rx="2" fill="var(--lapis)"/>
+<rect x="343.5" y="104" width="166" height="176" rx="2" fill="var(--lapis)" fill-opacity="0.78"/>
+<rect x="511.5" y="132" width="141.5" height="148" rx="2" fill="var(--lapis)" fill-opacity="0.6"/>
+<rect x="655" y="44" width="105" height="236" rx="2" fill="var(--ochre)"/>
+<g fill="var(--paper)">
+<text x="74" y="108" class="lb">Uzbekistan</text><text x="74" y="132" class="lbv">5.0&cent;</text><text x="74" y="266" class="ax" style="opacity:1">41% of kWh &middot; 43% of bill</text>
+<text x="356" y="132" class="lb">Tajikistan</text><text x="356" y="156" class="lbv">4.4&cent;</text><text x="356" y="266" class="ax" style="opacity:1">24% &middot; 22% of bill</text>
+<text x="523" y="160" class="lb">Turkmen.</text><text x="523" y="184" class="lbv">3.7&cent;</text><text x="523" y="266" class="ax" style="opacity:1">21% &middot; 16%</text>
+<text x="666" y="72" class="lb">Iran</text><text x="666" y="96" class="lbv">5.9&cent;</text><text x="666" y="266" class="ax" style="opacity:1">15% &middot; 19%</text>
+</g>
+<line x1="60" y1="91" x2="760" y2="91" stroke="currentColor" stroke-dasharray="5 4" stroke-width="1.5" stroke-opacity="0.7"/>
+<text x="60" y="30" class="ax" fill="currentColor">Dashed line: average paid, about 4.7&cent; a kWh</text>
+<line x1="60" y1="280" x2="760" y2="280" stroke="currentColor" stroke-width="1.5"/>
+<g class="ax" fill="currentColor" text-anchor="middle"><text x="60" y="302">0%</text><text x="235" y="302">25%</text><text x="410" y="302">50%</text><text x="585" y="302">75%</text><text x="760" y="302">100%</text></g>
+<text x="410" y="336" class="axt" text-anchor="middle" fill="currentColor">Share of imported kilowatt-hours &rarr;</text>
+<rect class="hit" tabindex="0" data-tip="Uzbekistan &middot; 40.5% of kWh &middot; 5.0&cent;/kWh &middot; ~43% of the bill" x="60" y="80" width="281.5" height="200" fill="transparent"/>
+<rect class="hit" tabindex="0" data-tip="Tajikistan &middot; 24.0% of kWh &middot; 4.4&cent;/kWh &middot; ~22% of the bill" x="343.5" y="104" width="166" height="176" fill="transparent"/>
+<rect class="hit" tabindex="0" data-tip="Turkmenistan &middot; 20.5% of kWh &middot; 3.7&cent;/kWh &middot; ~16% of the bill" x="511.5" y="132" width="141.5" height="148" fill="transparent"/>
+<rect class="hit" tabindex="0" data-tip="Iran &middot; 15.0% of kWh &middot; 5.9&cent;/kWh &middot; ~19% of the bill" x="655" y="44" width="105" height="236" fill="transparent"/>
+</svg>
+          </div>
+          <figcaption><b>Who sells the power, and at what price.</b> Width is each neighbour&rsquo;s share of imported kilowatt-hours in 2021; height is the average wholesale price. Each block&rsquo;s area is its share of the bill (our arithmetic). Iran is the dearest seller: 15 percent of the power, about 19 percent of the cost. OSCE, 2024, using 2021 data, the latest full set.</figcaption>
+        </div>
+      </figure>
+
+      <h4>A bill in dollars, paid in afghanis</h4>
+      <p>DABS collects its money from households and businesses in afghanis. Its suppliers price their power in dollars. To pay them, the utility must turn afghanis into dollars in the same thin Kabul market where the central bank holds its auctions. The afghani&rsquo;s recent slide made every imported kilowatt-hour a little dearer.</p>
+      <p>When the money runs short, the debt piles up at the border. Within a month of the Taliban takeover in 2021, DABS owed its neighbours about $90 million, rising to $100 million by May 2022. Debts built up again later: in May 2024 Kabul paid Uzbekistan $86.9 million to clear two years of arrears. A supplier owed money can do what no shopkeeper can. It can switch off a province.</p>
+
+      <h4>Why the fix is a wire</h4>
+      <p>The cure, on paper, is more power stations at home. The Azizi Group signed contracts for 845 megawatts of new generation in February; none is running yet. The faster fixes are wires. A 500-kilovolt line from Surkhan, in Uzbekistan, to Pul-e-Khumri is due by April 2027. The Kerki&ndash;Kabul line is due by June 2027. A 500 kV line carries several times what the present 220 kV link can, and it gives Kabul a second road in.</p>
+      <p>That is the real logic of Thursday&rsquo;s call. A new line does not make Afghanistan less dependent on its neighbours. It makes it dependent on more of them at once, which is the closest thing to security a landlocked importer can buy.</p>
+    </div>
+  </div>
+</div>
+
+<section class="wrap">
+  <div class="sechead">
+    <span class="num">III</span>
+    <h2>By the Numbers</h2>
+    <span class="sub">What each one means</span>
+  </div>
+  <div class="nums">
+    <div class="numrow">
+      <div><span class="big">0.3%</span><span class="unit">Pakistan&rsquo;s share of Afghan imports, Apr&ndash;Sep 2026</span></div>
+      <div class="say"><p>A year earlier it was 20.1 percent. A neighbour that once supplied a fifth of everything Afghans bought now supplies almost nothing. Medicine shows the cost most clearly: Pakistan used to provide about 72 percent of imported medicine by weight.</p></div>
+    </div>
+    <div class="numrow">
+      <div><span class="big">48%</span><span class="unit">Of 1.47 million returns this Afghan year that were deportations</span></div>
+      <div class="say"><p>UNHCR counts 1,468,000 Afghans returning from Iran and Pakistan between 21 March and 29 November, split almost evenly between the two. About 701,400 were deported. The rest left under pressure without an order. These are border tallies of movements, not unique people.</p></div>
+    </div>
+    <div class="numrow">
+      <div><span class="big">3.5 t</span><span class="unit">Rice per hectare this year</span></div>
+      <div class="say"><p>Our arithmetic from the ministry&rsquo;s figures: 501,067 tonnes from 142,462 hectares. The figure is unhusked rice, so the milled grain that reaches a shop weighs roughly a third less. Afghanistan still imports rice; the sack in Kabul&rsquo;s weekly price survey is Indian.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="sechead">
+    <span class="num">IV</span>
+    <h2>What to Watch</h2>
+    <span class="sub">Coming weeks</span>
+  </div>
+  <div class="watch">
+    <div class="watchitem">
+      <span class="no">1</span>
+      <div>
+        <h4>Whether the Iran road keeps moving</h4>
+        <p>After the Zaranj strike, watch traffic at Milak and Islam Qala, Afghanistan&rsquo;s two main doors to Iran. A third of imports now come that way. Any slowdown would show first in Kabul&rsquo;s fuel and cooking-oil prices.</p>
+      </div>
+    </div>
+    <div class="watchitem">
+      <span class="no">2</span>
+      <div>
+        <h4>The first real cold snap</h4>
+        <p>Winter is when the neighbours cut exports and storms bring down lines. A blackout in Kabul this month would test whether any new link has been finished since February.</p>
+      </div>
+    </div>
+    <div class="watchitem">
+      <span class="no">3</span>
+      <div>
+        <h4>Whether the afghani needs another sale</h4>
+        <p>At 67.10 the dollar is back near where it stood before the 1 December auction. A second sale before the new year would mean the November slide was more than winter demand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap colophon">
+  <h4>On the numbers in this edition</h4>
+  <p>Afghanistan has not held a census since 1979. Nearly every national figure here is an estimate built from thin material: irregular household surveys, phone polls, market visits in a sample of provinces, satellite imagery and customs paperwork. Harvest figures are the agriculture ministry&rsquo;s own, with no independent check. Power prices are from 2021, the latest full set. Casualty claims from the border fighting cannot be verified by anyone. Where two credible sources disagree, as they do on Iranian trade this week, we give both and say so. We never present an estimate as a measurement.</p>
+  <p class="fine">The Kabul Ledger is written weekly for readers outside Afghanistan. Half of it is news and half of it teaches, on the view that someone who follows it for six months should understand how the country&rsquo;s economy works rather than merely being up to date. Figures as published on 13 December 2026. Exchange rates and Kabul prices: Pajhwok&rsquo;s weekly survey, 12 December. Import shares: World Bank, November 2026. Returns: UNHCR via DID Press, 13 December, for the Afghan year from 21 March. Power import prices and shares: OSCE (2024). This edition is archived at markfaizi.dev/kabulledger/2026-12-13.</p>
+</footer>
+
+<script>
+(function () {
+  var tip = document.getElementById('tip');
+  if (!tip) return;
+  function show(el) {
+    tip.textContent = el.getAttribute('data-tip');
+    tip.style.opacity = '1';
+    var r = el.getBoundingClientRect();
+    var t = tip.getBoundingClientRect();
+    var x = r.left + r.width / 2 + window.scrollX - t.width / 2;
+    x = Math.max(8, Math.min(x, window.innerWidth - t.width - 8));
+    tip.style.left = x + 'px';
+    tip.style.top = (r.top + window.scrollY - t.height - 6) + 'px';
+  }
+  function hide() { tip.style.opacity = '0'; }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tip]'), function (h) {
+    h.addEventListener('mouseenter', function () { show(h); });
+    h.addEventListener('focus', function () { show(h); });
+    h.addEventListener('mouseleave', hide);
+    h.addEventListener('blur', hide);
+  });
+})();
+</script>
+
+<script type="application/json" id="edition-memory">{"date": "2026-12-13", "title": "Kabul Ledger — 13 December", "lede": "A landlocked country lives on its neighbours’ goodwill. This week Pakistan withdrew a little more of it, and Turkmenistan offered a little more power.", "lead_theme": "trade-transit", "sections": ["The Week", "How It Works", "By the Numbers", "What to Watch"], "items": [{"slug": "pakistan-border-strikes", "theme": "trade-transit", "kind": "new", "headline": "Pakistan keeps the border shut, and strikes the town that faces Iran", "gist": "Pakistan govt told Senate 11 Dec crossings 'will stay closed until security improves' (closed to trade since 11-12 Oct 2025). 5 Dec BLF attack on Reko Diq (Barrick) workers' camp, 8 killed (Thursday Times says 9). Night 7-8 Dec Pakistani strikes in Nimroz/Zaranj: Pakistan claims 3 dozen+ militants incl. Sudais Baloch; Taliban say 3 guards killed, 4 wounded. Afghan MoD claimed strike on ISI site in Noshki; local officials: 2 drones downed, no casualties. World Bank: Pakistan share of Afghan imports 20.1% (Apr-Sep 2025) -> 0.3% (Apr-Sep 2026); Central Asia 27.2 -> 42.2; Iran 32.7 (2026). Torkham 330 containers worth $19.1m since 1 July 2026 (Pak commerce ministry); Pak exports to Afg Oct-Oct down $1.3035bn; Pakistan ~72% of imported medicine by weight, finished medicine imports -34%. No report found of Milak traffic stopping."}, {"slug": "power-imports", "theme": "resources-energy", "kind": "new", "headline": "Turkmenistan offers more electricity, if the wires can carry it", "gist": "10 Dec DABS CEO Abdul Haq Hamkar video call with Turkmenenergo: more purchases, speed up 500 kV project, Nur-ul-Jihad substation Herat; no contract, no volumes. Turkmenistan ~1/5 of Afghan power imports (ADB Apr 2025); ~80% of power imported; peak demand 1,500 MW FY2024; ~1/3 of population connected. Kerki-Kabul 711 km up to 800 MW, Sheberghan-Dasht-e Alwan section within months, Arghandi final section June 2027. 7 Dec technical committee recommended joint economic commission with Turkmenistan, awaiting Economic Commission. Feb 2026 Naibabad-Pul-e-Khumri 220 kV fault blacked out Kabul + 12 provinces."}, {"slug": "india-trade", "theme": "trade-transit", "kind": "new", "headline": "India is buying more Afghan goods, by way of an Iranian port", "gist": "Azizi (News18 via Pajhwok 9 Dec; WION via Ariana 8 Dec): exports to India ~$350m (2021) -> $600m+; imports ~$100m -> $300m; ~$900m total; growth 'not what we want'; few Indian visas. UN Monitoring Team: India largest export destination, then Uzbekistan, Iran. Route by air and Chabahar; Azizi wants Chabahar open 'forever'. Iran opened trade offices in Kabul 9 Dec; envoy Mehdi Jalali: $9bn 'shared economy' = $5bn goods + $4bn technical/engineering/labour services; Afghan agriculture minister figure $2.7bn trade conflicts. Also 9 Dec: Afghan-Kyrgyz firms signed 7 deals worth $12.5m (84 companies, ACCI) - not used."}, {"slug": "irrigation-rice", "theme": "water-climate", "kind": "new", "headline": "A bigger rice crop, and ten million dollars for the canals that grow it", "gist": "MAIL 12 Dec: paddy 501,067 t vs 447,000 t (+12%), 142,462 ha, 18 provinces, Kunduz and Takhar lead (~3.5 t/ha, our arithmetic); ministry figure only. 10 Dec UAE Aid Agency + Aga Khan Foundation $10m water-security/irrigation deal at UN 2026 Water Conference Abu Dhabi, 150,000+ people, location unstated. Context WB: WASH aid $26m 2024 v $129m 2011; 4.9bn m3/yr stored water lost."}], "visuals": ["import shares by source Apr-Sep 2025 v 2026 as dumbbell rows: Pakistan 20.1 to 0.3 in ochre, Central Asia 27.2 to 42.2 in lapis, Iran 2026-only dot", "Afghanistan's grid as four unjoined island systems, schematic: neighbours in dashed boxes feeding Herat zone, north-west, north-east (Kabul) via a single ochre 220 kV Naibabad-Pul-e-Khumri link, and a south-east with no import link", "2021 power imports as a variable-width block chart (Marimekko): width = share of kWh, height = cents per kWh, area = share of the bill, Iran in ochre"], "watch": [{"text": "Traffic at Milak and Islam Qala after the Zaranj strike; any slowdown would show first in Kabul fuel and cooking-oil prices", "due": "2026-12-27"}, {"text": "The first real cold snap: winter export cuts and storm damage to lines, and whether any new link has been finished since February", "due": "2027-01-10"}, {"text": "Whether the afghani needs another central bank sale: at 67.10 on 12 Dec it is back near pre-auction levels", "due": "2026-12-27"}], "threads_open": [{"slug": "pakistan-border-strikes", "question": "Does Pakistan-Afghanistan fighting escalate after the Reko Diq attack and Nimroz/Noshki strikes, does traffic through Milak/Zaranj or Islam Qala slow, and is any condition for reopening Torkham and Chaman ever named beyond 'until security improves'?", "next_check": "2026-12-27"}, {"slug": "power-imports", "question": "Is a new Turkmen supply contract or volume announced, does the joint economic commission get approved, are Kerki-Kabul (June 2027) and Surkhan-Pul-e-Khumri (1 April 2027) on schedule, and do winter blackouts or Uzbek/Tajik export cuts hit Kabul? Look for a current per-kWh price and DABS arrears.", "next_check": "2027-01-10"}, {"slug": "india-trade", "question": "Does India ease visas for Afghan traders, does Chabahar stay usable given the Iran conflict, and can the $600m export figure be matched to Indian customs data? Can Iran's $5bn v $2.7bn trade figures be reconciled?", "next_check": "2027-01-24"}, {"slug": "afghani-slide", "question": "Dealer rate 67.10 on 12 Dec v 66.50 on 5 Dec, no new auction found. Does DAB auction again before the new year, larger than $20m, and is the slide ever explained?", "next_check": "2026-12-20"}, {"slug": "winter-harvest-weather", "question": "GEOGLAM (3 Dec) says sowing started under favourable conditions; FEWS NET forecast above-average rain to 10 Dec and a wet El Nino winter. Does measured December rainfall confirm it and does sowing finish by end-December?", "next_check": "2027-01-10"}], "threads_closed": ["special-economic-zones", "winter-fuel-demand", "russia-trade-mission"], "explainer": {"area": "trade-and-resources", "topic": "Electricity on loan from the neighbours: Afghanistan makes ~250 MW and imports ~800 MW (~80%) from Uzbekistan, Tajikistan, Turkmenistan and Iran; power cannot be stored so each supplier is tied by a few physical lines and a volume-and-price contract; 2021 prices 3.7c Turkmen, 4.4c Tajik, 5.0c Uzbek, 5.9c Iran (shares 20.5/24/40.5/15%, Iran ~19% of the bill), bill $250-280m a year (~$5 per Afghan); the grid is four unjoined islands (north-east incl. Kabul fed from Uzbekistan/Tajikistan via one 220 kV Naibabad-Pul-e-Khumri link, Herat zone from Iran/Turkmenistan, Turkmen-fed north-west, south-east with no import link), so the Feb 2026 line fault blacked out Kabul + 12 provinces while Herat power could not help; the seller's winter (Uzbekistan halted exports winter 2022-23, Tajik reservoirs low); a dollar bill paid from afghani collections, arrears ~$90m within a month of Aug 2021, $100m by May 2022, $86.9m paid to Uzbekistan May 2024; why the fix is a wire (Surkhan-Pul-e-Khumri 500 kV due April 2027, Kerki-Kabul June 2027; Azizi 845 MW unbuilt) — more neighbours at once, not independence"}, "publication": "kabulledger"}</script>
+</body>
+</html>

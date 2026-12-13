@@ -1294,15 +1294,113 @@
     "topic": "Sale day at the central bank: how Da Afghanistan Bank defends the afghani without interest-rate tools or its frozen reserves (Swiss trust ~$4.2bn) — weekly-ish dollar auctions ($16m July, $20m 1 Dec) where bidders must deposit afghanis in cash beforehand, so each sale both adds dollars and pulls notes into the vault in an economy where 396bn of 591bn AFN broad money is cash (about two-thirds v about a tenth in rich economies); why a sum equal to ~0.3% of currency in circulation moves a thin cash market around Sarai Shahzada (signal and expectations); and the limit — auction dollars must be physically available in Kabul and so depend on shrinking aid (~$2bn 2023 to ~$570m 2026) and remittances (15.7% to 14.1% of GDP), while 7.8% inflation cut the real exchange rate ~11% Mar-Aug: an auction smooths a fortnight but cannot replace an inflow"
    },
    "url": "https://markfaizi.dev/kabulledger/2026-12-06"
+  },
+  {
+   "date": "2026-12-13",
+   "title": "Kabul Ledger — 13 December",
+   "lede": "A landlocked country lives on its neighbours’ goodwill. This week Pakistan withdrew a little more of it, and Turkmenistan offered a little more power.",
+   "lead_theme": "trade-transit",
+   "sections": [
+    "The Week",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "pakistan-border-strikes",
+     "theme": "trade-transit",
+     "kind": "new",
+     "headline": "Pakistan keeps the border shut, and strikes the town that faces Iran",
+     "gist": "Pakistan govt told Senate 11 Dec crossings 'will stay closed until security improves' (closed to trade since 11-12 Oct 2025). 5 Dec BLF attack on Reko Diq (Barrick) workers' camp, 8 killed (Thursday Times says 9). Night 7-8 Dec Pakistani strikes in Nimroz/Zaranj: Pakistan claims 3 dozen+ militants incl. Sudais Baloch; Taliban say 3 guards killed, 4 wounded. Afghan MoD claimed strike on ISI site in Noshki; local officials: 2 drones downed, no casualties. World Bank: Pakistan share of Afghan imports 20.1% (Apr-Sep 2025) -> 0.3% (Apr-Sep 2026); Central Asia 27.2 -> 42.2; Iran 32.7 (2026). Torkham 330 containers worth $19.1m since 1 July 2026 (Pak commerce ministry); Pak exports to Afg Oct-Oct down $1.3035bn; Pakistan ~72% of imported medicine by weight, finished medicine imports -34%. No report found of Milak traffic stopping."
+    },
+    {
+     "slug": "power-imports",
+     "theme": "resources-energy",
+     "kind": "new",
+     "headline": "Turkmenistan offers more electricity, if the wires can carry it",
+     "gist": "10 Dec DABS CEO Abdul Haq Hamkar video call with Turkmenenergo: more purchases, speed up 500 kV project, Nur-ul-Jihad substation Herat; no contract, no volumes. Turkmenistan ~1/5 of Afghan power imports (ADB Apr 2025); ~80% of power imported; peak demand 1,500 MW FY2024; ~1/3 of population connected. Kerki-Kabul 711 km up to 800 MW, Sheberghan-Dasht-e Alwan section within months, Arghandi final section June 2027. 7 Dec technical committee recommended joint economic commission with Turkmenistan, awaiting Economic Commission. Feb 2026 Naibabad-Pul-e-Khumri 220 kV fault blacked out Kabul + 12 provinces."
+    },
+    {
+     "slug": "india-trade",
+     "theme": "trade-transit",
+     "kind": "new",
+     "headline": "India is buying more Afghan goods, by way of an Iranian port",
+     "gist": "Azizi (News18 via Pajhwok 9 Dec; WION via Ariana 8 Dec): exports to India ~$350m (2021) -> $600m+; imports ~$100m -> $300m; ~$900m total; growth 'not what we want'; few Indian visas. UN Monitoring Team: India largest export destination, then Uzbekistan, Iran. Route by air and Chabahar; Azizi wants Chabahar open 'forever'. Iran opened trade offices in Kabul 9 Dec; envoy Mehdi Jalali: $9bn 'shared economy' = $5bn goods + $4bn technical/engineering/labour services; Afghan agriculture minister figure $2.7bn trade conflicts. Also 9 Dec: Afghan-Kyrgyz firms signed 7 deals worth $12.5m (84 companies, ACCI) - not used."
+    },
+    {
+     "slug": "irrigation-rice",
+     "theme": "water-climate",
+     "kind": "new",
+     "headline": "A bigger rice crop, and ten million dollars for the canals that grow it",
+     "gist": "MAIL 12 Dec: paddy 501,067 t vs 447,000 t (+12%), 142,462 ha, 18 provinces, Kunduz and Takhar lead (~3.5 t/ha, our arithmetic); ministry figure only. 10 Dec UAE Aid Agency + Aga Khan Foundation $10m water-security/irrigation deal at UN 2026 Water Conference Abu Dhabi, 150,000+ people, location unstated. Context WB: WASH aid $26m 2024 v $129m 2011; 4.9bn m3/yr stored water lost."
+    }
+   ],
+   "visuals": [
+    "import shares by source Apr-Sep 2025 v 2026 as dumbbell rows: Pakistan 20.1 to 0.3 in ochre, Central Asia 27.2 to 42.2 in lapis, Iran 2026-only dot",
+    "Afghanistan's grid as four unjoined island systems, schematic: neighbours in dashed boxes feeding Herat zone, north-west, north-east (Kabul) via a single ochre 220 kV Naibabad-Pul-e-Khumri link, and a south-east with no import link",
+    "2021 power imports as a variable-width block chart (Marimekko): width = share of kWh, height = cents per kWh, area = share of the bill, Iran in ochre"
+   ],
+   "watch": [
+    {
+     "text": "Traffic at Milak and Islam Qala after the Zaranj strike; any slowdown would show first in Kabul fuel and cooking-oil prices",
+     "due": "2026-12-27"
+    },
+    {
+     "text": "The first real cold snap: winter export cuts and storm damage to lines, and whether any new link has been finished since February",
+     "due": "2027-01-10"
+    },
+    {
+     "text": "Whether the afghani needs another central bank sale: at 67.10 on 12 Dec it is back near pre-auction levels",
+     "due": "2026-12-27"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "pakistan-border-strikes",
+     "question": "Does Pakistan-Afghanistan fighting escalate after the Reko Diq attack and Nimroz/Noshki strikes, does traffic through Milak/Zaranj or Islam Qala slow, and is any condition for reopening Torkham and Chaman ever named beyond 'until security improves'?",
+     "next_check": "2026-12-27"
+    },
+    {
+     "slug": "power-imports",
+     "question": "Is a new Turkmen supply contract or volume announced, does the joint economic commission get approved, are Kerki-Kabul (June 2027) and Surkhan-Pul-e-Khumri (1 April 2027) on schedule, and do winter blackouts or Uzbek/Tajik export cuts hit Kabul? Look for a current per-kWh price and DABS arrears.",
+     "next_check": "2027-01-10"
+    },
+    {
+     "slug": "india-trade",
+     "question": "Does India ease visas for Afghan traders, does Chabahar stay usable given the Iran conflict, and can the $600m export figure be matched to Indian customs data? Can Iran's $5bn v $2.7bn trade figures be reconciled?",
+     "next_check": "2027-01-24"
+    },
+    {
+     "slug": "afghani-slide",
+     "question": "Dealer rate 67.10 on 12 Dec v 66.50 on 5 Dec, no new auction found. Does DAB auction again before the new year, larger than $20m, and is the slide ever explained?",
+     "next_check": "2026-12-20"
+    },
+    {
+     "slug": "winter-harvest-weather",
+     "question": "GEOGLAM (3 Dec) says sowing started under favourable conditions; FEWS NET forecast above-average rain to 10 Dec and a wet El Nino winter. Does measured December rainfall confirm it and does sowing finish by end-December?",
+     "next_check": "2027-01-10"
+    }
+   ],
+   "threads_closed": [
+    "special-economic-zones",
+    "winter-fuel-demand",
+    "russia-trade-mission"
+   ],
+   "explainer": {
+    "area": "trade-and-resources",
+    "topic": "Electricity on loan from the neighbours: Afghanistan makes ~250 MW and imports ~800 MW (~80%) from Uzbekistan, Tajikistan, Turkmenistan and Iran; power cannot be stored so each supplier is tied by a few physical lines and a volume-and-price contract; 2021 prices 3.7c Turkmen, 4.4c Tajik, 5.0c Uzbek, 5.9c Iran (shares 20.5/24/40.5/15%, Iran ~19% of the bill), bill $250-280m a year (~$5 per Afghan); the grid is four unjoined islands (north-east incl. Kabul fed from Uzbekistan/Tajikistan via one 220 kV Naibabad-Pul-e-Khumri link, Herat zone from Iran/Turkmenistan, Turkmen-fed north-west, south-east with no import link), so the Feb 2026 line fault blacked out Kabul + 12 provinces while Herat power could not help; the seller's winter (Uzbekistan halted exports winter 2022-23, Tajik reservoirs low); a dollar bill paid from afghani collections, arrears ~$90m within a month of Aug 2021, $100m by May 2022, $86.9m paid to Uzbekistan May 2024; why the fix is a wire (Surkhan-Pul-e-Khumri 500 kV due April 2027, Kerki-Kabul June 2027; Azizi 845 MW unbuilt) — more neighbours at once, not independence"
+   },
+   "url": "https://markfaizi.dev/kabulledger/2026-12-13"
   }
  ],
  "threads": [
   {
    "slug": "afghani-slide",
-   "question": "Does the afghani settle back near 65 or keep weakening into winter, do DAB auctions get larger or more frequent, and does anyone official explain the late-November slide? Is the source of DAB's auction dollars ever disclosed?",
+   "question": "Dealer rate 67.10 on 12 Dec v 66.50 on 5 Dec, no new auction found. Does DAB auction again before the new year, larger than $20m, and is the slide ever explained?",
    "status": "open",
    "opened": "2026-12-06",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-13",
    "next_check": "2026-12-20"
   },
   {
@@ -1402,6 +1500,14 @@
    "next_check": "2027-01-17"
   },
   {
+   "slug": "india-trade",
+   "question": "Does India ease visas for Afghan traders, does Chabahar stay usable given the Iran conflict, and can the $600m export figure be matched to Indian customs data? Can Iran's $5bn v $2.7bn trade figures be reconciled?",
+   "status": "open",
+   "opened": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "next_check": "2027-01-24"
+  },
+  {
    "slug": "iran-deportations",
    "question": "Monthly returnee and deportation counts. IOM flow monitoring for 25 Oct-7 Nov recorded 95,489 movements into Afghanistan (Iran 68%, Pakistan 32%) against 44,899 out; Islam Qala 40.5%, Milak 25.7%, Spin Boldak 17.6%. IOM warns these are movements, not unique people. Does the pace keep easing through winter, and does the Bank's 'more than 6m since 2024' reconcile with the agencies' series?",
    "status": "open",
@@ -1471,6 +1577,14 @@
    "closed": "2026-11-08"
   },
   {
+   "slug": "pakistan-border-strikes",
+   "question": "Does Pakistan-Afghanistan fighting escalate after the Reko Diq attack and Nimroz/Noshki strikes, does traffic through Milak/Zaranj or Islam Qala slow, and is any condition for reopening Torkham and Chaman ever named beyond 'until security improves'?",
+   "status": "open",
+   "opened": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "next_check": "2026-12-27"
+  },
+  {
    "slug": "pakistan-detentions",
    "question": "Next UNHCR-IOM Pakistan flash updates: do arrests (92,260 to 21 Nov) and returns (~770/day) ease through winter? Read the primary PDF rather than a secondary report; deportation counts differ between the Pakistan updates (91,460 for 2026) and the UNHCR Afghanistan portal (Pakistan 71,300 to 7 Nov)",
    "status": "open",
@@ -1486,6 +1600,14 @@
    "last_seen": "2026-10-18",
    "next_check": "2026-12-15",
    "closed": "2026-10-25"
+  },
+  {
+   "slug": "power-imports",
+   "question": "Is a new Turkmen supply contract or volume announced, does the joint economic commission get approved, are Kerki-Kabul (June 2027) and Surkhan-Pul-e-Khumri (1 April 2027) on schedule, and do winter blackouts or Uzbek/Tajik export cuts hit Kabul? Look for a current per-kWh price and DABS arrears.",
+   "status": "open",
+   "opened": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "next_check": "2027-01-10"
   },
   {
    "slug": "remittances",
@@ -1508,18 +1630,20 @@
   {
    "slug": "russia-trade-mission",
    "question": "Do any of the 15 memoranda worth $103m become shipments, and is a payment channel with Russia ever named? Can the $349m eight-month trade figure be corroborated by a source other than Overchuk? Do the fertiliser plants, oil refineries or a Russian-built economic zone get past invitation?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-15",
    "last_seen": "2026-11-15",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-12-13"
   },
   {
    "slug": "special-economic-zones",
    "question": "Does the Ministry of Industry and Commerce ever publish land parcels, incentives or a timetable for the seven zones, and is the 9 November foreign investment policy published in full? Does any zone see ground broken, and does the 2022 precedent of converting military bases repeat as another unbuilt announcement?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-15",
    "last_seen": "2026-11-15",
-   "next_check": "2026-12-13"
+   "next_check": "2026-12-13",
+   "closed": "2026-12-13"
   },
   {
    "slug": "state-revenue",
@@ -1574,18 +1698,19 @@
   {
    "slug": "winter-fuel-demand",
    "question": "Do firewood and coal volumes stay collapsed through the cold months, and does the kharwar price fall as sellers chase absent buyers? One unverified outlet reported a drop of up to 3,000 afghanis a kharwar; a readable second source would settle it. Watch for cold-weather mortality or displacement reporting that follows unheated households.",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-15",
    "last_seen": "2026-11-15",
-   "next_check": "2026-12-13"
+   "next_check": "2026-12-13",
+   "closed": "2026-12-13"
   },
   {
    "slug": "winter-harvest-weather",
-   "question": "FEWS NET still expects above-average precipitation and an above-average winter wheat area; the 2026 harvest came in at 5.15m tonnes, +13.4%. Does the rain arrive, does planting happen, and the Bank now flags post-escalation fertiliser prices as a significant risk for 2027",
+   "question": "GEOGLAM (3 Dec) says sowing started under favourable conditions; FEWS NET forecast above-average rain to 10 Dec and a wet El Nino winter. Does measured December rainfall confirm it and does sowing finish by end-December?",
    "status": "open",
    "opened": "2026-09-27",
-   "last_seen": "2026-11-22",
-   "next_check": "2026-12-13"
+   "last_seen": "2026-12-13",
+   "next_check": "2027-01-10"
   },
   {
    "slug": "world-bank-adu",
