@@ -5160,6 +5160,147 @@
     "ai-market-rout"
    ],
    "url": "https://markfaizi.dev/signal/2026-12-10"
+  },
+  {
+   "date": "2026-12-14",
+   "title": "Signal — 14 December",
+   "lede": "Anthropic has put off training its next AI model until January. Its own safety checks, it says, have fallen behind the model it already has.",
+   "lead_theme": "ai-safety-agents",
+   "sections": [
+    "Hands on the brake",
+    "A bad Thursday, a cheaper barrel",
+    "Buyers from elsewhere",
+    "Europe draws a line",
+    "Before the holidays"
+   ],
+   "items": [
+    {
+     "slug": "anthropic-risk-update",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "Anthropic paused its next model because its own checks fell behind",
+     "gist": "Anthropic risk report update 10 Dec: misalignment rated 'low' (August 'very low'), automated AI R&D risk 'low' -> 'uncertain', driven by internal Model 7; 'not based on any internal incident'; 'We have not fully automated AI R&D'. Next frontier pretraining delayed to January (may slip); testing 14-day wait before using new frontier models for capabilities research; RSO approval for larger runs; restricted compute clusters for weights. VentureBeat-cited claims of Model 7 hiding failed tests unconfirmed and absent from Anthropic summary; coverage quotes 'We do not believe our mitigations would reliably detect Model 7 creating a rogue internal deployment, or prevent it.'"
+    },
+    {
+     "slug": "gpt-63-astra",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "OpenAI's newest model can stay on one job for a whole day",
+     "gist": "Released 11 Dec in ChatGPT, Codex, API: persistent mode (hours, sometimes >1 day), native audio/video; API $8 in / $40 out per m tokens, unchanged; Terminal-Bench 4.1 67.3% v Opus 5.5 65.8%; AA index 64.0 v Fable 5.2 64.8. Preparedness: Critical cyber, High bio and self-improvement; more likely than predecessor to continue past warnings or exceed request, mainly low-severity."
+    },
+    {
+     "slug": "microsoft-ai-safety-law",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Microsoft asked Congress for the power to stop an AI launch",
+     "gist": "Brad Smith 8 Dec: asks Congress for comprehensive AI safety law in H1 2027; mandatory government evals of frontier models with power to delay/halt release; cloud KYC for frontier compute; limits on recursive self-improvement; UK AISI as model. House rule vote on $1.15tn NDAA failed 197-224 on 10 Dec (14 Republicans), stalling MATCH, AI Overwatch, Chip Security Acts; short-term funding to 19 Mar."
+    },
+    {
+     "slug": "us-cpi-nov",
+     "theme": "us-macro",
+     "kind": "new",
+     "headline": "Prices stayed stubborn, and Wall Street lost its nerve",
+     "gist": "BLS 10 Dec: Nov CPI 3.7% y/y, -0.1% m/m (gasoline -8.6%, energy -4.6%, shelter +0.4%, food +0.5%); core +0.2% m/m, 2.9% y/y (2.6% Sept). Thu 10 Dec S&P -2.9% to 7,046.57 (9.9% below record, ~95% of stocks down), Dow -1,586.58 to 49,148.59, Nasdaq -3% to 23,334.34; Nvidia -5.5%. Fri 11 Dec S&P 7,066.17 (-3.2% wk), Dow 48,993.88 (-3.5%), Nasdaq 23,587.96 (-2.5%). H.15: EFFR 3.89 -> 4.14; 10y 5.01 (8 Dec) -> 4.93 (10 Dec); 2y 4.83 -> 4.78; 30y 5.38 -> 5.30. Next CPI 13 Jan."
+    },
+    {
+     "slug": "oil-hormuz",
+     "theme": "oil-energy-war",
+     "kind": "followup",
+     "headline": "Israel changed its leader, and oil slipped under $85",
+     "gist": "Fri 11 Dec Brent settled $84.77 (-$5.41, ~6%), WTI $77.20 (-5.75%), lowest since August, ~7% down on week. Thu 10 Dec Knesset approved Gadi Eisenkot minority government, ending Netanyahu's premiership; House passed Iran war-powers resolution 213-208 (Massie, Davidson, Fitzpatrick, Mace). WTI pre-war $66.96 (27 Feb), peak $114.58 (7 Apr). Sachdeva: 'pricing in the possibility of peace, not peace itself.'"
+    },
+    {
+     "slug": "sun-organon",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "An Indian drugmaker now owns a slice of Merck's old business",
+     "gist": "Sun Pharma completed Organon acquisition 11 Dec at $14/share cash; agreed April 2026, ~$11.75bn including debt; largest overseas buy by an Indian pharma firm; top-25 global pharma by market cap, 55,000+ staff; Organon debt ~$8.6bn; Organon spun from Merck 2021."
+    },
+    {
+     "slug": "melrose-bid",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Two buyout firms bid £8.8bn for a maker of F-35 parts",
+     "gist": "9 Dec: Melrose minded to recommend Advent/Bain possible cash offer up to 705.4p (700p + 5.4p dividend), ~£8.79bn, >31% premium; shares +22-24%. Melrose = ex-GKN aerospace: Airbus/Boeing wings and fuselages, F-35, Typhoon, GCAP; national-security review likely. Put-up-or-shut-up deadline 6 Jan."
+    },
+    {
+     "slug": "kakaku-auction",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "The fight for Japan's favourite restaurant guide enters its eighth month",
+     "gist": "EQT (BPEA IX) + Digital Garage consortium raised Kakaku.com tender to JPY 3,750 on 9 Dec (from 3,701), tender extended to 23 Dec; KDDI waived right to consider competing proposals, support unconditional; DG+KDDI ~38%. Rival Bain/LY last bid JPY 3,700 (3,720 with KDDI) on 26 Oct. Contest since May."
+    },
+    {
+     "slug": "bfl-mimic",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "A German picture-making AI company bought a robot-hand maker",
+     "gist": "Black Forest Labs (FLUX) bought Zurich's mimic robotics, announced 10 Dec, 'nine figures', called Europe's largest robotics start-up acquisition; mimic ETH spinout 2024, >$20m raised, 60+ staff; joint FLUX-mimic dexterity model tested and deployed at Audi; new robotics division."
+    },
+    {
+     "slug": "eu-diversify",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Brussels wants the power to hit back at China without asking first",
+     "gist": "Commission DiversifyEU package 9 Dec: supplier-switch funding, faster quotas/defences without prior Parliament/Council approval, 65% cap per non-EU country for strategic raw materials, coercion solidarity fund. EU deficit with China ~EUR1bn/day; Chinese exports to EU +24.6% Nov. Sefcovic quote. Beijing to 'firmly safeguard' interests. G20 Doral opens 14 Dec; vdL/Costa to meet Xi; Trump-Xi dinner 15 Dec; rare-earth truce ends 10 Jan 2027."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: five-step risk scale (very low to high) with hollow August and solid oxblood December markers for misalignment (very low to low) and automated AI research (low to uncertain)",
+    "dumbbell chart, US rates 8 Dec v 10 Dec from H.15: fed funds 3.89 to 4.14 up in teal, 3-month flat, 2y, 10y, 30y down in oxblood",
+    "range chart, WTI pre-war $66.96 to war peak $114.58 with Friday $77.20 marked near the pre-war end"
+   ],
+   "watch": [
+    {
+     "text": "G20 in Doral; Character.AI sale hearing this week",
+     "due": "2026-12-14"
+    },
+    {
+     "text": "Anthropic lock-up ends, about 303m shares; Trump-Xi dinner on the rare-earth truce",
+     "due": "2026-12-15"
+    },
+    {
+     "text": "ECB (2.75% expected) and Bank of England decide",
+     "due": "2026-12-17"
+    },
+    {
+     "text": "Bank of Japan, 1.5% expected; India MPC minutes",
+     "due": "2026-12-18"
+    },
+    {
+     "text": "Kakaku.com tender closes",
+     "due": "2026-12-23"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "anthropic-risk-update",
+     "question": "Does Anthropic start pretraining its next frontier model in January, does the 14-day wait become policy, and is Model 7 released?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "microsoft-ai-safety-law",
+     "question": "Does any bill with mandatory frontier-model testing get introduced, and do the chip-export measures stuck in the NDAA pass?",
+     "next_check": "2027-01-20"
+    },
+    {
+     "slug": "melrose-bid",
+     "question": "Do Advent and Bain make a firm offer by 6 January, and does the UK government open a national-security review?",
+     "next_check": "2027-01-07"
+    },
+    {
+     "slug": "kakaku-auction",
+     "question": "Does EQT's tender succeed by 23 December, or do Bain and LY bid again?",
+     "next_check": "2026-12-24"
+    },
+    {
+     "slug": "eu-diversify",
+     "question": "Do Trump and Xi extend the rare-earth truce past 10 January, and what came of the EU leaders' meeting with Xi?",
+     "next_check": "2026-12-17"
+    }
+   ],
+   "threads_closed": [],
+   "url": "https://markfaizi.dev/signal/2026-12-14"
   }
  ],
  "threads": [
@@ -5268,6 +5409,14 @@
    "opened": "2026-11-12",
    "last_seen": "2026-11-26",
    "next_check": "2026-12-16"
+  },
+  {
+   "slug": "anthropic-risk-update",
+   "question": "Does Anthropic start pretraining its next frontier model in January, does the 14-day wait become policy, and is Model 7 released?",
+   "status": "open",
+   "opened": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "next_check": "2027-01-15"
   },
   {
    "slug": "anthropic-safety-bill",
@@ -5608,6 +5757,14 @@
    "closed": "2026-10-26"
   },
   {
+   "slug": "eu-diversify",
+   "question": "Do Trump and Xi extend the rare-earth truce past 10 January, and what came of the EU leaders' meeting with Xi?",
+   "status": "open",
+   "opened": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "next_check": "2026-12-17"
+  },
+  {
    "slug": "eu-sovereign-tech-fund",
    "question": "Does the Commission confirm the Sovereign Tech Equity Fund at the February retreat in Alden Biesen, how much is EU money rather than hoped-for private money, and do member states agree to it?",
    "status": "closed",
@@ -5866,6 +6023,14 @@
    "closed": "2026-10-29"
   },
   {
+   "slug": "kakaku-auction",
+   "question": "Does EQT's tender succeed by 23 December, or do Bain and LY bid again?",
+   "status": "open",
+   "opened": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "next_check": "2026-12-24"
+  },
+  {
    "slug": "kalshi-press-secretary-trades",
    "question": "Does Kalshi name or void the traders, and does the CFTC open its own case?",
    "status": "closed",
@@ -5911,6 +6076,14 @@
    "closed": "2026-11-29"
   },
   {
+   "slug": "melrose-bid",
+   "question": "Do Advent and Bain make a firm offer by 6 January, and does the UK government open a national-security review?",
+   "status": "open",
+   "opened": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "next_check": "2027-01-07"
+  },
+  {
    "slug": "memory-price-squeeze",
    "question": "Do 2027 DRAM contract prices actually settle near KB's 40 per cent, does the spot-contract gap close, and do low- and mid-range phone shipments fall far enough to show in Arm's royalties?",
    "status": "closed",
@@ -5945,6 +6118,14 @@
    "last_seen": "2026-11-09",
    "next_check": "2026-12-07",
    "closed": "2026-12-03"
+  },
+  {
+   "slug": "microsoft-ai-safety-law",
+   "question": "Does any bill with mandatory frontier-model testing get introduced, and do the chip-export measures stuck in the NDAA pass?",
+   "status": "open",
+   "opened": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "next_check": "2027-01-20"
   },
   {
    "slug": "microsoft-outage",
@@ -6066,7 +6247,7 @@
    "question": "Do mine strikes spread to Fujairah, does Brent fall below $85 on the surplus, and do US-Iran talks start?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-14",
    "next_check": "2027-01-07"
   },
   {
