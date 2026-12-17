@@ -1,0 +1,674 @@
+<!doctype html><html><head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal — 17 December</title>
+<meta name="description" content="For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-12-17">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal — 17 December">
+<meta property="og:description" content="For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-12-17">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-17">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>
+<title>Signal — 17 December</title>
+<meta name="claude:search" content="Signal, a twice-weekly digest of technology, AI and finance news laid out like a printed newspaper. This edition covers 14 to 17 December 2026: Cloudflare's seven-year AI computing deal, Apple's memory contract with Micron, Anthropic's lock-up, the stock market's correction, the India-EU trade pact, the Trump-Xi dinner, Nvidia's China halt, AI-assisted hacking and recruitment, a Senate AI bill and a claimed proof of Beal's conjecture. Warm paper, oxblood and teal.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>
+/* VOICE work: a newspaper edition, read on a phone
+   IDEA a printed broadsheet front page
+   PICTURE a five-step risk scale with two ratings moved up
+   COLOUR warm-grey paper, ink, oxblood lead, deep teal support
+   TYPE TimeBurner stack for titles + Newsreader body, Bodoni italic lede, Plex Mono data
+   LAYOUT one reading column; tape strip scrolls sideways on its own */
+
+/* TimeBurner is not on Google Fonts. Drop a base64 face in here to switch it on.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,...") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #7A6E69;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+/* ---------- masthead ---------- */
+
+.masthead { padding-block: 2.6rem 0; }
+
+.mark { margin-bottom: .55rem; }
+.mark svg { display: block; width: 42px; height: 42px; color: var(--accent); }
+.wordmark {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3.1rem, 13vw, 5.4rem);
+  line-height: .9;
+  letter-spacing: .005em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.issue {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.1rem;
+  align-items: baseline;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  margin-top: 1rem;
+  padding-bottom: .9rem;
+  border-bottom: 2px solid var(--ink);
+}
+.issue .edition { color: var(--accent); font-weight: 600; }
+
+/* ---------- tape ---------- */
+
+.tape {
+  border-bottom: 1px solid var(--rule);
+  padding-block: 1rem 1.1rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tape-row {
+  display: flex;
+  gap: 1.6rem;
+  min-width: max-content;
+}
+.tick { display: flex; flex-direction: column; gap: .18rem; }
+.tick .k {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.tick .v {
+  font-family: var(--font-mono);
+  font-size: 18px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tick .d { font-size: 12px; font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.dn { color: var(--accent); }
+.up { color: var(--teal); }
+.tape-note {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ink-faint);
+  padding-top: .9rem;
+  letter-spacing: .02em;
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.26;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cap {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-faint);
+  margin-top: .7rem;
+  padding-top: .55rem;
+  border-top: 1px solid var(--rule);
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+.since {
+  margin-top: 1.9rem;
+  padding: 1.1rem 1.2rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--teal);
+}
+.since .eyebrow { color: var(--teal); }
+.since p { margin: .5rem 0 0; font-size: 17.5px; line-height: 1.58; }
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0;
+}
+
+/* ---------- sections ---------- */
+
+.section { margin-top: 3.4rem; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: .9rem;
+  border-top: 2px solid var(--ink);
+  padding-top: .8rem;
+  margin-bottom: 2rem;
+}
+.section-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--accent);
+  padding-top: .35rem;
+}
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5.6vw, 2.05rem);
+  line-height: 1.08;
+  letter-spacing: .005em;
+  margin: 0;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+.kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  color: var(--teal);
+  display: inline-block;
+  margin-bottom: .45rem;
+}
+.kicker.fu { color: var(--accent); }
+
+.hl {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.4rem, 4.9vw, 1.78rem);
+  line-height: 1.14;
+  letter-spacing: .004em;
+  margin: 0 0 .85rem;
+  text-wrap: balance;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-lede);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead { margin-top: 3.4rem; }
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.12rem;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  margin: 0 0 .25rem;
+}
+.chart-sub {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin: 0 0 1rem;
+}
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+.cx-lab { font-family: var(--font-mono); font-size: 12px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 12.5px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 12px; font-weight: 600; fill: var(--ink-soft); }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .tick .k, .tick .d { font-size: 12px; }
+  .tick .v { font-size: 17.5px; }
+  .cap, .src, .chart-sub, .colophon { font-size: 12.5px; }
+  .eyebrow, .kicker, .section-num { font-size: 12px; }
+  .tape-note { font-size: 12px; }
+  .since p, .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+  /* SVGs scale down with the column, so inner text sizes are raised in
+     viewBox units to keep every chart label at 12px or more on a phone. */
+  .cx-lab { font-size: 23px; }
+  .cx-val, .cx-key { font-size: 24px; }
+  .masthead { padding-block: 1.9rem 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+.item p a, .since p a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+</style>
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="mark" aria-hidden="true">
+      <svg viewBox="0 0 44 44" fill="none">
+        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
+      </svg>
+    </div>
+    <h1 class="wordmark">Signal</h1>
+    <div class="issue">
+      <span class="edition">No. 25</span>
+      <span>Thursday 17 December 2026</span>
+      <span>Technology &middot; AI &middot; Finance</span>
+      <span>Period covered: 14&ndash;17 December</span>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <div class="tape-row">
+      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">6,974.08</span><span class="d dn">&minus;1.3% wk</span></div>
+      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">23,448.50</span><span class="d dn">&minus;0.6% wk</span></div>
+      <div class="tick"><span class="k">Dow</span><span class="v">47,916.42</span><span class="d dn">&minus;2.2% wk</span></div>
+      <div class="tick"><span class="k">Russell 2000</span><span class="v">2,606.77</span><span class="d dn">&minus;1.5% wk</span></div>
+      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">4.14%</span><span class="d">14 Dec</span></div>
+      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.72%</span><span class="d">14 Dec</span></div>
+      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">4.86%</span><span class="d">14 Dec</span></div>
+      <div class="tick"><span class="k">30&#8209;yr UST</span><span class="v">5.24%</span><span class="d">14 Dec</span></div>
+      <div class="tick"><span class="k">Brent</span><span class="v">$86.18</span><span class="d up">+3.6% Wed</span></div>
+      <div class="tick"><span class="k">Bitcoin</span><span class="v">~$44,000</span><span class="d dn">&minus;7.3% Tue</span></div>
+      <div class="tick"><span class="k">Anthropic</span><span class="v">$129.22</span><span class="d up">record · 15 Dec</span></div>
+      <div class="tick"><span class="k">UK CPI</span><span class="v">3.6%</span><span class="d">Nov y/y</span></div>
+    </div>
+    <p class="tape-note">US closes Wednesday 16 December from AP; weekly change against Friday 11 December. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release, latest data 14 December. Brent settlement Wednesday, Eurasia Business News. Bitcoin from The Block, early Tuesday. UK inflation from the ONS.</p>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.</p>
+
+    <figure class="figure">
+      <svg viewBox="0 0 680 360" role="img" aria-labelledby="illo-t" style="max-width:640px;margin:0 auto">
+        <title id="illo-t">A timeline from 2026 to 2034. A long oxblood bar shows Cloudflare's seven-year computing contract, December 2026 to the end of 2033. A teal bar shows Apple's Micron memory order, from 2028 to 2030 and continuing beyond. A dashed teal arrow shows the India-EU trade pact starting in 2027 with no end. At the very start, a tiny grey dot marks the stock market's three bad days.</title>
+        <g stroke="var(--rule)" stroke-width="1">
+          <line x1="140" y1="10" x2="140" y2="318"/><line x1="270" y1="10" x2="270" y2="318"/><line x1="400" y1="10" x2="400" y2="318"/><line x1="530" y1="10" x2="530" y2="318"/><line x1="660" y1="10" x2="660" y2="318"/>
+        </g>
+        <text x="20" y="34" class="cx-key">CLOUDFLARE &amp; AN AI LAB · $8.6BN</text>
+        <rect x="202" y="48" width="455" height="18" rx="3" fill="var(--accent)"/>
+        <text x="20" y="112" class="cx-key">APPLE &amp; MICRON · $8.5BN</text>
+        <rect x="270" y="126" width="130" height="18" rx="3" fill="var(--teal)"/>
+        <line x1="400" y1="135" x2="470" y2="135" stroke="var(--teal)" stroke-width="4" stroke-dasharray="6 6"/>
+        <path d="M468 127 L482 135 L468 143 Z" fill="var(--teal)"/>
+        <text x="20" y="190" class="cx-key">INDIA &amp; THE EU · TRADE PACT</text>
+        <line x1="205" y1="213" x2="646" y2="213" stroke="var(--teal)" stroke-width="5" stroke-dasharray="10 7"/>
+        <path d="M644 203 L660 213 L644 223 Z" fill="var(--teal)"/>
+        <circle cx="205" cy="213" r="7" fill="var(--teal)"/>
+        <text x="20" y="268" class="cx-key">WALL STREET'S PATIENCE</text>
+        <circle cx="203" cy="292" r="6" fill="var(--ink-faint)"/>
+        <text x="218" y="300" class="cx-lab">3 days</text>
+        <text x="140" y="350" class="cx-lab" text-anchor="middle">2026</text>
+        <text x="270" y="350" class="cx-lab" text-anchor="middle">2028</text>
+        <text x="400" y="350" class="cx-lab" text-anchor="middle">2030</text>
+        <text x="530" y="350" class="cx-lab" text-anchor="middle">2032</text>
+        <text x="652" y="350" class="cx-lab" text-anchor="end">2034</text>
+      </svg>
+      <figcaption class="cap">How far this week's commitments reach. Cloudflare's contract runs seven years. Micron starts making Apple's chips in 2028 and keeps going past 2030. The India-EU pact should start in 2027 and has no end date. From company filings and statements.</figcaption>
+    </figure>
+
+    <div class="standfirst">
+      <p>On Monday and Tuesday American shares fell back into a correction, the term for a drop of a tenth from a peak. The Dow closed Tuesday below where it began the year. Investors had two worries: interest rates that keep rising, and whether anyone can pay for the AI build-out.</p>
+      <p>The answer from the people actually paying was a calm yes. Cloudflare signed a seven-year computing contract with an AI lab. Apple agreed to buy American-made memory into the 2030s. India and the European Union signed a trade deal two decades in the making. Elsewhere, the machines kept turning up in odd places: running a Russian recruitment racket, breaking into American agencies and, possibly, solving a $1m maths problem.</p>
+    </div>
+
+    <div class="since">
+      <p class="eyebrow">Since last time</p>
+      <p><strong>Britain.</strong> Inflation held at 3.6 per cent in November, when several forecasters expected 3.7. Core inflation, which strips out food and energy, stayed at 2.8 per cent. Markets still expect the Bank of England to raise rates to 4.25 per cent at noon today. The ECB also decides today, with a rise to 2.75 per cent expected. <a href="https://theintermediary.co.uk/2026/12/inflation-holds-at-3-6-in-november-ons/">The Intermediary, on the ONS figures</a>.</p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s1">
+    <div class="section-head"><span class="section-num">01</span><h2 class="section-title" id="s1">Contracts with long tails</h2></div>
+
+    <article class="item">
+      <span class="kicker">AI money</span>
+      <h3 class="hl">An AI lab booked $8.6bn of Cloudflare's computers for seven years</h3>
+      <p>Cloudflare signed a seven-year deal worth more than $8.6bn on 14 December. The customer is described only as "a leading U.S.-based AI company". It is the first time Cloudflare has set aside hardware for a single client.</p>
+      <p>The surprise is what the lab is buying. Not the graphics chips that train AI models, but ordinary processors, CPUs. Those do the steady, unglamorous work of running AI agents once they exist: opening pages, calling tools, moving data. Cloudflare thinks agents will outnumber people online a thousand to one within five years. Someone has to run the errands.</p>
+      <p>The money splits into $7.9bn for the processors and more than $750m for other cloud services. That is over $1.2bn a year. Cloudflare will spend about $2.3bn up front to build the capacity, paid from the $5.1bn it holds in cash and securities. Almost half should be running by mid-2027.</p>
+      <p>Cloudflare's revenue this year will be about $3bn. So one customer will be worth roughly 40 per cent of today's business. The company says the deal barely moves this year's forecast. Its finance chief calls the profits "significantly accretive", meaning they will lift the company's margins.</p>
+      <p class="src">Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">Cloudflare, 8-K filing</a> &middot; <a href="https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/">Help Net Security</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Chips &middot; Manufacturing</span>
+      <h3 class="hl">Apple is spending its tariff refunds on memory made in Virginia</h3>
+      <p>Apple agreed on 16 December to buy $8.5bn of memory chips from Micron's factory in Manassas, Virginia. They are a specialised kind called LPDDR5X, for the modems that connect iPhones to mobile networks. Apple says these chips have never been made in America before. Production starts in 2028 and runs past 2030.</p>
+      <p>Apple told CNBC where the money comes from: refunds of American tariffs. The Supreme Court struck down the 2025 tariffs in February, and importers got cash back. Apple's new chief executive, John Ternus, called the deal "a step forward in producing new American-made memory".</p>
+      <p>Memory is the tightest part of the chip market. AI data centres have soaked it up and prices have soared. Apple is locking in supply years ahead. Micron gets a buyer that has nothing to do with AI, which one analyst at eMarketer called welcome diversification. Its shares rose about 8 per cent. Micron reports results today.</p>
+      <p class="src">Sources: <a href="https://siliconangle.com/2026/12/16/apple-agrees-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/">SiliconANGLE, citing CNBC</a> &middot; <a href="https://beinsure.com/news/micron-stock-surges-7-9-after-8-5-bn-apple-deal/">Beinsure</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">Anthropic's insiders were free to sell. The price went up.</h3>
+      <p>Anthropic's shares closed at a record $129.22 on 15 December. That was the day about 303 million shares, held by early investors and staff, became free to sell. Lock-up days usually push a price down. This one rose 4.88 per cent. In November the stock briefly sank below its $83 offer price, as <a href="https://markfaizi.dev/signal/2026-11-26">we reported then</a>.</p>
+      <p>Two things soaked up the selling. The banks that ran the listing were allowed to publish research from 14 December, and most said buy. Goldman Sachs set a $164 target; Morgan Stanley named it a top pick at $175. Barclays was cooler, warning about slower business adoption. And Anthropic joins the Nasdaq-100 index on 21 December. Funds that track the index must buy, and JPMorgan puts that demand at about $12.7bn.</p>
+      <p>Nobody knows how many shares were actually sold. The next 303 million unlock on 5 January, and the founders stay locked in until late 2027.</p>
+      <p class="src">Sources: <a href="https://www.disruptionbanking.com/2026/12/16/how-did-anthropic-shares-hit-record-close-after-first-major-lock-up-release/">Disruption Banking</a> &middot; <a href="https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls">Reuters, via Business Recorder</a> &middot; <a href="https://www.bydfi.com/market-intelligence/article/anthropic-ant-stock-record-close-ipo-lockup-expiration-day-december-2026-1-2695">BYDFi, price history</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Markets</span>
+      <h3 class="hl">The Dow spent a day underwater for 2026</h3>
+      <p>On Tuesday the Dow Jones Industrial Average fell 786 points, or 1.6 per cent, to 47,713.51. That left it lower than at the start of the year. The S&amp;P 500 dropped to 6,893.46, nearly 12 per cent below its October record. Wednesday brought a bounce of 1.2 per cent, led by Micron and the chipmakers. The S&amp;P is still in a correction.</p>
+      <p>The trigger on Tuesday was a price report. Producer prices, what businesses charge each other, fell 0.1 per cent in November as fuel got cheaper. Strip out food and energy, though, and they rose 0.4 per cent, twice what economists expected. That is the kind of number that keeps the Fed raising rates. It did so on 9 December and has pencilled in two more rises.</p>
+      <p>Bitcoin felt it too. It fell 7.3 per cent in a day to about $44,000 early on Tuesday, according to The Block. Investors pulled $289m from American bitcoin funds on Monday alone.</p>
+
+      <div class="chart">
+        <p class="chart-title">Below the line, and back toward it</p>
+        <p class="chart-sub">S&amp;P 500 daily close, 11&ndash;16 December. The dashed line is 7,037: ten per cent below the 6 October record of 7,818.93. AP.</p>
+        <svg viewBox="0 0 680 300" role="img" aria-labelledby="ln-t">
+          <title id="ln-t">Line chart of the S&amp;P 500 over four trading days. Friday 11 December 7,066.17, above the correction line at 7,037. Monday 6,984.58 and Tuesday 6,893.46, both below it. Wednesday 6,974.08, still below.</title>
+          <line x1="60" y1="30" x2="660" y2="30" class="cx-grid"/>
+          <line x1="60" y1="118" x2="660" y2="118" class="cx-grid"/>
+          <line x1="60" y1="206" x2="660" y2="206" class="cx-grid"/>
+          <text x="0" y="36" class="cx-lab">7,100</text>
+          <text x="0" y="124" class="cx-lab">7,000</text>
+          <text x="0" y="212" class="cx-lab">6,900</text>
+          <line x1="60" y1="85.4" x2="660" y2="85.4" stroke="var(--teal)" stroke-width="2" stroke-dasharray="7 6"/>
+          <text x="660" y="76" class="cx-key" text-anchor="end" style="fill:var(--teal)">CORRECTION LINE</text>
+          <polyline points="140,59.8 280,131.6 460,211.8 620,140.8" fill="none" stroke="var(--accent)" stroke-width="4" stroke-linejoin="round"/>
+          <circle cx="140" cy="59.8" r="7" fill="var(--ink)"/>
+          <circle cx="280" cy="131.6" r="7" fill="var(--accent)"/>
+          <circle cx="460" cy="211.8" r="9" fill="var(--accent)"/>
+          <circle cx="620" cy="140.8" r="7" fill="var(--accent)"/>
+          <text x="140" y="48" class="cx-val" text-anchor="middle">7,066</text>
+          <text x="280" y="160" class="cx-val" text-anchor="middle">6,985</text>
+          <text x="460" y="242" class="cx-val" text-anchor="middle">6,893</text>
+          <text x="620" y="170" class="cx-val" text-anchor="middle">6,974</text>
+          <text x="140" y="288" class="cx-lab" text-anchor="middle">Fri</text>
+          <text x="280" y="288" class="cx-lab" text-anchor="middle">Mon</text>
+          <text x="460" y="288" class="cx-lab" text-anchor="middle">Tue</text>
+          <text x="620" y="288" class="cx-lab" text-anchor="middle">Wed</text>
+        </svg>
+      </div>
+      <p class="src">Sources: <a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/">AP, Tuesday's closes</a> &middot; <a href="https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026">Monday's closes</a> &middot; <a href="https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/">24/7 Wall St, on the correction</a> &middot; <a href="https://investinglive.com/news/us-november-ppi-vs-5-9-expected/">InvestingLive, producer prices</a> &middot; <a href="https://theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411">The Block</a></p>
+    </article>
+  </section>
+
+  <section class="section" aria-labelledby="s2">
+    <div class="section-head"><span class="section-num">02</span><h2 class="section-title" id="s2">Trade routes that skip Washington</h2></div>
+
+    <article class="item">
+      <span class="kicker">Trade &middot; India &middot; Europe</span>
+      <h3 class="hl">India and Europe signed the trade deal they started talking about in 2007</h3>
+      <p>India and the European Union signed a free trade agreement in Brussels on 16 December. Narendra Modi stood beside António Costa and Ursula von der Leyen as the trade ministers, Piyush Goyal and Maroš Šefčovič, put their names to it. Talks began nearly two decades ago. Von der Leyen calls it the "mother of all deals".</p>
+      <p>The EU will drop duties on about 93 per cent of Indian exports, by its count. Indian officials put the share with better access above 99 per cent. Clothes, leather, shoes, chemicals and engineering goods should gain most.</p>
+      <p>India gives ground on things Europeans sell. Import duties on European cars, up to 110 per cent today, fall to 10 per cent for 250,000 vehicles a year. Duties on wine fall from 150 per cent to between 20 and 30. Machinery, spirits and medicines also get cheaper to send.</p>
+      <p>The two already trade about €180bn of goods a year. The deal still needs the European Parliament's consent and India's own approval. Both sides expect it to start in 2027. The EU has also offered €500m over two years to help Indian industry cut emissions.</p>
+
+      <div class="chart">
+        <p class="chart-title">What a bottle and a car will pay at India's border</p>
+        <p class="chart-sub">Indian import duty on European goods, per cent. Grey: today. Teal: under the pact. Wine falls to 20&ndash;30 per cent depending on type; cars to 10 per cent within a 250,000 annual quota. Business Standard.</p>
+        <svg viewBox="0 0 680 290" role="img" aria-labelledby="col-t">
+          <title id="col-t">Paired columns. Cars: duty up to 110 per cent today, 10 per cent under the pact. Wine: 150 per cent today, 20 to 30 per cent under the pact.</title>
+          <line x1="40" y1="240" x2="660" y2="240" class="cx-axis"/>
+          <rect x="90" y="93.3" width="110" height="146.7" fill="var(--rule)"/>
+          <rect x="215" y="226.7" width="110" height="13.3" fill="var(--teal)"/>
+          <text x="145" y="83" class="cx-val" text-anchor="middle">110%</text>
+          <text x="270" y="216" class="cx-val" text-anchor="middle">10%</text>
+          <rect x="385" y="40" width="110" height="200" fill="var(--rule)"/>
+          <rect x="510" y="200" width="110" height="40" fill="var(--teal)" opacity=".45"/>
+          <rect x="510" y="213.3" width="110" height="26.7" fill="var(--teal)"/>
+          <text x="440" y="30" class="cx-val" text-anchor="middle">150%</text>
+          <text x="565" y="176" class="cx-val" text-anchor="middle">20&ndash;30%</text>
+          <text x="207" y="272" class="cx-key" text-anchor="middle">CARS</text>
+          <text x="502" y="272" class="cx-key" text-anchor="middle">WINE</text>
+        </svg>
+      </div>
+      <p class="src">Sources: <a href="https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html">Business Standard</a> &middot; <a href="https://www.indiatvnews.com/news/world/india-eu-fta-signed-in-brussels-as-pm-modi-seals-landmark-mother-of-all-deals-with-european-bloc-2026-12-16-1062065">India TV, on the signing</a> &middot; <a href="https://www.eubusiness.com/politics/eucalendar/">EUbusiness, week's agenda</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">Two and a half hours with Xi, and no word on the truce</h3>
+      <p>Donald Trump and Xi Jinping dined for about two and a half hours at Doral, Florida, on 15 December, at the close of the G20. Neither spoke publicly afterwards. Nothing was announced about the trade truce, which expires on 10 January and keeps China's rare-earth metals flowing. Our <a href="https://markfaizi.dev/signal/2026-12-14">14 December edition</a> set out what was at stake.</p>
+      <p>Beijing's account came first and said the most. According to Xinhua, Trump told Xi that American policy on Taiwan had not changed, and signalled he would export more chips. It said the two agreed to co-operate on chips, without saying which. It did not mention rare earths. The White House had not confirmed any of it by late Wednesday.</p>
+      <p>The summit itself ended with a split. Brazil refused to sign the Doral Declaration, the only member to do so. It objected to the silence on climate, the exclusion of South Africa, and paragraphs on forced labour it says are cover for American tariffs, including a 12.5 per cent duty on Brazilian goods. The US trade representative, Jamieson Greer, expects the truce to be renewed, in short stretches.</p>
+      <p class="src">Sources: <a href="https://latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874">Latin Times</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer">Al Jazeera</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Chips &middot; China</span>
+      <h3 class="hl">Nvidia stopped selling China even the chips it is allowed to sell</h3>
+      <p>Nvidia has halted shipments to China of at least four AI chip models that meet American export rules, Reuters reported on 15 December. The models include the L20, the RTX Pro 5000 and the RTX Pro 6000D. Accounts differ on the fourth. The South China Morning Post names the RTX Pro 5500. Reuters says small December shipments of that card were cancelled separately.</p>
+      <p>These are weaker chips, mostly used to run AI models rather than build them. They are still big business. Customers in China and Hong Kong paid Nvidia $11.05bn last quarter, up from $2.97bn a year before. ByteDance, Alibaba and Tencent reportedly ordered more than 3m RTX Pro 5500 cards, worth over $35bn.</p>
+      <p>Neither source said why, or for how long. The obvious pressure is Washington, which is looking hard at whether Nvidia's chips leak into banned hands. The commerce secretary, Howard Lutnick, testifies to the Senate today.</p>
+      <p class="src">Sources: <a href="https://www.zawya.com/en/special-coverage/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say-2942810">Reuters, via Zawya</a> &middot; <a href="https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources">South China Morning Post</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Economy &middot; China</span>
+      <h3 class="hl">ChinaChinese shoppers spent half a per cent more than last year#39;s factories hum while its shops stall</h3>
+      <p>China's retail sales grew just 0.5 per cent in November from a year earlier, the statistics bureau said on 15 December. Economists polled by Wind expected 0.89. Factory output rose 4.6 per cent.</p>
+      <p>The split tells the story. Factories making high-tech goods grew 18.3 per cent, and output of industrial robots 17.2. Meanwhile investment in property fell 22.1 per cent in the first eleven months. Total fixed investment, which includes roads and factories, fell 8.9 per cent. China is making more than it can sell at home, and exporting the rest. That surplus is what Europe and America keep arguing with Beijing about.</p>
+      <p class="src">Sources: <a href="https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html">National Bureau of Statistics</a> &middot; <a href="https://scmp.com/economy/economic-indicators/article/3378081/chinas-retail-sales-edge-05-november-economy-shows-continued-signs-strain">South China Morning Post</a></p>
+    </article>
+  </section>
+
+  <section class="section" aria-labelledby="s3">
+    <div class="section-head"><span class="section-num">03</span><h2 class="section-title" id="s3">Sharper tools, more hands</h2></div>
+
+    <article class="item">
+      <span class="kicker">Security &middot; Russia</span>
+      <h3 class="hl">A Moscow software firm used chatbots to recruit soldiers with fake job ads</h3>
+      <p>Anthropic, OpenAI and Meta jointly exposed a Russian recruitment network on 15 December. It posted adverts for drivers, plumbers and technicians in Russia. The jobs were really in the army. Anthropic says its records showed the recruits were meant for front-line service.</p>
+      <p>The adverts promised about $15,000 up front and $2,500 a month. Anthropic found the full up-front payment was never meant to be paid. The operators used Claude to build the software that tracked recruits, write recruiters' scripts and plan travel. Claude refused to forge a bank statement. An Android app the network handed out could track a recruit's location and read their texts.</p>
+      <p>Anthropic ties the operation "with high confidence" to Skala Technologies, a registered Moscow company, which denies it. Its records show about 190 people entered the pipeline in September. At least 15 arrived in Russia. Skala charged roughly $29,000 to $41,500 for each person delivered. OpenAI says the campaign targeted people in about 20 countries across Africa, the Middle East, Asia and South America.</p>
+      <p class="src">Sources: <a href="https://runtimewire.com/article/claude-was-used-to-build-recruitment-software-draft-scripts-and-plan-travel">Runtime Wire</a> &middot; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron, with links to Anthropic and Semafor</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Security</span>
+      <h3 class="hl">Two hackers and their AI tools got into NASA, and left their notes online</h3>
+      <p>Two hackers broke into about 80 American government servers, Reuters reported on 14 December. One security firm, Infrawatch, says it took them 13 hours. They used a newly disclosed flaw in Microsoft's IIS, the software that runs many government websites. Victims include NASA, the Department of Energy, the Patent Office, the National Park Service and the Oak Ridge National Laboratory, as well as federal courts and several state governments.</p>
+      <p>The pair were caught by their own carelessness. They left their data open on the internet, including a step-by-step account of how their AI tools helped them in. Security firms found it. Hudson Rock and SOCRadar think the full list of targets could exceed 300. At NASA, the data points to stolen logins and mailbox files.</p>
+      <p>Most agencies played it down. The Patent Office called the impact "very limited". The FBI declined to comment. Huzeyfe Onal, who runs SOCRadar, put the change bluntly: "AI is enabling attackers to operate up to 100 times faster than before."</p>
+      <p class="src">Sources: <a href="https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/">Reuters, via Virginia Business</a> &middot; <a href="https://www.fox9.com/news/nasa-federal-agencies-cyberattack-campaign">FOX 9, with AP</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker fu">Follow-up</span>
+      <h3 class="hl">Two senators want Commerce to see AI models before the public does</h3>
+      <p>A week after Microsoft asked Congress for powers to stop a dangerous AI launch, two senators wrote a narrower version. Jim Banks, a Republican, and Andy Kim, a Democrat, introduced the Frontier Model Visibility Act on 14 December. Our <a href="https://markfaizi.dev/signal/2026-12-14">14 December edition</a> covered Microsoft's request.</p>
+      <p>The biggest AI labs would brief the Commerce Department on their most capable models, including ones never released. They would report every quarter on security and testing. A serious national-security incident would have to be reported within 72 hours. Commerce could order a lab to stop a specific action for up to 30 days at a time, without first going to a judge.</p>
+      <p>The bill covers only closed models, from firms earning $500m a year or spending $1bn on frontier work. Open models are exempt. It has little time: unless it passes this Congress, it must start again in January. "America cannot afford to let the most powerful models become a black box to the federal government," Banks said.</p>
+      <p class="src">Sources: <a href="https://newsweek.com/trump-admin-could-halt-ai-models-that-pose-national-security-risk-under-bill-12827187">Newsweek</a> &middot; <a href="https://cryptobriefing.com/senate-bill-commerce-halt-frontier-ai/">Crypto Briefing</a></p>
+    </article>
+
+    <article class="item">
+      <span class="kicker">Mathematics</span>
+      <h3 class="hl">OpenAI says a machine has proved a problem with a $1m prize on it</h3>
+      <p>OpenAI posted a manuscript dated 14 December claiming a proof of Beal's conjecture. It was produced by an unnamed internal model. The conjecture, from 1993, is a bigger cousin of Fermat's Last Theorem. It says that if one power plus another equals a third, with exponents of three or more, the three bases must share a prime factor. A banker, Andrew Beal, has offered $1m for a proof.</p>
+      <p>A separate formal version, written in the proof-checking language Lean, checks the central theorem by computer. Andrew Sutherland of MIT checked that those files run, and they passed. But the Lean proof takes a different route from the paper. Some steps rest on earlier published results that were not checked. OpenAI itself calls the files "raw research data".</p>
+      <p>No human mathematician has yet signed off on the argument. The prize committee has not said whether it would count.</p>
+      <p class="src">Sources: <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">Unite.AI</a> &middot; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron</a></p>
+    </article>
+  </section>
+
+  <section class="ahead" aria-labelledby="wa">
+    <div class="section-head"><span class="section-num">04</span><h2 class="section-title" id="wa">Into the last full week</h2></div>
+    <ol>
+      <li><span class="when">Thu 17 Dec</span><span class="what">The Bank of England and the ECB decide; both are expected to raise by a quarter-point. Micron reports results. Lutnick testifies to the Senate Banking Committee.</span></li>
+      <li><span class="when">Fri 18 Dec</span><span class="what">The Bank of Japan, where all 70 economists in a Reuters poll expect a rise to 1.5 per cent. Index funds buy Anthropic before its Nasdaq-100 debut.</span></li>
+      <li><span class="when">Mon 21 Dec</span><span class="what">Anthropic joins the Nasdaq-100.</span></li>
+      <li><span class="when">Wed 23 Dec</span><span class="what">EQT's tender for Kakaku.com closes.</span></li>
+      <li><span class="when">Tue 5 Jan</span><span class="what">Another 303 million Anthropic shares unlock.</span></li>
+      <li><span class="when">Sun 10 Jan</span><span class="what">The US-China trade truce expires unless it is renewed.</span></li>
+    </ol>
+  </section>
+
+  <footer class="colophon">
+    <p><strong>Signal</strong> is compiled twice a week from public reporting and primary releases. Compiled Thursday 17 December 2026, before the Bank of England and ECB decisions. Figures are as reported by the sources linked beside them; where outlets disagreed, the text says so. Nothing here is investment advice.</p>
+  </footer>
+
+</div>
+
+<script type="application/json" id="edition-memory">{"date": "2026-12-17", "title": "Signal — 17 December", "lede": "For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.", "lead_theme": "ai-money", "sections": ["Contracts with long tails", "Trade routes that skip Washington", "Sharper tools, more hands", "Into the last full week"], "items": [{"slug": "cloudflare-ai-cpu-deal", "theme": "ai-money", "kind": "new", "headline": "An AI lab booked $8.6bn of Cloudflare's computers for seven years", "gist": "8-K 14 Dec: seven-year deal >$8.6bn with unnamed 'leading U.S.-based AI company': $7.9bn CPU compute + >$750m pool-of-funds cloud services; >$1.2bn/yr avg; ~$2.3bn incremental capex funded from $5.1bn cash; ~45% capacity by end Q2 FY27, full by end FY27; first single-customer hardware reservation; FY26 revenue guide ~$2.99bn; 'de minimis' to outlook. Prince: agents to outnumber humans online 1,000:1 in five years."}, {"slug": "apple-micron-memory", "theme": "ai-infrastructure", "kind": "new", "headline": "Apple is spending its tariff refunds on memory made in Virginia", "gist": "16 Dec: Apple $8.5bn deal to buy LPDDR5X modem memory from Micron's Manassas, Virginia fab; production 2028 to beyond 2030; funded from US tariff refunds (per Apple to CNBC); >3,100 jobs; Micron +~8%, Apple flat; CEO John Ternus quote; Micron reports 17 Dec."}, {"slug": "anthropic-ipo", "theme": "ai-money", "kind": "followup", "headline": "Anthropic's insiders were free to sell. The price went up.", "gist": "Lock-up of ~303m shares ended 15 Dec; ANT closed record $129.22 (+4.88%), intraday $131.84, ~173m shares traded; Mon 14 Dec premarket -3.9% to $116.90 (Reuters), close $123.21 (BYDFi). Research initiations 14 Dec: Goldman Buy $164, Morgan Stanley top pick $175, Barclays cautious. Joins Nasdaq-100 21 Dec, JPMorgan est ~$12.7bn index demand. Next 303m unlock 5 Jan; founders locked to late 2027."}, {"slug": "us-correction-dec", "theme": "us-macro", "kind": "new", "headline": "The Dow spent a day underwater for 2026", "gist": "AP: Mon 14 Dec S&P 6,984.58 (-1.15%), Tue 15 Dec S&P 6,893.46 (-1.3%), Dow 47,713.51 (-786, -1.6%, -0.7% YTD), Nasdaq 23,106.43; Wed 16 Dec S&P 6,974.08 (+1.17%), Dow 47,916.42, Nasdaq 23,448.50. S&P record 7,818.93 on 6 Oct; correction line 7,037. Nov PPI -0.1% m/m, 5.7% y/y; core +0.4% m/m vs 0.2% exp, 4.9% y/y. BTC ~$44,000 early 15 Dec (-7.3%), ETF outflows $289m Mon."}, {"slug": "india-eu-fta", "theme": "global-economy", "kind": "new", "headline": "India and Europe signed the trade deal they started talking about in 2007", "gist": "Signed Brussels 16 Dec (Goyal, Sefcovic; Modi, Costa, von der Leyen). EU duties off ~93% of Indian exports (India says >99% by value gets access); EU car duty up to 110% -> 10% within 250,000/yr quota; wine 150% -> 20-30%; trade ~EUR180bn/yr; needs EP consent and Indian approval; start expected 2027; EUR500m climate support offer over two years."}, {"slug": "eu-diversify", "theme": "global-economy", "kind": "followup", "headline": "Two and a half hours with Xi, and no word on the truce", "gist": "Trump-Xi dinner Doral 15 Dec ~2.5h, no public remarks, no truce extension announced (expires 10 Jan). Xinhua: Trump said Taiwan policy unchanged, signalled more chip exports, cooperation on chips; no mention of rare earths; WH unconfirmed. Brazil alone refused Doral Declaration (climate, South Africa exclusion, forced-labour paragraphs vs 12.5% Section 301 duty). Greer expects renewal in short increments. China confirmed 200 Boeing orders."}, {"slug": "nvidia-china-halt", "theme": "ai-infrastructure", "kind": "new", "headline": "Nvidia stopped selling China even the chips it is allowed to sell", "gist": "Reuters 15 Dec (two sources): Nvidia halted China shipments of at least four export-compliant models incl L20, RTX Pro 5000, RTX Pro 6000D; SCMP names RTX Pro 5500 as fourth, Reuters says small Dec 5500 shipments cancelled separately. No reason or duration given. China+HK revenue $11.05bn last quarter vs $2.97bn yr earlier; ByteDance/Alibaba/Tencent reportedly ordered >3m 5500s (>$35bn). Lutnick at Senate Banking 17 Dec."}, {"slug": "china-nov-activity", "theme": "global-economy", "kind": "new", "headline": "China's factories hum while its shops stall", "gist": "NBS 15 Dec: Nov retail sales +0.5% y/y (Wind est 0.89%, Oct 0.4%); industrial output +4.6%; high-tech manufacturing +18.3%, robots +17.2%; Jan-Nov FAI -8.9%, property investment -22.1%; unemployment 5.1%."}, {"slug": "skala-recruitment", "theme": "security-breaches", "kind": "new", "headline": "A Moscow software firm used chatbots to recruit soldiers with fake job ads", "gist": "Joint Anthropic/OpenAI/Meta disclosure 15 Dec: fake driver/plumber/technician ads for military service; Claude used for tracking software, scripts, travel; refused to forge bank statement; OneClickVisa app tracked location/SMS. Attributed high confidence to Skala Technologies (Moscow, denies). ~190 entered pipeline Sept, >=61 visas, >=15 arrived, 1 enlisted; $15k upfront promised; ~2.4-3.4m roubles per person; ~20 countries (OpenAI)."}, {"slug": "iis-gov-hacking-wave", "theme": "security-breaches", "kind": "new", "headline": "Two hackers and their AI tools got into NASA, and left their notes online", "gist": "Reuters 14 Dec: two hackers used newly disclosed Microsoft IIS flaw, ~80 US government victims incl NASA (credentials, mailbox files), DOE, USPTO ('very limited'), National Park Service, Oak Ridge, Nevada National Security Site, federal courts, KY/MS/NM agencies; exposed their own data incl AI step-by-step; Infrawatch: 80+ servers in 13h; Hudson Rock/SOCRadar: potential >300. Unattributed; no CVE given."}, {"slug": "microsoft-ai-safety-law", "theme": "ai-regulation", "kind": "followup", "headline": "Two senators want Commerce to see AI models before the public does", "gist": "Frontier Model Visibility Act introduced 14 Dec by Sens Jim Banks (R) and Andy Kim (D): briefings to Commerce incl unreleased models, quarterly reports, 72h incident notice (Commerce 48h to Congress), Commerce cease-and-desist up to 30 days at a time without judge, renewable; covers closed models from firms with >=$500m revenue or $1bn frontier spend; open-weight exempt. Must be reintroduced if not passed this Congress."}, {"slug": "beal-conjecture", "theme": "science-space", "kind": "new", "headline": "OpenAI says a machine has proved a problem with a $1m prize on it", "gist": "OpenAI manuscript dated 14 Dec from unnamed internal model claims proof of Beal's conjecture ($1m Beal Prize); separate Lean development machine-checks central theorem by a different route, yields FLT; Andrew Sutherland (MIT) ran formal checks, passed; some cited published results unchecked; OpenAI calls it 'raw research data'; no human verification or prize decision."}], "visuals": ["lede illustration, inline SVG: timeline 2026-2034 with Cloudflare seven-year bar in oxblood, Apple-Micron 2028-2030+ teal bar with dashed arrow, India-EU pact dashed teal arrow from 2027, and a tiny grey dot for Wall Street's three days", "line chart with threshold, S&P 500 closes Fri 11 to Wed 16 Dec (7,066, 6,985, 6,893, 6,974) against a dashed teal correction line at 7,037", "paired before/after columns, Indian import duty on EU cars (110% to 10%) and wine (150% to 20-30%)"], "watch": [{"text": "Bank of England and ECB decisions; Micron results; Lutnick at Senate Banking", "due": "2026-12-17"}, {"text": "Bank of Japan, rise to 1.5% expected; index funds buy Anthropic", "due": "2026-12-18"}, {"text": "Anthropic joins the Nasdaq-100", "due": "2026-12-21"}, {"text": "Kakaku.com tender closes", "due": "2026-12-23"}, {"text": "Second Anthropic lock-up, about 303m shares", "due": "2027-01-05"}, {"text": "US-China trade truce expires unless renewed", "due": "2027-01-10"}], "threads_open": [{"slug": "anthropic-ipo", "question": "How much selling arrives at the 5 January lock-up expiry, and does ANT hold above its record after Nasdaq-100 inclusion?", "next_check": "2027-01-06"}, {"slug": "eu-diversify", "question": "Is the US-China truce renewed before 10 January, and does the White House confirm Xinhua's account of chip exports and Taiwan?", "next_check": "2027-01-08"}, {"slug": "microsoft-ai-safety-law", "question": "Does the Frontier Model Visibility Act move before Congress ends, or is it reintroduced in January, and do OpenAI and Anthropic back it?", "next_check": "2027-01-20"}, {"slug": "nvidia-china-halt", "question": "Why did Nvidia halt compliant-chip shipments to China, does it resume, and what did Lutnick tell the Senate?", "next_check": "2027-01-15"}, {"slug": "india-eu-fta", "question": "When does the European Parliament vote consent, and does provisional application start in 2027?", "next_check": "2027-03-01"}, {"slug": "iis-gov-hacking-wave", "question": "Are the two IIS hackers identified or charged, and how many victims are confirmed?", "next_check": "2027-01-15"}, {"slug": "beal-conjecture", "question": "Do independent number theorists confirm OpenAI's Beal proof, and does the prize committee rule on it?", "next_check": "2027-01-31"}], "threads_closed": ["binance-hack", "character-ai-sale", "gemini-schools-suit", "poincare-4d-disproof", "china-nvidia-budgets"], "publication": "signal"}</script>
+</body></html>

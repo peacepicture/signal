@@ -5301,6 +5301,180 @@
    ],
    "threads_closed": [],
    "url": "https://markfaizi.dev/signal/2026-12-14"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Signal — 17 December",
+   "lede": "For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.",
+   "lead_theme": "ai-money",
+   "sections": [
+    "Contracts with long tails",
+    "Trade routes that skip Washington",
+    "Sharper tools, more hands",
+    "Into the last full week"
+   ],
+   "items": [
+    {
+     "slug": "cloudflare-ai-cpu-deal",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "An AI lab booked $8.6bn of Cloudflare's computers for seven years",
+     "gist": "8-K 14 Dec: seven-year deal >$8.6bn with unnamed 'leading U.S.-based AI company': $7.9bn CPU compute + >$750m pool-of-funds cloud services; >$1.2bn/yr avg; ~$2.3bn incremental capex funded from $5.1bn cash; ~45% capacity by end Q2 FY27, full by end FY27; first single-customer hardware reservation; FY26 revenue guide ~$2.99bn; 'de minimis' to outlook. Prince: agents to outnumber humans online 1,000:1 in five years."
+    },
+    {
+     "slug": "apple-micron-memory",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Apple is spending its tariff refunds on memory made in Virginia",
+     "gist": "16 Dec: Apple $8.5bn deal to buy LPDDR5X modem memory from Micron's Manassas, Virginia fab; production 2028 to beyond 2030; funded from US tariff refunds (per Apple to CNBC); >3,100 jobs; Micron +~8%, Apple flat; CEO John Ternus quote; Micron reports 17 Dec."
+    },
+    {
+     "slug": "anthropic-ipo",
+     "theme": "ai-money",
+     "kind": "followup",
+     "headline": "Anthropic's insiders were free to sell. The price went up.",
+     "gist": "Lock-up of ~303m shares ended 15 Dec; ANT closed record $129.22 (+4.88%), intraday $131.84, ~173m shares traded; Mon 14 Dec premarket -3.9% to $116.90 (Reuters), close $123.21 (BYDFi). Research initiations 14 Dec: Goldman Buy $164, Morgan Stanley top pick $175, Barclays cautious. Joins Nasdaq-100 21 Dec, JPMorgan est ~$12.7bn index demand. Next 303m unlock 5 Jan; founders locked to late 2027."
+    },
+    {
+     "slug": "us-correction-dec",
+     "theme": "us-macro",
+     "kind": "new",
+     "headline": "The Dow spent a day underwater for 2026",
+     "gist": "AP: Mon 14 Dec S&P 6,984.58 (-1.15%), Tue 15 Dec S&P 6,893.46 (-1.3%), Dow 47,713.51 (-786, -1.6%, -0.7% YTD), Nasdaq 23,106.43; Wed 16 Dec S&P 6,974.08 (+1.17%), Dow 47,916.42, Nasdaq 23,448.50. S&P record 7,818.93 on 6 Oct; correction line 7,037. Nov PPI -0.1% m/m, 5.7% y/y; core +0.4% m/m vs 0.2% exp, 4.9% y/y. BTC ~$44,000 early 15 Dec (-7.3%), ETF outflows $289m Mon."
+    },
+    {
+     "slug": "india-eu-fta",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "India and Europe signed the trade deal they started talking about in 2007",
+     "gist": "Signed Brussels 16 Dec (Goyal, Sefcovic; Modi, Costa, von der Leyen). EU duties off ~93% of Indian exports (India says >99% by value gets access); EU car duty up to 110% -> 10% within 250,000/yr quota; wine 150% -> 20-30%; trade ~EUR180bn/yr; needs EP consent and Indian approval; start expected 2027; EUR500m climate support offer over two years."
+    },
+    {
+     "slug": "eu-diversify",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "Two and a half hours with Xi, and no word on the truce",
+     "gist": "Trump-Xi dinner Doral 15 Dec ~2.5h, no public remarks, no truce extension announced (expires 10 Jan). Xinhua: Trump said Taiwan policy unchanged, signalled more chip exports, cooperation on chips; no mention of rare earths; WH unconfirmed. Brazil alone refused Doral Declaration (climate, South Africa exclusion, forced-labour paragraphs vs 12.5% Section 301 duty). Greer expects renewal in short increments. China confirmed 200 Boeing orders."
+    },
+    {
+     "slug": "nvidia-china-halt",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Nvidia stopped selling China even the chips it is allowed to sell",
+     "gist": "Reuters 15 Dec (two sources): Nvidia halted China shipments of at least four export-compliant models incl L20, RTX Pro 5000, RTX Pro 6000D; SCMP names RTX Pro 5500 as fourth, Reuters says small Dec 5500 shipments cancelled separately. No reason or duration given. China+HK revenue $11.05bn last quarter vs $2.97bn yr earlier; ByteDance/Alibaba/Tencent reportedly ordered >3m 5500s (>$35bn). Lutnick at Senate Banking 17 Dec."
+    },
+    {
+     "slug": "china-nov-activity",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "China's factories hum while its shops stall",
+     "gist": "NBS 15 Dec: Nov retail sales +0.5% y/y (Wind est 0.89%, Oct 0.4%); industrial output +4.6%; high-tech manufacturing +18.3%, robots +17.2%; Jan-Nov FAI -8.9%, property investment -22.1%; unemployment 5.1%."
+    },
+    {
+     "slug": "skala-recruitment",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A Moscow software firm used chatbots to recruit soldiers with fake job ads",
+     "gist": "Joint Anthropic/OpenAI/Meta disclosure 15 Dec: fake driver/plumber/technician ads for military service; Claude used for tracking software, scripts, travel; refused to forge bank statement; OneClickVisa app tracked location/SMS. Attributed high confidence to Skala Technologies (Moscow, denies). ~190 entered pipeline Sept, >=61 visas, >=15 arrived, 1 enlisted; $15k upfront promised; ~2.4-3.4m roubles per person; ~20 countries (OpenAI)."
+    },
+    {
+     "slug": "iis-gov-hacking-wave",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Two hackers and their AI tools got into NASA, and left their notes online",
+     "gist": "Reuters 14 Dec: two hackers used newly disclosed Microsoft IIS flaw, ~80 US government victims incl NASA (credentials, mailbox files), DOE, USPTO ('very limited'), National Park Service, Oak Ridge, Nevada National Security Site, federal courts, KY/MS/NM agencies; exposed their own data incl AI step-by-step; Infrawatch: 80+ servers in 13h; Hudson Rock/SOCRadar: potential >300. Unattributed; no CVE given."
+    },
+    {
+     "slug": "microsoft-ai-safety-law",
+     "theme": "ai-regulation",
+     "kind": "followup",
+     "headline": "Two senators want Commerce to see AI models before the public does",
+     "gist": "Frontier Model Visibility Act introduced 14 Dec by Sens Jim Banks (R) and Andy Kim (D): briefings to Commerce incl unreleased models, quarterly reports, 72h incident notice (Commerce 48h to Congress), Commerce cease-and-desist up to 30 days at a time without judge, renewable; covers closed models from firms with >=$500m revenue or $1bn frontier spend; open-weight exempt. Must be reintroduced if not passed this Congress."
+    },
+    {
+     "slug": "beal-conjecture",
+     "theme": "science-space",
+     "kind": "new",
+     "headline": "OpenAI says a machine has proved a problem with a $1m prize on it",
+     "gist": "OpenAI manuscript dated 14 Dec from unnamed internal model claims proof of Beal's conjecture ($1m Beal Prize); separate Lean development machine-checks central theorem by a different route, yields FLT; Andrew Sutherland (MIT) ran formal checks, passed; some cited published results unchecked; OpenAI calls it 'raw research data'; no human verification or prize decision."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: timeline 2026-2034 with Cloudflare seven-year bar in oxblood, Apple-Micron 2028-2030+ teal bar with dashed arrow, India-EU pact dashed teal arrow from 2027, and a tiny grey dot for Wall Street's three days",
+    "line chart with threshold, S&P 500 closes Fri 11 to Wed 16 Dec (7,066, 6,985, 6,893, 6,974) against a dashed teal correction line at 7,037",
+    "paired before/after columns, Indian import duty on EU cars (110% to 10%) and wine (150% to 20-30%)"
+   ],
+   "watch": [
+    {
+     "text": "Bank of England and ECB decisions; Micron results; Lutnick at Senate Banking",
+     "due": "2026-12-17"
+    },
+    {
+     "text": "Bank of Japan, rise to 1.5% expected; index funds buy Anthropic",
+     "due": "2026-12-18"
+    },
+    {
+     "text": "Anthropic joins the Nasdaq-100",
+     "due": "2026-12-21"
+    },
+    {
+     "text": "Kakaku.com tender closes",
+     "due": "2026-12-23"
+    },
+    {
+     "text": "Second Anthropic lock-up, about 303m shares",
+     "due": "2027-01-05"
+    },
+    {
+     "text": "US-China trade truce expires unless renewed",
+     "due": "2027-01-10"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "anthropic-ipo",
+     "question": "How much selling arrives at the 5 January lock-up expiry, and does ANT hold above its record after Nasdaq-100 inclusion?",
+     "next_check": "2027-01-06"
+    },
+    {
+     "slug": "eu-diversify",
+     "question": "Is the US-China truce renewed before 10 January, and does the White House confirm Xinhua's account of chip exports and Taiwan?",
+     "next_check": "2027-01-08"
+    },
+    {
+     "slug": "microsoft-ai-safety-law",
+     "question": "Does the Frontier Model Visibility Act move before Congress ends, or is it reintroduced in January, and do OpenAI and Anthropic back it?",
+     "next_check": "2027-01-20"
+    },
+    {
+     "slug": "nvidia-china-halt",
+     "question": "Why did Nvidia halt compliant-chip shipments to China, does it resume, and what did Lutnick tell the Senate?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "india-eu-fta",
+     "question": "When does the European Parliament vote consent, and does provisional application start in 2027?",
+     "next_check": "2027-03-01"
+    },
+    {
+     "slug": "iis-gov-hacking-wave",
+     "question": "Are the two IIS hackers identified or charged, and how many victims are confirmed?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "beal-conjecture",
+     "question": "Do independent number theorists confirm OpenAI's Beal proof, and does the prize committee rule on it?",
+     "next_check": "2027-01-31"
+    }
+   ],
+   "threads_closed": [
+    "binance-hack",
+    "character-ai-sale",
+    "gemini-schools-suit",
+    "poincare-4d-disproof",
+    "china-nvidia-budgets"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-17"
   }
  ],
  "threads": [
@@ -5404,11 +5578,11 @@
   },
   {
    "slug": "anthropic-ipo",
-   "question": "Does ANT regain its $83 offer price, how much selling arrives at the 15 December and 5 January lock-up expiries, and does the market value hold above $1 trillion?",
+   "question": "How much selling arrives at the 5 January lock-up expiry, and does ANT hold above its record after Nasdaq-100 inclusion?",
    "status": "open",
    "opened": "2026-11-12",
-   "last_seen": "2026-11-26",
-   "next_check": "2026-12-16"
+   "last_seen": "2026-12-17",
+   "next_check": "2027-01-06"
   },
   {
    "slug": "anthropic-risk-update",
@@ -5482,12 +5656,21 @@
    "closed": "2026-10-22"
   },
   {
+   "slug": "beal-conjecture",
+   "question": "Do independent number theorists confirm OpenAI's Beal proof, and does the prize committee rule on it?",
+   "status": "open",
+   "opened": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "next_check": "2027-01-31"
+  },
+  {
    "slug": "binance-hack",
    "question": "How much of the stolen $6.3bn is recovered or seized, do outflows from Binance continue, and are any North Korean operators charged?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-02",
    "last_seen": "2026-11-30",
-   "next_check": "2026-12-14"
+   "next_check": "2026-12-14",
+   "closed": "2026-12-17"
   },
   {
    "slug": "bis-remote-access",
@@ -5545,10 +5728,11 @@
   {
    "slug": "character-ai-sale",
    "question": "Does Judge Shannon approve the Smirks and Pangs sale at the 14-15 December hearing, and with what privacy conditions?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-03",
    "last_seen": "2026-12-10",
-   "next_check": "2026-12-15"
+   "next_check": "2026-12-15",
+   "closed": "2026-12-17"
   },
   {
    "slug": "china-ai-export-controls",
@@ -5580,10 +5764,11 @@
   {
    "slug": "china-nvidia-budgets",
    "question": "How much of their 2027 Nvidia budgets do Tencent, Alibaba and ByteDance actually move to Chinese chips, and how hard does Washington enforce the remote-access rule?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-03",
    "last_seen": "2026-12-03",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-12-17"
   },
   {
    "slug": "china-token-exports",
@@ -5758,11 +5943,11 @@
   },
   {
    "slug": "eu-diversify",
-   "question": "Do Trump and Xi extend the rare-earth truce past 10 January, and what came of the EU leaders' meeting with Xi?",
+   "question": "Is the US-China truce renewed before 10 January, and does the White House confirm Xinhua's account of chip exports and Taiwan?",
    "status": "open",
    "opened": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "next_check": "2026-12-17"
+   "last_seen": "2026-12-17",
+   "next_check": "2027-01-08"
   },
   {
    "slug": "eu-sovereign-tech-fund",
@@ -5847,10 +6032,11 @@
   {
    "slug": "gemini-schools-suit",
    "question": "Does the Texas court act on the parents' Gemini suit, and do more districts drop Google's AI features?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-03",
    "last_seen": "2026-12-03",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-12-17"
   },
   {
    "slug": "gmo-ransomware",
@@ -5915,6 +6101,14 @@
    "closed": "2026-10-19"
   },
   {
+   "slug": "iis-gov-hacking-wave",
+   "question": "Are the two IIS hackers identified or charged, and how many victims are confirmed?",
+   "status": "open",
+   "opened": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "next_check": "2027-01-15"
+  },
+  {
    "slug": "imf-weo-october",
    "question": "Do the IMF's two load-bearing assumptions hold: oil averaging $96 and Hormuz flows resuming by March?",
    "status": "closed",
@@ -5922,6 +6116,14 @@
    "last_seen": "2026-10-15",
    "next_check": "2027-01-20",
    "closed": "2026-10-19"
+  },
+  {
+   "slug": "india-eu-fta",
+   "question": "When does the European Parliament vote consent, and does provisional application start in 2027?",
+   "status": "open",
+   "opened": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "next_check": "2027-03-01"
   },
   {
    "slug": "india-inflation",
@@ -6121,10 +6323,10 @@
   },
   {
    "slug": "microsoft-ai-safety-law",
-   "question": "Does any bill with mandatory frontier-model testing get introduced, and do the chip-export measures stuck in the NDAA pass?",
+   "question": "Does the Frontier Model Visibility Act move before Congress ends, or is it reintroduced in January, and do OpenAI and Anthropic back it?",
    "status": "open",
    "opened": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-17",
    "next_check": "2027-01-20"
   },
   {
@@ -6196,6 +6398,14 @@
    "last_seen": "2026-10-22",
    "next_check": "2026-11-16",
    "closed": "2026-10-26"
+  },
+  {
+   "slug": "nvidia-china-halt",
+   "question": "Why did Nvidia halt compliant-chip shipments to China, does it resume, and what did Lutnick tell the Senate?",
+   "status": "open",
+   "opened": "2026-12-17",
+   "last_seen": "2026-12-17",
+   "next_check": "2027-01-15"
   },
   {
    "slug": "nvidia-huang",
@@ -6325,10 +6535,11 @@
   {
    "slug": "poincare-4d-disproof",
    "question": "Do independent topologists confirm OpenAI's exotic 4-sphere construction, and does Alpoge publish?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-10",
    "last_seen": "2026-12-10",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-12-17"
   },
   {
    "slug": "qwen4-max-closed",
