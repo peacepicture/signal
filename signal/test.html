@@ -339,8 +339,8 @@
    view. While it collapses, the red mark and the full dateline fade out,
    SIGNAL shrinks and slides into the bar, and the bar line fades in beside it.
    Movement is linear in scroll position, so the wordmark tracks your finger
-   exactly, never leaves the screen and never crosses other text. Desktop:
-   SIGNAL fills the bar's height. Phone: SIGNAL is set small to leave room. */
+   exactly, never leaves the screen and never crosses other text. In the bar,
+   SIGNAL sits a little larger than the text beside it. */
 (function () {
   var head = document.querySelector('.masthead');
   var mark = head.querySelector('.mark');
@@ -365,9 +365,9 @@
     g.start = hr.top + window.scrollY;
     var top = g.collapse, cy = top + barH / 2;
     var wfs = parseFloat(getComputedStyle(word).fontSize);
-    g.ws = desk ? (barH - 8) / W.h : 21 / wfs;
+    g.ws = (desk ? 22 : 20) / wfs;               /* a little bigger than the bar text */
     var wh = W.h * g.ws;
-    g.wdy = (desk ? top + 4 : cy - wh / 2) - W.y;
+    g.wdy = cy - wh / 2 - W.y;
     g.bdx = W.w * g.ws + fs * (desk ? 1.6 : 1) - B.x;
     g.bdy = cy - B.h / 2 - B.y;
     head.style.top = (-g.collapse) + 'px';
