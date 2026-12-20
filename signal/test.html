@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB" data-w="a">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,32 +13,15 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=4">
+<link rel="stylesheet" href="/assets/signal/test.css?v=5">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
-<div class="w-pick" role="group" aria-label="Page width">
-  <span style="align-self:center">Width:</span>
-  <button type="button" data-w="a">A · 672px</button>
-  <button type="button" data-w="b">B · 832px</button>
-  <button type="button" data-w="c">C · 1024px</button>
-</div>
-<script>
-(function () {
-  var root = document.documentElement, btns = document.querySelectorAll('.w-pick button');
-  function set(w) {
-    root.setAttribute('data-w', w);
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.w === w ? 'true' : 'false'); });
-    history.replaceState(null, '', '#w=' + w);
-  }
-  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.w); }); });
-  var m = location.hash.match(/w=([abc])/); set(m ? m[1] : 'a');
-})();
-</script>
 <div class="wrap">
 <main id="main">
 
   <header class="masthead">
+    <div class="brand">
     <div class="mark" aria-hidden="true">
       <svg viewBox="0 0 44 44" fill="none">
         <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
@@ -48,12 +31,13 @@
       </svg>
     </div>
     <h1 class="wordmark">Signal</h1>
-    <div class="issue">
+    </div>
+    <div class="issue"><div class="issue-line">
       <span class="edition">No. 30</span>
       <span class="when">Thursday 17 December 2026</span>
       <span>Technology &middot; AI &middot; Finance</span>
       <span class="period">Covering 14&ndash;17 December</span>
-    </div>
+    </div></div>
   </header>
 
   <section class="tape" aria-label="Key figures for the period">
@@ -79,6 +63,7 @@
 
   <section class="lede-block">
     <p class="lede">For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.</p>
+    <div class="lede-cols">
 
     <figure class="figure">
       <svg viewBox="0 0 680 360" role="img" aria-labelledby="illo-t" style="max-width:640px;margin:0 auto">
@@ -108,6 +93,7 @@
       <figcaption class="cap">How far this week's commitments reach. Cloudflare's contract runs seven years. Micron starts making Apple's chips in 2028 and keeps going past 2030. The India-EU pact should start in 2027 and has no end date. From company filings and statements.</figcaption>
     </figure>
 
+    <div class="lede-side">
     <div class="standfirst">
       <p>On Monday and Tuesday American shares fell back into a correction, the term for a drop of a tenth from a peak. The Dow closed Tuesday below where it began the year. Investors had two worries: interest rates that keep rising, and whether anyone can pay for the AI build-out.</p>
       <p>The answer from the people actually paying was a calm yes. Cloudflare signed a seven-year computing contract with an AI lab. Apple agreed to buy American-made memory into the 2030s. India and the European Union signed a trade deal two decades in the making. Elsewhere, the machines kept turning up in odd places: running a Russian recruitment racket, breaking into American agencies and, possibly, solving a $1m maths problem.</p>
@@ -117,46 +103,58 @@
       <p class="eyebrow">Since last time</p>
       <p><strong>Britain.</strong> Inflation held at 3.6 per cent in November, when several forecasters expected 3.7. Core inflation, which strips out food and energy, stayed at 2.8 per cent. Markets still expect the Bank of England to raise rates to 4.25 per cent at noon today. The ECB also decides today, with a rise to 2.75 per cent expected. <a href="https://theintermediary.co.uk/2026/12/inflation-holds-at-3-6-in-november-ons/">The Intermediary, on the ONS figures</a>.</p>
     </div>
+    </div>
+    </div>
   </section>
 
   <section class="section" aria-labelledby="s1">
     <div class="section-head"><span class="section-num">01</span><h2 class="section-title" id="s1">Contracts with long tails</h2></div>
 
-    <article class="item">
+    <div class="items">
+    <article class="item wide lead">
       <span class="kicker">AI money</span>
       <h3 class="hl">An AI lab booked $8.6bn of Cloudflare's computers for seven years</h3>
+      <div class="body">
       <p>Cloudflare signed a seven-year deal worth more than $8.6bn on 14 December. The customer is described only as "a leading U.S.-based AI company". It is the first time Cloudflare has set aside hardware for a single client.</p>
       <p>The surprise is what the lab is buying. Not the graphics chips that train AI models, but ordinary processors, CPUs. Those do the steady, unglamorous work of running AI agents once they exist: opening pages, calling tools, moving data. Cloudflare thinks agents will outnumber people online a thousand to one within five years. Someone has to run the errands.</p>
       <p>The money splits into $7.9bn for the processors and more than $750m for other cloud services. That is over $1.2bn a year. Cloudflare will spend about $2.3bn up front to build the capacity, paid from the $5.1bn it holds in cash and securities. Almost half should be running by mid-2027.</p>
       <p>Cloudflare's revenue this year will be about $3bn. So one customer will be worth roughly 40 per cent of today's business. The company says the deal barely moves this year's forecast. Its finance chief calls the profits "significantly accretive", meaning they will lift the company's margins.</p>
       <p class="src">Sources: <a href="https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm">Cloudflare, 8-K filing</a> &middot; <a href="https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/">Help Net Security</a></p>
+      </div>
     </article>
 
     <article class="item">
       <span class="kicker">Chips &middot; Manufacturing</span>
       <h3 class="hl">Apple is spending its tariff refunds on memory made in Virginia</h3>
+      <div class="body">
       <p>Apple agreed on 16 December to buy $8.5bn of memory chips from Micron's factory in Manassas, Virginia. They are a specialised kind called LPDDR5X, for the modems that connect iPhones to mobile networks. Apple says these chips have never been made in America before. Production starts in 2028 and runs past 2030.</p>
       <p>Apple told CNBC where the money comes from: refunds of American tariffs. The Supreme Court struck down the 2025 tariffs in February, and importers got cash back. Apple's new chief executive, John Ternus, called the deal "a step forward in producing new American-made memory".</p>
       <p>Memory is the tightest part of the chip market. AI data centres have soaked it up and prices have soared. Apple is locking in supply years ahead. Micron gets a buyer that has nothing to do with AI, which one analyst at eMarketer called welcome diversification. Its shares rose about 8 per cent. Micron reports results today.</p>
       <p class="src">Sources: <a href="https://siliconangle.com/2026/12/16/apple-agrees-8-5b-deal-with-micron-to-buy-its-american-made-memory-chips/">SiliconANGLE, citing CNBC</a> &middot; <a href="https://beinsure.com/news/micron-stock-surges-7-9-after-8-5-bn-apple-deal/">Beinsure</a></p>
+      </div>
     </article>
 
     <article class="item">
       <span class="kicker fu">Follow-up</span>
       <h3 class="hl">Anthropic's insiders were free to sell. The price went up.</h3>
+      <div class="body">
       <p>Anthropic's shares closed at a record $129.22 on 15 December. That was the day about 303 million shares, held by early investors and staff, became free to sell. Lock-up days usually push a price down. This one rose 4.88 per cent. In November the stock briefly sank below its $83 offer price, as <a href="https://markfaizi.dev/signal/2026-11-26">we reported then</a>.</p>
       <p>Two things soaked up the selling. The banks that ran the listing were allowed to publish research from 14 December, and most said buy. Goldman Sachs set a $164 target; Morgan Stanley named it a top pick at $175. Barclays was cooler, warning about slower business adoption. And Anthropic joins the Nasdaq-100 index on 21 December. Funds that track the index must buy, and JPMorgan puts that demand at about $12.7bn.</p>
       <p>Nobody knows how many shares were actually sold. The next 303 million unlock on 5 January, and the founders stay locked in until late 2027.</p>
       <p class="src">Sources: <a href="https://www.disruptionbanking.com/2026/12/16/how-did-anthropic-shares-hit-record-close-after-first-major-lock-up-release/">Disruption Banking</a> &middot; <a href="https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls">Reuters, via Business Recorder</a> &middot; <a href="https://www.bydfi.com/market-intelligence/article/anthropic-ant-stock-record-close-ipo-lockup-expiration-day-december-2026-1-2695">BYDFi, price history</a></p>
+      </div>
     </article>
 
-    <article class="item">
+    <article class="item wide has-chart">
       <span class="kicker">Markets</span>
       <h3 class="hl">The Dow spent a day underwater for 2026</h3>
+      <div class="item-cols">
+      <div class="body">
       <p>On Tuesday the Dow Jones Industrial Average fell 786 points, or 1.6 per cent, to 47,713.51. That left it lower than at the start of the year. The S&amp;P 500 dropped to 6,893.46, nearly 12 per cent below its October record. Wednesday brought a bounce of 1.2 per cent, led by Micron and the chipmakers. The S&amp;P is still in a correction.</p>
       <p>The trigger on Tuesday was a price report. Producer prices, what businesses charge each other, fell 0.1 per cent in November as fuel got cheaper. Strip out food and energy, though, and they rose 0.4 per cent, twice what economists expected. That is the kind of number that keeps the Fed raising rates. It did so on 9 December and has pencilled in two more rises.</p>
       <p>Bitcoin felt it too. It fell 7.3 per cent in a day to about $44,000 early on Tuesday, according to The Block. Investors pulled $289m from American bitcoin funds on Monday alone.</p>
-
+      <p class="src">Sources: <a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/">AP, Tuesday's closes</a> &middot; <a href="https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026">Monday's closes</a> &middot; <a href="https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/">24/7 Wall St, on the correction</a> &middot; <a href="https://investinglive.com/news/us-november-ppi-vs-5-9-expected/">InvestingLive, producer prices</a> &middot; <a href="https://theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411">The Block</a></p>
+      </div>
       <div class="chart">
         <p class="chart-title">Below the line, and back toward it</p>
         <p class="chart-sub">S&amp;P 500 daily close, 11&ndash;16 December. The dashed line is 7,037: ten per cent below the 6 October record of 7,818.93. AP.</p>
@@ -185,21 +183,26 @@
           <text x="620" y="288" class="cx-lab" text-anchor="middle">Wed</text>
         </svg>
       </div>
-      <p class="src">Sources: <a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/">AP, Tuesday's closes</a> &middot; <a href="https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026">Monday's closes</a> &middot; <a href="https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/">24/7 Wall St, on the correction</a> &middot; <a href="https://investinglive.com/news/us-november-ppi-vs-5-9-expected/">InvestingLive, producer prices</a> &middot; <a href="https://theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411">The Block</a></p>
+      </div>
     </article>
+    </div>
   </section>
 
   <section class="section" aria-labelledby="s2">
     <div class="section-head"><span class="section-num">02</span><h2 class="section-title" id="s2">Trade routes that skip Washington</h2></div>
 
-    <article class="item">
+    <div class="items">
+    <article class="item wide has-chart lead">
       <span class="kicker">Trade &middot; India &middot; Europe</span>
       <h3 class="hl">India and Europe signed the trade deal they started talking about in 2007</h3>
+      <div class="item-cols">
+      <div class="body">
       <p>India and the European Union signed a free trade agreement in Brussels on 16 December. Narendra Modi stood beside António Costa and Ursula von der Leyen as the trade ministers, Piyush Goyal and Maroš Šefčovič, put their names to it. Talks began nearly two decades ago. Von der Leyen calls it the "mother of all deals".</p>
       <p>The EU will drop duties on about 93 per cent of Indian exports, by its count. Indian officials put the share with better access above 99 per cent. Clothes, leather, shoes, chemicals and engineering goods should gain most.</p>
       <p>India gives ground on things Europeans sell. Import duties on European cars, up to 110 per cent today, fall to 10 per cent for 250,000 vehicles a year. Duties on wine fall from 150 per cent to between 20 and 30. Machinery, spirits and medicines also get cheaper to send.</p>
       <p>The two already trade about €180bn of goods a year. The deal still needs the European Parliament's consent and India's own approval. Both sides expect it to start in 2027. The EU has also offered €500m over two years to help Indian industry cut emissions.</p>
-
+      <p class="src">Sources: <a href="https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html">Business Standard</a> &middot; <a href="https://www.indiatvnews.com/news/world/india-eu-fta-signed-in-brussels-as-pm-modi-seals-landmark-mother-of-all-deals-with-european-bloc-2026-12-16-1062065">India TV, on the signing</a> &middot; <a href="https://www.eubusiness.com/politics/eucalendar/">EUbusiness, week's agenda</a></p>
+      </div>
       <div class="chart">
         <p class="chart-title">What a bottle and a car will pay at India's border</p>
         <p class="chart-sub">Indian import duty on European goods, per cent. Grey: today. Teal: under the pact. Wine falls to 20&ndash;30 per cent depending on type; cars to 10 per cent within a 250,000 annual quota. Business Standard.</p>
@@ -219,74 +222,91 @@
           <text x="502" y="272" class="cx-key" text-anchor="middle">WINE</text>
         </svg>
       </div>
-      <p class="src">Sources: <a href="https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html">Business Standard</a> &middot; <a href="https://www.indiatvnews.com/news/world/india-eu-fta-signed-in-brussels-as-pm-modi-seals-landmark-mother-of-all-deals-with-european-bloc-2026-12-16-1062065">India TV, on the signing</a> &middot; <a href="https://www.eubusiness.com/politics/eucalendar/">EUbusiness, week's agenda</a></p>
+      </div>
     </article>
 
     <article class="item">
       <span class="kicker fu">Follow-up</span>
       <h3 class="hl">Two and a half hours with Xi, and no word on the truce</h3>
+      <div class="body">
       <p>Donald Trump and Xi Jinping dined for about two and a half hours at Doral, Florida, on 15 December, at the close of the G20. Neither spoke publicly afterwards. Nothing was announced about the trade truce, which expires on 10 January and keeps China's rare-earth metals flowing. Our <a href="https://markfaizi.dev/signal/2026-12-14">14 December edition</a> set out what was at stake.</p>
       <p>Beijing's account came first and said the most. According to Xinhua, Trump told Xi that American policy on Taiwan had not changed, and signalled he would export more chips. It said the two agreed to co-operate on chips, without saying which. It did not mention rare earths. The White House had not confirmed any of it by late Wednesday.</p>
       <p>The summit itself ended with a split. Brazil refused to sign the Doral Declaration, the only member to do so. It objected to the silence on climate, the exclusion of South Africa, and paragraphs on forced labour it says are cover for American tariffs, including a 12.5 per cent duty on Brazilian goods. The US trade representative, Jamieson Greer, expects the truce to be renewed, in short stretches.</p>
       <p class="src">Sources: <a href="https://latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874">Latin Times</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer">Al Jazeera</a></p>
+      </div>
     </article>
 
     <article class="item">
       <span class="kicker">Chips &middot; China</span>
       <h3 class="hl">Nvidia stopped selling China even the chips it is allowed to sell</h3>
+      <div class="body">
       <p>Nvidia has halted shipments to China of at least four AI chip models that meet American export rules, Reuters reported on 15 December. The models include the L20, the RTX Pro 5000 and the RTX Pro 6000D. Accounts differ on the fourth. The South China Morning Post names the RTX Pro 5500. Reuters says small December shipments of that card were cancelled separately.</p>
       <p>These are weaker chips, mostly used to run AI models rather than build them. They are still big business. Customers in China and Hong Kong paid Nvidia $11.05bn last quarter, up from $2.97bn a year before. ByteDance, Alibaba and Tencent reportedly ordered more than 3m RTX Pro 5500 cards, worth over $35bn.</p>
       <p>Neither source said why, or for how long. The obvious pressure is Washington, which is looking hard at whether Nvidia's chips leak into banned hands. The commerce secretary, Howard Lutnick, testifies to the Senate today.</p>
       <p class="src">Sources: <a href="https://www.zawya.com/en/special-coverage/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say-2942810">Reuters, via Zawya</a> &middot; <a href="https://scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources">South China Morning Post</a></p>
+      </div>
     </article>
 
-    <article class="item">
+    <article class="item wide">
       <span class="kicker">Economy &middot; China</span>
       <h3 class="hl">ChinaChinese shoppers spent half a per cent more than last year#39;s factories hum while its shops stall</h3>
+      <div class="body">
       <p>China's retail sales grew just 0.5 per cent in November from a year earlier, the statistics bureau said on 15 December. Economists polled by Wind expected 0.89. Factory output rose 4.6 per cent.</p>
       <p>The split tells the story. Factories making high-tech goods grew 18.3 per cent, and output of industrial robots 17.2. Meanwhile investment in property fell 22.1 per cent in the first eleven months. Total fixed investment, which includes roads and factories, fell 8.9 per cent. China is making more than it can sell at home, and exporting the rest. That surplus is what Europe and America keep arguing with Beijing about.</p>
       <p class="src">Sources: <a href="https://www.stats.gov.cn/english/PressRelease/202612/t20261215_1966085.html">National Bureau of Statistics</a> &middot; <a href="https://scmp.com/economy/economic-indicators/article/3378081/chinas-retail-sales-edge-05-november-economy-shows-continued-signs-strain">South China Morning Post</a></p>
+      </div>
     </article>
+    </div>
   </section>
 
   <section class="section" aria-labelledby="s3">
     <div class="section-head"><span class="section-num">03</span><h2 class="section-title" id="s3">Sharper tools, more hands</h2></div>
 
-    <article class="item">
+    <div class="items">
+    <article class="item wide lead">
       <span class="kicker">Security &middot; Russia</span>
       <h3 class="hl">A Moscow software firm used chatbots to recruit soldiers with fake job ads</h3>
+      <div class="body">
       <p>Anthropic, OpenAI and Meta jointly exposed a Russian recruitment network on 15 December. It posted adverts for drivers, plumbers and technicians in Russia. The jobs were really in the army. Anthropic says its records showed the recruits were meant for front-line service.</p>
       <p>The adverts promised about $15,000 up front and $2,500 a month. Anthropic found the full up-front payment was never meant to be paid. The operators used Claude to build the software that tracked recruits, write recruiters' scripts and plan travel. Claude refused to forge a bank statement. An Android app the network handed out could track a recruit's location and read their texts.</p>
       <p>Anthropic ties the operation "with high confidence" to Skala Technologies, a registered Moscow company, which denies it. Its records show about 190 people entered the pipeline in September. At least 15 arrived in Russia. Skala charged roughly $29,000 to $41,500 for each person delivered. OpenAI says the campaign targeted people in about 20 countries across Africa, the Middle East, Asia and South America.</p>
       <p class="src">Sources: <a href="https://runtimewire.com/article/claude-was-used-to-build-recruitment-software-draft-scripts-and-plan-travel">Runtime Wire</a> &middot; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron, with links to Anthropic and Semafor</a></p>
+      </div>
     </article>
 
     <article class="item">
       <span class="kicker">Security</span>
       <h3 class="hl">Two hackers and their AI tools got into NASA, and left their notes online</h3>
+      <div class="body">
       <p>Two hackers broke into about 80 American government servers, Reuters reported on 14 December. One security firm, Infrawatch, says it took them 13 hours. They used a newly disclosed flaw in Microsoft's IIS, the software that runs many government websites. Victims include NASA, the Department of Energy, the Patent Office, the National Park Service and the Oak Ridge National Laboratory, as well as federal courts and several state governments.</p>
       <p>The pair were caught by their own carelessness. They left their data open on the internet, including a step-by-step account of how their AI tools helped them in. Security firms found it. Hudson Rock and SOCRadar think the full list of targets could exceed 300. At NASA, the data points to stolen logins and mailbox files.</p>
       <p>Most agencies played it down. The Patent Office called the impact "very limited". The FBI declined to comment. Huzeyfe Onal, who runs SOCRadar, put the change bluntly: "AI is enabling attackers to operate up to 100 times faster than before."</p>
       <p class="src">Sources: <a href="https://virginiabusiness.com/ai-hacking-wave-hits-nasa-energy-department-patent-office/">Reuters, via Virginia Business</a> &middot; <a href="https://www.fox9.com/news/nasa-federal-agencies-cyberattack-campaign">FOX 9, with AP</a></p>
+      </div>
     </article>
 
     <article class="item">
       <span class="kicker fu">Follow-up</span>
       <h3 class="hl">Two senators want Commerce to see AI models before the public does</h3>
+      <div class="body">
       <p>A week after Microsoft asked Congress for powers to stop a dangerous AI launch, two senators wrote a narrower version. Jim Banks, a Republican, and Andy Kim, a Democrat, introduced the Frontier Model Visibility Act on 14 December. Our <a href="https://markfaizi.dev/signal/2026-12-14">14 December edition</a> covered Microsoft's request.</p>
       <p>The biggest AI labs would brief the Commerce Department on their most capable models, including ones never released. They would report every quarter on security and testing. A serious national-security incident would have to be reported within 72 hours. Commerce could order a lab to stop a specific action for up to 30 days at a time, without first going to a judge.</p>
       <p>The bill covers only closed models, from firms earning $500m a year or spending $1bn on frontier work. Open models are exempt. It has little time: unless it passes this Congress, it must start again in January. "America cannot afford to let the most powerful models become a black box to the federal government," Banks said.</p>
       <p class="src">Sources: <a href="https://newsweek.com/trump-admin-could-halt-ai-models-that-pose-national-security-risk-under-bill-12827187">Newsweek</a> &middot; <a href="https://cryptobriefing.com/senate-bill-commerce-halt-frontier-ai/">Crypto Briefing</a></p>
+      </div>
     </article>
 
-    <article class="item">
+    <article class="item wide">
       <span class="kicker">Mathematics</span>
       <h3 class="hl">OpenAI says a machine has proved a problem with a $1m prize on it</h3>
+      <div class="body">
       <p>OpenAI posted a manuscript dated 14 December claiming a proof of Beal's conjecture. It was produced by an unnamed internal model. The conjecture, from 1993, is a bigger cousin of Fermat's Last Theorem. It says that if one power plus another equals a third, with exponents of three or more, the three bases must share a prime factor. A banker, Andrew Beal, has offered $1m for a proof.</p>
       <p>A separate formal version, written in the proof-checking language Lean, checks the central theorem by computer. Andrew Sutherland of MIT checked that those files run, and they passed. But the Lean proof takes a different route from the paper. Some steps rest on earlier published results that were not checked. OpenAI itself calls the files "raw research data".</p>
       <p>No human mathematician has yet signed off on the argument. The prize committee has not said whether it would count.</p>
       <p class="src">Sources: <a href="https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/">Unite.AI</a> &middot; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron</a></p>
+      </div>
     </article>
+    </div>
   </section>
 
   <section class="ahead" aria-labelledby="wa">
@@ -313,5 +333,47 @@
 </div>
 
 
+<script>
+/* Sticky masthead. The header sticks with only its dateline row and rule in
+   view; as it collapses, the logo shrinks into that row and the dateline
+   slides right to make room. Tied to scroll position, so it is smooth in both
+   directions and never moves the page. */
+(function () {
+  var head = document.querySelector('.masthead');
+  var brand = head.querySelector('.brand');
+  var issue = head.querySelector('.issue');
+  var line = issue.querySelector('.issue-line') || issue;
+  var g = {}, ticking = false;
+  function measure() {
+    head.style.setProperty('--p', 0);
+    brand.style.transform = ''; line.style.transform = '';
+    var hr = head.getBoundingClientRect(), br = brand.getBoundingClientRect(), ir = issue.getBoundingClientRect();
+    var bar = ir.bottom - ir.top;                  /* the row that stays */
+    g.collapse = Math.max(0, hr.height - bar - (hr.bottom - ir.bottom));
+    g.start = hr.top + window.scrollY;
+    var target = Math.min(28, bar - 10);           /* small logo height */
+    g.scale = target / br.height;
+    g.dx = 0;
+    g.dy = (ir.top - hr.top) + (bar - br.height * g.scale) / 2 - (br.top - hr.top);
+    g.shift = br.width * g.scale + 18;
+    head.style.top = (-g.collapse) + 'px';
+    update();
+  }
+  function update() {
+    ticking = false;
+    var p = g.collapse ? (window.scrollY - g.start) / g.collapse : 0;
+    p = Math.min(1, Math.max(0, p));
+    var e = p * p * (3 - 2 * p);                   /* ease in and out */
+    brand.style.transform = 'translate(0,' + (g.dy * e) + 'px) scale(' + (1 + (g.scale - 1) * e) + ')';
+    line.style.transform = 'translateX(' + (g.shift * e) + 'px)';
+    head.classList.toggle('stuck', p >= 1);
+    head.style.setProperty('--p', e);
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  window.addEventListener('resize', measure);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  measure();
+})();
+</script>
 </body>
 </html>

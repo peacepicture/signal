@@ -13,8 +13,8 @@
   --teal:       #1F5A5A;
 
   --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
-  --page: 42rem;     /* masthead, tape, charts */
-  --measure: 42rem;  /* running text */
+  --page: 64rem;     /* 1,024px: every block aligns to these two edges */
+  --gutter: 2.5rem;
   --font-body: "Newsreader", Georgia, "Times New Roman", serif;
   --font-lede: "Newsreader", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
@@ -424,28 +424,66 @@ body {
   .section-title { font-size: 1.6rem; }
 }
 
-/* ---------- width trial: three page widths, picked with the bar at the top ---------- */
-html[data-w="a"] { --page: 42rem; --measure: 42rem; }
-html[data-w="b"] { --page: 52rem; --measure: 40rem; }
-html[data-w="c"] { --page: 64rem; --measure: 40rem; }
-@media (min-width: 561px) {
-  html[data-w] body { font-size: 20px; }
-  .standfirst, .since, .item > p, .item > .kicker, .item > .hl,
-  .ahead ol, .colophon p, .lede {
-    max-width: var(--measure); margin-left: auto; margin-right: auto;
+
+/* ---------- page grid: 1,024px, every block on the same two edges ---------- */
+body { font-size: 19px; }
+
+/* Masthead: sticks with only the dateline row and rule in view */
+.masthead {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--paper);
+}
+.brand { transform-origin: 0 0; will-change: transform; width: max-content; }
+.issue { overflow: hidden; }
+.issue-line {
+  display: flex; flex-wrap: wrap; gap: .35rem .9rem; align-items: baseline;
+  will-change: transform;
+}
+.masthead.stuck { box-shadow: 0 1px 0 var(--paper); }
+
+/* Lede across the page; then the picture and the argument side by side */
+.lede { font-size: clamp(1.55rem, 4.2vw, 2.55rem); line-height: 1.2; max-width: none; }
+@media (min-width: 900px) {
+  .lede-cols {
+    display: grid; grid-template-columns: 7fr 5fr; gap: var(--gutter);
+    align-items: start; margin-top: 2rem;
   }
-  .item > .kicker { display: block; }
-  html[data-w="c"] .lede { max-width: 48rem; font-size: 2.4rem; }
+  .lede-cols .figure { margin: 0; }
+  .lede-cols .figure svg { max-width: 100% !important; }
+  .lede-side .since { margin-top: 1.4rem; }
+
+  /* Stories: the lead runs across the page in two columns; the rest pair up */
+  .items {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 2.8rem var(--gutter); align-items: start;
+  }
+  .items .item { margin: 0; }
+  .items .item.wide { grid-column: 1 / -1; }
+  .items .item:not(.wide) + .item:not(.wide) { position: relative; }
+  .items .item:not(.wide) + .item:not(.wide)::before {
+    content: ""; position: absolute; left: calc(var(--gutter) / -2); top: 0; bottom: 0;
+    border-left: 1px solid var(--rule);
+  }
+  .item.wide:not(.has-chart) .body { column-count: 2; column-gap: var(--gutter); column-rule: 1px solid var(--rule); }
+  .item.wide .body p { break-inside: avoid-column; }
+  .item.wide .src { column-span: all; padding-top: .4rem; }
+  .item.lead .hl { font-size: 2.3rem; max-width: 46rem; }
+  .item.wide .hl { max-width: 46rem; }
+  .item-cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); align-items: start; }
+  .item-cols .chart { margin: .2rem 0 0; }
+
+  /* Week ahead in two columns */
+  .ahead ol { columns: 2; column-gap: var(--gutter); }
+  .ahead li { break-inside: avoid; }
+  .ahead li:nth-child(n) { border-top: 0; }
+  .ahead ol { border-top: 1px solid var(--rule); }
+
+  /* Chart text: SVGs scale with their column, so raise label sizes in viewBox units */
+  .cx-lab { font-size: 14px; }
+  .cx-val, .cx-key { font-size: 15px; }
 }
-.w-pick {
-  display: flex; justify-content: center; gap: .5rem; flex-wrap: wrap;
-  padding: 8px 12px; background: var(--paper-2); border-bottom: 1px solid var(--rule);
-  font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
+
+@media (max-width: 560px) {
+  .issue-line { font-size: 12px; letter-spacing: .05em; gap: .15rem .7rem; }
+  .issue-line .period { display: none; }
 }
-.w-pick button {
-  font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer;
-  background: transparent; color: var(--ink); border: 1px solid var(--rule);
-  padding: 6px 10px; min-height: 32px;
-}
-.w-pick button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
-@media (max-width: 560px) { .w-pick { display: none; } }
