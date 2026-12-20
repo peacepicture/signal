@@ -531,8 +531,12 @@ body { font-size: 19px; }
 /* desktop: date and edition number sit together at the right end of the rule,
    the same place they sit in the sticky bar */
 @media (min-width: 561px) {
-  .issue-line { justify-content: flex-end; }
-  .masthead .issue { margin-top: 0; padding-top: .55rem; }
+  /* one row: SIGNAL, the tagline, then date and No. flush right, all on the
+     same baseline, with SIGNAL standing on the rule */
+  .issue-line { justify-content: flex-end; line-height: 1.35; }
+  .brand-tag { padding-bottom: 0; }
+  .masthead .issue { margin-top: -1.35em; padding-top: 0; padding-bottom: .55rem; }
+  .brand-row .wordmark { margin-bottom: -.105em; }   /* glyph base level with the text baseline */
 }
 
 @media (max-width: 560px) {
