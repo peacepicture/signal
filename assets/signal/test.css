@@ -448,6 +448,8 @@ body { font-size: 19px; }
 @media (max-width: 560px) {
   .bar-line { font-size: 12px; letter-spacing: .03em; gap: .7rem; }
   .bar-line .when-short { display: none; }
+  /* phone: beat line centred between SIGNAL and the edition number, which sits flush right */
+  .bar-line > span:first-child { margin-left: auto; margin-right: auto; }
 }
 .issue-line {
   display: flex; flex-wrap: wrap; gap: .35rem .9rem; align-items: baseline;
