@@ -13,7 +13,7 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=11">
+<link rel="stylesheet" href="/assets/signal/test.css?v=12">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
@@ -352,6 +352,7 @@
   function rel(el, hr) { var r = el.getBoundingClientRect(); return { x: r.left - hr.left, y: r.top - hr.top, w: r.width, h: r.height }; }
   function measure() {
     word.style.transform = bar.style.transform = '';
+    bar.style.width = '';
     mark.style.opacity = line.style.opacity = bar.style.opacity = '';
     /* measure the header in its natural place, wherever the page is scrolled */
     head.style.position = 'relative'; head.style.top = '0px';
@@ -371,6 +372,10 @@
     g.wdy = cy - wh / 2 - W.y;
     g.bdx = W.w * g.ws + fs * (desk ? 1.6 : 1) - B.x;
     g.bdy = cy - B.h / 2 - B.y;
+    /* the bar line runs to the rule's right end; on desktop the date and
+       edition number sit flush right */
+    var I = rel(issue, hr);
+    bar.style.width = Math.max(0, I.x + I.w - (B.x + g.bdx)) + 'px';
     head.style.position = '';
     head.style.top = (-g.collapse) + 'px';
     update();

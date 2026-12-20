@@ -444,6 +444,7 @@ body { font-size: 19px; }
   text-transform: uppercase; color: var(--ink-faint);
 }
 .bar-line .edition { color: var(--accent); font-weight: 600; }
+.bar-line .when-short { margin-left: auto; }
 @media (max-width: 560px) {
   .bar-line { font-size: 12px; letter-spacing: .03em; gap: .7rem; }
   .bar-line .when-short { display: none; }
