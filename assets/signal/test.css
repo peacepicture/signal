@@ -472,20 +472,21 @@ body { font-size: 19px; }
 /* Lede across the page; then the picture and the argument side by side */
 .lede { font-size: clamp(1.55rem, 4.2vw, 2.55rem); line-height: 1.2; max-width: none; }
 @media (min-width: 900px) {
-  :root { --rail: 10.5rem; --measure: 40rem; }
-  /* Guardian-style grid: a narrow rail on the left for labels, one reading
-     column for the story. One story at a time, top to bottom. */
-  .lede-block .lede { margin-left: calc(var(--rail) + var(--gutter)); max-width: 44rem; }
-  .lede-cols {
+  :root { --rail: 12rem; --measure: 37em; }
+  /* Guardian-style grid. Every block shares the same two columns: a label
+     rail on the left and the story column on the right, running to the
+     page's right edge like the masthead and the figures above it. */
+  .lede-block {
     display: grid; grid-template-columns: var(--rail) minmax(0, 1fr);
-    column-gap: var(--gutter); margin-top: 1.6rem;
+    column-gap: var(--gutter); align-items: start;
   }
-  .lede-cols > *, .lede-side > * { grid-column: 2; }
-  .lede-side { display: contents; }
-  .lede-cols .standfirst { order: 1; max-width: var(--measure); }
-  .lede-cols .figure { order: 2; margin: 2.2rem 0 0; max-width: 44rem; }
+  .lede-cols, .lede-side { display: contents; }
+  .lede-block .lede { grid-column: 2; grid-row: 1; max-width: 44rem; }
+  .lede-cols .toc { grid-column: 1; grid-row: 1 / span 3; }
+  .lede-cols .standfirst { grid-column: 2; grid-row: 2; max-width: var(--measure); margin-top: 1.6rem; }
+  .lede-cols .figure { grid-column: 2; grid-row: 3; margin: 2.2rem 0 0; max-width: var(--measure); }
   .lede-cols .figure svg { max-width: 100% !important; }
-  .lede-cols .since { order: 3; }
+  .lede-cols .since { grid-column: 2; grid-row: 4; max-width: var(--measure); }
 
   .item {
     display: grid; grid-template-columns: var(--rail) minmax(0, 1fr);
@@ -495,13 +496,11 @@ body { font-size: 19px; }
   .item > .hl, .item > .body, .item > .item-cols { grid-column: 2; }
   .item .hl, .item .body { max-width: var(--measure); }
   .item.lead .hl { font-size: 2.3rem; }
-  .item-cols .chart { margin: 1.8rem 0 0; }
+  .item-cols .chart { margin: 1.8rem 0 0; max-width: var(--measure); }
 
   /* Week ahead in two columns */
-  .ahead ol { columns: 2; column-gap: var(--gutter); }
-  .ahead li { break-inside: avoid; }
-  .ahead li:nth-child(n) { border-top: 0; }
-  .ahead ol { border-top: 1px solid var(--rule); }
+  /* Week ahead: dates in the rail, events in the story column */
+  .ahead li { grid-template-columns: var(--rail) minmax(0, var(--measure)); column-gap: var(--gutter); }
 
   /* Chart text: SVGs scale with their column, so raise label sizes in viewBox units */
   .cx-lab { font-size: 14px; }
@@ -573,5 +572,30 @@ body { font-size: 19px; }
 
 /* "Since last time": a plain update list, no box */
 .since { background: none; border-left: 0; border-top: 2px solid var(--teal); padding: .8rem 0 0; margin-top: 2rem; }
-@media (min-width: 900px) { .item-cols .chart { max-width: 44rem; } }
 @media (max-width: 899px) { .meta .prev::before { display: inline; content: "Follows "; } }
+
+/* "In this edition": contents in the rail beside the opening */
+.toc { display: none; }
+@media (min-width: 900px) {
+  .toc { display: block; padding-top: .35rem; }
+  .toc ol { list-style: none; margin: .7rem 0 0; padding: 0; border-top: 1px solid var(--rule); }
+  .toc li { border-bottom: 1px solid var(--rule); }
+  .toc a {
+    display: grid; grid-template-columns: 1.7rem 1fr; padding: .55rem 0;
+    font-family: var(--font-body); font-size: 15px; line-height: 1.3;
+    color: var(--ink); text-decoration: none;
+  }
+  .toc a span { font-family: var(--font-mono); font-size: 12px; font-weight: 600; color: var(--accent); padding-top: .15rem; }
+  .toc a:hover { color: var(--accent); }
+}
+
+/* below desktop: the opening reads summary, then chart, then updates */
+@media (max-width: 899px) {
+  .lede-cols { display: flex; flex-direction: column; }
+  .lede-side { display: contents; }
+  .lede-cols .standfirst { order: 1; margin-top: 1.4rem; }
+  .lede-cols .figure { order: 2; margin-top: 1.8rem; }
+  .lede-cols .since { order: 3; }
+  /* tablet: drop the year so the dateline never runs into the tagline */
+  .issue-line .yr { display: none; }
+}
