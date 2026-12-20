@@ -13,9 +13,10 @@
   --teal:       #1F5A5A;
 
   --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
-  --measure: 38rem;
+  --page: 42rem;     /* masthead, tape, charts */
+  --measure: 42rem;  /* running text */
   --font-body: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-lede: "Bodoni Moda", "Didot", Georgia, serif;
+  --font-lede: "Newsreader", Georgia, "Times New Roman", serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
 
@@ -60,7 +61,7 @@ body {
 }
 
 .wrap {
-  max-width: calc(var(--measure) + 32px);
+  max-width: calc(var(--page) + 32px);
   margin: 0 auto;
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
@@ -422,3 +423,29 @@ body {
   .hl { font-size: 1.5rem; }
   .section-title { font-size: 1.6rem; }
 }
+
+/* ---------- width trial: three page widths, picked with the bar at the top ---------- */
+html[data-w="a"] { --page: 42rem; --measure: 42rem; }
+html[data-w="b"] { --page: 52rem; --measure: 40rem; }
+html[data-w="c"] { --page: 64rem; --measure: 40rem; }
+@media (min-width: 561px) {
+  html[data-w] body { font-size: 20px; }
+  .standfirst, .since, .item > p, .item > .kicker, .item > .hl,
+  .ahead ol, .colophon p, .lede {
+    max-width: var(--measure); margin-left: auto; margin-right: auto;
+  }
+  .item > .kicker { display: block; }
+  html[data-w="c"] .lede { max-width: 48rem; font-size: 2.4rem; }
+}
+.w-pick {
+  display: flex; justify-content: center; gap: .5rem; flex-wrap: wrap;
+  padding: 8px 12px; background: var(--paper-2); border-bottom: 1px solid var(--rule);
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
+}
+.w-pick button {
+  font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer;
+  background: transparent; color: var(--ink); border: 1px solid var(--rule);
+  padding: 6px 10px; min-height: 32px;
+}
+.w-pick button[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+@media (max-width: 560px) { .w-pick { display: none; } }

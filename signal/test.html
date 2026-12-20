@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-w="a">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,10 +13,28 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=3">
+<link rel="stylesheet" href="/assets/signal/test.css?v=4">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
+<div class="w-pick" role="group" aria-label="Page width">
+  <span style="align-self:center">Width:</span>
+  <button type="button" data-w="a">A · 672px</button>
+  <button type="button" data-w="b">B · 832px</button>
+  <button type="button" data-w="c">C · 1024px</button>
+</div>
+<script>
+(function () {
+  var root = document.documentElement, btns = document.querySelectorAll('.w-pick button');
+  function set(w) {
+    root.setAttribute('data-w', w);
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.w === w ? 'true' : 'false'); });
+    history.replaceState(null, '', '#w=' + w);
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.w); }); });
+  var m = location.hash.match(/w=([abc])/); set(m ? m[1] : 'a');
+})();
+</script>
 <div class="wrap">
 <main id="main">
 
