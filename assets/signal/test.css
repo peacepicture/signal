@@ -516,26 +516,32 @@ body { font-size: 19px; }
   .issue-line .period { display: none; }
 }
 
-/* ---------- phone masthead ---------- */
-.brand-row { display: flex; align-items: flex-end; gap: 14px; }
-.brand-tag { display: none; }
+/* ---------- masthead: tagline beside SIGNAL, date row underneath ---------- */
+.brand-row { display: flex; align-items: flex-end; gap: 22px; }
+.brand-tag {
+  display: block; white-space: nowrap; padding-bottom: .9em;
+  font-family: var(--font-mono); font-size: 13px; line-height: 1.35;
+  letter-spacing: .07em; text-transform: uppercase; color: var(--ink-faint);
+}
 .tape-credit { margin-top: .8rem; }
+.issue-line { flex-wrap: nowrap; flex: 1 1 auto; }
+.issue-line .tag, .issue-line .period { display: none; }
+.issue-line .when { order: 1; }
+.issue-line .edition { order: 2; }
+/* desktop: date and edition number sit together at the right end of the rule,
+   the same place they sit in the sticky bar */
+@media (min-width: 561px) {
+  .issue-line { justify-content: flex-end; }
+}
 
 @media (max-width: 560px) {
-  .brand-tag {
-    display: block; white-space: nowrap; padding-bottom: .5em;
-    font-family: var(--font-mono); font-size: 12px; line-height: 1.35;
-    letter-spacing: .05em; text-transform: uppercase; color: var(--ink-faint);
-  }
+  .brand-tag { font-size: 12px; letter-spacing: .05em; padding-bottom: .5em; }
   /* SIGNAL shrinks just enough for the tagline to fit on one line beside it */
   .wordmark { font-size: clamp(2.2rem, calc((100vw - 262px) / 3.12), 3.1rem); }
   .brand-row { gap: 12px; }
   .issue { margin-top: .7rem; padding-top: .7rem; padding-bottom: .7rem; }
-  .issue-line { flex-wrap: nowrap; flex: 1 1 auto; }
   .issue-line .yr { display: none; }
-  .issue-line .tag, .issue-line .period { display: none; }
-  .issue-line .when { order: 1; }
-  .issue-line .edition { order: 2; margin-left: auto; }
+  .issue-line .edition { margin-left: auto; }
 
   /* market figures are hidden on phone for now: too much clutter */
   .tape { display: none; }
