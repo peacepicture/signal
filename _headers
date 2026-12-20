@@ -17,6 +17,12 @@
   ! Cache-Control
   Cache-Control: public, max-age=86400
 
+# Self-hosted fonts keep the day-long cache from /assets/* and are readable
+# from other origins, so artifact previews and the workers.dev copy can load
+# them from markfaizi.dev too.
+/assets/fonts/*
+  Access-Control-Allow-Origin: *
+
 /favicon.ico
   ! Cache-Control
   Cache-Control: public, max-age=86400
