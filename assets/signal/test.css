@@ -532,6 +532,7 @@ body { font-size: 19px; }
    the same place they sit in the sticky bar */
 @media (min-width: 561px) {
   .issue-line { justify-content: flex-end; }
+  .masthead .issue { margin-top: 0; padding-top: .55rem; }
 }
 
 @media (max-width: 560px) {
