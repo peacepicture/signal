@@ -362,7 +362,7 @@ body {
 
 /* Dateline: one line on desktop, two short lines on a phone */
 .issue { gap: .35rem .9rem; }
-.issue .sep { color: var(--rule); }
+.issue span { white-space: nowrap; }
 
 /* Tape: fade on the right edge says "there is more this way" */
 .tape { overflow: visible; }
@@ -413,7 +413,6 @@ body {
 
 @media (max-width: 560px) {
   .issue { font-size: 12px; letter-spacing: .05em; gap: .2rem .7rem; }
-  .issue .sep { display: none; }
   .issue .when { flex-basis: 100%; }
   .tape-hint { display: block; }
   .tape { padding-block: .8rem .6rem; }
