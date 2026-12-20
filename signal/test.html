@@ -353,7 +353,8 @@
   function measure() {
     word.style.transform = bar.style.transform = '';
     mark.style.opacity = line.style.opacity = bar.style.opacity = '';
-    head.style.top = '0px';
+    /* measure the header in its natural place, wherever the page is scrolled */
+    head.style.position = 'relative'; head.style.top = '0px';
     var desk = window.matchMedia('(min-width: 561px)').matches;
     var hr = head.getBoundingClientRect();
     var is = getComputedStyle(issue);
@@ -362,7 +363,7 @@
     var fs = parseFloat(getComputedStyle(bar).fontSize);
     var rowH = B.h, barH = padT + rowH + padB;
     g.collapse = Math.max(0, hr.height - barH);
-    g.start = hr.top + window.scrollY;
+    g.start = hr.top + window.scrollY;           /* true page position, not the stuck one */
     var top = g.collapse, cy = top + barH / 2;
     var wfs = parseFloat(getComputedStyle(word).fontSize);
     g.ws = (desk ? 22 : 20) / wfs;               /* a little bigger than the bar text */
@@ -370,6 +371,7 @@
     g.wdy = cy - wh / 2 - W.y;
     g.bdx = W.w * g.ws + fs * (desk ? 1.6 : 1) - B.x;
     g.bdy = cy - B.h / 2 - B.y;
+    head.style.position = '';
     head.style.top = (-g.collapse) + 'px';
     update();
   }
@@ -385,7 +387,12 @@
     head.classList.toggle('stuck', p >= 1);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
-  window.addEventListener('resize', measure);
+  /* iPhone Safari resizes the viewport whenever its toolbar shows or hides
+     (scrolling up does that), so only re-measure when the width changes */
+  var lastW = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth !== lastW) { lastW = window.innerWidth; measure(); }
+  });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   measure();
 })();
