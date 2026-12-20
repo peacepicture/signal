@@ -24,8 +24,7 @@ element doesn't help the reader, leave it out.
   No side rail, no contents list, no section numbers.
 - Masthead in one row: SIGNAL, the date in italic, the edition number on the
   right in burgundy. It shrinks to a slim bar on scroll.
-- Fonts: TimeBurner for SIGNAL and section titles, Newsreader for everything
-  you read, IBM Plex Mono for sources and small figures. All come from
+- Fonts: TimeBurner for SIGNAL only, Newsreader for everything you read, IBM Plex Mono for sources and small figures. All come from
   https://markfaizi.dev/assets/fonts/fonts.css
 - Burgundy is the only accent. It marks the edition number, links to earlier
   Signal stories, and the one thing a chart is about.
@@ -36,7 +35,9 @@ element doesn't help the reader, leave it out.
 
 - A story starts with its headline. No topic tag or label above it.
 - Left-aligned text with normal word spacing. Never justified.
-- A clear gap between a section title and the first headline.
+- Section titles are small, grey Newsreader with no line above them. The space
+  around them does the separating: about 120px before and 40px after on
+  desktop, 88px and 32px on a phone.
 - Give every story a short id, such as `id="india-eu"`.
 
 ## Earlier editions
