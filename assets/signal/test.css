@@ -472,33 +472,30 @@ body { font-size: 19px; }
 /* Lede across the page; then the picture and the argument side by side */
 .lede { font-size: clamp(1.55rem, 4.2vw, 2.55rem); line-height: 1.2; max-width: none; }
 @media (min-width: 900px) {
+  :root { --rail: 10.5rem; --measure: 40rem; }
+  /* Guardian-style grid: a narrow rail on the left for labels, one reading
+     column for the story. One story at a time, top to bottom. */
+  .lede-block .lede { margin-left: calc(var(--rail) + var(--gutter)); max-width: 44rem; }
   .lede-cols {
-    display: grid; grid-template-columns: 7fr 5fr; gap: var(--gutter);
-    align-items: start; margin-top: 2rem;
+    display: grid; grid-template-columns: var(--rail) minmax(0, 1fr);
+    column-gap: var(--gutter); margin-top: 1.6rem;
   }
-  .lede-cols .figure { margin: 0; }
+  .lede-cols > *, .lede-side > * { grid-column: 2; }
+  .lede-side { display: contents; }
+  .lede-cols .standfirst { order: 1; max-width: var(--measure); }
+  .lede-cols .figure { order: 2; margin: 2.2rem 0 0; max-width: 44rem; }
   .lede-cols .figure svg { max-width: 100% !important; }
-  .lede-side .since { margin-top: 1.4rem; }
+  .lede-cols .since { order: 3; }
 
-  /* Stories: the lead runs across the page in two columns; the rest pair up */
-  .items {
-    display: grid; grid-template-columns: 1fr 1fr;
-    gap: 2.8rem var(--gutter); align-items: start;
+  .item {
+    display: grid; grid-template-columns: var(--rail) minmax(0, 1fr);
+    column-gap: var(--gutter); align-items: start;
   }
-  .items .item { margin: 0; }
-  .items .item.wide { grid-column: 1 / -1; }
-  .items .item:not(.wide) + .item:not(.wide) { position: relative; }
-  .items .item:not(.wide) + .item:not(.wide)::before {
-    content: ""; position: absolute; left: calc(var(--gutter) / -2); top: 0; bottom: 0;
-    border-left: 1px solid var(--rule);
-  }
-  .item.wide:not(.has-chart) .body { column-count: 2; column-gap: var(--gutter); column-rule: 1px solid var(--rule); }
-  .item.wide .body p { break-inside: avoid-column; }
-  .item.wide .src { column-span: all; padding-top: .4rem; }
-  .item.lead .hl { font-size: 2.3rem; max-width: 46rem; }
-  .item.wide .hl { max-width: 46rem; }
-  .item-cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gutter); align-items: start; }
-  .item-cols .chart { margin: .2rem 0 0; }
+  .item > .meta { grid-column: 1; grid-row: 1 / span 3; padding-top: .5rem; }
+  .item > .hl, .item > .body, .item > .item-cols { grid-column: 2; }
+  .item .hl, .item .body { max-width: var(--measure); }
+  .item.lead .hl { font-size: 2.3rem; }
+  .item-cols .chart { margin: 1.8rem 0 0; }
 
   /* Week ahead in two columns */
   .ahead ol { columns: 2; column-gap: var(--gutter); }
@@ -555,3 +552,26 @@ body { font-size: 19px; }
 /* section number reads as a superscript: its top lines up with the top of the title's capitals */
 .section-head { align-items: flex-start; gap: .55rem; }
 .section-num { padding-top: .45em; line-height: 1; }
+
+/* ---------- story layout: one story at a time ---------- */
+.items .item + .item { border-top: 1px solid var(--rule); padding-top: 1.6rem; }
+.item { margin-bottom: 2.6rem; }
+.meta { margin-bottom: .45rem; }
+.meta .kicker { display: block; margin: 0; }
+.meta .prev {
+  display: inline-block; margin-top: .35rem; padding-block: 2px;
+  font-family: var(--font-mono); font-size: 12px; letter-spacing: .04em; white-space: nowrap;
+  color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule);
+}
+.meta .prev::before { content: "Follows"; display: block; color: var(--ink-faint); }
+.meta .prev::after { content: "\00a0\2192"; color: var(--accent); }
+.meta .prev:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+/* section names are labels, smaller than the headlines they hold */
+.section-head { border-top: 2px solid var(--ink); padding-top: .7rem; margin-bottom: 1.6rem; }
+.section-title { font-size: clamp(1.25rem, 4.4vw, 1.5rem); line-height: 1.15; }
+
+/* "Since last time": a plain update list, no box */
+.since { background: none; border-left: 0; border-top: 2px solid var(--teal); padding: .8rem 0 0; margin-top: 2rem; }
+@media (min-width: 900px) { .item-cols .chart { max-width: 44rem; } }
+@media (max-width: 899px) { .meta .prev::before { display: inline; content: "Follows "; } }
