@@ -435,6 +435,7 @@ body { font-size: 19px; }
 }
 .brand { width: max-content; }
 .mark, .wordmark { transform-origin: 0 0; will-change: transform; width: max-content; }
+.issue-line > span { will-change: transform, opacity; }
 .issue { overflow: hidden; padding-top: 1rem; }
 .issue-line {
   display: flex; flex-wrap: wrap; gap: .35rem .9rem; align-items: baseline;
