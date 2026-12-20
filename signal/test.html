@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB" data-tape="b">
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,17 +13,10 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=15">
+<link rel="stylesheet" href="/assets/signal/test.css?v=16">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
-<div class="tape-pick" role="group" aria-label="Market figures layout">
-  <span>Figures:</span>
-  <button type="button" data-tape="a">A Swipe</button>
-  <button type="button" data-tape="b">B Grid</button>
-  <button type="button" data-tape="c">C List</button>
-  <button type="button" data-tape="d">D Ticker</button>
-</div>
 <div class="wrap">
 <main id="main">
 
@@ -66,7 +59,6 @@
       <div class="tick"><span class="k">Anthropic</span><span class="v">$129.22</span><span class="d up">record · 15 Dec</span></div>
       <div class="tick"><span class="k">UK CPI</span><span class="v">3.6%</span><span class="d">Nov y/y</span></div>
     </div></div>
-    <button type="button" class="tape-more">Show all 12 figures</button>
   </section>
 
   <section class="lede-block">
@@ -342,24 +334,6 @@
 </div>
 
 
-<script>
-/* Test only: switch between the four phone layouts for the market figures. */
-(function () {
-  var root = document.documentElement, btns = document.querySelectorAll('.tape-pick button');
-  var row = document.querySelector('.tape-row'), more = document.querySelector('.tape-more');
-  var loop = row.cloneNode(true); loop.className = 'tape-row tape-loop'; loop.setAttribute('aria-hidden', 'true');
-  row.parentNode.appendChild(loop);                 /* second copy makes the ticker loop seamless */
-  function set(t) {
-    root.setAttribute('data-tape', t); root.classList.remove('tape-open');
-    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tape === t ? 'true' : 'false'); });
-    history.replaceState(null, '', '#tape=' + t);
-  }
-  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.tape); }); });
-  more.addEventListener('click', function () { root.classList.toggle('tape-open');
-    more.textContent = root.classList.contains('tape-open') ? 'Show fewer' : 'Show all 12 figures'; });
-  var m = location.hash.match(/tape=([abcd])/); set(m ? m[1] : 'b');
-})();
-</script>
 <script>
 /* Sticky masthead. The header sticks with only a slim bar and its rule in
    view. While it collapses, the red mark and the full dateline fade out,
