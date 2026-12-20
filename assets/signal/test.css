@@ -551,3 +551,7 @@ body { font-size: 19px; }
   /* market figures are hidden on phone for now: too much clutter */
   .tape { display: none; }
 }
+
+/* section number reads as a superscript: its top lines up with the top of the title's capitals */
+.section-head { align-items: flex-start; gap: .55rem; }
+.section-num { padding-top: .45em; line-height: 1; }
