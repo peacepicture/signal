@@ -13,7 +13,7 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=5">
+<link rel="stylesheet" href="/assets/signal/test.css?v=6">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
@@ -335,27 +335,32 @@
 
 <script>
 /* Sticky masthead. The header sticks with only its dateline row and rule in
-   view; as it collapses, the logo shrinks into that row and the dateline
-   slides right to make room. Tied to scroll position, so it is smooth in both
-   directions and never moves the page. */
+   view. As it collapses, the mark and the wordmark shrink into that row side by
+   side, and the dateline slides right to make room. Tied to scroll position, so
+   it runs smoothly in both directions and never moves the page. */
 (function () {
   var head = document.querySelector('.masthead');
-  var brand = head.querySelector('.brand');
+  var mark = head.querySelector('.mark');
+  var word = head.querySelector('.wordmark');
   var issue = head.querySelector('.issue');
-  var line = issue.querySelector('.issue-line') || issue;
+  var line = head.querySelector('.issue-line');
   var g = {}, ticking = false;
   function measure() {
-    head.style.setProperty('--p', 0);
-    brand.style.transform = ''; line.style.transform = '';
-    var hr = head.getBoundingClientRect(), br = brand.getBoundingClientRect(), ir = issue.getBoundingClientRect();
-    var bar = ir.bottom - ir.top;                  /* the row that stays */
-    g.collapse = Math.max(0, hr.height - bar - (hr.bottom - ir.bottom));
+    mark.style.transform = word.style.transform = line.style.transform = '';
+    head.style.top = '0px';
+    var hr = head.getBoundingClientRect(), mr = mark.getBoundingClientRect(),
+        wr = word.getBoundingClientRect(), ir = issue.getBoundingClientRect(),
+        lr = line.getBoundingClientRect();
+    var barTop = ir.top - hr.top, barH = ir.height;
+    g.collapse = Math.max(0, barTop);
     g.start = hr.top + window.scrollY;
-    var target = Math.min(28, bar - 10);           /* small logo height */
-    g.scale = target / br.height;
-    g.dx = 0;
-    g.dy = (ir.top - hr.top) + (bar - br.height * g.scale) / 2 - (br.top - hr.top);
-    g.shift = br.width * g.scale + 18;
+    var cy = barTop + barH / 2;                    /* centre line of the bar */
+    var h = 24;                                    /* small logo height */
+    g.ms = h / mr.height;  g.ws = h / wr.height;
+    g.mdy = cy - h / 2 - (mr.top - hr.top);
+    g.wdx = mr.width * g.ms + 8 - (wr.left - mr.left);
+    g.wdy = cy - h / 2 - (wr.top - hr.top);
+    g.shift = (wr.left - hr.left) + g.wdx + wr.width * g.ws + 22 - (lr.left - hr.left);
     head.style.top = (-g.collapse) + 'px';
     update();
   }
@@ -364,10 +369,10 @@
     var p = g.collapse ? (window.scrollY - g.start) / g.collapse : 0;
     p = Math.min(1, Math.max(0, p));
     var e = p * p * (3 - 2 * p);                   /* ease in and out */
-    brand.style.transform = 'translate(0,' + (g.dy * e) + 'px) scale(' + (1 + (g.scale - 1) * e) + ')';
+    mark.style.transform = 'translate(0,' + (g.mdy * e) + 'px) scale(' + (1 + (g.ms - 1) * e) + ')';
+    word.style.transform = 'translate(' + (g.wdx * e) + 'px,' + (g.wdy * e) + 'px) scale(' + (1 + (g.ws - 1) * e) + ')';
     line.style.transform = 'translateX(' + (g.shift * e) + 'px)';
     head.classList.toggle('stuck', p >= 1);
-    head.style.setProperty('--p', e);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
   window.addEventListener('resize', measure);
