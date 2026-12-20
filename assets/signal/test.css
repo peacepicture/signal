@@ -144,11 +144,13 @@ body {
 .lede-block { padding-block: 2.4rem 0; }
 
 .lede {
-  font-family: var(--font-lede);
-  font-style: italic;
+  font-family: var(--font-body);
+  font-style: normal;
   font-weight: 400;
   font-size: clamp(1.55rem, 5.4vw, 2.1rem);
-  line-height: 1.26;
+  line-height: 1.24;
+  letter-spacing: -.01em;
+  font-variation-settings: "opsz" 72;
   margin: 0;
   text-wrap: balance;
 }
