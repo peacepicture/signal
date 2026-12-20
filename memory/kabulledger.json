@@ -1392,16 +1392,116 @@
     "topic": "Electricity on loan from the neighbours: Afghanistan makes ~250 MW and imports ~800 MW (~80%) from Uzbekistan, Tajikistan, Turkmenistan and Iran; power cannot be stored so each supplier is tied by a few physical lines and a volume-and-price contract; 2021 prices 3.7c Turkmen, 4.4c Tajik, 5.0c Uzbek, 5.9c Iran (shares 20.5/24/40.5/15%, Iran ~19% of the bill), bill $250-280m a year (~$5 per Afghan); the grid is four unjoined islands (north-east incl. Kabul fed from Uzbekistan/Tajikistan via one 220 kV Naibabad-Pul-e-Khumri link, Herat zone from Iran/Turkmenistan, Turkmen-fed north-west, south-east with no import link), so the Feb 2026 line fault blacked out Kabul + 12 provinces while Herat power could not help; the seller's winter (Uzbekistan halted exports winter 2022-23, Tajik reservoirs low); a dollar bill paid from afghani collections, arrears ~$90m within a month of Aug 2021, $100m by May 2022, $86.9m paid to Uzbekistan May 2024; why the fix is a wire (Surkhan-Pul-e-Khumri 500 kV due April 2027, Kerki-Kabul June 2027; Azizi 845 MW unbuilt) — more neighbours at once, not independence"
    },
    "url": "https://markfaizi.dev/kabulledger/2026-12-13"
+  },
+  {
+   "date": "2026-12-20",
+   "title": "Kabul Ledger — 20 December",
+   "lede": "Everything is arriving in Afghanistan this winter except money. Lorries from Iran, wheat from Kazakhstan and a million and a half of its own people came through the gates; the donors’ cheques got smaller.",
+   "lead_theme": "returnees-labour",
+   "sections": [
+    "The Week",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "returnee-livelihoods",
+     "theme": "returnees-labour",
+     "kind": "new",
+     "headline": "Home again, with nothing to work with",
+     "gist": "IOM 18 Dec (International Migrants Day; via Khaama 19 Dec, Xinhua 18 Dec): ~1.5m returns Jan-Nov 2026, ~4,400/day; ~6.8m since mid-Sept 2023, population +~12%; 87% undocumented, ~1/3 children. UNHCR-IOM to 28 Nov: 1.47m returns = 736,200 from Pakistan + 730,400 from Iran; 701,400 deportations mostly Iran. Returnee Resilience Report round 3 (Sept 2026, assessed returnees only): 54% cannot meet basic needs, 43% any work income, 95% no productive assets, >3/4 transitional shelter, ~1 in 7 evicted after return. May 2026 response plan $529.2m for 2.7m expected returnees Apr-Dec. Conflict: Pakistan flash update 121 had 837,818 returns from Pakistan by 21 Nov vs 736,200 here."
+    },
+    {
+     "slug": "iran-border-traffic",
+     "theme": "trade-transit",
+     "kind": "new",
+     "headline": "Twice as many Iranian lorries are rolling into Herat",
+     "gist": "Taybad governor Hossein Jamshidi (DID Press 17 Dec): daily lorries at Dogharoun-Islam Qala up from 600 to 1,200; he credits local cooperation. Context: US naval blockade of Iran since the 2026 war; CENTCOM Task Force Iron Gate set up 7-8 Nov for Iran's land borders and Caspian; satellite images (Fox via Tilt, 16 Dec) show lorry queues at Iran's land crossings as neighbours tighten inspections; no report names the Afghan border. Iran ~32.7% of Afghan imports Apr-Sep 2026 (WB). Kabul diesel 83 -> 71 AFN/litre week to 19 Dec (Pajhwok), link to Iran unproven. Only an Iranian official's figure; no Afghan count."
+    },
+    {
+     "slug": "kazakh-grain",
+     "theme": "prices-livelihoods",
+     "kind": "new",
+     "headline": "Kazakh wheat pours south, up by almost two-fifths",
+     "gist": "Kazakh agriculture ministry via Qazinform/Ariana 19 Dec: grain exports to Afghanistan 896,000 t 1 Sep-10 Dec 2026, +38.8%; total Kazakh grain+flour exports 4.63m t +1.9%; Uzbekistan ~2m t +10.5%, Tajikistan 579,600 t, China 616,000 t (1.6x). Astana Times 7 Oct: rail grain to Afghanistan Jan-Sep 762,000 t, 4.3x 2025; wheat exports to Afghanistan 2.6x over 2025-26 marketing year. Kabul flour 49 kg Kazakh 1,600 wholesale / 1,650 retail (Pajhwok 19 Dec), ~$24.50; 1,550/1,600 on 11 Apr."
+    },
+    {
+     "slug": "un-aid-funding",
+     "theme": "aid",
+     "kind": "followup",
+     "headline": "The UN asks for less, and 560 clinics lose their funding on New Year’s Day",
+     "gist": "2027 HNRP published 15 Dec (KabulNow; Pajhwok 8 Dec on global launch): ~$1.6bn, 16.3m in need, 10.1m targeted, 7.5m most severe (+30%), $1.3bn for 7.3m priority (Pajhwok). 2026 plan $1.714bn, $583m by 26 Nov (Fletcher to UNSC), 34% ($582.9m to 29 Nov, SG report 4 Dec). WB/ADB letter 19 Nov (Amu 1 Dec): UNICEF-run financing for 546 BPHS clinics + 14 EPHS hospitals + 46 other services ends 1 Jan 2027, pass to provincial health authorities; 1,801 BPHS facilities continue; Basic Human Needs window $200m/yr -> $150m 2027 -> $100m 2028; Amu sources: ~8m people, ~7,000 health workers. MoPH spokesman Sharafat Zaman 3 Dec denies closures agreed; ministry workforce 14,000 -> 36,000, already funds some ex-donor centres."
+    }
+   ],
+   "visuals": [
+    "returnee outcomes as horizontal meter rows (share of assessed households: 95 no assets in ochre, 76 shelter, 54 basic needs, 43 work income, 14 evicted)",
+    "price-fixed-weight-floats flow schematic: Kazakh wheat, afghani rate and cooking gas into the 49 kg sack, into the municipality price commission, into a 190 g loaf ellipse with a dashed underweight ellipse and an ochre 'price: 10, fixed' tag",
+    "flour grams ten afghanis buys v official ten-afghani loaf weight, paired horizontal bars at Dec 2021, Apr 2023, Apr 2026, Dec 2026 (ochre flour, lapis loaf)"
+   ],
+   "watch": [
+    {
+     "text": "1 January: whether the 560 de-funded clinics and hospitals stay open and pay January salaries, and whether the health ministry publishes its verified list",
+     "due": "2027-01-10"
+    },
+    {
+     "text": "Whether Task Force Iron Gate pressure reaches Iran's border with Afghanistan; Kabul diesel at 71 afghanis a litre is the early signal",
+     "due": "2027-01-03"
+    },
+    {
+     "text": "The winter pace of returns: whether Iranian deportations and Pakistani arrests ease from ~4,400 returns a day",
+     "due": "2027-01-17"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "returnee-livelihoods",
+     "question": "Does the ~4,400/day return pace ease through winter, does IOM publish a fourth Returnee Resilience round, and do the UNHCR-IOM Afghanistan and Pakistan-side counts (736,200 v 837,818 from Pakistan) get reconciled?",
+     "next_check": "2027-01-17"
+    },
+    {
+     "slug": "iran-border-traffic",
+     "question": "Is the 1,200 lorries/day Islam Qala figure confirmed by any Afghan or third source, does Iron Gate inspection extend to Iran-Afghanistan crossings, and does Kabul diesel hold near 71 AFN?",
+     "next_check": "2027-01-03"
+    },
+    {
+     "slug": "un-aid-funding",
+     "question": "Do the 546 clinics and 14 hospitals stay open after donor money ends 1 Jan 2027, does the ministry fund them (and from which budget line), and what do first 2027 pledges against the $1.6bn plan look like?",
+     "next_check": "2027-01-10"
+    },
+    {
+     "slug": "kazakh-grain",
+     "question": "Does Kazakh grain to Afghanistan keep growing through the 2026-27 season, does Kabul flour stay near 1,650 AFN, and does Kabul's price commission publish a new grams-per-loaf standard?",
+     "next_check": "2027-01-24"
+    },
+    {
+     "slug": "pakistan-detentions",
+     "question": "UNHCR-IOM Pakistan flash update 122 (Dec) could not be read this week. Do arrests (92,260 to 21 Nov) and returns ease through winter?",
+     "next_check": "2027-01-03"
+    }
+   ],
+   "threads_closed": [
+    "afghani-slide",
+    "iran-trade-mission",
+    "trade-balance",
+    "iran-deportations"
+   ],
+   "explainer": {
+    "area": "earn-and-spend",
+    "topic": "The loaf that never changes price: Kabul fixes the naan at 10 afghanis and lets the weight float — the municipality's Commission for Preventing Hoarding and Monitoring Prices publishes grams per loaf (190 g/10 afs, 380 g/20 afs as reported Apr 2026); the one time price moved (14 Dec 2021, afghani at 130, 15 afs for 200 g; reverted 16 Dec at 101 to 10 afs for 140 g); the loaf follows flour only part way (49 kg Kazakh sack 2,800 -> 2,150 -> 1,600 -> 1,650; flour per 10 afs 175 -> 228 -> 306 -> 297 g, +70%; official loaf 140 -> 145 -> 190 g, +36%; gas 120 -> 65 AFN/kg); flour share of a loaf's price ~56% 2021 v ~45% now on a 0.7 flour-to-bread assumption (our estimate); enforcement (Pajhwok Apr 2023: 14 of 20 bakeries ~12% light, 119-158 g; residents Apr 2026 30-40 g light, a 10-person family from 7 to 8-10 loaves); Herat 2024 8 afs for 260 g with electronic scales; a day's ~300 AFN wage = 30 loaves = 5.7 kg official or ~4.5 kg if 40 g light; lessons — a fixed price is not a stable price, regulated prices pass good news slowly and bad news fast, and the poorest who buy bread by the piece feel what the inflation rate misses"
+   },
+   "url": "https://markfaizi.dev/kabulledger/2026-12-20"
   }
  ],
  "threads": [
   {
    "slug": "afghani-slide",
    "question": "Dealer rate 67.10 on 12 Dec v 66.50 on 5 Dec, no new auction found. Does DAB auction again before the new year, larger than $20m, and is the slide ever explained?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-06",
    "last_seen": "2026-12-13",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-12-20"
   },
   {
    "slug": "azizi-energy",
@@ -1508,20 +1608,30 @@
    "next_check": "2027-01-24"
   },
   {
+   "slug": "iran-border-traffic",
+   "question": "Is the 1,200 lorries/day Islam Qala figure confirmed by any Afghan or third source, does Iron Gate inspection extend to Iran-Afghanistan crossings, and does Kabul diesel hold near 71 AFN?",
+   "status": "open",
+   "opened": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "next_check": "2027-01-03"
+  },
+  {
    "slug": "iran-deportations",
    "question": "Monthly returnee and deportation counts. IOM flow monitoring for 25 Oct-7 Nov recorded 95,489 movements into Afghanistan (Iran 68%, Pakistan 32%) against 44,899 out; Islam Qala 40.5%, Milak 25.7%, Spin Boldak 17.6%. IOM warns these are movements, not unique people. Does the pace keep easing through winter, and does the Bank's 'more than 6m since 2024' reconcile with the agencies' series?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-09-27",
    "last_seen": "2026-11-22",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-12-20"
   },
   {
    "slug": "iran-trade-mission",
    "question": "Still no banking mechanism behind the 28 private-sector MoUs of 10 October worth $451.8m. Two ministerial meetings in Tehran this month (15 and 18 November) produced customs-integration and round-the-clock-crossing commitments but no payment channel. Does a correspondent relationship, joint bank or rial-afghani window appear?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-11",
    "last_seen": "2026-11-22",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-12-20"
   },
   {
    "slug": "kabul-water",
@@ -1534,12 +1644,11 @@
   },
   {
    "slug": "kazakh-grain",
-   "question": "Does anything move north? Still no Afghan export contract into Central Asia against the $8.2m Kazakhstan bought in seven months; the week's export news went west instead",
-   "status": "closed",
+   "question": "Does Kazakh grain to Afghanistan keep growing through the 2026-27 season, does Kabul flour stay near 1,650 AFN, and does Kabul's price commission publish a new grams-per-loaf standard?",
+   "status": "open",
    "opened": "2026-10-18",
-   "last_seen": "2026-10-25",
-   "next_check": "2026-12-31",
-   "closed": "2026-11-01"
+   "last_seen": "2026-12-20",
+   "next_check": "2027-01-24"
   },
   {
    "slug": "kunduz-gold",
@@ -1586,11 +1695,11 @@
   },
   {
    "slug": "pakistan-detentions",
-   "question": "Next UNHCR-IOM Pakistan flash updates: do arrests (92,260 to 21 Nov) and returns (~770/day) ease through winter? Read the primary PDF rather than a secondary report; deportation counts differ between the Pakistan updates (91,460 for 2026) and the UNHCR Afghanistan portal (Pakistan 71,300 to 7 Nov)",
+   "question": "UNHCR-IOM Pakistan flash update 122 (Dec) could not be read this week. Do arrests (92,260 to 21 Nov) and returns ease through winter?",
    "status": "open",
    "opened": "2026-10-25",
-   "last_seen": "2026-12-06",
-   "next_check": "2026-12-20"
+   "last_seen": "2026-12-20",
+   "next_check": "2027-01-03"
   },
   {
    "slug": "pine-nuts",
@@ -1617,6 +1726,14 @@
    "last_seen": "2026-11-01",
    "next_check": "2027-01-31",
    "closed": "2026-11-08"
+  },
+  {
+   "slug": "returnee-livelihoods",
+   "question": "Does the ~4,400/day return pace ease through winter, does IOM publish a fourth Returnee Resilience round, and do the UNHCR-IOM Afghanistan and Pakistan-side counts (736,200 v 837,818 from Pakistan) get reconciled?",
+   "status": "open",
+   "opened": "2026-12-20",
+   "last_seen": "2026-12-20",
+   "next_check": "2027-01-17"
   },
   {
    "slug": "russia-trade",
@@ -1656,10 +1773,11 @@
   {
    "slug": "trade-balance",
    "question": "The Bank puts April-September exports down 15.1% and imports up 2.2%, with 97% of imports now arriving via Central Asia and Iran and fresh fruit and vegetables losing almost 90% of volume. Does any export line other than fruit, medicinal plants and pine nuts grow, and does the state publish matching customs revenue?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-01",
    "last_seen": "2026-11-22",
-   "next_check": "2026-12-20"
+   "next_check": "2026-12-20",
+   "closed": "2026-12-20"
   },
   {
    "slug": "turkmen-power",
@@ -1672,12 +1790,11 @@
   },
   {
    "slug": "un-aid-funding",
-   "question": "Where does 2026 close against the $1.71bn ask, and what does the 2027 plan request? Does the $560.7m / $570m discrepancy resolve into one audited figure, and do any of the 700 closed health facilities reopen?",
-   "status": "closed",
+   "question": "Do the 546 clinics and 14 hospitals stay open after donor money ends 1 Jan 2027, does the ministry fund them (and from which budget line), and what do first 2027 pledges against the $1.6bn plan look like?",
+   "status": "open",
    "opened": "2026-09-27",
-   "last_seen": "2026-11-15",
-   "next_check": "2027-01-10",
-   "closed": "2026-11-22"
+   "last_seen": "2026-12-20",
+   "next_check": "2027-01-10"
   },
   {
    "slug": "uzbek-trade",

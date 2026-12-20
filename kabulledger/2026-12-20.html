@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Kabul Ledger — 20 December</title>
+<meta name="description" content="Everything is arriving in Afghanistan this winter except money. Lorries from Iran, wheat from Kazakhstan and a million and a half of its own people came through the gates; the donors’ cheques got…">
+<link rel="canonical" href="https://markfaizi.dev/kabulledger/2026-12-20">
+<link rel="icon" href="/assets/kabulledger/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/kabulledger/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/kabulledger/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EEEAE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Kabul Ledger · markfaizi.dev">
+<meta property="og:title" content="Kabul Ledger — 20 December">
+<meta property="og:description" content="Everything is arriving in Afghanistan this winter except money. Lorries from Iran, wheat from Kazakhstan and a million and a half of its own people came through the gates; the donors’ cheques got…">
+<meta property="og:url" content="https://markfaizi.dev/kabulledger/2026-12-20">
+<meta property="og:image" content="https://markfaizi.dev/assets/kabulledger/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kabul Ledger: a weekly reading of Afghanistan&#x27;s economy, at markfaizi.dev/kabulledger.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-20">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+
+<meta charset="utf-8">
+<title>Kabul Ledger — 20 December</title>
+<meta name="claude:search" content="A weekly editorial digest of Afghanistan's economy laid out like a magazine, with a masthead, a strip of key indicators, news items with sources, an explainer with a diagram and charts, figures explained in plain English and a watch list. This edition covers returnees, Iranian lorry traffic, Kazakh grain, UN aid and clinic funding, and how Kabul fixes the weight of a loaf of bread.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Spectral:ital,wght@0,400;0,600;1,300;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: single measured column on sand paper; full-bleed mono tape under the masthead;
+   figures break the measure inside their own scrollers. This week: returnee meter rows, price-fixed-weight-floats flow, flour-v-loaf paired bars. */
+
+/* TimeBurner is not on a permitted font host. Drop its base64 payload in here to
+   switch the display face on; the stack below carries the same mood meanwhile.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,PASTE_WOFF2_BASE64_HERE") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper: #EEEAE1;
+  --ink: #16130E;
+  --lapis: #1F4E9C;
+  --ochre: #A8701E;
+  --card: #F7F4EE;
+  --rule: #CFC7B7;
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader",Georgia,"Times New Roman",serif;
+  --font-editorial: "Spectral",Georgia,"Times New Roman",serif;
+  --font-mono: "IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --measure: 62ch;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+    --card: #211E19; --rule: #3A342B; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+  --card: #211E19; --rule: #3A342B; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 1.25rem; line-height: 1.62;
+  font-weight: 400; -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.wrap {
+  max-width: 50rem; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+p { margin: 0 0 1.1em; max-width: var(--measure); }
+a { color: var(--lapis); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:focus-visible, .hit:focus-visible { outline: 2px solid var(--lapis); outline-offset: 2px; }
+strong { font-weight: 600; }
+
+/* ---------- masthead ---------- */
+.mast { padding-block: 2.6rem 1.1rem; }
+.mast h1 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(2.5rem, 9.4vw, 4.6rem); line-height: 0.94;
+  letter-spacing: -0.022em; margin: 0 0 0.5rem; text-transform: uppercase;
+  text-wrap: balance;
+}
+.mast h1 .of { display: block; font-size: 0.36em; letter-spacing: 0.3em; font-weight: 500; opacity: 0.66; margin-bottom: 0.5rem; }
+.dateline {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: baseline;
+  font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.07em;
+  text-transform: uppercase; border-top: 1px solid var(--ink); padding-top: 0.6rem;
+}
+.dateline .n { color: var(--lapis); }
+
+/* ---------- tape ---------- */
+.tape-band { border-block: 1px solid var(--rule); background: var(--card); margin-top: 1.4rem; }
+.tape {
+  display: flex; gap: 0; overflow-x: auto; scrollbar-width: thin;
+  padding-block: 0.85rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  max-width: 50rem; margin: 0 auto;
+}
+.tape .t {
+  flex: 0 0 auto; min-width: 0; padding: 0 1.15rem;
+  border-left: 1px solid var(--rule); font-family: var(--font-mono);
+}
+.tape .t:first-child { border-left: 0; padding-left: 0; }
+.tape .k { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; white-space: nowrap; }
+.tape .v { display: block; font-size: 1.0625rem; font-weight: 600; white-space: nowrap; margin-top: 0.16rem; }
+.tape .v.dn { color: var(--ochre); }
+.tape .v.up { color: var(--lapis); }
+
+/* ---------- lede ---------- */
+.lede-block { padding-block: 2.4rem 0.6rem; }
+p.lede {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 400;
+  font-size: clamp(1.42rem, 3.1vw, 2rem); line-height: 1.36;
+  max-width: 38ch; margin: 0 0 1.3rem; text-wrap: pretty;
+}
+.standfirst { max-width: var(--measure); }
+.sincebox {
+  border-left: 3px solid var(--ochre); background: var(--card);
+  padding: 1rem 1.1rem 0.4rem; margin: 1.8rem 0 0; max-width: var(--measure);
+}
+.sincebox h3 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; margin: 0 0 0.6rem; color: var(--ochre); font-weight: 600;
+}
+.sincebox p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.75rem; }
+
+/* ---------- sections ---------- */
+section { padding-block: 2.6rem 0.4rem; }
+.sechead { display: flex; align-items: baseline; gap: 0.75rem; border-top: 2px solid var(--ink); padding-top: 0.7rem; margin-bottom: 1.6rem; }
+.sechead .num {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 600;
+  font-size: 1.55rem; line-height: 1; color: var(--ochre);
+}
+.sechead h2 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.015em; font-size: clamp(1.3rem, 3.6vw, 1.65rem); margin: 0; line-height: 1.05;
+}
+.sechead .sub {
+  margin-left: auto; font-family: var(--font-mono); font-size: 0.75rem;
+  letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; white-space: nowrap;
+}
+
+/* ---------- items ---------- */
+article.item { padding-bottom: 2.2rem; }
+article.item + article.item { border-top: 1px solid var(--rule); padding-top: 1.9rem; }
+.kicker {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); font-weight: 600; margin-bottom: 0.45rem;
+}
+.kicker.fu { color: var(--lapis); }
+article.item h3 {
+  font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em;
+  font-size: clamp(1.56rem, 4.5vw, 2.05rem); line-height: 1.1; margin: 0 0 0.85rem;
+  text-wrap: balance; max-width: 32ch;
+}
+.srcline {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5;
+  letter-spacing: 0.02em; opacity: 0.82; max-width: var(--measure); margin: 0;
+}
+.srcline b { font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+
+/* ---------- figures ---------- */
+figure { margin: 1.7rem 0; }
+.figscroll { overflow-x: auto; scrollbar-width: thin; }
+.fig-svg { display: block; width: 100%; min-width: 30rem; max-width: 100%; height: auto; color: var(--ink); }
+.figcard { background: var(--card); border: 1px solid var(--rule); padding: 1rem 1rem 0.6rem; }
+figcaption {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.55;
+  margin-top: 0.7rem; opacity: 0.85; max-width: 60ch;
+}
+figcaption b { letter-spacing: 0.09em; text-transform: uppercase; font-weight: 600; opacity: 0.72; }
+.fig-svg .ax { font-family: var(--font-mono); font-size: 13px; opacity: 0.72; }
+.fig-svg .axt { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.66; }
+.fig-svg .lb { font-family: var(--font-mono); font-size: 13.5px; font-weight: 600; }
+.fig-svg .lbv { font-family: var(--font-mono); font-size: 15px; font-weight: 600; }
+.fig-svg .dgl { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.09em; font-weight: 600; }
+.fig-svg .dgt { font-family: var(--font-mono); font-size: 13px; }
+.fig-svg .dgs { font-family: var(--font-mono); font-size: 14.5px; font-weight: 600; }
+.fig-svg .dgb { font-family: var(--font-display); font-size: 34px; font-weight: 700; }
+.fig-svg .dgb2 { font-family: var(--font-display); font-size: 44px; font-weight: 700; }
+.fig-svg .dgeq { font-family: var(--font-display); font-size: 38px; font-weight: 700; opacity: 0.7; }
+.fig-svg .hit { cursor: crosshair; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; margin: 0.2rem 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.legend i { width: 1.1rem; height: 0; border-top-width: 3px; border-top-style: solid; display: inline-block; }
+#tip {
+  position: absolute; pointer-events: none; opacity: 0; transition: opacity 0.1s;
+  background: var(--ink); color: var(--paper); font-family: var(--font-mono);
+  font-size: 0.75rem; line-height: 1.5; padding: 0.45rem 0.6rem; border-radius: 3px;
+  z-index: 20; white-space: nowrap;
+}
+details.tbl { margin-top: 0.8rem; }
+details.tbl summary { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; opacity: 0.75; }
+details.tbl .tw { overflow-x: auto; margin-top: 0.7rem; }
+table { border-collapse: collapse; font-family: var(--font-mono); font-size: 0.75rem; }
+th, td { text-align: right; padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { border-bottom: 1px solid var(--ink); font-weight: 600; }
+
+/* ---------- meter rows & paired bars ---------- */
+.meters, .pairs { display: grid; gap: 0.9rem; font-family: var(--font-mono); }
+.mrow .ml, .prow .pl { font-size: 0.8125rem; line-height: 1.4; margin-bottom: 0.3rem; }
+.mrow .ml b, .prow .pl b { font-weight: 600; }
+.track { height: 14px; background: color-mix(in srgb, var(--rule) 55%, transparent); border-radius: 0 4px 4px 0; position: relative; }
+.fill { height: 100%; border-radius: 0 4px 4px 0; display: block; }
+.fill.o { background: var(--ochre); }
+.fill.l { background: var(--lapis); }
+.pbars { display: grid; gap: 3px; }
+.pbars .row { display: grid; grid-template-columns: minmax(0,1fr) 4.2rem; gap: 0.6rem; align-items: center; }
+.pbars .val { font-size: 0.8125rem; font-weight: 600; }
+.mrow .val { font-size: 0.8125rem; font-weight: 600; margin-left: 0.4rem; }
+.hitrow { cursor: crosshair; outline-offset: 3px; }
+.hitrow:focus-visible { outline: 2px solid var(--lapis); }
+
+/* ---------- explainer ---------- */
+.explainer { background: var(--card); border-block: 1px solid var(--rule); }
+.explainer .inner {
+  max-width: 62rem; margin: 0 auto; padding-block: 2.6rem 1rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.explainer h3 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.02; letter-spacing: -0.015em;
+  margin: 0 0 0.8rem;
+}
+p.standfirst-ex {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.28rem;
+  line-height: 1.44; max-width: 42ch; margin-bottom: 1.8rem;
+}
+.cols { columns: 2; column-gap: 2.6rem; column-rule: 1px solid var(--rule); }
+.cols p { max-width: none; }
+.cols h4 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); margin: 1.4rem 0 0.5rem;
+  break-after: avoid; font-weight: 600;
+}
+.cols h4:first-child { margin-top: 0; }
+.cols figure { column-span: all; break-inside: avoid; margin: 2rem 0 2.2rem; }
+blockquote.pull {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.3rem;
+  line-height: 1.42; border-left: 3px solid var(--lapis); margin: 1.5rem 0;
+  padding-left: 1rem; color: var(--ink); break-inside: avoid;
+}
+
+/* ---------- numbers ---------- */
+.nums { display: grid; gap: 1.2rem; }
+.numrow { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; gap: 0.4rem 1.6rem; align-items: start; border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+.numrow:first-child { border-top: 0; padding-top: 0; }
+.numrow .big {
+  font-family: var(--font-display); font-weight: 700; line-height: 0.98;
+  font-size: clamp(2.1rem, 7vw, 3rem); letter-spacing: -0.02em; color: var(--lapis);
+}
+.numrow .unit { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; margin-top: 0.35rem; display: block; }
+.numrow .say { font-size: 1.06rem; line-height: 1.58; }
+.numrow .say p { margin-bottom: 0.6em; max-width: 52ch; }
+.numrow .say p:last-child { margin-bottom: 0; }
+
+/* ---------- watch ---------- */
+.watch { display: grid; gap: 1.5rem; }
+.watchitem { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0 1rem; }
+.watchitem .no { font-family: var(--font-editorial); font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--ochre); line-height: 1.1; }
+.watchitem h4 { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 0 0 0.4rem; line-height: 1.16; letter-spacing: 0.005em; }
+.watchitem p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.5em; }
+
+/* ---------- colophon ---------- */
+.colophon { border-top: 2px solid var(--ink); margin-top: 2.6rem; padding-block: 1.6rem 3rem; }
+.colophon h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 0.7rem; color: var(--ochre); font-weight: 600; }
+.colophon p { font-size: 1.06rem; line-height: 1.56; }
+.colophon .fine { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.6; opacity: 0.8; max-width: 70ch; }
+.colophon .fine a { word-break: break-word; }
+
+@media (max-width: 860px) {
+  .cols { columns: 1; column-rule: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 1.1875rem; line-height: 1.62; }
+  :root { --measure: 100%; }
+  .tape .k, .legend, figcaption, .srcline, table, th, td,
+  details.tbl summary, .colophon .fine, .kicker, .sechead .sub,
+  .sincebox h3, .cols h4, .numrow .unit, .colophon h4 { font-size: 0.8125rem; }
+  .tape .v { font-size: 1.125rem; }
+  .numrow { grid-template-columns: 1fr; }
+  .watchitem { grid-template-columns: 1.8rem 1fr; }
+  .fig-svg { min-width: 26rem; }
+  .explainer .inner, .mast { padding-block-start: 1.9rem; }
+  p.standfirst-ex { font-size: 1.18rem; }
+  blockquote.pull { font-size: 1.18rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tip { transition: none; }
+}
+@media (max-width: 560px) {
+  #mechfig .fig-svg { min-width: 720px; }
+  .figscroll { padding-bottom: 6px; }
+  .fig-svg .ax, .fig-svg .dgt { font-size: 14px; }
+}
+</style>
+</head>
+<body>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<header class="wrap mast">
+  <h1><span class="of">The</span>Kabul Ledger</h1>
+  <div class="dateline">
+    <span>Sunday 20 December 2026</span>
+    <span class="n">The week to 20 December</span>
+    <span>Afghanistan&rsquo;s economy, weekly</span>
+  </div>
+</header>
+
+<div class="tape-band">
+  <div class="tape">
+    <div class="t"><span class="k">AFN / USD, central bank, 19 Dec</span><span class="v">67.23</span></div>
+    <div class="t"><span class="k">Kabul dealer</span><span class="v">67.10</span></div>
+    <div class="t"><span class="k">Flour, 49 kg, retail</span><span class="v">1,650</span></div>
+    <div class="t"><span class="k">Diesel, litre</span><span class="v up">71 &darr; from 83</span></div>
+    <div class="t"><span class="k">Cooking gas, kg</span><span class="v dn">65</span></div>
+    <div class="t"><span class="k">Returns, Jan&ndash;Nov</span><span class="v">~1.5m</span></div>
+    <div class="t"><span class="k">Islam Qala lorries / day</span><span class="v">1,200*</span></div>
+    <div class="t"><span class="k">UN appeal 2027</span><span class="v">$1.6bn</span></div>
+  </div>
+</div>
+
+<div class="wrap lede-block">
+  <p class="lede">Everything is arriving in Afghanistan this winter except money. Lorries from Iran, wheat from Kazakhstan and a million and a half of its own people came through the gates; the donors&rsquo; cheques got smaller.</p>
+  <div class="standfirst">
+    <p>Read the week as a set of deliveries. An Iranian governor says twice as many lorries now cross into Herat each day as before. Kazakhstan sent 39 per cent more grain south this autumn than a year before. The UN&rsquo;s migration agency counted almost 1.5 million Afghans home in eleven months, most of them with nothing to work with.</p>
+    <p>Against that, the money is going the other way. The UN has asked for less for 2027 than it asked for 2026, and raised only a third of that. On New Year&rsquo;s Day, donor money for 560 clinics and hospitals stops. This week&rsquo;s explainer follows the cheapest thing in the country, a loaf of bread, to show how Afghans actually feel a change in prices: not in what bread costs, but in what it weighs.</p>
+  </div>
+
+  <div class="sincebox">
+    <h3>Since last time</h3>
+    <p>The afghani held. The central bank posted 67.23 to the dollar on Saturday and a Kabul dealer was buying at 67.10, about where it sat a week ago. We found no new dollar auction since the $20 million sale on 1 December.</p>
+    <p>We asked whether traffic through Islam Qala would slow after Pakistan&rsquo;s strike on Zaranj. It went the other way: see the second item below. Diesel in Kabul fell from 83 to 71 afghanis a litre.</p>
+  </div>
+</div>
+
+<section class="wrap" aria-labelledby="s1">
+  <div class="sechead"><span class="num">I</span><h2 id="s1">The Week</h2><span class="sub">Four stories</span></div>
+
+  <article class="item">
+    <div class="kicker">Returnees &amp; labour</div>
+    <h3>Home again, with nothing to work with</h3>
+    <p>Almost 1.5 million Afghans came home in the first eleven months of this year. That is about 4,400 people a day, the UN&rsquo;s International Organization for Migration (IOM) said on Friday. Nearly half were deported outright.</p>
+    <p>UN figures to 28 November split the year almost evenly: 736,200 people from Pakistan and 730,400 from Iran. Some 701,400 of the year&rsquo;s returns were deportations, mostly from Iran. Since September 2023 the total is nearly 6.8 million, enough to raise the country&rsquo;s estimated population by about 12 per cent in three years. Almost a third are children.</p>
+    <p>The sharper news is in IOM&rsquo;s survey of returnees, taken in September. More than half the households it assessed could not cover basic needs. Ninety-five per cent owned nothing that earns money: no land, no shop, no flock, no tools. Three-quarters lived in temporary shelter, and one in seven had already been evicted once since coming back.</p>
+    <p>That last-but-one number matters most. A man with a field or a few sheep can feed himself in a bad year. A man with nothing can only sell his labour, in a market that offered casual workers about two days of work a week this autumn. The survey covers returnees IOM assessed, not all of them, so treat it as a strong signal rather than a census.</p>
+
+    <figure id="rtfig">
+      <div class="figcard">
+        <div class="meters" role="img" aria-label="Of returnee households IOM assessed in September 2026: 95 per cent had no income-earning assets, 76 per cent lived in transitional shelter, 54 per cent could not meet basic needs, 43 per cent had any work income, 14 per cent had been evicted since returning.">
+        </div>
+      </div>
+      <figcaption><b>Coming home with nothing</b> &middot; Share of returnee households IOM assessed, September 2026. &ldquo;Three-quarters&rdquo; and &ldquo;one in seven&rdquo; are IOM&rsquo;s wording, drawn here as 76% and 14%. Source: IOM Returnee Resilience Report, round three, via Khaama Press, 19 December.</figcaption>
+    </figure>
+
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://www.khaama.com/iom-6-8-million-afghan-returnees-reintegration-challenges/">IOM statement and survey, via Khaama Press, 19 Dec</a> &middot; <a href="https://english.news.cn/asiapacific/20261218/b477d12bd83c42f484602bea92987526/c.html">Xinhua, 18 Dec</a>. Counts differ between agencies: Pakistan&rsquo;s own UNHCR&ndash;IOM updates had 837,818 returns from Pakistan by 21 November, because they count movements on the Pakistani side differently.</p>
+  </article>
+
+  <article class="item">
+    <div class="kicker">Trade &amp; transit</div>
+    <h3>Twice as many Iranian lorries are rolling into Herat</h3>
+    <p>Lorry traffic across Afghanistan&rsquo;s main border with Iran has doubled. Hossein Jamshidi, governor of Taybad on the Iranian side, said on Thursday that daily crossings at Dogharoun and Islam Qala rose from 600 to 1,200 vehicles.</p>
+    <p>He credited good co-operation between local officials. The wider picture suggests another reason. Iran&rsquo;s ports have been under a US naval blockade since this year&rsquo;s war, and in November the US military set up a unit, Task Force Iron Gate, to police Iran&rsquo;s land borders and the Caspian Sea as well. Satellite pictures published on 16 December showed lorries queuing at Iran&rsquo;s land crossings as neighbours stepped up inspections.</p>
+    <p>Afghanistan is one of Iran&rsquo;s seven neighbours. None of the reports we found names the Afghan border as a target of the new inspections. If that changes, it matters a great deal in Kabul. Iran supplied about a third of everything Afghanistan imported between April and September, the World Bank says, and with Pakistan shut it is one of only two working routes for imports.</p>
+    <p>For now the effect looks like plenty. Diesel in Kabul fell from 83 to 71 afghanis a litre this week, a 14 per cent drop, according to a filling-station worker quoted by Pajhwok. We cannot show that the two are linked. The traffic figure is an Iranian official&rsquo;s; no Afghan count has been published.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://en.didpress.com/42117/">DID Press, 17 Dec</a> &middot; <a href="https://www.aljazeera.com/news/2026/11/8/us-task-force-to-cut-off-irans-transport-of-advanced-weapons-what-we-know">Al Jazeera on Task Force Iron Gate, 8 Nov</a> &middot; <a href="https://tilt.now/news/story/2026-12-16-task-force-iron-gate-inspections-cause-truck-backups-at-iran-3nxz0ldm256vi5jh9gtht6w7u">Tilt, citing satellite images obtained by Fox News, 16 Dec</a> &middot; <a href="https://pajhwok.com/2026/12/19/cooking-oil-sugar-gold-and-diesel-prices-fall-in-kabul/">Pajhwok Kabul prices, 19 Dec</a> &middot; import share: World Bank Development Update, Nov 2026</p>
+  </article>
+
+  <article class="item">
+    <div class="kicker">Prices &amp; livelihoods</div>
+    <h3>Kazakh wheat pours south, up by almost two-fifths</h3>
+    <p>Kazakhstan sent 896,000 tonnes of grain to Afghanistan between 1 September and 10 December. That is 38.8 per cent more than a year earlier, Kazakhstan&rsquo;s agriculture ministry says, in a season when its total grain exports grew by under 2 per cent.</p>
+    <p>Afghanistan has become one of the fastest-growing customers of one of the world&rsquo;s big wheat exporters. Rail shipments of grain to Afghanistan in January to September were 4.3 times those of the same months of 2025, Kazakhstan&rsquo;s transport ministry reported in October. Uzbekistan, which mills Kazakh wheat and sells flour on, took another 2 million tonnes, some of which also ends up in Afghan bazaars.</p>
+    <p>The reason is the closed southern border. Pakistan was once a flour supplier as well as a route; since October 2025 neither has been available. The northern railway has picked up the slack, and the price shows it. A 49-kilogram sack of Kazakh flour cost 1,600 afghanis wholesale in Kabul this week and 1,650 retail, about $24.50. It has barely moved since spring.</p>
+    <p>Cheap, steady flour is the best news a poor household can get in winter. How that news reaches the family table is less obvious than it sounds. It is this week&rsquo;s explainer.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://ariananews.af/kazakhstans-grain-exports-to-afghanistan-surge-by-nearly-39">Ariana News, citing Kazakhstan&rsquo;s agriculture ministry via Qazinform, 19 Dec</a> &middot; <a href="https://astanatimes.com/?p=121073">Astana Times, 7 Oct</a> &middot; <a href="https://pajhwok.com/2026/12/19/cooking-oil-sugar-gold-and-diesel-prices-fall-in-kabul/">Pajhwok, 19 Dec</a></p>
+  </article>
+
+  <article class="item">
+    <div class="kicker fu">Follow-up &middot; Aid</div>
+    <h3>The UN asks for less, and 560 clinics lose their funding on New Year&rsquo;s Day</h3>
+    <p>The UN has published its aid plan for 2027, and it asks for less. The plan, released on 15 December, seeks about $1.6 billion to help 10.1 million of the 16.3 million people it counts as in need. The 2026 plan asked for $1.714 billion.</p>
+    <p>When we <a href="https://markfaizi.dev/kabulledger/2026-11-15">last looked in mid-November</a>, the 2026 appeal was a third funded. It ended the year about there: $583 million by 26 November, or 34 per cent, the UN&rsquo;s aid chief told the Security Council. The new plan counts fewer people in need but more in danger: 7.5 million face the most severe needs, up 30 per cent.</p>
+    <p>The first concrete cut lands in twelve days. In a letter dated 19 November, the World Bank and Asian Development Bank told the health ministry that donor money for 546 basic clinics and 14 hospitals ends on 1 January, along with 46 other services such as mobile teams and prison clinics. The facilities pass to provincial health authorities. The fund that pays for them shrinks from $200 million a year now to $150 million in 2027 and $100 million in 2028.</p>
+    <p>Amu TV&rsquo;s sources put the cost at 8 million people losing easy access to care and about 7,000 health workers losing their jobs. Those are estimates, not the letter&rsquo;s. The health ministry denies that any closure has been agreed, and says it already pays for several centres donors once funded. It may have to pay for many more: the government cannot borrow, so every clinic it keeps open comes out of this year&rsquo;s tax take.</p>
+    <p class="srcline"><b>Sources</b> &middot; <a href="https://kabulnow.com/2026/12/un-nearly-one-third-of-afghanistans-population-to-need-humanitarian-assistance-in-2027/">KabulNow on the 2027 plan, Dec</a> &middot; <a href="https://pajhwok.com/2026/12/08/un-seeks-1-6bn-for-humanitarian-aid-in-afghanistan-in-2027/">Pajhwok, 8 Dec</a> &middot; <a href="https://amu.tv/257975/">Amu TV on the World Bank&ndash;ADB letter, 1 Dec</a> &middot; <a href="https://www.ariananews.af/afghanistans-health-ministry-denies-reports-of-health-centre-closures/">Ariana News, ministry reply, 3 Dec</a></p>
+  </article>
+</section>
+
+<div class="explainer" aria-labelledby="s2">
+  <div class="inner">
+    <div class="sechead"><span class="num">II</span><h2 id="s2">How It Works</h2><span class="sub">Earning &amp; spending</span></div>
+    <h3>The loaf that never changes price</h3>
+    <p class="standfirst-ex">In Kabul a loaf of naan costs ten afghanis, and has for years. What changes is its weight. Learn to read the loaf and you are reading the cheapest price index in the country.</p>
+
+    <div class="cols">
+      <h4>The rule</h4>
+      <p>Bread in Kabul is bought from a tandoor bakery, hot, several times a day. The city fixes the price and lets the weight float. A body under the municipality, the Commission for Preventing Hoarding and Monitoring Prices, publishes how many grams a ten-afghani loaf must weigh. Its tariff, as reported this April, is 190 grams, and 380 grams for a twenty-afghani loaf.</p>
+      <p>Economists call the general habit &ldquo;shrinkflation&rdquo;: the price stays put and the packet gets smaller. Kabul has made it official policy. When flour gets dearer, the commission cuts the grams. When flour gets cheaper, it adds them back.</p>
+
+      <h4>The one time the price moved</h4>
+      <p>The rule was tested once, and it held. In December 2021, four months after the Taliban took power, the afghani crashed to 130 to the dollar. Flour and cooking gas soared. On 14 December the municipality and the bakers&rsquo; guild raised the loaf to 15 afghanis.</p>
+      <p>It lasted two days. The afghani recovered to 101, and on 16 December the price went back to ten, for a loaf of 140 grams. Kabul has kept the coin fixed ever since and adjusted the bread.</p>
+      <blockquote class="pull">A price survey that writes down &ldquo;ten afghanis&rdquo; each week records no inflation at all. The scale on the counter tells the truth.</blockquote>
+
+      <figure id="mechfig">
+        <div class="figcard figscroll">
+          <svg class="fig-svg" viewBox="0 0 900 300" role="img" aria-label="How the weight of a Kabul loaf is set: Kazakh wheat, the afghani's exchange rate and cooking gas set the price of a sack of flour; the municipality's price commission turns that into grams per ten-afghani loaf; the price stays fixed at ten afghanis; bakers can sell below the official weight.">
+            <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+            <g fill="none" stroke="currentColor" stroke-width="1.4">
+              <rect x="6" y="20" width="194" height="54" rx="3"/>
+              <rect x="6" y="123" width="194" height="54" rx="3"/>
+              <rect x="6" y="226" width="194" height="54" rx="3"/>
+              <rect x="250" y="113" width="160" height="74" rx="3"/>
+              <rect x="480" y="113" width="160" height="74" rx="3"/>
+            </g>
+            <text class="dgs" x="103" y="44" text-anchor="middle">Kazakh wheat</text>
+            <text class="dgt" x="103" y="63" text-anchor="middle">harvest, rail freight</text>
+            <text class="dgs" x="103" y="147" text-anchor="middle">Afghani per dollar</text>
+            <text class="dgt" x="103" y="166" text-anchor="middle">130 in Dec 2021, 67 now</text>
+            <text class="dgs" x="103" y="250" text-anchor="middle">Cooking gas</text>
+            <text class="dgt" x="103" y="269" text-anchor="middle">120/kg 2021, 65 now</text>
+            <g stroke="currentColor" stroke-width="1.4" fill="none" marker-end="url(#ah)">
+              <path d="M200,47 C228,47 228,130 248,135"/>
+              <path d="M200,150 L248,150"/>
+              <path d="M200,253 C228,253 228,170 248,165"/>
+              <path d="M410,150 L478,150"/>
+            </g>
+            <text class="dgs" x="330" y="143" text-anchor="middle">49 kg sack</text>
+            <text class="dgt" x="330" y="163" text-anchor="middle">1,650 afghanis</text>
+            <text class="dgs" x="560" y="143" text-anchor="middle">Price commission</text>
+            <text class="dgt" x="560" y="163" text-anchor="middle">sets the grams</text>
+            <text class="dgt" x="444" y="140" text-anchor="middle">sets</text>
+            <!-- loaf -->
+            <ellipse cx="800" cy="150" rx="58" ry="40" fill="none" stroke="var(--lapis)" stroke-width="2"/>
+            <ellipse cx="800" cy="150" rx="52" ry="36" fill="none" stroke="var(--lapis)" stroke-width="1" stroke-dasharray="3 4"/>
+            <text class="dgs" x="800" y="146" text-anchor="middle" fill="var(--lapis)">190 g</text>
+            <text class="dgt" x="800" y="166" text-anchor="middle">official</text>
+            <path d="M640,150 L738,150" stroke="currentColor" stroke-width="1.4" fill="none" marker-end="url(#ah)"/>
+            <rect x="725" y="218" width="150" height="34" rx="3" fill="none" stroke="var(--ochre)" stroke-width="2"/>
+            <text class="dgs" x="800" y="240" text-anchor="middle" fill="var(--ochre)">price: 10, fixed</text>
+            <line x1="800" y1="190" x2="800" y2="218" stroke="var(--ochre)" stroke-width="1.4" stroke-dasharray="3 3"/>
+            <text class="dgt" x="800" y="80" text-anchor="middle">dashed: as some bakers</text>
+            <text class="dgt" x="800" y="98" text-anchor="middle">sell it, 30&ndash;40 g light</text>
+          </svg>
+        </div>
+        <figcaption><b>Price fixed, weight floats</b> &middot; Three costs set the price of a sack of flour; the city turns it into grams. The loaf&rsquo;s price never moves, so every change shows up in its size &mdash; and in how faithfully the baker hits it.</figcaption>
+      </figure>
+
+      <h4>What sets the grams</h4>
+      <p>Follow the flour. In December 2021 a 49-kilogram sack of Kazakh flour cost 2,800 afghanis in Kabul, and the official loaf was 140 grams. By April 2023 the sack had fallen to 2,150 and the loaf had grown to 145 grams. By April this year the sack was 1,600 retail and the loaf was 190 grams. Today the sack is 1,650.</p>
+      <p>So the loaf follows flour, but only part of the way. Ten afghanis bought 175 grams of flour in 2021 and about 300 grams now, a rise of about 70 per cent. The official loaf grew by 36 per cent. Gas fell too, from 120 afghanis a kilo to 65. Bakers&rsquo; ingredient costs per loaf have fallen faster than the loaf has grown.</p>
+      <p>Some of that gap is fair. Rent, wages and firewood have not fallen with flour, and a baker has to eat. A loaf contains roughly seven-tenths of its weight in flour, once water is baked off. On that rough arithmetic, flour made up a bit under three-fifths of a loaf&rsquo;s price in 2021 and a bit under half now.</p>
+
+      <figure id="flourfig">
+        <div class="figcard">
+          <div class="pairs" role="img" aria-label="Grams of flour that ten afghanis buys, against the official weight of a ten-afghani loaf: December 2021, 175 grams of flour against a 140-gram loaf; April 2023, 228 against 145; April 2026, 306 against 190; December 2026, 297 grams of flour, no new loaf standard reported."></div>
+          <div class="legend" aria-hidden="true"><span><i style="border-color:var(--ochre)"></i>Flour 10 afghanis buys, grams</span><span><i style="border-color:var(--lapis)"></i>Official 10-afghani loaf, grams</span></div>
+        </div>
+        <figcaption><b>The loaf follows flour, slowly</b> &middot; Flour grams are our arithmetic from Pajhwok&rsquo;s Kabul sack prices (49 kg, retail where given). Loaf weights are the municipality&rsquo;s published standards as reported by Pajhwok (2021, 2023) and Hasht-e Subh (2026). No new standard has been reported since April.</figcaption>
+      </figure>
+
+      <h4>Who bends the rule</h4>
+      <p>A rule about grams is only as good as the scales. In April 2023 a Pajhwok reporter weighed loaves at 20 Kabul bakeries. Fourteen were under the standard, most by around 12 per cent; six were over. Loaves ranged from 119 to 158 grams for the same ten afghanis.</p>
+      <p>This April, residents told Hasht-e Subh their loaves were 30 to 40 grams light. One mother of a ten-person household said she used to buy seven loaves a day and now buys eight, nine, or ten. That is a price rise of more than 40 per cent that no price list will ever show.</p>
+      <p>Other cities run their own versions. In 2024 Herat&rsquo;s municipality set a loaf at eight afghanis for 260 grams and ordered bakers to use electronic scales.</p>
+
+      <h4>A day&rsquo;s wage, in loaves</h4>
+      <p>A casual labourer in Kabul earns about 300 afghanis on a day he finds work. That is 30 loaves: 5.7 kilograms of bread at the official weight, or about 4.5 kilograms if every loaf is 40 grams light.</p>
+      <p>This is why the Kazakh grain story matters. Cheap northern wheat does not make bread cheaper. It makes the loaf heavier, if the commission moves and the bakers comply. For a family that needs ten official loaves&rsquo; worth of bread a day, loaves 40 grams light mean buying two or three more.</p>
+
+      <h4>What the loaf teaches</h4>
+      <p>Three things. First, a fixed price is not a stable price; in Kabul, inflation in food is measured in grams. Second, a regulated price passes good news on slowly and bad news on fast, because the baker can trim a loaf on Tuesday and wait months for the commission. Third, the poorest households buy bread by the piece, every day, so they feel every gram. They are the people for whom the national inflation rate means least.</p>
+    </div>
+    <p class="srcline"><b>Sources</b> &middot; Pajhwok: <a href="https://pajhwok.com/2021/12/14/bread-price-temporarily-fixed-at-15-afghanis/">14 Dec 2021</a>, <a href="https://pajhwok.com/2021/12/16/bread-price-drops-to-previous-rate-of-10afs-in-kabul/">16 Dec 2021</a>, <a href="https://pajhwok.com/2022/01/23/kabul-residents-irked-by-shrinking-bread-size/">23 Jan 2022</a>, <a href="https://pajhwok.com/2023/04/12/pajhwok-finds-39-grams-difference-in-bread-weight-in-kabul/">12 Apr 2023</a>, <a href="https://pajhwok.com/2026/04/11/sugar-rice-gold-rates-down-in-kabul/">11 Apr 2026</a> &middot; <a href="https://8am.media/eng/bread-price-cut-weight-kabul-shortage/">Hasht-e Subh, 19 Apr 2026</a> &middot; <a href="https://amu.tv/?p=110586">Amu TV on Herat, Jul 2024</a> &middot; casual wage: World Bank, Nov 2026. Flour shares are our estimates and depend on the seven-tenths assumption.</p>
+  </div>
+</div>
+
+<section class="wrap" aria-labelledby="s3">
+  <div class="sechead"><span class="num">III</span><h2 id="s3">By the Numbers</h2></div>
+  <div class="nums">
+    <div class="numrow">
+      <div><div class="big">67.23</div><span class="unit">afghanis per dollar, 19 Dec</span></div>
+      <div class="say"><p>The central bank&rsquo;s posted rate, and close to where it has sat for three weeks. Two dollar auctions, $16 million on 24 November and $20 million on 1 December, stopped the autumn slide without reversing it.</p><p>A dollar still costs about 3.6 per cent more than October&rsquo;s average of 64.9. Almost everything in a Kabul bazaar is imported and priced off the dollar, so that is a small, quiet rise in the cost of living.</p></div>
+    </div>
+    <div class="numrow">
+      <div><div class="big">4,400</div><span class="unit">returns a day, Jan&ndash;Nov 2026</span></div>
+      <div class="say"><p>IOM&rsquo;s daily average for the year. Picture a small town arriving every day, most of them deported, nearly all without papers.</p><p>Each one is a new mouth and a new job-seeker in the same labour market. And if they were sending money home before, that income has stopped.</p></div>
+    </div>
+    <div class="numrow">
+      <div><div class="big">34%</div><span class="unit">of the 2026 UN appeal funded</span></div>
+      <div class="say"><p>$583 million against $1.714 billion asked, as of late November. Two-thirds of what the UN said was needed for this year never came.</p><p>The 2027 plan asks for $1.6 billion. If donors give the same amount again, it would still be only a little over a third funded.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="s4">
+  <div class="sechead"><span class="num">IV</span><h2 id="s4">What to Watch</h2></div>
+  <div class="watch">
+    <div class="watchitem"><div class="no">1</div><div>
+      <h4>1 January: who pays the clinics</h4>
+      <p>Donor money for 560 facilities ends. Watch whether doors stay open and January salaries are paid, and whether the health ministry publishes the verified list it promised. Any clinic it keeps is a new cost to a budget that cannot borrow.</p>
+    </div></div>
+    <div class="watchitem"><div class="no">2</div><div>
+      <h4>Whether Iron Gate looks east</h4>
+      <p>If US pressure reaches Iran&rsquo;s border with Afghanistan, about a third of Afghan imports are exposed. The first sign will be in Kabul fuel prices: diesel at 71 is the number to watch.</p>
+    </div></div>
+    <div class="watchitem"><div class="no">3</div><div>
+      <h4>The winter pace of returns</h4>
+      <p>At 4,400 a day, returns are still running fast. Watch whether deportations from Iran and arrests in Pakistan ease in the cold months, when there is the least work at home to absorb anyone.</p>
+    </div></div>
+  </div>
+</section>
+
+<footer class="wrap colophon">
+  <h4>On the numbers in this edition</h4>
+  <p>Afghanistan has not held a census since 1979. Nearly every national figure here is an estimate built from thin material: irregular household surveys, phone polls, market visits in a sample of provinces, satellite imagery and customs paperwork. Returnee counts measure movements, and agencies count them differently, as the two Pakistan figures in this edition show. The lorry count at Islam Qala is one Iranian official&rsquo;s claim. Bread weights come from reporters with kitchen scales, not from any statistical office. The flour shares in the explainer are our own rough arithmetic. Where sources disagree we give both and say so; we never present an estimate as a measurement.</p>
+  <p class="fine">The Kabul Ledger is written weekly for readers outside Afghanistan. Half of it is news and half of it teaches, on the view that someone who follows it for six months should understand how the country&rsquo;s economy works rather than merely being up to date. Figures as published on 20 December 2026. Exchange rates and Kabul prices: Pajhwok&rsquo;s weekly survey and Da Afghanistan Bank, 19 December. Returns: IOM, 18 December, and UNHCR&ndash;IOM to 28 November. October average exchange rate: WFP. Import shares and wages: World Bank, November 2026. * Islam Qala lorry figure: Taybad governor, via DID Press. This edition is archived at markfaizi.dev/kabulledger/2026-12-20.</p>
+</footer>
+
+<script>
+{
+  const M=[["No income-earning assets",95],["Living in transitional shelter",76],["Cannot meet basic needs",54],["Any income from work",43],["Evicted since returning",14]];
+  const m=document.querySelector('#rtfig .meters');
+  if(m) m.innerHTML=M.map(([k,v])=>`<div class="mrow hitrow" tabindex="0" data-tip="${k}: ${v}% of assessed returnee households"><div class="ml">${k}<span class="val">${v}%</span></div><div class="track"><span class="fill ${v===95?'o':'l'}" style="width:${v}%"></span></div></div>`).join('');
+  const P=[["Dec 2021","sack 2,800",175,140],["Apr 2023","sack 2,150",228,145],["Apr 2026","sack 1,600",306,190],["Dec 2026","sack 1,650",297,null]];
+  const max=320, p=document.querySelector('#flourfig .pairs');
+  if(p) p.innerHTML=P.map(([d,s,f,l])=>`<div class="prow hitrow" tabindex="0" data-tip="${d}: 10 afghanis bought ${f} g of flour; ${l?'official loaf '+l+' g':'no new loaf standard reported'}"><div class="pl"><b>${d}</b> &middot; ${s}</div><div class="pbars"><div class="row"><div class="track"><span class="fill o" style="width:${(f/max*100).toFixed(1)}%"></span></div><span class="val">${f} g</span></div><div class="row"><div class="track">${l?`<span class="fill l" style="width:${(l/max*100).toFixed(1)}%"></span>`:''}</div><span class="val">${l?l+' g':'&mdash;'}</span></div></div></div>`).join('');
+}
+</script>
+<script>
+(function () {
+  var tip = document.getElementById('tip');
+  if (!tip) return;
+  function show(el) {
+    tip.textContent = el.getAttribute('data-tip');
+    tip.style.opacity = '1';
+    var r = el.getBoundingClientRect();
+    var t = tip.getBoundingClientRect();
+    var x = r.left + r.width / 2 + window.scrollX - t.width / 2;
+    x = Math.max(8, Math.min(x, window.innerWidth - t.width - 8));
+    tip.style.left = x + 'px';
+    tip.style.top = (r.top + window.scrollY - t.height - 6) + 'px';
+  }
+  function hide() { tip.style.opacity = '0'; }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tip]'), function (h) {
+    h.addEventListener('mouseenter', function () { show(h); });
+    h.addEventListener('focus', function () { show(h); });
+    h.addEventListener('mouseleave', hide);
+    h.addEventListener('blur', hide);
+  });
+})();
+</script>
+<script type="application/json" id="edition-memory">{"date": "2026-12-20", "title": "Kabul Ledger — 20 December", "lede": "Everything is arriving in Afghanistan this winter except money. Lorries from Iran, wheat from Kazakhstan and a million and a half of its own people came through the gates; the donors’ cheques got smaller.", "lead_theme": "returnees-labour", "sections": ["The Week", "How It Works", "By the Numbers", "What to Watch"], "items": [{"slug": "returnee-livelihoods", "theme": "returnees-labour", "kind": "new", "headline": "Home again, with nothing to work with", "gist": "IOM 18 Dec (International Migrants Day; via Khaama 19 Dec, Xinhua 18 Dec): ~1.5m returns Jan-Nov 2026, ~4,400/day; ~6.8m since mid-Sept 2023, population +~12%; 87% undocumented, ~1/3 children. UNHCR-IOM to 28 Nov: 1.47m returns = 736,200 from Pakistan + 730,400 from Iran; 701,400 deportations mostly Iran. Returnee Resilience Report round 3 (Sept 2026, assessed returnees only): 54% cannot meet basic needs, 43% any work income, 95% no productive assets, >3/4 transitional shelter, ~1 in 7 evicted after return. May 2026 response plan $529.2m for 2.7m expected returnees Apr-Dec. Conflict: Pakistan flash update 121 had 837,818 returns from Pakistan by 21 Nov vs 736,200 here."}, {"slug": "iran-border-traffic", "theme": "trade-transit", "kind": "new", "headline": "Twice as many Iranian lorries are rolling into Herat", "gist": "Taybad governor Hossein Jamshidi (DID Press 17 Dec): daily lorries at Dogharoun-Islam Qala up from 600 to 1,200; he credits local cooperation. Context: US naval blockade of Iran since the 2026 war; CENTCOM Task Force Iron Gate set up 7-8 Nov for Iran's land borders and Caspian; satellite images (Fox via Tilt, 16 Dec) show lorry queues at Iran's land crossings as neighbours tighten inspections; no report names the Afghan border. Iran ~32.7% of Afghan imports Apr-Sep 2026 (WB). Kabul diesel 83 -> 71 AFN/litre week to 19 Dec (Pajhwok), link to Iran unproven. Only an Iranian official's figure; no Afghan count."}, {"slug": "kazakh-grain", "theme": "prices-livelihoods", "kind": "new", "headline": "Kazakh wheat pours south, up by almost two-fifths", "gist": "Kazakh agriculture ministry via Qazinform/Ariana 19 Dec: grain exports to Afghanistan 896,000 t 1 Sep-10 Dec 2026, +38.8%; total Kazakh grain+flour exports 4.63m t +1.9%; Uzbekistan ~2m t +10.5%, Tajikistan 579,600 t, China 616,000 t (1.6x). Astana Times 7 Oct: rail grain to Afghanistan Jan-Sep 762,000 t, 4.3x 2025; wheat exports to Afghanistan 2.6x over 2025-26 marketing year. Kabul flour 49 kg Kazakh 1,600 wholesale / 1,650 retail (Pajhwok 19 Dec), ~$24.50; 1,550/1,600 on 11 Apr."}, {"slug": "un-aid-funding", "theme": "aid", "kind": "followup", "headline": "The UN asks for less, and 560 clinics lose their funding on New Year’s Day", "gist": "2027 HNRP published 15 Dec (KabulNow; Pajhwok 8 Dec on global launch): ~$1.6bn, 16.3m in need, 10.1m targeted, 7.5m most severe (+30%), $1.3bn for 7.3m priority (Pajhwok). 2026 plan $1.714bn, $583m by 26 Nov (Fletcher to UNSC), 34% ($582.9m to 29 Nov, SG report 4 Dec). WB/ADB letter 19 Nov (Amu 1 Dec): UNICEF-run financing for 546 BPHS clinics + 14 EPHS hospitals + 46 other services ends 1 Jan 2027, pass to provincial health authorities; 1,801 BPHS facilities continue; Basic Human Needs window $200m/yr -> $150m 2027 -> $100m 2028; Amu sources: ~8m people, ~7,000 health workers. MoPH spokesman Sharafat Zaman 3 Dec denies closures agreed; ministry workforce 14,000 -> 36,000, already funds some ex-donor centres."}], "visuals": ["returnee outcomes as horizontal meter rows (share of assessed households: 95 no assets in ochre, 76 shelter, 54 basic needs, 43 work income, 14 evicted)", "price-fixed-weight-floats flow schematic: Kazakh wheat, afghani rate and cooking gas into the 49 kg sack, into the municipality price commission, into a 190 g loaf ellipse with a dashed underweight ellipse and an ochre 'price: 10, fixed' tag", "flour grams ten afghanis buys v official ten-afghani loaf weight, paired horizontal bars at Dec 2021, Apr 2023, Apr 2026, Dec 2026 (ochre flour, lapis loaf)"], "watch": [{"text": "1 January: whether the 560 de-funded clinics and hospitals stay open and pay January salaries, and whether the health ministry publishes its verified list", "due": "2027-01-10"}, {"text": "Whether Task Force Iron Gate pressure reaches Iran's border with Afghanistan; Kabul diesel at 71 afghanis a litre is the early signal", "due": "2027-01-03"}, {"text": "The winter pace of returns: whether Iranian deportations and Pakistani arrests ease from ~4,400 returns a day", "due": "2027-01-17"}], "threads_open": [{"slug": "returnee-livelihoods", "question": "Does the ~4,400/day return pace ease through winter, does IOM publish a fourth Returnee Resilience round, and do the UNHCR-IOM Afghanistan and Pakistan-side counts (736,200 v 837,818 from Pakistan) get reconciled?", "next_check": "2027-01-17"}, {"slug": "iran-border-traffic", "question": "Is the 1,200 lorries/day Islam Qala figure confirmed by any Afghan or third source, does Iron Gate inspection extend to Iran-Afghanistan crossings, and does Kabul diesel hold near 71 AFN?", "next_check": "2027-01-03"}, {"slug": "un-aid-funding", "question": "Do the 546 clinics and 14 hospitals stay open after donor money ends 1 Jan 2027, does the ministry fund them (and from which budget line), and what do first 2027 pledges against the $1.6bn plan look like?", "next_check": "2027-01-10"}, {"slug": "kazakh-grain", "question": "Does Kazakh grain to Afghanistan keep growing through the 2026-27 season, does Kabul flour stay near 1,650 AFN, and does Kabul's price commission publish a new grams-per-loaf standard?", "next_check": "2027-01-24"}, {"slug": "pakistan-detentions", "question": "UNHCR-IOM Pakistan flash update 122 (Dec) could not be read this week. Do arrests (92,260 to 21 Nov) and returns ease through winter?", "next_check": "2027-01-03"}], "threads_closed": ["afghani-slide", "iran-trade-mission", "trade-balance", "iran-deportations"], "explainer": {"area": "earn-and-spend", "topic": "The loaf that never changes price: Kabul fixes the naan at 10 afghanis and lets the weight float — the municipality's Commission for Preventing Hoarding and Monitoring Prices publishes grams per loaf (190 g/10 afs, 380 g/20 afs as reported Apr 2026); the one time price moved (14 Dec 2021, afghani at 130, 15 afs for 200 g; reverted 16 Dec at 101 to 10 afs for 140 g); the loaf follows flour only part way (49 kg Kazakh sack 2,800 -> 2,150 -> 1,600 -> 1,650; flour per 10 afs 175 -> 228 -> 306 -> 297 g, +70%; official loaf 140 -> 145 -> 190 g, +36%; gas 120 -> 65 AFN/kg); flour share of a loaf's price ~56% 2021 v ~45% now on a 0.7 flour-to-bread assumption (our estimate); enforcement (Pajhwok Apr 2023: 14 of 20 bakeries ~12% light, 119-158 g; residents Apr 2026 30-40 g light, a 10-person family from 7 to 8-10 loaves); Herat 2024 8 afs for 260 g with electronic scales; a day's ~300 AFN wage = 30 loaves = 5.7 kg official or ~4.5 kg if 40 g light; lessons — a fixed price is not a stable price, regulated prices pass good news slowly and bad news fast, and the poorest who buy bread by the piece feel what the inflation rate misses"}, "publication": "kabulledger"}</script>
+</body>
+</html>
