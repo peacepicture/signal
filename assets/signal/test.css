@@ -462,9 +462,8 @@ body { font-size: 19px; }
     var(--paper) 0%, var(--paper) 22%,
     color-mix(in srgb, var(--paper) 70%, transparent) 55%,
     color-mix(in srgb, var(--paper) 0%, transparent) 100%);
-  pointer-events: none; opacity: 0; transition: opacity .2s;
+  pointer-events: none; opacity: var(--fade, 0);
 }
-.masthead.stuck::after { opacity: 1; }
 .mark { transition: none; }
 
 /* Lede across the page; then the picture and the argument side by side */
