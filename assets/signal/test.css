@@ -530,7 +530,8 @@ body { font-size: 19px; }
     letter-spacing: .05em; text-transform: uppercase; color: var(--ink-faint);
   }
   .issue { margin-top: .7rem; padding-top: .7rem; padding-bottom: .7rem; }
-  .issue-line { flex-wrap: nowrap; }
+  .issue-line { flex-wrap: nowrap; flex: 1 1 auto; }
+  .issue-line .yr { display: none; }
   .issue-line .tag, .issue-line .period { display: none; }
   .issue-line .when { order: 1; }
   .issue-line .edition { order: 2; margin-left: auto; }
