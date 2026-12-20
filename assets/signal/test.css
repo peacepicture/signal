@@ -523,10 +523,13 @@ body { font-size: 19px; }
 
 @media (max-width: 560px) {
   .brand-tag {
-    display: flex; flex-direction: column; padding-bottom: .35em;
+    display: block; white-space: nowrap; padding-bottom: .5em;
     font-family: var(--font-mono); font-size: 12px; line-height: 1.35;
     letter-spacing: .05em; text-transform: uppercase; color: var(--ink-faint);
   }
+  /* SIGNAL shrinks just enough for the tagline to fit on one line beside it */
+  .wordmark { font-size: clamp(2.2rem, calc((100vw - 262px) / 3.12), 3.1rem); }
+  .brand-row { gap: 12px; }
   .issue { margin-top: .7rem; padding-top: .7rem; padding-bottom: .7rem; }
   .issue-line { flex-wrap: nowrap; flex: 1 1 auto; }
   .issue-line .yr { display: none; }
