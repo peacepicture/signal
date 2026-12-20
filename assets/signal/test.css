@@ -436,7 +436,15 @@ body { font-size: 19px; }
 .brand { width: max-content; }
 .mark, .wordmark { transform-origin: 0 0; will-change: transform; width: max-content; }
 .issue-line > span { will-change: transform, opacity; }
-.issue { overflow: hidden; padding-top: 1rem; }
+.issue { overflow: hidden; padding-top: 1rem; position: relative; }
+.bar-line {
+  position: absolute; left: 0; top: 0; opacity: 0; white-space: nowrap;
+  display: flex; gap: 1.6rem; align-items: baseline;
+  font-family: var(--font-mono); font-size: 13px; letter-spacing: .07em;
+  text-transform: uppercase; color: var(--ink-faint);
+}
+.bar-line .edition { color: var(--accent); font-weight: 600; }
+@media (max-width: 560px) { .bar-line { display: none; } }
 .issue-line {
   display: flex; flex-wrap: wrap; gap: .35rem .9rem; align-items: baseline;
   will-change: transform;

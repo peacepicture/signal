@@ -13,7 +13,7 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=8">
+<link rel="stylesheet" href="/assets/signal/test.css?v=9">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
@@ -37,7 +37,8 @@
       <span class="when">Thursday 17 December 2026</span>
       <span class="tag">Technology &middot; AI &middot; Finance</span>
       <span class="period">Covering 14&ndash;17 December</span>
-    </div></div>
+    </div>
+    <div class="bar-line" aria-hidden="true"><span>Technology &middot; AI &middot; Finance</span><span>Thursday 17 Dec 2026</span><span class="edition">No. 30</span></div></div>
   </header>
 
   <section class="tape" aria-label="Key figures for the period">
@@ -335,42 +336,55 @@
 
 <script>
 /* Sticky masthead. The header sticks with only a slim bar and its burgundy
-   rule in view. As it collapses, the red mark fades away, the wordmark shrinks
-   to the size of the dateline and slides into the bar, the date and period
-   fade out, and the edition number and beat line close up to the right of the
-   wordmark. Every step is tied to scroll position, so it runs smoothly both
-   ways, never moves the page, and works the same on a phone. */
+   rule in view, and the change is tied to scroll position, so it runs
+   smoothly both ways and never moves the page.
+   Desktop: the red mark fades, SIGNAL shrinks to fill the bar's height, the
+   dateline fades out and the bar line fades in beside the wordmark:
+   "Technology · AI · Finance   Thursday 17 Dec 2026   No. 30".
+   Phone: SIGNAL shrinks to the dateline size, the date and period fade, and
+   the edition number and beat line close up beside it on one line. */
 (function () {
   var head = document.querySelector('.masthead');
   var mark = head.querySelector('.mark');
   var word = head.querySelector('.wordmark');
   var issue = head.querySelector('.issue');
-  var ed = issue.querySelector('.edition'), when = issue.querySelector('.when'),
-      tag = issue.querySelector('.tag'), period = issue.querySelector('.period');
-  var moving = [word, ed, tag], fading = [mark, when, period];
+  var line = issue.querySelector('.issue-line');
+  var bar = issue.querySelector('.bar-line');
+  var ed = line.querySelector('.edition'), when = line.querySelector('.when'),
+      tag = line.querySelector('.tag'), period = line.querySelector('.period');
   var g = {}, ticking = false;
   function rel(el, hr) { var r = el.getBoundingClientRect(); return { x: r.left - hr.left, y: r.top - hr.top, w: r.width, h: r.height }; }
+  function reset() {
+    [word, ed, tag, bar].forEach(function (el) { el.style.transform = ''; });
+    [mark, when, period, line, bar, ed, tag].forEach(function (el) { el.style.opacity = ''; });
+  }
   function measure() {
-    moving.forEach(function (el) { el.style.transform = ''; });
-    fading.forEach(function (el) { if (el) el.style.opacity = ''; });
+    reset();
     head.style.top = '0px';
+    g.desk = window.matchMedia('(min-width: 561px)').matches;
     var hr = head.getBoundingClientRect();
     var is = getComputedStyle(issue);
     var padT = parseFloat(is.paddingTop), padB = parseFloat(is.paddingBottom);
-    var W = rel(word, hr), E = rel(ed, hr), T = rel(tag, hr);
-    var fs = parseFloat(getComputedStyle(issue.querySelector('.issue-line')).fontSize);
-    var rowH = E.h;
-    var barH = padT + rowH + padB;                 /* what stays in view */
+    var W = rel(word, hr), E = rel(ed, hr), T = rel(tag, hr), I = rel(issue, hr);
+    var fs = parseFloat(getComputedStyle(line).fontSize);
+    var rowH = E.h, barH = padT + rowH + padB, gap = fs * 1.1;
     g.collapse = Math.max(0, hr.height - barH);
     g.start = hr.top + window.scrollY;
-    var cy = g.collapse + padT + rowH / 2;         /* centre of the bar, in header coordinates */
-    var ws = (fs * 1.32) / parseFloat(getComputedStyle(word).fontSize);
-    var gap = fs * 1.1;
-    g.t = [
-      { el: word, dx: 0, dy: cy - (W.h * ws) / 2 - W.y, s: ws },
-      { el: ed,   dx: W.w * ws + gap - E.x, dy: cy - E.h / 2 - E.y, s: 1 },
-      { el: tag,  dx: W.w * ws + gap + E.w + gap * .8 - T.x, dy: cy - T.h / 2 - T.y, s: 1 }
-    ];
+    var top = g.collapse, cy = top + barH / 2;
+    g.t = [];
+    if (g.desk) {
+      var ws = (barH - 8) / W.h;                    /* fill the bar, a hair inside the rule */
+      g.t.push({ el: word, dx: 0, dy: top + 4 - W.y, s: ws });
+      var B = rel(bar, hr);
+      g.t.push({ el: bar, dx: W.w * ws + gap * 1.4 - B.x, dy: cy - B.h / 2 - B.y, s: 1, fixed: true });
+      g.fade = [mark, line]; g.show = bar;
+    } else {
+      var ms = (fs * 1.32) / parseFloat(getComputedStyle(word).fontSize);
+      g.t.push({ el: word, dx: 0, dy: cy - (W.h * ms) / 2 - W.y, s: ms });
+      g.t.push({ el: ed,  dx: W.w * ms + gap - E.x, dy: cy - E.h / 2 - E.y, s: 1 });
+      g.t.push({ el: tag, dx: W.w * ms + gap + E.w + gap * .8 - T.x, dy: cy - T.h / 2 - T.y, s: 1 });
+      g.fade = [mark, when, period]; g.show = null;
+    }
     head.style.top = (-g.collapse) + 'px';
     update();
   }
@@ -378,12 +392,14 @@
     ticking = false;
     var p = g.collapse ? (window.scrollY - g.start) / g.collapse : 0;
     p = Math.min(1, Math.max(0, p));
-    var e = p * p * (3 - 2 * p);                   /* ease in and out */
+    var e = p * p * (3 - 2 * p);                    /* ease in and out */
     g.t.forEach(function (t) {
-      t.el.style.transform = 'translate(' + (t.dx * e) + 'px,' + (t.dy * e) + 'px)' + (t.s !== 1 ? ' scale(' + (1 + (t.s - 1) * e) + ')' : '');
+      var k = t.fixed ? 1 : e;                      /* the bar line waits in place and only fades */
+      t.el.style.transform = 'translate(' + (t.dx * k) + 'px,' + (t.dy * k) + 'px)' + (t.s !== 1 ? ' scale(' + (1 + (t.s - 1) * e) + ')' : '');
     });
-    var o = String(Math.max(0, 1 - p * 2.2));      /* gone before the others arrive */
-    fading.forEach(function (el) { if (el) el.style.opacity = o; });
+    var out = String(Math.max(0, 1 - p * 2.2));     /* gone before the bar arrives */
+    g.fade.forEach(function (el) { if (el) el.style.opacity = out; });
+    if (g.show) g.show.style.opacity = String(Math.max(0, (p - .55) / .45));
     head.classList.toggle('stuck', p >= 1);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
