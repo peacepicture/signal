@@ -397,9 +397,9 @@
       var k = t.fixed ? 1 : e;                      /* the bar line waits in place and only fades */
       t.el.style.transform = 'translate(' + (t.dx * k) + 'px,' + (t.dy * k) + 'px)' + (t.s !== 1 ? ' scale(' + (1 + (t.s - 1) * e) + ')' : '');
     });
-    var out = String(Math.max(0, 1 - p * 2.2));     /* gone before the bar arrives */
+    var out = String(Math.max(0, 1 - p * 1.8));     /* the old line and the bar line cross-fade */
     g.fade.forEach(function (el) { if (el) el.style.opacity = out; });
-    if (g.show) g.show.style.opacity = String(Math.max(0, (p - .55) / .45));
+    if (g.show) g.show.style.opacity = String(Math.min(1, Math.max(0, (p - .4) / .5)));
     head.classList.toggle('stuck', p >= 1);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
