@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-GB">
+<html lang="en-GB" data-tape="b">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -13,10 +13,17 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=13">
+<link rel="stylesheet" href="/assets/signal/test.css?v=14">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
+<div class="tape-pick" role="group" aria-label="Market figures layout">
+  <span>Figures:</span>
+  <button type="button" data-tape="a">A Swipe</button>
+  <button type="button" data-tape="b">B Grid</button>
+  <button type="button" data-tape="c">C List</button>
+  <button type="button" data-tape="d">D Ticker</button>
+</div>
 <div class="wrap">
 <main id="main">
 
@@ -30,7 +37,10 @@
         <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
       </svg>
     </div>
-    <h1 class="wordmark">Signal</h1>
+    <div class="brand-row">
+      <h1 class="wordmark">Signal</h1>
+      <span class="brand-tag" aria-hidden="true"><span>Technology &middot;</span> <span>AI &middot; Finance</span></span>
+    </div>
     </div>
     <div class="issue"><div class="issue-line">
       <span class="edition">No. 30</span>
@@ -56,10 +66,7 @@
       <div class="tick"><span class="k">Anthropic</span><span class="v">$129.22</span><span class="d up">record · 15 Dec</span></div>
       <div class="tick"><span class="k">UK CPI</span><span class="v">3.6%</span><span class="d">Nov y/y</span></div>
     </div></div>
-    <p class="tape-hint">Swipe for more figures &rarr;</p>
-    <details class="tape-src"><summary>Where these figures come from</summary>
-    <p class="tape-note">US closes Wednesday 16 December from AP; weekly change against Friday 11 December. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release, latest data 14 December. Brent settlement Wednesday, Eurasia Business News. Bitcoin from The Block, early Tuesday. UK inflation from the ONS.</p>
-    </details>
+    <button type="button" class="tape-more">Show all 12 figures</button>
   </section>
 
   <section class="lede-block">
@@ -325,6 +332,7 @@
 </main>
   <footer class="colophon">
     <p><strong>Signal</strong> is compiled twice a week from public reporting and primary releases. Compiled Thursday 17 December 2026, before the Bank of England and ECB decisions. Figures are as reported by the sources linked beside them; where outlets disagreed, the text says so. Nothing here is investment advice.</p>
+    <p class="tape-credit"><strong>Market figures.</strong> US closes Wednesday 16 December from AP; weekly change against Friday 11 December. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release, latest data 14 December. Brent settlement Wednesday, Eurasia Business News. Bitcoin from The Block, early Tuesday. UK inflation from the ONS.</p>
     <nav class="ed-nav" aria-label="Editions">
       <a href="/signal/2026-12-14">&larr; 14 December</a>
       <a href="/signal/archive">All editions</a>
@@ -334,6 +342,24 @@
 </div>
 
 
+<script>
+/* Test only: switch between the four phone layouts for the market figures. */
+(function () {
+  var root = document.documentElement, btns = document.querySelectorAll('.tape-pick button');
+  var row = document.querySelector('.tape-row'), more = document.querySelector('.tape-more');
+  var loop = row.cloneNode(true); loop.className = 'tape-row tape-loop'; loop.setAttribute('aria-hidden', 'true');
+  row.parentNode.appendChild(loop);                 /* second copy makes the ticker loop seamless */
+  function set(t) {
+    root.setAttribute('data-tape', t); root.classList.remove('tape-open');
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.tape === t ? 'true' : 'false'); });
+    history.replaceState(null, '', '#tape=' + t);
+  }
+  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.tape); }); });
+  more.addEventListener('click', function () { root.classList.toggle('tape-open');
+    more.textContent = root.classList.contains('tape-open') ? 'Show fewer' : 'Show all 12 figures'; });
+  var m = location.hash.match(/tape=([abcd])/); set(m ? m[1] : 'b');
+})();
+</script>
 <script>
 /* Sticky masthead. The header sticks with only a slim bar and its rule in
    view. While it collapses, the red mark and the full dateline fade out,
@@ -348,12 +374,13 @@
   var issue = head.querySelector('.issue');
   var line = issue.querySelector('.issue-line');
   var bar = issue.querySelector('.bar-line');
+  var tag = head.querySelector('.brand-tag');   /* phone: tagline beside SIGNAL */
   var g = {}, ticking = false;
   function rel(el, hr) { var r = el.getBoundingClientRect(); return { x: r.left - hr.left, y: r.top - hr.top, w: r.width, h: r.height }; }
   function measure() {
     word.style.transform = bar.style.transform = '';
     bar.style.width = '';
-    mark.style.opacity = line.style.opacity = bar.style.opacity = '';
+    mark.style.opacity = tag.style.opacity = line.style.opacity = bar.style.opacity = '';
     /* measure the header in its natural place, wherever the page is scrolled */
     head.style.position = 'relative'; head.style.top = '0px';
     var desk = window.matchMedia('(min-width: 561px)').matches;
@@ -387,7 +414,7 @@
     word.style.transform = 'translate3d(0,' + (g.wdy * p) + 'px,0) scale(' + (1 + (g.ws - 1) * p) + ')';
     bar.style.transform = 'translate3d(' + g.bdx + 'px,' + g.bdy + 'px,0)';
     var out = Math.max(0, 1 - p * 1.8);            /* old line out, bar line in */
-    mark.style.opacity = line.style.opacity = String(out);
+    mark.style.opacity = tag.style.opacity = line.style.opacity = String(out);
     bar.style.opacity = String(Math.min(1, Math.max(0, (p - .45) / .45)));
     head.style.setProperty('--fade', String(Math.min(1, Math.max(0, (p - .7) / .3))));
     head.classList.toggle('stuck', p >= 1);
