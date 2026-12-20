@@ -13,7 +13,7 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=9">
+<link rel="stylesheet" href="/assets/signal/test.css?v=10">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
@@ -38,7 +38,7 @@
       <span class="tag">Technology &middot; AI &middot; Finance</span>
       <span class="period">Covering 14&ndash;17 December</span>
     </div>
-    <div class="bar-line" aria-hidden="true"><span>Technology &middot; AI &middot; Finance</span><span>Thursday 17 Dec 2026</span><span class="edition">No. 30</span></div></div>
+    <div class="bar-line" aria-hidden="true"><span>Technology &middot; AI &middot; Finance</span><span class="when-short">Thursday 17 Dec 2026</span><span class="edition">No. 30</span></div></div>
   </header>
 
   <section class="tape" aria-label="Key figures for the period">
@@ -335,14 +335,12 @@
 
 
 <script>
-/* Sticky masthead. The header sticks with only a slim bar and its burgundy
-   rule in view, and the change is tied to scroll position, so it runs
-   smoothly both ways and never moves the page.
-   Desktop: the red mark fades, SIGNAL shrinks to fill the bar's height, the
-   dateline fades out and the bar line fades in beside the wordmark:
-   "Technology · AI · Finance   Thursday 17 Dec 2026   No. 30".
-   Phone: SIGNAL shrinks to the dateline size, the date and period fade, and
-   the edition number and beat line close up beside it on one line. */
+/* Sticky masthead. The header sticks with only a slim bar and its rule in
+   view. While it collapses, the red mark and the full dateline fade out,
+   SIGNAL shrinks and slides into the bar, and the bar line fades in beside it.
+   Movement is linear in scroll position, so the wordmark tracks your finger
+   exactly, never leaves the screen and never crosses other text. Desktop:
+   SIGNAL fills the bar's height. Phone: SIGNAL is set small to leave room. */
 (function () {
   var head = document.querySelector('.masthead');
   var mark = head.querySelector('.mark');
@@ -350,41 +348,28 @@
   var issue = head.querySelector('.issue');
   var line = issue.querySelector('.issue-line');
   var bar = issue.querySelector('.bar-line');
-  var ed = line.querySelector('.edition'), when = line.querySelector('.when'),
-      tag = line.querySelector('.tag'), period = line.querySelector('.period');
   var g = {}, ticking = false;
   function rel(el, hr) { var r = el.getBoundingClientRect(); return { x: r.left - hr.left, y: r.top - hr.top, w: r.width, h: r.height }; }
-  function reset() {
-    [word, ed, tag, bar].forEach(function (el) { el.style.transform = ''; });
-    [mark, when, period, line, bar, ed, tag].forEach(function (el) { el.style.opacity = ''; });
-  }
   function measure() {
-    reset();
+    word.style.transform = bar.style.transform = '';
+    mark.style.opacity = line.style.opacity = bar.style.opacity = '';
     head.style.top = '0px';
-    g.desk = window.matchMedia('(min-width: 561px)').matches;
+    var desk = window.matchMedia('(min-width: 561px)').matches;
     var hr = head.getBoundingClientRect();
     var is = getComputedStyle(issue);
     var padT = parseFloat(is.paddingTop), padB = parseFloat(is.paddingBottom);
-    var W = rel(word, hr), E = rel(ed, hr), T = rel(tag, hr), I = rel(issue, hr);
-    var fs = parseFloat(getComputedStyle(line).fontSize);
-    var rowH = E.h, barH = padT + rowH + padB, gap = fs * 1.1;
+    var W = rel(word, hr), B = rel(bar, hr);
+    var fs = parseFloat(getComputedStyle(bar).fontSize);
+    var rowH = B.h, barH = padT + rowH + padB;
     g.collapse = Math.max(0, hr.height - barH);
     g.start = hr.top + window.scrollY;
     var top = g.collapse, cy = top + barH / 2;
-    g.t = [];
-    if (g.desk) {
-      var ws = (barH - 8) / W.h;                    /* fill the bar, a hair inside the rule */
-      g.t.push({ el: word, dx: 0, dy: top + 4 - W.y, s: ws });
-      var B = rel(bar, hr);
-      g.t.push({ el: bar, dx: W.w * ws + gap * 1.4 - B.x, dy: cy - B.h / 2 - B.y, s: 1, fixed: true });
-      g.fade = [mark, line]; g.show = bar;
-    } else {
-      var ms = (fs * 1.32) / parseFloat(getComputedStyle(word).fontSize);
-      g.t.push({ el: word, dx: 0, dy: cy - (W.h * ms) / 2 - W.y, s: ms });
-      g.t.push({ el: ed,  dx: W.w * ms + gap - E.x, dy: cy - E.h / 2 - E.y, s: 1 });
-      g.t.push({ el: tag, dx: W.w * ms + gap + E.w + gap * .8 - T.x, dy: cy - T.h / 2 - T.y, s: 1 });
-      g.fade = [mark, when, period]; g.show = null;
-    }
+    var wfs = parseFloat(getComputedStyle(word).fontSize);
+    g.ws = desk ? (barH - 8) / W.h : 21 / wfs;
+    var wh = W.h * g.ws;
+    g.wdy = (desk ? top + 4 : cy - wh / 2) - W.y;
+    g.bdx = W.w * g.ws + fs * (desk ? 1.6 : 1) - B.x;
+    g.bdy = cy - B.h / 2 - B.y;
     head.style.top = (-g.collapse) + 'px';
     update();
   }
@@ -392,14 +377,11 @@
     ticking = false;
     var p = g.collapse ? (window.scrollY - g.start) / g.collapse : 0;
     p = Math.min(1, Math.max(0, p));
-    var e = p * p * (3 - 2 * p);                    /* ease in and out */
-    g.t.forEach(function (t) {
-      var k = t.fixed ? 1 : e;                      /* the bar line waits in place and only fades */
-      t.el.style.transform = 'translate(' + (t.dx * k) + 'px,' + (t.dy * k) + 'px)' + (t.s !== 1 ? ' scale(' + (1 + (t.s - 1) * e) + ')' : '');
-    });
-    var out = String(Math.max(0, 1 - p * 1.8));     /* the old line and the bar line cross-fade */
-    g.fade.forEach(function (el) { if (el) el.style.opacity = out; });
-    if (g.show) g.show.style.opacity = String(Math.min(1, Math.max(0, (p - .4) / .5)));
+    word.style.transform = 'translate3d(0,' + (g.wdy * p) + 'px,0) scale(' + (1 + (g.ws - 1) * p) + ')';
+    bar.style.transform = 'translate3d(' + g.bdx + 'px,' + g.bdy + 'px,0)';
+    var out = Math.max(0, 1 - p * 1.8);            /* old line out, bar line in */
+    mark.style.opacity = line.style.opacity = String(out);
+    bar.style.opacity = String(Math.min(1, Math.max(0, (p - .45) / .45)));
     head.classList.toggle('stuck', p >= 1);
   }
   window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
