@@ -13,7 +13,7 @@
 <link rel="preload" href="/assets/fonts/newsreader-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/timeburner-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/fonts/fonts.css">
-<link rel="stylesheet" href="/assets/signal/test.css?v=19">
+<link rel="stylesheet" href="/assets/signal/test.css?v=20">
 </head>
 <body>
 <div class="test-flag">Test page · not a live edition</div>
@@ -21,52 +21,29 @@
 <main id="main">
 
   <header class="masthead">
-    <div class="brand">
-    <div class="mark" aria-hidden="true">
-      <svg viewBox="0 0 44 44" fill="none">
-        <path d="M9 35a26 26 0 0 1 26-26" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
-        <path d="M9 26.5a17.5 17.5 0 0 1 17.5-17.5" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
-        <path d="M9 18a9 9 0 0 1 9-9" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/>
-        <circle cx="9" cy="35" r="3.6" fill="currentColor"/>
-      </svg>
+    <div class="mh-row">
+      <h1 class="wordmark">Signal<span class="bl"></span></h1>
+      <p class="mh-date"><span class="wd">Thursday </span>17 December<span class="yr"> 2026</span></p>
+      <p class="mh-no">No.&nbsp;30</p>
     </div>
-    <div class="brand-row">
-      <h1 class="wordmark">Signal</h1>
-      <span class="brand-tag" aria-hidden="true"><span>Technology &middot;</span> <span>AI &middot; Finance</span></span>
-    </div>
-    </div>
-    <div class="issue"><div class="issue-line">
-      <span class="edition">No. 30</span>
-      <span class="when">Thursday 17 December<span class="yr"> 2026</span></span>
-      <span class="tag">Technology &middot; AI &middot; Finance</span>
-      <span class="period">Covering 14&ndash;17 December</span>
-    </div>
-    <div class="bar-line" aria-hidden="true"><span>Technology &middot; AI &middot; Finance</span><span class="when-short">Thursday 17 Dec 2026</span><span class="edition">No. 30</span></div></div>
   </header>
 
   <section class="tape" aria-label="Key figures for the period">
-    <div class="tape-wrap"><div class="tape-row">
-      <div class="tick"><span class="k">S&amp;P 500</span><span class="v">6,974.08</span><span class="d dn">&minus;1.3% wk</span></div>
-      <div class="tick"><span class="k">Nasdaq Comp</span><span class="v">23,448.50</span><span class="d dn">&minus;0.6% wk</span></div>
-      <div class="tick"><span class="k">Dow</span><span class="v">47,916.42</span><span class="d dn">&minus;2.2% wk</span></div>
-      <div class="tick"><span class="k">Russell 2000</span><span class="v">2,606.77</span><span class="d dn">&minus;1.5% wk</span></div>
-      <div class="tick"><span class="k">Fed funds eff.</span><span class="v">4.14%</span><span class="d">14 Dec</span></div>
-      <div class="tick"><span class="k">2&#8209;yr UST</span><span class="v">4.72%</span><span class="d">14 Dec</span></div>
-      <div class="tick"><span class="k">10&#8209;yr UST</span><span class="v">4.86%</span><span class="d">14 Dec</span></div>
-      <div class="tick"><span class="k">30&#8209;yr UST</span><span class="v">5.24%</span><span class="d">14 Dec</span></div>
-      <div class="tick"><span class="k">Brent</span><span class="v">$86.18</span><span class="d up">+3.6% Wed</span></div>
-      <div class="tick"><span class="k">Bitcoin</span><span class="v">~$44,000</span><span class="d dn">&minus;7.3% Tue</span></div>
-      <div class="tick"><span class="k">Anthropic</span><span class="v">$129.22</span><span class="d up">record · 15 Dec</span></div>
-      <div class="tick"><span class="k">UK CPI</span><span class="v">3.6%</span><span class="d">Nov y/y</span></div>
-    </div></div>
+    <dl>
+      <div><dt>S&amp;P 500</dt><dd>6,974</dd><dd class="d">&minus;1.3%</dd></div>
+      <div><dt>Nasdaq</dt><dd>23,449</dd><dd class="d">&minus;0.6%</dd></div>
+      <div><dt>Dow</dt><dd>47,916</dd><dd class="d">&minus;2.2%</dd></div>
+      <div><dt>10-year Treasury</dt><dd>4.86%</dd><dd class="d">14 Dec</dd></div>
+      <div><dt>Brent</dt><dd>$86.18</dd><dd class="d">+3.6%</dd></div>
+      <div><dt>Bitcoin</dt><dd>~$44,000</dd><dd class="d">&minus;7.3%</dd></div>
+    </dl>
   </section>
 
   <section class="lede-block">
     <p class="lede">For three days the stock market behaved as if it might not survive the week. The companies writing contracts were planning for 2033.</p>
     <div class="lede-cols">
-
     <figure class="figure">
-      <svg viewBox="0 0 680 360" role="img" aria-labelledby="illo-t" style="max-width:640px;margin:0 auto">
+      <svg viewBox="0 0 680 360" role="img" aria-labelledby="illo-t">
         <title id="illo-t">A timeline from 2026 to 2034. A long oxblood bar shows Cloudflare's seven-year computing contract, December 2026 to the end of 2033. A teal bar shows Apple's Micron memory order, from 2028 to 2030 and continuing beyond. A dashed teal arrow shows the India-EU trade pact starting in 2027 with no end. At the very start, a tiny grey dot marks the stock market's three bad days.</title>
         <g stroke="var(--rule)" stroke-width="1">
           <line x1="140" y1="10" x2="140" y2="318"/><line x1="270" y1="10" x2="270" y2="318"/><line x1="400" y1="10" x2="400" y2="318"/><line x1="530" y1="10" x2="530" y2="318"/><line x1="660" y1="10" x2="660" y2="318"/>
@@ -90,7 +67,7 @@
         <text x="530" y="350" class="cx-lab" text-anchor="middle">2032</text>
         <text x="652" y="350" class="cx-lab" text-anchor="end">2034</text>
       </svg>
-      <figcaption class="cap">How far this week's commitments reach. Cloudflare's contract runs seven years. Micron starts making Apple's chips in 2028 and keeps going past 2030. The India-EU pact should start in 2027 and has no end date. From company filings and statements.</figcaption>
+      <figcaption class="cap">How far this week's commitments reach</figcaption>
     </figure>
 
     <div class="lede-side">
@@ -99,20 +76,15 @@
       <p>The answer from the people actually paying was a calm yes. Cloudflare signed a seven-year computing contract with an AI lab. Apple agreed to buy American-made memory into the 2030s. India and the European Union signed a trade deal two decades in the making. Elsewhere, the machines kept turning up in odd places: running a Russian recruitment racket, breaking into American agencies and, possibly, solving a $1m maths problem.</p>
     </div>
 
-    <div class="since">
-      <p class="eyebrow">Since last time</p>
-      <p><strong>Britain.</strong> Inflation held at 3.6 per cent in November, when several forecasters expected 3.7. Core inflation, which strips out food and energy, stayed at 2.8 per cent. Markets still expect the Bank of England to raise rates to 4.25 per cent at noon today. The ECB also decides today, with a rise to 2.75 per cent expected. <a href="https://theintermediary.co.uk/2026/12/inflation-holds-at-3-6-in-november-ons/">The Intermediary, on the ONS figures</a>.</p>
-    </div>
     </div>
     </div>
   </section>
 
   <section class="section" aria-labelledby="s1">
-    <div class="section-head"><span class="section-num">01</span><h2 class="section-title" id="s1">Contracts with long tails</h2></div>
+    <div class="section-head"><h2 class="section-title" id="s1">Contracts with long tails</h2></div>
 
     <div class="items">
-    <article class="item wide lead">
-      <span class="kicker">AI money</span>
+    <article id="cloudflare" class="item wide lead">
       <h3 class="hl">An AI lab booked $8.6bn of Cloudflare's computers for seven years</h3>
       <div class="body">
       <p>Cloudflare signed a seven-year deal worth more than $8.6bn on 14 December. The customer is described only as "a leading U.S.-based AI company". It is the first time Cloudflare has set aside hardware for a single client.</p>
@@ -123,8 +95,7 @@
       </div>
     </article>
 
-    <article class="item">
-      <span class="kicker">Chips &middot; Manufacturing</span>
+    <article id="apple-micron" class="item">
       <h3 class="hl">Apple is spending its tariff refunds on memory made in Virginia</h3>
       <div class="body">
       <p>Apple agreed on 16 December to buy $8.5bn of memory chips from Micron's factory in Manassas, Virginia. They are a specialised kind called LPDDR5X, for the modems that connect iPhones to mobile networks. Apple says these chips have never been made in America before. Production starts in 2028 and runs past 2030.</p>
@@ -134,30 +105,20 @@
       </div>
     </article>
 
-    <article class="item">
-      <span class="kicker fu">Follow-up</span>
+    <article id="anthropic-shares" class="item">
       <h3 class="hl">Anthropic's insiders were free to sell. The price went up.</h3>
       <div class="body">
-      <p>Anthropic's shares closed at a record $129.22 on 15 December. That was the day about 303 million shares, held by early investors and staff, became free to sell. Lock-up days usually push a price down. This one rose 4.88 per cent. In November the stock briefly sank below its $83 offer price, as <a href="https://markfaizi.dev/signal/2026-11-26">we reported then</a>.</p>
+      <p>Three weeks ago Anthropic's shares had <a href="/signal/2026-11-26#:~:text=On%20Tuesday%20it%20closed%20at%20%2481.91%2C%20below%20the%20price%20the%20buyers%20had%20paid.">slipped below the $83</a> that buyers first paid for them. On 15 December they closed at a record $129.22. That was the day about 303 million shares, held by early investors and staff, became free to sell. Lock-up days usually push a price down. This one rose 4.88 per cent.</p>
       <p>Two things soaked up the selling. The banks that ran the listing were allowed to publish research from 14 December, and most said buy. Goldman Sachs set a $164 target; Morgan Stanley named it a top pick at $175. Barclays was cooler, warning about slower business adoption. And Anthropic joins the Nasdaq-100 index on 21 December. Funds that track the index must buy, and JPMorgan puts that demand at about $12.7bn.</p>
       <p>Nobody knows how many shares were actually sold. The next 303 million unlock on 5 January, and the founders stay locked in until late 2027.</p>
       <p class="src">Sources: <a href="https://www.disruptionbanking.com/2026/12/16/how-did-anthropic-shares-hit-record-close-after-first-major-lock-up-release/">Disruption Banking</a> &middot; <a href="https://www.brecorder.com/news/40453565/anthropic-falls-as-lockup-expiry-overshadows-bullish-wall-street-calls">Reuters, via Business Recorder</a> &middot; <a href="https://www.bydfi.com/market-intelligence/article/anthropic-ant-stock-record-close-ipo-lockup-expiration-day-december-2026-1-2695">BYDFi, price history</a></p>
       </div>
     </article>
 
-    <article class="item wide has-chart">
-      <span class="kicker">Markets</span>
+    <article id="dow" class="item wide has-chart">
       <h3 class="hl">The Dow spent a day underwater for 2026</h3>
       <div class="item-cols">
-      <div class="body">
-      <p>On Tuesday the Dow Jones Industrial Average fell 786 points, or 1.6 per cent, to 47,713.51. That left it lower than at the start of the year. The S&amp;P 500 dropped to 6,893.46, nearly 12 per cent below its October record. Wednesday brought a bounce of 1.2 per cent, led by Micron and the chipmakers. The S&amp;P is still in a correction.</p>
-      <p>The trigger on Tuesday was a price report. Producer prices, what businesses charge each other, fell 0.1 per cent in November as fuel got cheaper. Strip out food and energy, though, and they rose 0.4 per cent, twice what economists expected. That is the kind of number that keeps the Fed raising rates. It did so on 9 December and has pencilled in two more rises.</p>
-      <p>Bitcoin felt it too. It fell 7.3 per cent in a day to about $44,000 early on Tuesday, according to The Block. Investors pulled $289m from American bitcoin funds on Monday alone.</p>
-      <p class="src">Sources: <a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/">AP, Tuesday's closes</a> &middot; <a href="https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026">Monday's closes</a> &middot; <a href="https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/">24/7 Wall St, on the correction</a> &middot; <a href="https://investinglive.com/news/us-november-ppi-vs-5-9-expected/">InvestingLive, producer prices</a> &middot; <a href="https://theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411">The Block</a></p>
-      </div>
-      <div class="chart">
-        <p class="chart-title">Below the line, and back toward it</p>
-        <p class="chart-sub">S&amp;P 500 daily close, 11&ndash;16 December. The dashed line is 7,037: ten per cent below the 6 October record of 7,818.93. AP.</p>
+      <figure class="chart">
         <svg viewBox="0 0 680 300" role="img" aria-labelledby="ln-t">
           <title id="ln-t">Line chart of the S&amp;P 500 over four trading days. Friday 11 December 7,066.17, above the correction line at 7,037. Monday 6,984.58 and Tuesday 6,893.46, both below it. Wednesday 6,974.08, still below.</title>
           <line x1="60" y1="30" x2="660" y2="30" class="cx-grid"/>
@@ -174,14 +135,22 @@
           <circle cx="460" cy="211.8" r="9" fill="var(--accent)"/>
           <circle cx="620" cy="140.8" r="7" fill="var(--accent)"/>
           <text x="140" y="48" class="cx-val" text-anchor="middle">7,066</text>
-          <text x="280" y="160" class="cx-val" text-anchor="middle">6,985</text>
+          <text x="266" y="162" class="cx-val" text-anchor="end">6,985</text>
           <text x="460" y="242" class="cx-val" text-anchor="middle">6,893</text>
-          <text x="620" y="170" class="cx-val" text-anchor="middle">6,974</text>
+          <text x="620" y="122" class="cx-val" text-anchor="middle">6,974</text>
           <text x="140" y="288" class="cx-lab" text-anchor="middle">Fri</text>
           <text x="280" y="288" class="cx-lab" text-anchor="middle">Mon</text>
           <text x="460" y="288" class="cx-lab" text-anchor="middle">Tue</text>
           <text x="620" y="288" class="cx-lab" text-anchor="middle">Wed</text>
         </svg>
+        <figcaption class="cap">The S&amp;P 500 at each day's close, 11&ndash;16 December</figcaption>
+      </figure>
+      <div class="body">
+      <p>On Tuesday the Dow Jones Industrial Average fell 786 points, or 1.6 per cent, to 47,713.51. That left it lower than at the start of the year. The S&amp;P 500 dropped to 6,893.46, nearly 12 per cent below its October record. Wednesday brought a bounce of 1.2 per cent, led by Micron and the chipmakers. The S&amp;P is still in a correction.</p>
+      <p>The trigger on Tuesday was a price report. Producer prices, what businesses charge each other, fell 0.1 per cent in November as fuel got cheaper. Strip out food and energy, though, and they rose 0.4 per cent, twice what economists expected. That is the kind of number that keeps the Fed raising rates. It did so on 9 December and has pencilled in two more rises.</p>
+      <p>Bitcoin felt it too. It fell 7.3 per cent in a day to about $44,000 early on Tuesday, according to The Block. Investors pulled $289m from American bitcoin funds on Monday alone.</p>
+      <p>The pressure on rates is not only American. British inflation, which <a href="/signal/2026-11-26#:~:text=British%20prices%20then%20rose%203.6%20per%20cent%20in%20the%20year%20to%20October%2C%20up%20from%203.5%20per%20cent%2C%20with%20core%20at%202.8%20per%20cent.">edged up to 3.6 per cent</a> in October, stayed there in November, when several forecasters expected 3.7. Core inflation, which strips out food and energy, held at 2.8 per cent. Markets still expect the Bank of England to raise rates to 4.25 per cent at noon today. The ECB also decides today, with a rise to 2.75 per cent expected.</p>
+      <p class="src">Sources: <a href="https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-12152026-nid15122026/">AP, Tuesday's closes</a> &middot; <a href="https://hdfcsky.com/news/us-markets-close-lower-as-dow-drops-494-points-and-nasdaq-falls-1-18percent-dec-15-2026">Monday's closes</a> &middot; <a href="https://247wallst.com/investing/2026/12/15/stock-futures-rise-after-the-sp-500-slides-back-into-a-correction/">24/7 Wall St, on the correction</a> &middot; <a href="https://investinglive.com/news/us-november-ppi-vs-5-9-expected/">InvestingLive, producer prices</a> &middot; <a href="https://theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411">The Block</a> &middot; <a href="https://theintermediary.co.uk/2026/12/inflation-holds-at-3-6-in-november-ons/">The Intermediary, on British inflation</a></p>
       </div>
       </div>
     </article>
@@ -189,23 +158,13 @@
   </section>
 
   <section class="section" aria-labelledby="s2">
-    <div class="section-head"><span class="section-num">02</span><h2 class="section-title" id="s2">Trade routes that skip Washington</h2></div>
+    <div class="section-head"><h2 class="section-title" id="s2">Trade routes that skip Washington</h2></div>
 
     <div class="items">
-    <article class="item wide has-chart lead">
-      <span class="kicker">Trade &middot; India &middot; Europe</span>
+    <article id="india-eu" class="item wide has-chart lead">
       <h3 class="hl">India and Europe signed the trade deal they started talking about in 2007</h3>
       <div class="item-cols">
-      <div class="body">
-      <p>India and the European Union signed a free trade agreement in Brussels on 16 December. Narendra Modi stood beside António Costa and Ursula von der Leyen as the trade ministers, Piyush Goyal and Maroš Šefčovič, put their names to it. Talks began nearly two decades ago. Von der Leyen calls it the "mother of all deals".</p>
-      <p>The EU will drop duties on about 93 per cent of Indian exports, by its count. Indian officials put the share with better access above 99 per cent. Clothes, leather, shoes, chemicals and engineering goods should gain most.</p>
-      <p>India gives ground on things Europeans sell. Import duties on European cars, up to 110 per cent today, fall to 10 per cent for 250,000 vehicles a year. Duties on wine fall from 150 per cent to between 20 and 30. Machinery, spirits and medicines also get cheaper to send.</p>
-      <p>The two already trade about €180bn of goods a year. The deal still needs the European Parliament's consent and India's own approval. Both sides expect it to start in 2027. The EU has also offered €500m over two years to help Indian industry cut emissions.</p>
-      <p class="src">Sources: <a href="https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html">Business Standard</a> &middot; <a href="https://www.indiatvnews.com/news/world/india-eu-fta-signed-in-brussels-as-pm-modi-seals-landmark-mother-of-all-deals-with-european-bloc-2026-12-16-1062065">India TV, on the signing</a> &middot; <a href="https://www.eubusiness.com/politics/eucalendar/">EUbusiness, week's agenda</a></p>
-      </div>
-      <div class="chart">
-        <p class="chart-title">What a bottle and a car will pay at India's border</p>
-        <p class="chart-sub">Indian import duty on European goods, per cent. Grey: today. Teal: under the pact. Wine falls to 20&ndash;30 per cent depending on type; cars to 10 per cent within a 250,000 annual quota. Business Standard.</p>
+      <figure class="chart">
         <svg viewBox="0 0 680 290" role="img" aria-labelledby="col-t">
           <title id="col-t">Paired columns. Cars: duty up to 110 per cent today, 10 per cent under the pact. Wine: 150 per cent today, 20 to 30 per cent under the pact.</title>
           <line x1="40" y1="240" x2="660" y2="240" class="cx-axis"/>
@@ -221,23 +180,29 @@
           <text x="207" y="272" class="cx-key" text-anchor="middle">CARS</text>
           <text x="502" y="272" class="cx-key" text-anchor="middle">WINE</text>
         </svg>
+        <figcaption class="cap">India's import duty on European goods, before and after the pact</figcaption>
+      </figure>
+      <div class="body">
+      <p>India and the European Union signed a free trade agreement in Brussels on 16 December. Narendra Modi stood beside António Costa and Ursula von der Leyen as the trade ministers, Piyush Goyal and Maroš Šefčovič, put their names to it. Talks began nearly two decades ago. Von der Leyen calls it the "mother of all deals".</p>
+      <p>The EU will drop duties on about 93 per cent of Indian exports, by its count. Indian officials put the share with better access above 99 per cent. Clothes, leather, shoes, chemicals and engineering goods should gain most.</p>
+      <p>India gives ground on things Europeans sell. Import duties on European cars, up to 110 per cent today, fall to 10 per cent for 250,000 vehicles a year. Duties on wine fall from 150 per cent to between 20 and 30. Machinery, spirits and medicines also get cheaper to send.</p>
+      <p>The two already trade about €180bn of goods a year. The deal still needs the European Parliament's consent and India's own approval. Both sides expect it to start in 2027. The EU has also offered €500m over two years to help Indian industry cut emissions.</p>
+      <p class="src">Sources: <a href="https://www.business-standard.com/economy/news/india-belgium-strategic-partnership-modi-de-wever-mobility-investment-energy-126121601414_1.html">Business Standard</a> &middot; <a href="https://www.indiatvnews.com/news/world/india-eu-fta-signed-in-brussels-as-pm-modi-seals-landmark-mother-of-all-deals-with-european-bloc-2026-12-16-1062065">India TV, on the signing</a> &middot; <a href="https://www.eubusiness.com/politics/eucalendar/">EUbusiness, week's agenda</a></p>
       </div>
       </div>
     </article>
 
-    <article class="item">
-      <span class="kicker fu">Follow-up</span>
+    <article id="trump-xi" class="item">
       <h3 class="hl">Two and a half hours with Xi, and no word on the truce</h3>
       <div class="body">
-      <p>Donald Trump and Xi Jinping dined for about two and a half hours at Doral, Florida, on 15 December, at the close of the G20. Neither spoke publicly afterwards. Nothing was announced about the trade truce, which expires on 10 January and keeps China's rare-earth metals flowing. Our <a href="https://markfaizi.dev/signal/2026-12-14">14 December edition</a> set out what was at stake.</p>
+      <p>Before the G20, Europe was hoping that Donald Trump and Xi Jinping would <a href="/signal/2026-12-14#s4:~:text=Europe%20hopes%20the%20two%20extend%20their%20truce%20on%20rare%2Dearth%20exports%2C%20which%20runs%20out%20on%2010%20January.">extend their trade truce</a>, which keeps China's rare-earth metals flowing and expires on 10 January. The two dined for about two and a half hours at Doral, Florida, on 15 December, as the summit closed. Neither spoke publicly afterwards, and nothing was announced about the truce.</p>
       <p>Beijing's account came first and said the most. According to Xinhua, Trump told Xi that American policy on Taiwan had not changed, and signalled he would export more chips. It said the two agreed to co-operate on chips, without saying which. It did not mention rare earths. The White House had not confirmed any of it by late Wednesday.</p>
       <p>The summit itself ended with a split. Brazil refused to sign the Doral Declaration, the only member to do so. It objected to the silence on climate, the exclusion of South Africa, and paragraphs on forced labour it says are cover for American tariffs, including a 12.5 per cent duty on Brazilian goods. The US trade representative, Jamieson Greer, expects the truce to be renewed, in short stretches.</p>
       <p class="src">Sources: <a href="https://latintimes.com/g20-summit-brazil-rejects-doral-declaration-trump-xi-truce-602874">Latin Times</a> &middot; <a href="https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer">Al Jazeera</a></p>
       </div>
     </article>
 
-    <article class="item">
-      <span class="kicker">Chips &middot; China</span>
+    <article id="nvidia-china" class="item">
       <h3 class="hl">Nvidia stopped selling China even the chips it is allowed to sell</h3>
       <div class="body">
       <p>Nvidia has halted shipments to China of at least four AI chip models that meet American export rules, Reuters reported on 15 December. The models include the L20, the RTX Pro 5000 and the RTX Pro 6000D. Accounts differ on the fourth. The South China Morning Post names the RTX Pro 5500. Reuters says small December shipments of that card were cancelled separately.</p>
@@ -247,9 +212,8 @@
       </div>
     </article>
 
-    <article class="item wide">
-      <span class="kicker">Economy &middot; China</span>
-      <h3 class="hl">ChinaChinese shoppers spent half a per cent more than last year#39;s factories hum while its shops stall</h3>
+    <article id="china-economy" class="item wide">
+      <h3 class="hl">China's factories hum while its shops stall</h3>
       <div class="body">
       <p>China's retail sales grew just 0.5 per cent in November from a year earlier, the statistics bureau said on 15 December. Economists polled by Wind expected 0.89. Factory output rose 4.6 per cent.</p>
       <p>The split tells the story. Factories making high-tech goods grew 18.3 per cent, and output of industrial robots 17.2. Meanwhile investment in property fell 22.1 per cent in the first eleven months. Total fixed investment, which includes roads and factories, fell 8.9 per cent. China is making more than it can sell at home, and exporting the rest. That surplus is what Europe and America keep arguing with Beijing about.</p>
@@ -260,22 +224,20 @@
   </section>
 
   <section class="section" aria-labelledby="s3">
-    <div class="section-head"><span class="section-num">03</span><h2 class="section-title" id="s3">Sharper tools, more hands</h2></div>
+    <div class="section-head"><h2 class="section-title" id="s3">Sharper tools, more hands</h2></div>
 
     <div class="items">
-    <article class="item wide lead">
-      <span class="kicker">Security &middot; Russia</span>
+    <article id="russia-recruiting" class="item wide lead">
       <h3 class="hl">A Moscow software firm used chatbots to recruit soldiers with fake job ads</h3>
       <div class="body">
       <p>Anthropic, OpenAI and Meta jointly exposed a Russian recruitment network on 15 December. It posted adverts for drivers, plumbers and technicians in Russia. The jobs were really in the army. Anthropic says its records showed the recruits were meant for front-line service.</p>
       <p>The adverts promised about $15,000 up front and $2,500 a month. Anthropic found the full up-front payment was never meant to be paid. The operators used Claude to build the software that tracked recruits, write recruiters' scripts and plan travel. Claude refused to forge a bank statement. An Android app the network handed out could track a recruit's location and read their texts.</p>
       <p>Anthropic ties the operation "with high confidence" to Skala Technologies, a registered Moscow company, which denies it. Its records show about 190 people entered the pipeline in September. At least 15 arrived in Russia. Skala charged roughly $29,000 to $41,500 for each person delivered. OpenAI says the campaign targeted people in about 20 countries across Africa, the Middle East, Asia and South America.</p>
-      <p class="src">Sources: <a href="https://runtimewire.com/article/claude-was-used-to-build-recruitment-software-draft-scripts-and-plan-travel">Runtime Wire</a> &middot; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron, with links to Anthropic and Semafor</a></p>
+      <p class="src">Sources: <a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic's report</a> &middot; <a href="https://runtimewire.com/article/claude-was-used-to-build-recruitment-software-draft-scripts-and-plan-travel">Runtime Wire</a> &middot; <a href="https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/">The Neuron, with links to Anthropic and Semafor</a></p>
       </div>
     </article>
 
-    <article class="item">
-      <span class="kicker">Security</span>
+    <article id="nasa-hack" class="item">
       <h3 class="hl">Two hackers and their AI tools got into NASA, and left their notes online</h3>
       <div class="body">
       <p>Two hackers broke into about 80 American government servers, Reuters reported on 14 December. One security firm, Infrawatch, says it took them 13 hours. They used a newly disclosed flaw in Microsoft's IIS, the software that runs many government websites. Victims include NASA, the Department of Energy, the Patent Office, the National Park Service and the Oak Ridge National Laboratory, as well as federal courts and several state governments.</p>
@@ -285,19 +247,17 @@
       </div>
     </article>
 
-    <article class="item">
-      <span class="kicker fu">Follow-up</span>
+    <article id="frontier-bill" class="item">
       <h3 class="hl">Two senators want Commerce to see AI models before the public does</h3>
       <div class="body">
-      <p>A week after Microsoft asked Congress for powers to stop a dangerous AI launch, two senators wrote a narrower version. Jim Banks, a Republican, and Andy Kim, a Democrat, introduced the Frontier Model Visibility Act on 14 December. Our <a href="https://markfaizi.dev/signal/2026-12-14">14 December edition</a> covered Microsoft's request.</p>
+      <p>Last week Microsoft asked Congress to let officials <a href="/signal/2026-12-14#s1:~:text=If%20a%20model%20looked%20too%20dangerous%2C%20officials%20could%20delay%20or%20halt%20its%20release%20until%20it%20was%20fixed.">halt a dangerous AI launch</a>. Two senators have now written a narrower version. Jim Banks, a Republican, and Andy Kim, a Democrat, introduced the Frontier Model Visibility Act on 14 December.</p>
       <p>The biggest AI labs would brief the Commerce Department on their most capable models, including ones never released. They would report every quarter on security and testing. A serious national-security incident would have to be reported within 72 hours. Commerce could order a lab to stop a specific action for up to 30 days at a time, without first going to a judge.</p>
       <p>The bill covers only closed models, from firms earning $500m a year or spending $1bn on frontier work. Open models are exempt. It has little time: unless it passes this Congress, it must start again in January. "America cannot afford to let the most powerful models become a black box to the federal government," Banks said.</p>
       <p class="src">Sources: <a href="https://newsweek.com/trump-admin-could-halt-ai-models-that-pose-national-security-risk-under-bill-12827187">Newsweek</a> &middot; <a href="https://cryptobriefing.com/senate-bill-commerce-halt-frontier-ai/">Crypto Briefing</a></p>
       </div>
     </article>
 
-    <article class="item wide">
-      <span class="kicker">Mathematics</span>
+    <article id="beal" class="item wide">
       <h3 class="hl">OpenAI says a machine has proved a problem with a $1m prize on it</h3>
       <div class="body">
       <p>OpenAI posted a manuscript dated 14 December claiming a proof of Beal's conjecture. It was produced by an unnamed internal model. The conjecture, from 1993, is a bigger cousin of Fermat's Last Theorem. It says that if one power plus another equals a third, with exponents of three or more, the three bases must share a prime factor. A banker, Andrew Beal, has offered $1m for a proof.</p>
@@ -310,7 +270,7 @@
   </section>
 
   <section class="ahead" aria-labelledby="wa">
-    <div class="section-head"><span class="section-num">04</span><h2 class="section-title" id="wa">The week ahead</h2></div>
+    <div class="section-head"><h2 class="section-title" id="wa">The week ahead</h2></div>
     <ol>
       <li><span class="when">Thu 17 Dec</span><span class="what">The Bank of England and the ECB decide; both are expected to raise by a quarter-point. Micron reports results. Lutnick testifies to the Senate Banking Committee.</span></li>
       <li><span class="when">Fri 18 Dec</span><span class="what">The Bank of Japan, where all 70 economists in a Reuters poll expect a rise to 1.5 per cent. Index funds buy Anthropic before its Nasdaq-100 debut.</span></li>
@@ -324,7 +284,7 @@
 </main>
   <footer class="colophon">
     <p><strong>Signal</strong> is compiled twice a week from public reporting and primary releases. Compiled Thursday 17 December 2026, before the Bank of England and ECB decisions. Figures are as reported by the sources linked beside them; where outlets disagreed, the text says so. Nothing here is investment advice.</p>
-    <p class="tape-credit"><strong>Market figures.</strong> US closes Wednesday 16 December from AP; weekly change against Friday 11 December. Treasury yields and the effective funds rate from the Federal Reserve's H.15 release, latest data 14 December. Brent settlement Wednesday, Eurasia Business News. Bitcoin from The Block, early Tuesday. UK inflation from the ONS.</p>
+    <p class="tape-credit"><strong>Market figures.</strong> US closes Wednesday 16 December from AP; weekly change against Friday 11 December. Treasury yield from the Federal Reserve's H.15 release, latest data 14 December. Brent settlement Wednesday and change on the day, Eurasia Business News. Bitcoin and its one-day change from The Block, early Tuesday.</p>
     <nav class="ed-nav" aria-label="Editions">
       <a href="/signal/2026-12-14">&larr; 14 December</a>
       <a href="/signal/archive">All editions</a>
@@ -335,48 +295,35 @@
 
 
 <script>
-/* Sticky masthead. The header sticks with only a slim bar and its rule in
-   view. While it collapses, the red mark and the full dateline fade out,
-   SIGNAL shrinks and slides into the bar, and the bar line fades in beside it.
-   Movement is linear in scroll position, so the wordmark tracks your finger
-   exactly, never leaves the screen and never crosses other text. In the bar,
-   SIGNAL sits a little larger than the text beside it. */
+/* Sticky masthead. The header sticks with only a slim bar in view. As it
+   collapses, SIGNAL shrinks and the date slides left to stay beside it, while
+   the whole row moves to the middle of the bar on one baseline. Movement is
+   linear in scroll position, so it tracks your finger exactly. */
 (function () {
   var head = document.querySelector('.masthead');
-  var mark = head.querySelector('.mark');
   var word = head.querySelector('.wordmark');
-  var issue = head.querySelector('.issue');
-  var line = issue.querySelector('.issue-line');
-  var bar = issue.querySelector('.bar-line');
-  var tag = head.querySelector('.brand-tag');   /* phone: tagline beside SIGNAL */
+  var date = head.querySelector('.mh-date');
+  var no = head.querySelector('.mh-no');
+  var probe = word.querySelector('.bl');
   var g = {}, ticking = false;
-  function rel(el, hr) { var r = el.getBoundingClientRect(); return { x: r.left - hr.left, y: r.top - hr.top, w: r.width, h: r.height }; }
   function measure() {
-    word.style.transform = bar.style.transform = '';
-    bar.style.width = '';
-    mark.style.opacity = tag.style.opacity = line.style.opacity = bar.style.opacity = '';
-    /* measure the header in its natural place, wherever the page is scrolled */
+    word.style.transform = date.style.transform = no.style.transform = '';
     head.style.position = 'relative'; head.style.top = '0px';
     var desk = window.matchMedia('(min-width: 561px)').matches;
     var hr = head.getBoundingClientRect();
-    var is = getComputedStyle(issue);
-    var padT = parseFloat(is.paddingTop), padB = parseFloat(is.paddingBottom);
-    var W = rel(word, hr), B = rel(bar, hr);
-    var fs = parseFloat(getComputedStyle(bar).fontSize);
-    var rowH = B.h, barH = padT + rowH + padB;
-    g.collapse = Math.max(0, hr.height - barH);
-    g.start = hr.top + window.scrollY;           /* true page position, not the stuck one */
-    var top = g.collapse, cy = top + barH / 2;
+    var W = word.getBoundingClientRect();
+    var base = probe.getBoundingClientRect().top - hr.top;     /* shared baseline */
     var wfs = parseFloat(getComputedStyle(word).fontSize);
-    g.ws = (desk ? 22 : 20) / wfs;               /* a little bigger than the bar text */
-    var wh = W.h * g.ws;
-    g.wdy = cy - wh / 2 - W.y;
-    g.bdx = W.w * g.ws + fs * (desk ? 1.6 : 1) - B.x;
-    g.bdy = cy - B.h / 2 - B.y;
-    /* the bar line runs to the rule's right end; on desktop the date and
-       edition number sit flush right */
-    var I = rel(issue, hr);
-    bar.style.width = Math.max(0, I.x + I.w - (B.x + g.bdx)) + 'px';
+    var barH = desk ? 54 : 48;                                  /* slim bar height */
+    var target = desk ? 24 : 21;                                /* SIGNAL size in the bar */
+    g.ws = target / wfs;
+    g.collapse = Math.max(0, hr.height - barH);
+    g.start = hr.top + window.scrollY;
+    /* in the bar, the caps of SIGNAL sit centred: baseline = middle + half cap height */
+    var capH = target * 0.7;
+    g.dy = (g.collapse + barH / 2 + capH / 2) - base;
+    g.wy = base - (W.top - hr.top);                             /* scale SIGNAL about its baseline */
+    g.dx = -(W.width * (1 - g.ws));                             /* date follows SIGNAL's right edge */
     head.style.position = '';
     head.style.top = (-g.collapse) + 'px';
     update();
@@ -385,11 +332,11 @@
     ticking = false;
     var p = g.collapse ? (window.scrollY - g.start) / g.collapse : 0;
     p = Math.min(1, Math.max(0, p));
-    word.style.transform = 'translate3d(0,' + (g.wdy * p) + 'px,0) scale(' + (1 + (g.ws - 1) * p) + ')';
-    bar.style.transform = 'translate3d(' + g.bdx + 'px,' + g.bdy + 'px,0)';
-    var out = Math.max(0, 1 - p * 1.8);            /* old line out, bar line in */
-    mark.style.opacity = tag.style.opacity = line.style.opacity = String(out);
-    bar.style.opacity = String(Math.min(1, Math.max(0, (p - .45) / .45)));
+    var s = 1 + (g.ws - 1) * p, dy = g.dy * p;
+    word.style.transformOrigin = '0 ' + g.wy + 'px';
+    word.style.transform = 'translate3d(0,' + dy + 'px,0) scale(' + s + ')';
+    date.style.transform = 'translate3d(' + (g.dx * p) + 'px,' + dy + 'px,0)';
+    no.style.transform = 'translate3d(0,' + dy + 'px,0)';
     head.style.setProperty('--fade', String(Math.min(1, Math.max(0, (p - .7) / .3))));
     head.classList.toggle('stuck', p >= 1);
   }
@@ -403,6 +350,27 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   measure();
 })();
+</script>
+<script>
+/* Sources: show the first, keep the rest behind an "Other sources" button.
+   The HTML lists every source as normal, so without this script (or in print) all of them show. */
+document.querySelectorAll('.src').forEach(function (p) {
+  var links = p.querySelectorAll('a');
+  if (links.length < 2) return;
+  var rest = document.createElement('span'), button = document.createElement('button');
+  while (links[0].nextSibling) rest.appendChild(links[0].nextSibling);
+  rest.className = 'src-rest';
+  rest.hidden = true;
+  button.type = 'button';
+  button.textContent = 'Other sources';
+  button.addEventListener('click', function () {
+    rest.hidden = false;
+    button.previousSibling.remove();
+    button.remove();
+    links[1].focus({ preventScroll: true });
+  });
+  p.append(' \u00b7 ', button, rest);
+});
 </script>
 </body>
 </html>
