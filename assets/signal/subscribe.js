@@ -164,7 +164,7 @@
 <p class="sgs-status" role="status" aria-live="polite"></p>
 <p class="sgs-small">Free. Unsubscribe any time. <a href="/privacy/">Privacy</a></p>
 </div>
-<p class="sgs-done" aria-hidden="true"><span>It’ll be in your inbox <em>${next.day}.</em></span></p>`;
+<p class="sgs-done" aria-hidden="true"><span>It’ll be in your inbox on <em>${next.day}.</em></span></p>`;
     document.body.append(card);
 
     const form = card.querySelector('form');
