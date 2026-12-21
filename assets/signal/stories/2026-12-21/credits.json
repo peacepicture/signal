@@ -1,0 +1,16 @@
+{
+ "senate-chip-bill": {
+  "alt": "The Senate wing of the US Capitol, Washington",
+  "by": "US Capitol",
+  "page": "https://commons.wikimedia.org/wiki/File:Senate_Wing_of_the_U.S._Capitol_(51845062495).jpg",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/File:Senate_Wing_of_the_U.S._Capitol_(51845062495).jpg"
+ },
+ "anthropic-pretraining-block": {
+  "alt": "The reading room of the Bibliothèque Sainte-Geneviève, Paris",
+  "by": "John Towner",
+  "page": "https://commons.wikimedia.org/wiki/File:Reading_room_of_the_Biblioth%C3%A8que_Sainte-Genevi%C3%A8ve_in_2016.jpg",
+  "licence": "CC0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+ }
+}
