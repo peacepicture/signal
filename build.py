@@ -24,6 +24,7 @@ running it once, so a publishing run can always just call it.
     python3 build.py
 """
 
+import hashlib
 import html
 import re
 import shutil
@@ -54,6 +55,8 @@ SECTIONS = [
         "theme": ("#EDEAE7", "#141110"),
         "og_alt": "Signal: technology, AI and markets. Mondays and Thursdays "
                   "at markfaizi.dev/signal.",
+        # the "next edition in your inbox" card, on editions and story pages
+        "script": "assets/signal/subscribe.js",
     },
     {
         "slug": "kabulledger",
@@ -130,7 +133,7 @@ def attr(text: str) -> str:
 
 def head_block(*, title, description, url, icon, theme, og_type, og_alt,
                site_name, published=None, with_title=True, noindex=False,
-               image=None, image_size=(1200, 630)):
+               image=None, image_size=(1200, 630), script=None):
     light, dark = theme
     lines = ["<!-- site-head:start · written by build.py, edits inside are overwritten -->"]
     if with_title:
@@ -168,6 +171,12 @@ def head_block(*, title, description, url, icon, theme, og_type, og_alt,
         lines.append(f'<meta property="article:published_time" content="{published.isoformat()}">')
     lines += [
         '<meta name="twitter:card" content="summary_large_image">',
+    ]
+    if script:
+        # versioned by content: /assets/* sits in browser caches for a day
+        v = hashlib.sha256((ROOT / script).read_bytes()).hexdigest()[:8]
+        lines.append(f'<script src="/{script}?v={v}" defer></script>')
+    lines += [
         "<!-- site-head:end -->",
     ]
     return "\n".join(lines)
@@ -326,7 +335,7 @@ def build_section(sec, sitemap):
             title=title, description=lede_of(source, sec["blurb"]), url=url,
             icon=sec["slug"], theme=sec["theme"], og_type="article",
             og_alt=sec["og_alt"], site_name=f"{sec['name']} · markfaizi.dev",
-            published=d)
+            published=d, script=sec.get("script"))
         write_if_changed(path, with_block(source, block), f"{sec['slug']}/{path.name} head")
         sitemap.append((url, d))
 
@@ -416,7 +425,8 @@ def build_stories(sec, d, path):
             title=f"{title} - {sec['name']}", description=desc, url=url, icon=slug,
             theme=sec["theme"], og_type="article", og_alt=(credits.get(sid, {}).get("alt") or sec["og_alt"]),
             site_name=f"{sec['name']} · markfaizi.dev", published=d,
-            image=image, image_size=(1200, 627) if image else (1200, 630))
+            image=image, image_size=(1200, 627) if image else (1200, 630),
+            script=sec.get("script"))
         page = f"""<!doctype html>
 <html lang="en-GB">
 <head>

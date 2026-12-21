@@ -64,6 +64,12 @@ element doesn't help the reader, leave it out.
 
 ## Sharing a story
 
+- Every Signal page gets a "next edition in your inbox" card after 90
+  seconds of reading. `build.py` adds `assets/signal/subscribe.js` to the head
+  of every edition and story page, and it posts to the site's own
+  `/api/subscribe` with Signal ticked. Don't add a sign-up box of your own.
+  To see it on any page, add `?subscribe=now` to the address.
+
 - Page titles use a plain hyphen, never an em dash: `Signal - 21 December`.
   Story pages become `<headline> - Signal`, which is what LinkedIn and
   iMessage show under the picture.
