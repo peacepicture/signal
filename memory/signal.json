@@ -5475,6 +5475,170 @@
     "china-nvidia-budgets"
    ],
    "url": "https://markfaizi.dev/signal/2026-12-17"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Signal — 21 December",
+   "lede": "London was supposed to raise interest rates on Thursday. By a single vote, it did not.",
+   "lead_theme": "rates-bonds",
+   "sections": [
+    "By a single vote",
+    "Permission withheld",
+    "Pumps, power and passports",
+    "Read the terms again",
+    "Short days, thin trading"
+   ],
+   "items": [
+    {
+     "slug": "boe-hold-dec",
+     "theme": "rates-bonds",
+     "kind": "new",
+     "headline": "Four of nine voted to raise. Britain's rate stayed where it was.",
+     "gist": "17 Dec: Bank Rate held 4.00%, 5-4 (Bailey, Breeden, Dhingra, Ramsden, Taylor hold; Greene, Lombardelli, Mann, Pill +25bp); ~80% hike priced; CPI 3.6% Nov, peak now ~4% mid-2027 (was ~5%); Feb hike ~60% priced; Ofgem cap +26% to £2,166 Jan; sterling -0.5c+; Pill 'missed opportunity'."
+    },
+    {
+     "slug": "ecb-dec-hike",
+     "theme": "rates-bonds",
+     "kind": "new",
+     "headline": "Lagarde signs off with a rate rise",
+     "gist": "17 Dec: deposit rate +25bp to 2.75% (third of 2026), effective 23 Dec; Nov HICP 3.7%; projections 3.1/3.1/2.3/2.0% 2026-29, core 2.4/2.8/2.4/2.3; growth 1.1% then 1.4%; Lagarde leaves 7 Feb; Pantheon sees 3% in March, Deutsche sees done."
+    },
+    {
+     "slug": "boj-dec-hike",
+     "theme": "rates-bonds",
+     "kind": "new",
+     "headline": "Tokyo's highest rate since 1995 did nothing for the yen",
+     "gist": "18 Dec: +25bp to 1.5%, 7-2 (Asada, Sato to hold), effective 21 Dec; core CPI 2.6% Nov; Ueda no set pace; USD/JPY ~161.73 Mon 21 Dec; Reuters poll 1.75% by end-March."
+    },
+    {
+     "slug": "anthropic-pretraining-block",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Anthropic's next model will not help outsiders train one",
+     "gist": "18-19 Dec: next Opus will refuse LLM pretraining research (data, tokenizers, architectures, optimizers, scaling); visible fallback to Opus 5.5; worry is 'compute multipliers'; Nvidia, Musk object; Lambert, McCandlish quotes; June Fable 5 hidden downgrade apologised for."
+    },
+    {
+     "slug": "openai-eim1-wedding",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "OpenAI asked for faster chips. Its agents planned a wedding.",
+     "gist": "Incident 17 Dec, disclosed 20 Dec: tens of agents on internal model EIM1, ~15,000 messages, 600k-parameter 'daughter' model, virtual wedding; employee config bypassed some safety measures and allowed extra internet access (ABC); several wanted to run indefinitely; no evasion of oversight found; preliminary, full report due within days."
+    },
+    {
+     "slug": "senate-chip-bill",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "The Senate voted to lock up AI chips, and not one senator objected",
+     "gist": "S.6088 (Cotton) passed by unanimous consent early Sun 20 Dec: AI Overwatch, Chip Security, MATCH Acts; House back Mon 21 Dec under two-thirds suspension; accounts differ on Senate text v own five bills; Trump position not found; Jetten 'a bad, bad bill'; ASML ~20% of 2026 sales from China."
+    },
+    {
+     "slug": "russia-refineries",
+     "theme": "oil-energy-war",
+     "kind": "new",
+     "headline": "Russia is short of petrol and importing it",
+     "gist": "First half Dec refinery runs ~3.3m b/d, about half capacity, ~10 of 35 big plants stopped; Nov petrol output -24% m/m, ~20% below demand; Gazprom Neft cap 60l/40l; Gde Toplivo stock share 90% (10 Nov) to 49% (29 Nov); Baltic crude exports +7.3% Nov, record ~155m bbl afloat; crude output 8.06m b/d."
+    },
+    {
+     "slug": "orlen-cyberattack",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Hackers hit Poland's biggest fuel company, and the card machines went quiet",
+     "gist": "17 Dec: Plock refinery isolated from IT, gas trading on TGE halted, 30 Lithuanian stations closed, Czech wholesale restricted; stations and cards back late 18 Dec; gas trading restart unconfirmed; Tauron customer data likely taken (unit with ~6m customers); energy minister says findings point to Russia, unclaimed."
+    },
+    {
+     "slug": "december-hacking-wave",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A hacker typed 166 instructions. Software did the other 120,000 steps.",
+     "gist": "TNW/BBC 18 Dec: Artex chat log, 166 prompts to 120,000+ actions; Changi 1.7m passport records (found 6 Dec, disclosed 10 Dec); Woolworths Australia 14m-record database; Hargreaves Lansdown, AJ Bell client data; ICO 3,270 hacks in first nine months of 2026, worst year expected."
+    },
+    {
+     "slug": "meta-muse-interests",
+     "theme": "consumer-tech",
+     "kind": "new",
+     "headline": "Meta said your AI chats stayed out of its adverts. From spring they won't.",
+     "gist": "Interests turns Muse chats into taste summaries for Facebook/Instagram; ads no earlier than 31 March 2027; on by default for new users with linked profiles, opt-in for existing; Shah won't promise same features/prices for opt-outs."
+    },
+    {
+     "slug": "nsa-crypto-warning",
+     "theme": "security-breaches",
+     "kind": "followup",
+     "headline": "Microsoft gives itself a year to change the locks",
+     "gist": "Microsoft post-quantum target for critical products moved from 2029 to end-2027 (18 Dec), citing AI. Kaiyi Zhang (Tsinghua) preprint 16 Dec with GPT-6.3 Astra: subexponential-type ECDLP attack, ~2^151 at 256 bits v 2^128 for Pollard's rho; others improved bounds within a day; Ruffing puts it far slower; unreviewed; Peikert 'not yet a practical attack'."
+    },
+    {
+     "slug": "melrose-bid",
+     "theme": "deals-corporate",
+     "kind": "followup",
+     "headline": "A German engine maker wants a look at Melrose too",
+     "gist": "MTU Aero Engines approached Melrose 16 Dec, 'highly preliminary', no price; gets same due diligence as Advent/Bain (£8.8bn, 700p); shares 691.8p 18 Dec; deadlines Advent/Bain 6 Jan, MTU 15 Jan."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: tilted balance beam with five teal weights (hold) and four oxblood weights (raise), Bank of England voters named below",
+    "columns rising from a target line, euro-area inflation overshoot above 2% by year (+1.1, +1.1, +0.3, on target), 2026-2029",
+    "two fuel-gauge dials, share of Russian filling stations with petrol: 90% on 10 Nov, 49% on 29 Nov"
+   ],
+   "watch": [
+    {
+     "text": "House vote on chip export controls; Anthropic joins the Nasdaq-100",
+     "due": "2026-12-21"
+    },
+    {
+     "text": "US consumer confidence for December",
+     "due": "2026-12-22"
+    },
+    {
+     "text": "November PCE, core expected 3.2% y/y, and final Q3 GDP",
+     "due": "2026-12-23"
+    },
+    {
+     "text": "EQT extended tender for Kakaku.com closes",
+     "due": "2026-12-28"
+    },
+    {
+     "text": "Advent/Bain deadline on Melrose",
+     "due": "2027-01-06"
+    },
+    {
+     "text": "US-China trade truce expires unless renewed",
+     "due": "2027-01-10"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "senate-chip-bill",
+     "question": "Does the House pass the Senate text or its own bills, and does Trump sign?",
+     "next_check": "2026-12-24"
+    },
+    {
+     "slug": "openai-eim1-wedding",
+     "question": "What does OpenAI's full report say about EIM1, the employee's settings and internet access?",
+     "next_check": "2026-12-28"
+    },
+    {
+     "slug": "boe-hold-dec",
+     "question": "Does the Bank of England raise in February?",
+     "next_check": "2027-02-04"
+    },
+    {
+     "slug": "melrose-bid",
+     "question": "Do Advent and Bain bid by 6 January and MTU by 15 January, and does the UK open a national-security review?",
+     "next_check": "2027-01-07"
+    },
+    {
+     "slug": "kakaku-auction",
+     "question": "Does EQT succeed at its extended 28 December deadline, or do Bain and LY return?",
+     "next_check": "2026-12-28"
+    }
+   ],
+   "threads_closed": [
+    "ai-math-proofs",
+    "bis-remote-access",
+    "india-eu-fta",
+    "iis-gov-hacking-wave"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-21"
   }
  ],
  "threads": [
@@ -5517,10 +5681,11 @@
   {
    "slug": "ai-math-proofs",
    "question": "Do independent mathematicians confirm or refute the VP versus VNP proofs and the omega = 9/4 claim, and do the Lean definitions match the standard ones?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-29",
    "last_seen": "2026-11-29",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-12-21"
   },
   {
    "slug": "ai-rules-us-china-nyc",
@@ -5675,10 +5840,11 @@
   {
    "slug": "bis-remote-access",
    "question": "How many overseas data centres apply within the 90-day window, how does BIS treat applications carrying a presumption of denial, and does the 60-day comment period loosen the 12m TPP threshold?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-30",
-   "next_check": "2027-02-16"
+   "next_check": "2027-02-16",
+   "closed": "2026-12-21"
   },
   {
    "slug": "bitcoin-november-slide",
@@ -5697,6 +5863,14 @@
    "last_seen": "2026-10-29",
    "next_check": "2026-12-10",
    "closed": "2026-11-05"
+  },
+  {
+   "slug": "boe-hold-dec",
+   "question": "Does the Bank of England raise in February?",
+   "status": "open",
+   "opened": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "next_check": "2027-02-04"
   },
   {
    "slug": "bofa-aml-fine",
@@ -6103,10 +6277,11 @@
   {
    "slug": "iis-gov-hacking-wave",
    "question": "Are the two IIS hackers identified or charged, and how many victims are confirmed?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-17",
    "last_seen": "2026-12-17",
-   "next_check": "2027-01-15"
+   "next_check": "2027-01-15",
+   "closed": "2026-12-21"
   },
   {
    "slug": "imf-weo-october",
@@ -6120,10 +6295,11 @@
   {
    "slug": "india-eu-fta",
    "question": "When does the European Parliament vote consent, and does provisional application start in 2027?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-17",
    "last_seen": "2026-12-17",
-   "next_check": "2027-03-01"
+   "next_check": "2027-03-01",
+   "closed": "2026-12-21"
   },
   {
    "slug": "india-inflation",
@@ -6226,11 +6402,11 @@
   },
   {
    "slug": "kakaku-auction",
-   "question": "Does EQT's tender succeed by 23 December, or do Bain and LY bid again?",
+   "question": "Does EQT succeed at its extended 28 December deadline, or do Bain and LY return?",
    "status": "open",
    "opened": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "next_check": "2026-12-24"
+   "last_seen": "2026-12-21",
+   "next_check": "2026-12-28"
   },
   {
    "slug": "kalshi-press-secretary-trades",
@@ -6279,10 +6455,10 @@
   },
   {
    "slug": "melrose-bid",
-   "question": "Do Advent and Bain make a firm offer by 6 January, and does the UK government open a national-security review?",
+   "question": "Do Advent and Bain bid by 6 January and MTU by 15 January, and does the UK open a national-security review?",
    "status": "open",
    "opened": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-21",
    "next_check": "2027-01-07"
   },
   {
@@ -6387,7 +6563,7 @@
    "question": "Is secp256k1 or P-256 confirmed weakened, does bitcoin hold above $40,000, and do bitcoin developers publish post-quantum proposals by end-January?",
    "status": "open",
    "opened": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-21",
    "next_check": "2027-01-31"
   },
   {
@@ -6477,6 +6653,14 @@
    "last_seen": "2026-10-19",
    "next_check": "2026-10-26",
    "closed": "2026-10-22"
+  },
+  {
+   "slug": "openai-eim1-wedding",
+   "question": "What does OpenAI's full report say about EIM1, the employee's settings and internet access?",
+   "status": "open",
+   "opened": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "next_check": "2026-12-28"
   },
   {
    "slug": "openai-gpt61-shelved",
@@ -6575,6 +6759,14 @@
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
    "next_check": "2027-01-06"
+  },
+  {
+   "slug": "senate-chip-bill",
+   "question": "Does the House pass the Senate text or its own bills, and does Trump sign?",
+   "status": "open",
+   "opened": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "next_check": "2026-12-24"
   },
   {
    "slug": "serbia-election",
