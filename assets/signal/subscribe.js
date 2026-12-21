@@ -2,8 +2,8 @@
 //
 // build.py adds this script to every Signal edition and story page. After a
 // reader has had the page open and visible for 90 seconds (counted across
-// Signal pages in the same tab), a slim bar rises from the bottom of the page,
-// the masthead's mirror: the next edition's date, an email line and a close
+// Signal pages in the same tab), a small card rises over the bottom corner of the page,
+// set in the page's own type: the next edition's date, an email line and a close
 // button. It posts to the site's own /api/subscribe,
 // the endpoint the newsletter form on markfaizi.dev uses, with Signal ticked.
 //
@@ -33,28 +33,27 @@
   }
 
   const css = `
-.sgs{--sp:var(--paper,#EDEAE7);--si:var(--ink,#17110F);--ss:var(--ink-soft,#4C423E);--sf:var(--ink-faint,#6B605B);
+.sgs{--sp:#F5F2EF;--si:var(--ink,#17110F);--ss:var(--ink-soft,#4C423E);--sf:var(--ink-faint,#6B605B);
   --sr:var(--rule,#C9C2BC);--sa:var(--accent,#8E1F2F);--sw:var(--accent-wash,#E3D5D6);
-  position:fixed;z-index:30;left:0;right:0;bottom:0;color:var(--si);background:var(--sp);
-  padding:0 0 max(18px,env(safe-area-inset-bottom));
+  position:fixed;z-index:30;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));
+  width:min(420px,calc(100vw - 32px));color:var(--si);background:var(--sp);
+  border:1px solid var(--sr);border-radius:3px;padding:0 0 18px;
+  box-shadow:0 1px 2px rgba(23,17,15,.06),0 12px 32px -8px rgba(23,17,15,.22),0 32px 64px -24px rgba(23,17,15,.18);
   font:400 17px/1.45 "Newsreader",Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;text-align:left;
-  transform:translateY(105%);transition:transform .75s cubic-bezier(.16,1,.3,1)}
-.sgs.in{transform:none}
-.sgs.out{transform:translateY(105%);transition:transform .45s cubic-bezier(.7,0,.84,0)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sgs{--sp:var(--paper,#141110);--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F)}}
-:root[data-theme="dark"] .sgs{--sp:var(--paper,#141110);--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F)}
-/* the page melts into the bar, as it does under the masthead */
-.sgs::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:3rem;pointer-events:none;
-  background:linear-gradient(to top,var(--sp) 0%,var(--sp) 15%,color-mix(in srgb,var(--sp) 70%,transparent) 50%,transparent 100%)}
+  opacity:0;transform:translateY(32px);transition:opacity .4s ease,transform .75s cubic-bezier(.16,1,.3,1)}
+.sgs.in{opacity:1;transform:none}
+.sgs.out{opacity:0;transform:translateY(24px);transition:opacity .3s ease,transform .4s cubic-bezier(.7,0,.84,0)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sgs{box-shadow:0 18px 48px -12px rgba(0,0,0,.7);--sp:var(--paper-2,#1D1917);--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F)}}
+:root[data-theme="dark"] .sgs{box-shadow:0 18px 48px -12px rgba(0,0,0,.7);--sp:var(--paper-2,#1D1917);--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F)}
 .sgs *{box-sizing:border-box}
-/* the same box as the page's .wrap, so the bar sits on the page's two edges */
-.sgs-in{position:relative;max-width:calc(64rem + 32px);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
-.sgs-rule{height:2px;background:var(--si);transform-origin:0 50%;transform:scaleX(0)}
+.sgs-in{position:relative;padding:0 22px}
+.sgs-rule{height:2px;margin:0 -22px;background:var(--si);border-radius:2px 2px 0 0;transform-origin:0 50%;transform:scaleX(0)}
 .sgs.in .sgs-rule{transform:scaleX(1);transition:transform .9s .25s cubic-bezier(.65,0,.35,1)}
-.sgs-grid{display:grid;grid-template-columns:1fr minmax(0,26rem);gap:.6rem 3rem;align-items:end;padding-top:1.05rem}
+.sgs-grid{display:grid;grid-template-columns:1fr;gap:.9rem;padding-top:1.05rem}
+.sgs-head{padding-right:2rem}
 .sgs-when{display:flex;gap:.6rem;align-items:baseline;margin:0 0 .35rem;font:600 13px/1.2 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--sa)}
 .sgs-when span{color:var(--sf);font-weight:400}
-.sgs h2{font:400 clamp(1.3rem,3.2vw,1.75rem)/1.2 "Newsreader",Georgia,serif;letter-spacing:-.005em;margin:0;color:var(--si);text-wrap:pretty}
+.sgs h2{font:400 1.5rem/1.2 "Newsreader",Georgia,serif;letter-spacing:-.005em;margin:0;color:var(--si);text-wrap:pretty}
 .sgs h2 em{font-style:italic}
 .sgs form{display:flex;align-items:flex-end;gap:1.1rem;margin:0}
 .sgs-field{flex:1;min-width:0;display:block}
@@ -73,29 +72,25 @@
 .sgs-go:hover .ar{transform:translateX(3px)}
 .sgs-go[disabled]{color:var(--sf);cursor:wait}
 .sgs .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.sgs-small{grid-column:2;margin:.15rem 0 0;font:400 12.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--sf)}
+.sgs-small{margin:.15rem 0 0;font:400 12.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--sf)}
 .sgs-small a{color:inherit;text-decoration:none;border-bottom:1px solid var(--sr)}
 .sgs-small a:hover{color:var(--sa);border-bottom-color:var(--sa)}
-.sgs-status{grid-column:2;margin:.15rem 0 0;font:400 12.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--ss)}
+.sgs-status{margin:.15rem 0 0;font:400 12.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--ss)}
 .sgs-status:empty{display:none}
 .sgs-status:not(:empty) + .sgs-small{display:none}
 .sgs-status[data-kind=error]{color:var(--sa)}
 .sgs.sent form,.sgs.sent .sgs-small{display:none}
 .sgs.sent .sgs-status{grid-column:1 / -1;font:italic 400 19px/1.4 "Newsreader",Georgia,serif;color:var(--ss);margin:.2rem 0 .1rem}
-.sgs-x{position:absolute;top:.55rem;right:4px;width:40px;height:40px;display:grid;place-items:center;border:0;background:none;color:var(--sf);cursor:pointer;transition:color .2s}
+.sgs-x{position:absolute;top:.45rem;right:6px;width:40px;height:40px;display:grid;place-items:center;border:0;background:none;color:var(--sf);cursor:pointer;transition:color .2s}
 .sgs-x:hover{color:var(--si)}
 .sgs-x:focus-visible{outline:2px solid var(--sa);outline-offset:-4px}
 .sgs-x svg{width:14px;height:14px;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
 .sgs-x:hover svg{transform:rotate(90deg)}
 /* the date settles like a ticker */
 .sgs-tick{display:inline-block;white-space:pre}
-@media (max-width:760px){
-  .sgs-grid{grid-template-columns:1fr;gap:.85rem}
-  .sgs-small,.sgs-status{grid-column:1}
-  .sgs-head{padding-right:2rem}
-}
 @media (max-width:560px){
-  .sgs-x{top:.45rem}
+  .sgs{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:auto}
+  .sgs-in{padding:0 18px}.sgs-rule{margin:0 -18px}
   .sgs h2{font-size:1.35rem}
   .sgs-when,.sgs-small,.sgs-status{font-size:12px}
 }
