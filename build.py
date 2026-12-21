@@ -432,7 +432,7 @@ def build_stories(sec, d, path):
   <article id="{sid}" class="item story">{story}</article>
 </main>
   <footer class="colophon">
-    <nav class="ed-nav" aria-label="Edition"><a href="/{slug}/{day}#{sid}">Read the whole edition</a></nav>
+    <nav class="ed-nav" aria-label="Edition"><a href="/{slug}/{day}">Read the whole edition</a></nav>
   </footer>
 </div>
 {scripts}
