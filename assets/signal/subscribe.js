@@ -2,8 +2,9 @@
 //
 // build.py adds this script to every Signal edition and story page. After a
 // reader has had the page open and visible for 90 seconds (counted across
-// Signal pages in the same tab), a small card rises from the bottom with an
-// email box and a close button. It posts to the site's own /api/subscribe,
+// Signal pages in the same tab), a slim bar rises from the bottom of the page,
+// the masthead's mirror: the next edition's date, an email line and a close
+// button. It posts to the site's own /api/subscribe,
 // the endpoint the newsletter form on markfaizi.dev uses, with Signal ticked.
 //
 // It stays away for 21 days after it is closed and for good once someone
@@ -32,90 +33,88 @@
   }
 
   const css = `
-.sgs{--p:#F4F1EE;--p2:#EDEAE7;--i:#17110F;--is:#4C423E;--if:#6B605B;--r:#C9C2BC;--a:#8E1F2F;--aw:#E3D5D6;
-  position:fixed;z-index:60;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));
-  width:min(400px,calc(100vw - 24px));color:var(--i);background:var(--p);
-  border:1px solid var(--r);border-top:3px solid var(--a);border-radius:6px;
-  box-shadow:0 1px 2px rgba(23,17,15,.06),0 18px 48px -12px rgba(23,17,15,.28);
-  padding:22px 24px 18px;font:400 17px/1.45 "Newsreader",Georgia,"Times New Roman",serif;
-  -webkit-font-smoothing:antialiased;opacity:0;transform:translateY(28px) scale(.98);
-  transition:opacity .45s ease,transform .7s cubic-bezier(.2,.9,.25,1.12);text-align:left}
-.sgs.in{opacity:1;transform:none}
-.sgs.out{opacity:0;transform:translateY(18px);transition:opacity .25s ease,transform .3s ease}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sgs{--p:#1D1917;--p2:#141110;--i:#EDE7E3;--is:#BFB4AE;--if:#938782;--r:#3A3331;--a:#D96076;--aw:#33201F;
-  box-shadow:0 18px 48px -12px rgba(0,0,0,.6)}}
-:root[data-theme="dark"] .sgs{--p:#1D1917;--p2:#141110;--i:#EDE7E3;--is:#BFB4AE;--if:#938782;--r:#3A3331;--a:#D96076;--aw:#33201F;box-shadow:0 18px 48px -12px rgba(0,0,0,.6)}
+.sgs{--sp:var(--paper,#EDEAE7);--si:var(--ink,#17110F);--ss:var(--ink-soft,#4C423E);--sf:var(--ink-faint,#6B605B);
+  --sr:var(--rule,#C9C2BC);--sa:var(--accent,#8E1F2F);--sw:var(--accent-wash,#E3D5D6);
+  position:fixed;z-index:30;left:0;right:0;bottom:0;color:var(--si);background:var(--sp);
+  padding:0 0 max(18px,env(safe-area-inset-bottom));
+  font:400 17px/1.45 "Newsreader",Georgia,"Times New Roman",serif;-webkit-font-smoothing:antialiased;text-align:left;
+  transform:translateY(105%);transition:transform .75s cubic-bezier(.16,1,.3,1)}
+.sgs.in{transform:none}
+.sgs.out{transform:translateY(105%);transition:transform .45s cubic-bezier(.7,0,.84,0)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .sgs{--sp:var(--paper,#141110);--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F)}}
+:root[data-theme="dark"] .sgs{--sp:var(--paper,#141110);--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F)}
+/* the page melts into the bar, as it does under the masthead */
+.sgs::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:3rem;pointer-events:none;
+  background:linear-gradient(to top,var(--sp) 0%,var(--sp) 15%,color-mix(in srgb,var(--sp) 70%,transparent) 50%,transparent 100%)}
 .sgs *{box-sizing:border-box}
-.sgs-top{display:flex;align-items:center;gap:10px;margin:0 36px 14px 0}
-.sgs-mark{position:relative;width:30px;height:30px;flex:none}
-.sgs-mark svg{display:block;width:100%;height:100%;overflow:visible}
-.sgs-mark .arc{fill:none;stroke:var(--a);stroke-width:5.5;stroke-linecap:round;stroke-dasharray:60;stroke-dashoffset:60}
-.sgs-mark .dot{fill:var(--a);transform-origin:14px 50px;transform:scale(0)}
-.sgs.in .sgs-mark .dot{animation:sgs-dot .4s .35s cubic-bezier(.3,1.6,.5,1) forwards}
-.sgs.in .sgs-mark .a1{animation:sgs-draw .45s .6s ease-out forwards}
-.sgs.in .sgs-mark .a2{animation:sgs-draw .45s .75s ease-out forwards}
-.sgs.in .sgs-mark .a3{animation:sgs-draw .45s .9s ease-out forwards}
-.sgs.live .sgs-mark .arc{stroke-dashoffset:0;animation:sgs-beam 3.6s ease-in-out infinite}
-.sgs.live .sgs-mark .a2{animation-delay:.18s}
-.sgs.live .sgs-mark .a3{animation-delay:.36s}
-.sgs.live .sgs-mark .dot{transform:scale(1)}
-.sgs.sent .sgs-mark .arc{stroke-dashoffset:0;animation:sgs-send .5s ease-out 3}
-.sgs.sent .sgs-mark .dot{transform:scale(1)}
-.sgs.sent .sgs-mark .a2{animation-delay:.1s}
-.sgs.sent .sgs-mark .a3{animation-delay:.2s}
-.sgs-ring{position:absolute;left:-1px;bottom:-1px;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--a);opacity:0;pointer-events:none}
-.sgs.live .sgs-ring{animation:sgs-ring 3.6s 1.1s ease-out infinite}
-@keyframes sgs-dot{to{transform:scale(1)}}
-@keyframes sgs-draw{to{stroke-dashoffset:0}}
-@keyframes sgs-beam{0%,62%,100%{opacity:1}74%{opacity:.25}86%{opacity:1}}
-@keyframes sgs-send{0%{opacity:.35;stroke-width:5.5}50%{opacity:1;stroke-width:7}100%{opacity:1;stroke-width:5.5}}
-@keyframes sgs-ring{0%{opacity:.55;transform:scale(.6)}70%,100%{opacity:0;transform:scale(4.2)}}
-.sgs-name{font-family:"TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;font-size:19px;letter-spacing:.02em;line-height:1;color:var(--i)}
-.sgs-when{font:500 11px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--if);margin-left:auto;white-space:nowrap}
-.sgs-x{position:absolute;top:8px;right:8px;width:40px;height:40px;display:grid;place-items:center;border:0;border-radius:50%;background:none;color:var(--if);cursor:pointer;transition:background .2s,color .2s,transform .3s}
-.sgs-x:hover{background:var(--aw);color:var(--a);transform:rotate(90deg)}
-.sgs-x:focus-visible{outline:2px solid var(--a);outline-offset:1px}
-.sgs-x svg{width:16px;height:16px}
-.sgs h2{font:500 clamp(1.35rem,4.6vw,1.6rem)/1.18 "Newsreader",Georgia,serif;letter-spacing:-.01em;margin:0 0 8px;color:var(--i);text-wrap:pretty}
-.sgs h2 em{font-style:italic;color:var(--a)}
-.sgs p.sgs-blurb{margin:0 0 16px;color:var(--is);font-size:16px}
-.sgs form{display:flex;gap:8px;margin:0}
-.sgs input[type=email]{flex:1;min-width:0;height:46px;padding:0 14px;font:400 16px/1 "Newsreader",Georgia,serif;color:var(--i);background:var(--p2);border:1px solid var(--r);border-radius:4px;transition:border-color .2s,box-shadow .2s}
-.sgs input[type=email]::placeholder{color:var(--if)}
-.sgs input[type=email]:focus{outline:none;border-color:var(--a);box-shadow:0 0 0 3px var(--aw)}
-.sgs button.sgs-go{flex:none;height:46px;padding:0 16px;border:0;border-radius:4px;background:var(--a);color:#F4F1EE;font:500 13px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:filter .2s,transform .15s}
-.sgs button.sgs-go:hover{filter:brightness(1.12)}
-.sgs button.sgs-go:active{transform:translateY(1px)}
-.sgs button.sgs-go:focus-visible{outline:2px solid var(--i);outline-offset:2px}
-.sgs button.sgs-go .ar{transition:transform .25s}
-.sgs button.sgs-go:hover .ar{transform:translateX(3px)}
-.sgs button.sgs-go[disabled]{opacity:.7;cursor:wait}
+/* the same box as the page's .wrap, so the bar sits on the page's two edges */
+.sgs-in{position:relative;max-width:calc(64rem + 32px);margin:0 auto;padding:0 max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.sgs-rule{height:2px;background:var(--si);transform-origin:0 50%;transform:scaleX(0)}
+.sgs.in .sgs-rule{transform:scaleX(1);transition:transform .9s .25s cubic-bezier(.65,0,.35,1)}
+.sgs-grid{display:grid;grid-template-columns:1fr minmax(0,26rem);gap:.6rem 3rem;align-items:end;padding-top:1.05rem}
+.sgs-when{display:flex;gap:.6rem;align-items:baseline;margin:0 0 .35rem;font:600 13px/1.2 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--sa)}
+.sgs-when span{color:var(--sf);font-weight:400}
+.sgs h2{font:400 clamp(1.3rem,3.2vw,1.75rem)/1.2 "Newsreader",Georgia,serif;letter-spacing:-.005em;margin:0;color:var(--si);text-wrap:pretty}
+.sgs h2 em{font-style:italic}
+.sgs form{display:flex;align-items:flex-end;gap:1.1rem;margin:0}
+.sgs-field{flex:1;min-width:0;display:block}
+.sgs input[type=email]{width:100%;height:44px;padding:0 0 2px;border:0;border-bottom:1px solid var(--sr);border-radius:0;background:transparent;
+  font:400 19px/1 "Newsreader",Georgia,serif;color:var(--si);-webkit-appearance:none;appearance:none}
+.sgs input[type=email]::placeholder{color:var(--sf);font-style:italic}
+.sgs input[type=email]:focus{outline:none;border-bottom-color:var(--si)}
+.sgs-line{display:block;height:1px;margin-top:-1px;background:var(--sa);transform-origin:0 50%;transform:scaleX(0);transition:transform .5s cubic-bezier(.65,0,.35,1)}
+.sgs input[type=email]:focus + .sgs-line,.sgs.sent .sgs-line{transform:scaleX(1)}
+.sgs-go{flex:none;height:44px;padding:0 0 6px;border:0;border-bottom:1px solid var(--sr);border-radius:0;background:none;cursor:pointer;
+  font:400 13px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--si);
+  display:inline-flex;align-items:flex-end;gap:.45rem;transition:color .2s,border-color .2s}
+.sgs-go:hover{color:var(--sa);border-bottom-color:var(--sa)}
+.sgs-go:focus-visible{outline:2px solid var(--sa);outline-offset:3px}
+.sgs-go .ar{display:inline-block;transition:transform .25s}
+.sgs-go:hover .ar{transform:translateX(3px)}
+.sgs-go[disabled]{color:var(--sf);cursor:wait}
 .sgs .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.sgs-small{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font:400 11px/1.4 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.06em;color:var(--if)}
-.sgs-small a{color:inherit;text-decoration:none;border-bottom:1px solid var(--r)}
-.sgs-small a:hover{color:var(--a);border-color:var(--a)}
-.sgs-status{min-height:0;margin:10px 0 0;font-size:15px;color:var(--is)}
+.sgs-small{grid-column:2;margin:.15rem 0 0;font:400 12.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--sf)}
+.sgs-small a{color:inherit;text-decoration:none;border-bottom:1px solid var(--sr)}
+.sgs-small a:hover{color:var(--sa);border-bottom-color:var(--sa)}
+.sgs-status{grid-column:2;margin:.15rem 0 0;font:400 12.5px/1.5 "IBM Plex Mono",ui-monospace,Menlo,monospace;color:var(--ss)}
 .sgs-status:empty{display:none}
-.sgs-status[data-kind=error]{color:var(--a)}
-.sgs.sent form,.sgs.sent .sgs-blurb,.sgs.sent .sgs-small{display:none}
-.sgs.sent .sgs-status{font-size:16px;color:var(--is)}
-@media (max-width:560px){
-  .sgs{left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));width:auto;padding:20px 18px 16px}
-  .sgs-when{display:none}
+.sgs-status:not(:empty) + .sgs-small{display:none}
+.sgs-status[data-kind=error]{color:var(--sa)}
+.sgs.sent form,.sgs.sent .sgs-small{display:none}
+.sgs.sent .sgs-status{grid-column:1 / -1;font:italic 400 19px/1.4 "Newsreader",Georgia,serif;color:var(--ss);margin:.2rem 0 .1rem}
+.sgs-x{position:absolute;top:.55rem;right:4px;width:40px;height:40px;display:grid;place-items:center;border:0;background:none;color:var(--sf);cursor:pointer;transition:color .2s}
+.sgs-x:hover{color:var(--si)}
+.sgs-x:focus-visible{outline:2px solid var(--sa);outline-offset:-4px}
+.sgs-x svg{width:14px;height:14px;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.sgs-x:hover svg{transform:rotate(90deg)}
+/* the date settles like a ticker */
+.sgs-tick{display:inline-block;white-space:pre}
+@media (max-width:760px){
+  .sgs-grid{grid-template-columns:1fr;gap:.85rem}
+  .sgs-small,.sgs-status{grid-column:1}
+  .sgs-head{padding-right:2rem}
 }
-@media (max-width:360px){.sgs form{flex-direction:column}.sgs button.sgs-go{justify-content:center}}
+@media (max-width:560px){
+  .sgs-x{top:.45rem}
+  .sgs h2{font-size:1.35rem}
+  .sgs-when,.sgs-small,.sgs-status{font-size:12px}
+}
 @media (prefers-reduced-motion:reduce){
-  .sgs,.sgs.out{transform:none!important;transition:opacity .2s ease}
-  .sgs .sgs-mark .arc{stroke-dashoffset:0;animation:none!important}
-  .sgs .sgs-mark .dot{transform:scale(1);animation:none!important}
-  .sgs .sgs-ring{display:none}
-  .sgs-x:hover{transform:none}
+  .sgs,.sgs.in,.sgs.out{transform:none;transition:opacity .25s ease}
+  .sgs{opacity:0}.sgs.in{opacity:1}.sgs.out{opacity:0}
+  .sgs-rule{transform:none!important;transition:none!important}
+  .sgs-line{transition:none}
+  .sgs-x:hover svg{transform:none}
 }
 @media print{.sgs{display:none!important}}`;
 
-  const mark = `<span class="sgs-mark" aria-hidden="true"><span class="sgs-ring"></span>
-<svg viewBox="8 8 48 48"><path class="arc a1" d="M14 34A16 16 0 0 1 30 50"/><path class="arc a2" d="M14 24A26 26 0 0 1 40 50" opacity=".72"/>
-<path class="arc a3" d="M14 14A36 36 0 0 1 50 50" opacity=".46"/><circle class="dot" cx="14" cy="50" r="6.5"/></svg></span>`;
+  // Signal comes out on Mondays and Thursdays: name the next one.
+  const nextEdition = () => {
+    const d = new Date();
+    do d.setDate(d.getDate() + 1); while (d.getDay() !== 1 && d.getDay() !== 4);
+    return d.toLocaleDateString('en-GB', {weekday: 'long', day: 'numeric', month: 'long'})
+      .replace(',', '');
+  };
 
   function show() {
     if (document.querySelector('.sgs')) return;
@@ -132,20 +131,27 @@
     card.className = 'sgs';
     card.setAttribute('role', 'dialog');
     card.setAttribute('aria-labelledby', 'sgs-h');
+    const when = nextEdition();
     card.innerHTML = `
-<button class="sgs-x" type="button" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
-<div class="sgs-top">${mark}<span class="sgs-name">SIGNAL</span><span class="sgs-when">Mon &amp; Thu</span></div>
-<h2 id="sgs-h">Get the <em>next edition</em> in your inbox.</h2>
-<p class="sgs-blurb">What happened in tech, AI and finance, and why the numbers mean what they mean. Twice a week, free.</p>
-<form action="/api/subscribe" method="post" novalidate>
-  <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
-  <input type="hidden" name="signal" value="1">
-  <label style="flex:1;display:flex;min-width:0"><span class="hp">Email address</span>
-  <input name="email" type="email" required placeholder="you@email.com" autocomplete="email" maxlength="254" enterkeyhint="send"></label>
-  <button class="sgs-go" type="submit">Subscribe <span class="ar" aria-hidden="true">→</span></button>
-</form>
-<p class="sgs-status" role="status" aria-live="polite"></p>
-<div class="sgs-small"><span>Unsubscribe any time.</span><a href="/privacy/">Privacy</a></div>`;
+<div class="sgs-in">
+<div class="sgs-rule"></div>
+<button class="sgs-x" type="button" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 2.5l11 11M13.5 2.5l-11 11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>
+<div class="sgs-grid">
+  <div class="sgs-head">
+    <p class="sgs-when"><span>Next edition</span><b class="sgs-tick" aria-label="${when}">${when}</b></p>
+    <h2 id="sgs-h">Have it in your inbox <em>the morning it comes out.</em></h2>
+  </div>
+  <form action="/api/subscribe" method="post" novalidate>
+    <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
+    <input type="hidden" name="signal" value="1">
+    <label class="sgs-field"><span class="hp">Email address</span>
+      <input name="email" type="email" required placeholder="you@email.com" autocomplete="email" maxlength="254" enterkeyhint="send"><span class="sgs-line"></span></label>
+    <button class="sgs-go" type="submit">Subscribe <span class="ar" aria-hidden="true">→</span></button>
+  </form>
+  <p class="sgs-status" role="status" aria-live="polite"></p>
+  <p class="sgs-small">Free. Unsubscribe any time. <a href="/privacy/">Privacy</a></p>
+</div>
+</div>`;
     document.body.append(card);
 
     const form = card.querySelector('form');
@@ -155,9 +161,24 @@
     const say = (t, kind) => { status.textContent = t; status.dataset.kind = kind || ''; };
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+    // The date scrambles through mono characters and settles letter by
+    // letter, like a ticker, once the rule has drawn across.
+    const tick = card.querySelector('.sgs-tick');
+    const settle = (el, text) => {
+      if (reduced) { el.textContent = text; return; }
+      const glyphs = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+      let n = 0;
+      const run = setInterval(() => {
+        n += 1;
+        el.textContent = [...text].map((c, i) => (c === ' ' || i < n / 2) ? c
+          : glyphs[Math.floor(Math.random() * glyphs.length)]).join('');
+        if (n / 2 >= text.length) { clearInterval(run); el.textContent = text; }
+      }, 28);
+    };
+    tick.textContent = when.replace(/\S/g, '\u00a0');
     requestAnimationFrame(() => requestAnimationFrame(() => {
       card.classList.add('in');
-      setTimeout(() => card.classList.add('live'), reduced ? 0 : 1400);
+      setTimeout(() => settle(tick, when), reduced ? 0 : 900);
     }));
 
     const close = () => {
@@ -187,13 +208,11 @@
         const data = await res.json().catch(() => ({}));
         if (!res.ok || !data.ok) throw new Error(data.message || 'failed');
         if (!preview) store.set(KEY, {state: 'subscribed', at: Date.now()});
-        card.querySelector('#sgs-h').innerHTML = 'You’re <em>in</em>.';
-        say(String(data.message || '').replace(/^\s*You[’']re in[.!]?\s*/i, '') || 'The next edition will be in your inbox.', 'ok');
-        card.classList.remove('live');
-        void card.offsetWidth;
+        card.querySelector('#sgs-h').innerHTML = 'You’re on the list. <em>See you ' + when.split(' ')[0] + '.</em>';
+        const extra = String(data.message || '').replace(/^\s*You[’']re in[.!]?\s*/i, '');
+        say(/confirm|check/i.test(extra) ? extra : '', 'ok');
         card.classList.add('sent');
-        setTimeout(() => { card.classList.add('live'); }, 1700);
-        setTimeout(close, 9000);
+        setTimeout(close, 7000);
       } catch (err) {
         say(err.message && err.message !== 'failed' ? err.message : 'That didn’t go through. Please try again in a minute.', 'error');
       } finally {
