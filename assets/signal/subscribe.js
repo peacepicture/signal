@@ -63,11 +63,18 @@
 :root[data-theme="dark"] .sgs{--sp:#1F1B19;--sf2:#141110;--si:var(--ink,#EDE7E3);--ss:var(--ink-soft,#BFB4AE);--sf:var(--ink-faint,#938782);--sr:var(--rule,#3A3331);--sa:var(--accent,#D96076);--sw:var(--accent-wash,#33201F);--g:#2C4A33;--gi:#CFEBD5;--gb:#3D6446;
   box-shadow:0 18px 48px -14px rgba(0,0,0,.75)}
 .sgs *{box-sizing:border-box}
-.sgs-when{margin:0 2rem 6px 0;font:500 10.5px/1.3 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--sf)}
-.sgs-when b{font-weight:600;color:var(--sa)}
-.sgs-tick{display:inline-block;white-space:pre}
-.sgs h2{font:400 18.5px/1.3 "Newsreader",Georgia,serif;letter-spacing:-.003em;margin:0 1.6rem 14px 0;color:var(--si);text-wrap:pretty;transition:opacity .3s ease}
+.sgs h2{font:400 18px/1.3 "Newsreader",Georgia,serif;letter-spacing:-.003em;margin:1px 2rem 14px 2px;color:var(--si);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sgs h2 em{font-style:italic}
+/* after subscribing: everything else folds away and one centred line is left */
+.sgs-body{transition:opacity .35s ease}
+.sgs.done .sgs-body{opacity:0;pointer-events:none}
+.sgs-done{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:0 24px;text-align:center;
+  font:400 18px/1.3 "Newsreader",Georgia,serif;color:var(--si);white-space:nowrap;
+  opacity:0;transform:translateY(6px);transition:opacity .5s .15s ease,transform .6s .15s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.sgs-done em{font-style:italic}
+.sgs.done .sgs-done{opacity:1;transform:none}
+.sgs.done .sgs-x{opacity:0;pointer-events:none}
+.sgs{transition-property:opacity,transform,height,padding}
 .sgs form{position:relative;display:flex;align-items:center;margin:0;height:46px;padding:4px 4px 4px 16px;
   background:var(--sf2);border:1px solid color-mix(in srgb,var(--sr) 80%,transparent);border-radius:999px;transition:border-color .25s,box-shadow .25s}
 .sgs form:focus-within{border-color:var(--si);box-shadow:0 0 0 4px color-mix(in srgb,var(--sr) 35%,transparent)}
@@ -78,7 +85,7 @@
   background:var(--si);color:var(--sp);font:500 11.5px/1 "IBM Plex Mono",ui-monospace,Menlo,monospace;letter-spacing:.07em;text-transform:uppercase;
   display:inline-grid;place-items:center;-webkit-tap-highlight-color:transparent;
   box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 2px 6px -2px rgba(23,17,15,.35);
-  transition:background-color .45s cubic-bezier(.2,.8,.2,1),color .45s,transform .18s cubic-bezier(.3,1.5,.6,1),box-shadow .25s}
+  transition:background-color .18s ease-out,color .18s ease-out,transform .18s cubic-bezier(.3,1.5,.6,1),box-shadow .25s}
 .sgs-go:hover{transform:translateY(-1px);box-shadow:0 1px 0 rgba(255,255,255,.08) inset,0 6px 14px -6px rgba(23,17,15,.45)}
 .sgs-go:active{transform:scale(.94);transition-duration:.08s}
 .sgs-go:focus-visible{outline:2px solid var(--sa);outline-offset:2px}
@@ -145,8 +152,8 @@
     card.setAttribute('aria-labelledby', 'sgs-h');
     card.innerHTML = `
 <button class="sgs-x" type="button" aria-label="Close"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M1.5 1.5l9 9M10.5 1.5l-9 9" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg></button>
-<p class="sgs-when">Next edition <b class="sgs-tick" aria-label="${next.full}">${next.full}</b></p>
-<h2 id="sgs-h">Have it in your inbox <em>the morning it comes out.</em></h2>
+<div class="sgs-body">
+<h2 id="sgs-h">The next edition, <em>in your inbox.</em></h2>
 <form action="/api/subscribe" method="post" novalidate>
   <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
   <input type="hidden" name="signal" value="1">
@@ -155,35 +162,20 @@
   <button class="sgs-go" type="submit"><span class="go">Subscribe <span class="ar" aria-hidden="true">→</span></span><span class="ok" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Done</span></button>
 </form>
 <p class="sgs-status" role="status" aria-live="polite"></p>
-<p class="sgs-small">Free. Unsubscribe any time. <a href="/privacy/">Privacy</a></p>`;
+<p class="sgs-small">Free. Unsubscribe any time. <a href="/privacy/">Privacy</a></p>
+</div>
+<p class="sgs-done" aria-hidden="true"><span>It’ll be in your inbox <em>${next.day}.</em></span></p>`;
     document.body.append(card);
 
     const form = card.querySelector('form');
     const email = form.querySelector('#sgs-email');
     const go = form.querySelector('.sgs-go');
-    const head = card.querySelector('#sgs-h');
     const status = card.querySelector('.sgs-status');
     const say = (t) => { status.textContent = t; };
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // The date scrambles through mono characters and settles letter by
-    // letter, like a ticker.
-    const tick = card.querySelector('.sgs-tick');
-    const settle = (el, text) => {
-      if (reduced) { el.textContent = text; return; }
-      const glyphs = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ';
-      let n = 0;
-      const run = setInterval(() => {
-        n += 1;
-        el.textContent = [...text].map((c, i) => (c === ' ' || i < n / 2) ? c
-          : glyphs[Math.floor(Math.random() * glyphs.length)]).join('');
-        if (n / 2 >= text.length) { clearInterval(run); el.textContent = text; }
-      }, 28);
-    };
-    tick.textContent = next.full.replace(/\S/g, '\u00a0');
     requestAnimationFrame(() => requestAnimationFrame(() => {
       card.classList.add('in');
-      setTimeout(() => settle(tick, next.full), reduced ? 0 : 650);
     }));
 
     let closing = false;
@@ -232,12 +224,22 @@
         go.classList.remove('busy');
         card.classList.add('sent');
         email.readOnly = true;
-        head.style.opacity = '0';
+        // A beat of green, then the card folds down to one centred line.
         setTimeout(() => {
-          head.innerHTML = `You’re on the list. It’ll be in your inbox <em>${next.day}.</em>`;
-          head.style.opacity = '1';
-        }, reduced ? 0 : 280);
-        setTimeout(() => close(false), 3600);
+          const from = card.offsetHeight;
+          card.style.height = from + 'px';
+          card.classList.add('done');
+          say('');
+          const msg = card.querySelector('.sgs-done');
+          msg.removeAttribute('aria-hidden');
+          status.textContent = msg.textContent;
+          requestAnimationFrame(() => {
+            card.style.transition = reduced ? 'none'
+              : 'height .6s cubic-bezier(.65,0,.35,1), opacity .45s ease, transform .8s cubic-bezier(.16,1,.3,1)';
+            card.style.height = '64px';
+          });
+        }, reduced ? 300 : 900);
+        setTimeout(() => { card.style.transition = ''; close(false); }, 4300);
       } catch (err) {
         go.disabled = false;
         refuse(err.message && err.message !== 'failed' ? err.message : 'That didn’t go through. Please try again in a minute.');
