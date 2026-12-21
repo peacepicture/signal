@@ -319,7 +319,7 @@ def build_section(sec, sitemap):
     # 1. head block in every edition
     for d, path in found:
         source = path.read_text(encoding="utf-8")
-        title = title_of(source, f"{sec['name']} — {d.day} {d.strftime('%B')}")
+        title = title_of(source, f"{sec['name']} - {d.day} {d.strftime('%B')}")
         titles[path] = title
         url = f"{BASE}/{sec['slug']}/{path.stem}"
         block = head_block(
@@ -413,7 +413,7 @@ def build_stories(sec, d, path):
         story = body.replace('<h3 class="hl">', '<h1 class="hl">', 1).replace("</h3>", "</h1>" + shot, 1)
         url = f"{BASE}/{slug}/{day}/{sid}"
         block = head_block(
-            title=f"{title} — {sec['name']}", description=desc, url=url, icon=slug,
+            title=f"{title} - {sec['name']}", description=desc, url=url, icon=slug,
             theme=sec["theme"], og_type="article", og_alt=(credits.get(sid, {}).get("alt") or sec["og_alt"]),
             site_name=f"{sec['name']} · markfaizi.dev", published=d,
             image=image, image_size=(1200, 627) if image else (1200, 630))

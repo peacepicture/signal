@@ -47,6 +47,8 @@ def check(path):
                    "(a chart's own script may be added after them).")
     if 'href="https://markfaizi.dev/assets/fonts/fonts.css"' not in s:
         bad.append("the fonts link is missing.")
+    if "—" in (re.search(r"<title>(.*?)</title>", s, re.S) or [None, ""])[1]:
+        bad.append("the <title> has an em dash; use a plain hyphen: Signal - 21 December.")
     if "{{" in s:
         bad.append("a {{PLACEHOLDER}} from the template is still in the page.")
 

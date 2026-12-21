@@ -64,6 +64,9 @@ element doesn't help the reader, leave it out.
 
 ## Sharing a story
 
+- Page titles use a plain hyphen, never an em dash: `Signal - 21 December`.
+  Story pages become `<headline> - Signal`, which is what LinkedIn and
+  iMessage show under the picture.
 - Every story has a save button at its bottom right: `a.save` inside
   `div.foot`, next to the sources. It copies the link to that story's page.
 - The button links to `/signal/<edition date>/<story id>`. That page is made
