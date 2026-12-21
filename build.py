@@ -9,6 +9,9 @@ YYYY-MM-DD.html -- the page as it was published. For each folder this script:
      preview card in WhatsApp, iMessage, Slack, LinkedIn and the rest
   2. copies the newest edition to index.html, so /signal serves the latest
   3. regenerates archive.html, listing every edition newest first
+  4. for every edition with save buttons (the design in memory/signal-design/),
+     writes one page per story at <slug>/<date>/<story id>.html, each with its
+     own preview card, so a shared link shows that story's own thumbnail
 
 It also writes the same head block into the CV (index.html) and 404.html,
 and regenerates sitemap.xml.
@@ -126,7 +129,8 @@ def attr(text: str) -> str:
 
 
 def head_block(*, title, description, url, icon, theme, og_type, og_alt,
-               site_name, published=None, with_title=True, noindex=False):
+               site_name, published=None, with_title=True, noindex=False,
+               image=None, image_size=(1200, 630)):
     light, dark = theme
     lines = ["<!-- site-head:start · written by build.py, edits inside are overwritten -->"]
     if with_title:
@@ -153,10 +157,10 @@ def head_block(*, title, description, url, icon, theme, og_type, og_alt,
     if url:
         lines.append(f'<meta property="og:url" content="{url}">')
     lines += [
-        f'<meta property="og:image" content="{BASE}/assets/{icon}/og.png">',
-        '<meta property="og:image:type" content="image/png">',
-        '<meta property="og:image:width" content="1200">',
-        '<meta property="og:image:height" content="630">',
+        f'<meta property="og:image" content="{image or f"{BASE}/assets/{icon}/og.png"}">',
+        f'<meta property="og:image:type" content="image/{"jpeg" if (image or "").endswith(".jpg") else "png"}">',
+        f'<meta property="og:image:width" content="{image_size[0]}">',
+        f'<meta property="og:image:height" content="{image_size[1]}">',
         f'<meta property="og:image:alt" content="{attr(og_alt)}">',
         '<meta property="og:locale" content="en_GB">',
     ]
@@ -351,6 +355,92 @@ def build_section(sec, sitemap):
         og_alt=sec["og_alt"], site_name=f"{sec['name']} · markfaizi.dev")
     write_if_changed(folder / "archive.html", with_block(page, block), f"{sec['slug']}/archive.html ({count})")
     sitemap.append((url, newest_date))
+
+    # 4. a page per story, for editions in the new design
+    for d, path in found:
+        build_stories(sec, d, path)
+
+
+ARTICLE_RE = re.compile(r'<article id="([\w-]+)"[^>]*>(.*?)</article>', re.S)
+
+
+def first_sentences(text, limit=200):
+    out = ""
+    for s in re.split(r'(?<=[.!?]) (?=[A-Z"“])', text):
+        if out and len(out) + len(s) > limit:
+            break
+        out = (out + " " + s).strip()
+    return out
+
+
+def build_stories(sec, d, path):
+    """One page per story: <slug>/<date>/<id>.html. The story is copied from
+    the edition, so the edition stays the only thing anyone edits. A picture at
+    assets/<slug>/stories/<date>/<id>.jpg (1200 x 627) becomes the preview card
+    and is shown under the headline, credited from credits.json beside it."""
+    source = path.read_text(encoding="utf-8")
+    if 'class="save"' not in source:
+        return
+    slug, day = sec["slug"], path.stem
+    head = source[:source.index("<body")]
+    head = BLOCK_RE.sub("\n", head)
+    styles = "\n".join(re.findall(r'<link rel="stylesheet"[^>]*>|<style>.*?</style>', head, re.S))
+    mast = re.search(r'<header class="masthead">.*?</header>', source, re.S)[0]
+    mast = re.sub(r'<h1 class="wordmark">(.*?)(<span class="bl"></span>)</h1>',
+                  rf'<p class="wordmark"><a href="/{slug}/{day}">\1</a>\2</p>', mast)
+    scripts = "\n".join(s for s in re.findall(r"<script>.*?</script>", source, re.S))
+    pics = ROOT / "assets" / slug / "stories" / day
+    credits = {}
+    if (pics / "credits.json").exists():
+        import json
+        credits = json.loads((pics / "credits.json").read_text(encoding="utf-8"))
+    out = ROOT / slug / day
+    for sid, body in ARTICLE_RE.findall(source):
+        title = plain(re.search(r'<h3 class="hl">(.*?)</h3>', body, re.S)[1])
+        first = re.search(r"<p>(.*?)</p>", body, re.S)
+        desc = first_sentences(plain(first[1])) if first else sec["blurb"]
+        image, shot = None, ""
+        if (pics / f"{sid}.jpg").exists():
+            image = f"{BASE}/assets/{slug}/stories/{day}/{sid}.jpg"
+            c = credits.get(sid, {})
+            alt = c.get("alt", title)
+            cap = ""
+            if c.get("by"):
+                cap = (f'<p class="cap">{html.escape(alt)}. Photo: <a href="{attr(c["page"])}">{html.escape(c["by"])}</a>, '
+                       f'<a href="{attr(c["licence_url"])}">{html.escape(c["licence"])}</a>, cropped</p>')
+            shot = (f'<figure class="shot"><img src="/assets/{slug}/stories/{day}/{sid}.jpg" alt="{attr(alt)}" '
+                    f'width="1200" height="627">{cap}</figure>')
+        story = body.replace('<h3 class="hl">', '<h1 class="hl">', 1).replace("</h3>", "</h1>" + shot, 1)
+        url = f"{BASE}/{slug}/{day}/{sid}"
+        block = head_block(
+            title=f"{title} — {sec['name']}", description=desc, url=url, icon=slug,
+            theme=sec["theme"], og_type="article", og_alt=(credits.get(sid, {}).get("alt") or sec["og_alt"]),
+            site_name=f"{sec['name']} · markfaizi.dev", published=d,
+            image=image, image_size=(1200, 627) if image else (1200, 630))
+        page = f"""<!doctype html>
+<html lang="en-GB">
+<head>
+{block}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{styles}
+</head>
+<body>
+<div class="wrap">
+<main id="main">
+  {mast}
+  <article id="{sid}" class="item story">{story}</article>
+</main>
+  <footer class="colophon">
+    <nav class="ed-nav" aria-label="Edition"><a href="/{slug}/{day}#{sid}">Read the whole edition</a></nav>
+  </footer>
+</div>
+{scripts}
+</body>
+</html>
+"""
+        out.mkdir(exist_ok=True)
+        write_if_changed(out / f"{sid}.html", page, f"{slug}/{day}/{sid}.html")
 
 
 def build_sitemap(entries):

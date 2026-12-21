@@ -8,6 +8,8 @@
 /*/index.html
 /*/archive.html
 /sitemap.xml
+# one page per story, written from each new-design edition
+/*/[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]/
 
 # Python bytecode from running the tools
 __pycache__/

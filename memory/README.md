@@ -38,14 +38,19 @@ other item must be a story missing from the brief's "already told" list.
 
 **2. A follow-up needs news.** A story comes back only when something has
 happened since the date the brief shows: a decision, an outcome, a new
-figure. Give it the kicker "Follow-up", open with what changed, recap the
-background in one sentence, and link the earlier edition's permalink (the
-brief gives the URL). Never re-explain it from scratch.
+figure. Open with what changed and recap the background in one sentence.
+For Signal, weave the earlier edition into that sentence: no "Follow-up"
+label, no "as we reported". Three to six words naming the earlier event carry
+a burgundy link that opens the exact sentence in the earlier edition (see
+memory/signal-design/README.md, "Earlier editions"). The Kabul Ledger and
+Load Factor link the earlier edition's permalink (the brief gives the URL).
+Never re-explain it from scratch.
 
 **3. Close the loop.** Check every item on the last edition's watch list and
 every thread the brief marks DUE. Where something happened, report it in a
-line — in a short "Since last time" note under the lede, or inside the item it
-belongs to. Where nothing happened, leave it out. Do not carry the same watch
+line — inside the item it belongs to or, for Signal, as ordinary sentences
+in the opening paragraphs under the lede (Signal has no "Since last time"
+box; the Kabul Ledger and Load Factor may keep a short note). Where nothing happened, leave it out. Do not carry the same watch
 item forward edition after edition; drop it until it moves.
 
 **4. Rotate the front page.** Do not lead with the theme that led the last two
