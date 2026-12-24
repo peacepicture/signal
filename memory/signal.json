@@ -5639,6 +5639,152 @@
     "iis-gov-hacking-wave"
    ],
    "url": "https://markfaizi.dev/signal/2026-12-21"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Signal — 24 December",
+   "lede": "Congress voted 331 to nothing to keep America's best chips out of China. The President says that could start a trade war, and he has until New Year's Day to decide.",
+   "lead_theme": "ai-regulation",
+   "sections": [
+    "One bill, three Washingtons",
+    "Who pays when software works",
+    "Paris, Tel Aviv and the price of going alone",
+    "Locks, keys and other people's books",
+    "Until the new Congress sits"
+   ],
+   "items": [
+    {
+     "slug": "senate-chip-bill",
+     "theme": "ai-regulation",
+     "kind": "followup",
+     "headline": "Congress said no chips for China, 331 to nothing. Trump may say no to Congress",
+     "gist": "House passed Export Controls Modernization Act 331-0 Mon 21 Dec after Senate UC 20 Dec: Blackwell ban to China, location verification, MATCH (allies on tools; 150 days + 90-day waiver, ~late 2027). Trump 2am text to WSJ 23 Dec: 'likely cause a large-scale trade war, and worse', 'only be shielding the Blackwell, and future elite chips', 'The chip market is crashing!'. Deadline 1 Jan (10 days excl Sundays); Democrats take both chambers 3 Jan, say they'd re-pass. Nvidia -4.6% Tue 22 Dec, +4.4% Wed; ASML 'concerned'; China (Guo Jiakun) vows to protect interests; Reuters: weighing rare-earth curbs."
+    },
+    {
+     "slug": "eu-diversify",
+     "theme": "global-economy",
+     "kind": "followup",
+     "headline": "Hours after the veto threat, Washington bought six more months of calm with Beijing",
+     "gist": "Bessent and Greer 23 Dec: US-China truce extended from 10 Jan to 10 July 2027; joint statement 'avoids unnecessary disruption'; China not confirmed by Wed night. China tariff 10%; US rate 30% per Al Jazeera vs 20% cap per Asia Times; rare-earth controls stay suspended. MP Materials up ~10% then reversed."
+    },
+    {
+     "slug": "kaiser-ai-strike",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "Twenty-five thousand nurses walked out over the computers on the ward",
+     "gist": "~25,000 CNA nurses/NPs at 22 Kaiser facilities in California, 48-hour strike from Mon 21 Dec over AI: data protection, no liability for AI harm, right to refuse unsafe tools; talks since July; Kaiser 'irresponsible', 5-yr NorCal nurse ~$220k."
+    },
+    {
+     "slug": "uk-ai-tax-hole",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Britain's taxes run on wages. A think tank asks what happens if AI takes them",
+     "gist": "IPPR report 22 Dec: adverse case wages -8.5% of GDP, 2036 tax receipts ~3% of GDP lower, ~£110bn at today's prices; good case GDP +10%, labour share 39%; proposals capital taxes, excess profits levy, token tax; Carsten Jung quote."
+    },
+    {
+     "slug": "wh-ai-memo",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "The White House says the laws America already has can police AI",
+     "gist": "White House AI task force 19-page memo 22 Dec, compiled by FTC chair Andrew Ferguson: existing law suffices for now; DOJ 12 measures; Treasury AML/sanctions, 4,600 institutions; FTC false claims; leaves room for new powers; Schumer calls guardrails 'highest priority' for new Congress."
+    },
+    {
+     "slug": "sap-pigment",
+     "theme": "deals-corporate",
+     "kind": "new",
+     "headline": "Europe's biggest software company will pay about $3bn to keep a Paris start-up European",
+     "gist": "SAP in exclusive talks 22 Dec to buy Paris-based Pigment (founded 2019, Crespo and Niccoli), reported ~$3bn; Oct round $250m at reported $2.3bn led by Scaleup Europe Fund; ARR >$100m, doubled 3 years; customers Unilever, Siemens, Uber, Anthropic; close H1 2027 subject to works council and regulators; biggest SAP deal since Qualtrics $8bn."
+    },
+    {
+     "slug": "mistral-discovery",
+     "theme": "ai-products-research",
+     "kind": "new",
+     "headline": "A French AI lab says it aced the maths olympiad for less than a dollar",
+     "gist": "Mistral Discovery announced 22 Dec, ~12 scientists; company claims Mistral 5 Flash 42/42 IMO 2026 for <$1 vs Claude Fable 5 42/42 at $51; Nano gold for ~$2; partners CNRS, INRIA, CERN (LHC physics model), ASML, Samsung; unverified company figures."
+    },
+    {
+     "slug": "israel-nebius",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "Israel will rent its national supercomputer rather than build one",
+     "gist": "Israel National AI Directorate + Finance Ministry 22 Dec: six-year ~NIS2.59bn ($778m) deal with Nebius for Nvidia-based compute from Nov 2027 for academia, public sector, industry; plan target 100,000 advanced GPUs over five years; Erez Askal quote."
+    },
+    {
+     "slug": "w3c-breach",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "The body that writes the web's rules was hacked through its own checking tool",
+     "gist": "W3C breached 19-20 Dec via Nu HTML Checker RCE (GHSA-h42g-x9f9-rgvr, CVSS 9.8, fixed 26.12.22); 32 hours inside; password hashes copied, staff/board mailboxes read; searched for payment/crypto terms; all passwords reset; validator and five services offline."
+    },
+    {
+     "slug": "nsa-ai-crypto-curbs",
+     "theme": "ai-regulation",
+     "kind": "followup",
+     "headline": "The world's cryptographers asked for their tools back",
+     "gist": "IACR board statement Mon 21 Dec: research free of government supervision and clearance regimes, 'fair and non-discriminatory access' to AI tools; 280+ cryptographers' letter 11 Dec (Hellman, Schneier, Boneh); ~$2bn added for NSA in stopgap signed 12 Dec (Politico via TechCrunch); Anthropic staged-disclosure framework, OpenAI Voyager programme 21 Dec."
+    },
+    {
+     "slug": "meta-book-seeding",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "Authors say Meta did not just take pirated books. It passed them on",
+     "gist": "Summary judgment motions (N.D. Cal., Chhabria) week of 16 Dec: Meta torrented Oct 2022-Jun 2024 on >2,000 AWS servers; expert ~333 TiB down, ~82 TiB up; plaintiffs incl Silverman, Coates; Meta reply due 12 Jan, hearing 25 Feb."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: three-panel vote tally, House 331 for / 0 against, Senate 'Nobody objected', President an oxblood question mark in a box, 'sign or veto by 1 January'",
+    "dot plot on a dollar axis, Pigment reported valuation open dot $2.3bn (October) to solid oxblood ~$3bn (SAP, December)",
+    "area-proportional squares, Meta BitTorrent: grey 333 TiB downloaded vs oxblood 82 TiB uploaded"
+   ],
+   "watch": [
+    {
+     "text": "EQT's extended tender for Kakaku.com closes",
+     "due": "2026-12-28"
+    },
+    {
+     "text": "Trump's deadline to sign or veto the chip export bill",
+     "due": "2027-01-01"
+    },
+    {
+     "text": "New Congress sworn in, Democrats control both chambers",
+     "due": "2027-01-03"
+    },
+    {
+     "text": "Second 303m Anthropic share unlock",
+     "due": "2027-01-05"
+    },
+    {
+     "text": "Advent/Bain deadline on Melrose",
+     "due": "2027-01-06"
+    },
+    {
+     "text": "Belgian Council of State on Google's Farciennes appeal",
+     "due": "2027-01-07"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "senate-chip-bill",
+     "question": "Does Trump sign or veto the Export Controls Modernization Act by 1 January, does the new Congress re-pass it, and does China impose rare-earth curbs in response?",
+     "next_check": "2027-01-04"
+    },
+    {
+     "slug": "nsa-ai-crypto-curbs",
+     "question": "Do the labs open cryptography research access after the IACR statement, and does the NSA formalise clearance or first-look rules?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "meta-book-seeding",
+     "question": "What does Meta argue in its 12 January reply, and how does Judge Chhabria rule on seeding after the 25 February hearing?",
+     "next_check": "2027-01-12"
+    }
+   ],
+   "threads_closed": [
+    "eu-diversify",
+    "section-301-tariffs",
+    "microsoft-ai-safety-law"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-24"
   }
  ],
  "threads": [
@@ -6118,10 +6264,11 @@
   {
    "slug": "eu-diversify",
    "question": "Is the US-China truce renewed before 10 January, and does the White House confirm Xinhua's account of chip exports and Taiwan?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-14",
-   "last_seen": "2026-12-17",
-   "next_check": "2027-01-08"
+   "last_seen": "2026-12-24",
+   "next_check": "2027-01-08",
+   "closed": "2026-12-24"
   },
   {
    "slug": "eu-sovereign-tech-fund",
@@ -6471,6 +6618,14 @@
    "closed": "2026-11-29"
   },
   {
+   "slug": "meta-book-seeding",
+   "question": "What does Meta argue in its 12 January reply, and how does Judge Chhabria rule on seeding after the 25 February hearing?",
+   "status": "open",
+   "opened": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "next_check": "2027-01-12"
+  },
+  {
    "slug": "meta-muse-fca",
    "question": "Does the FCA open an inquiry or demand authorisation from Meta over Muse, and does Amazon lift its block on the agent?",
    "status": "closed",
@@ -6500,10 +6655,11 @@
   {
    "slug": "microsoft-ai-safety-law",
    "question": "Does the Frontier Model Visibility Act move before Congress ends, or is it reintroduced in January, and do OpenAI and Anthropic back it?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-14",
    "last_seen": "2026-12-17",
-   "next_check": "2027-01-20"
+   "next_check": "2027-01-20",
+   "closed": "2026-12-24"
   },
   {
    "slug": "microsoft-outage",
@@ -6552,10 +6708,10 @@
   },
   {
    "slug": "nsa-ai-crypto-curbs",
-   "question": "Does the NSA formalise clearance or first-look rules for AI cryptography research, and which agency enforces them?",
+   "question": "Do the labs open cryptography research access after the IACR statement, and does the NSA formalise clearance or first-look rules?",
    "status": "open",
    "opened": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-24",
    "next_check": "2027-01-15"
   },
   {
@@ -6755,18 +6911,19 @@
   {
    "slug": "section-301-tariffs",
    "question": "Which products does USTR actually list, are hearings held before comments close on 5 January, and do the headline rates survive to a January 2027 start?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-26",
    "last_seen": "2026-11-26",
-   "next_check": "2027-01-06"
+   "next_check": "2027-01-06",
+   "closed": "2026-12-24"
   },
   {
    "slug": "senate-chip-bill",
-   "question": "Does the House pass the Senate text or its own bills, and does Trump sign?",
+   "question": "Does Trump sign or veto the Export Controls Modernization Act by 1 January, does the new Congress re-pass it, and does China impose rare-earth curbs in response?",
    "status": "open",
    "opened": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "next_check": "2026-12-24"
+   "last_seen": "2026-12-24",
+   "next_check": "2027-01-04"
   },
   {
    "slug": "serbia-election",
