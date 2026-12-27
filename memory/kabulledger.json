@@ -1491,6 +1491,100 @@
     "topic": "The loaf that never changes price: Kabul fixes the naan at 10 afghanis and lets the weight float — the municipality's Commission for Preventing Hoarding and Monitoring Prices publishes grams per loaf (190 g/10 afs, 380 g/20 afs as reported Apr 2026); the one time price moved (14 Dec 2021, afghani at 130, 15 afs for 200 g; reverted 16 Dec at 101 to 10 afs for 140 g); the loaf follows flour only part way (49 kg Kazakh sack 2,800 -> 2,150 -> 1,600 -> 1,650; flour per 10 afs 175 -> 228 -> 306 -> 297 g, +70%; official loaf 140 -> 145 -> 190 g, +36%; gas 120 -> 65 AFN/kg); flour share of a loaf's price ~56% 2021 v ~45% now on a 0.7 flour-to-bread assumption (our estimate); enforcement (Pajhwok Apr 2023: 14 of 20 bakeries ~12% light, 119-158 g; residents Apr 2026 30-40 g light, a 10-person family from 7 to 8-10 loaves); Herat 2024 8 afs for 260 g with electronic scales; a day's ~300 AFN wage = 30 loaves = 5.7 kg official or ~4.5 kg if 40 g light; lessons — a fixed price is not a stable price, regulated prices pass good news slowly and bad news fast, and the poorest who buy bread by the piece feel what the inflation rate misses"
    },
    "url": "https://markfaizi.dev/kabulledger/2026-12-20"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "Kabul Ledger — 27 December",
+   "lede": "Last Sunday, five years after the Taliban took Kabul, Afghans were told they could have all their money back. The real test is whether they leave it in the bank.",
+   "lead_theme": "money-banking",
+   "sections": [
+    "The Week",
+    "How It Works",
+    "By the Numbers",
+    "What to Watch"
+   ],
+   "items": [
+    {
+     "slug": "bank-limits-lifted",
+     "theme": "money-banking",
+     "kind": "new",
+     "headline": "The cash limits are gone. Now the banks have to win the cash back",
+     "gist": "DAB 20 Dec: all remaining withdrawal restrictions lifted (caps $200/wk Aug 2021, $400 Nov 2021, $600 Apr 2023; companies $40k/wk then 5% of deposits/wk; accounts after 3 Nov 2021 exempt); full Islamic licences to six banks (BMA, Pashtany, AIB, Microfinance Bank, AUB, Ghazanfar), governor Noor Ahmad Agha; finance minister: ~6bn AFN infrastructure contracts over two years funded by banks' surplus with govt guarantees; Taliban leader ordered a capital market. WB: trust not fully recovered, <10% adults have accounts; deposits $2.9bn Q2 2026. No figure for how much was still restricted."
+    },
+    {
+     "slug": "spending-split",
+     "theme": "state-budget",
+     "kind": "new",
+     "headline": "Nearly half the budget goes on security. Health gets two and a half per cent",
+     "gist": "WB Afghanistan Economic Monitor (Nov data) via Amu 21 Dec, document not yet on WB site: FY2026 spending to Nov 201.3bn AFN (+12.2%); security 94.7bn 47%, education 15.3, infrastructure 9.4, governance 8.4, econ governance 6.6, social protection 6.3, other 3.2, health 5.1bn 2.5%, agriculture 1.2; wages -10%, subsidies/benefits -20%; deficit 3.4bn AFN ~0.2% GDP; revenue 197.9bn +12%, customs cumulative -14%, non-tax +35%. UN Monitoring Team H1: security 46%. UNICEF (19 Dec): 300+ nutrition sites closed in 8 months, ~1m children treated Jan-Nov (record), $180m nutrition appeal 30% funded end-Oct; 546 clinics + 14 hospitals lose donor money 1 Jan."
+    },
+    {
+     "slug": "pakistan-border-strikes",
+     "theme": "trade-transit",
+     "kind": "followup",
+     "headline": "A second round of airstrikes, and still no road to Karachi",
+     "gist": "23 Dec Pakistan struck Barmal, Paktika; UNAMA at least 8 civilians killed, 19 wounded; Pakistan claims 19+ TTP killed; Taliban claim retaliation on North Waziristan intelligence site (unverified); second exchange of December. Torkham/Chaman still shut. WB monitor FY2026 trade routes: Central Asia 41.8%, direct Iran 31.7%, Iranian transit 21.9% (~95% together). Nov exports $257m, imports $1.26bn; export markets India 36.6%, Uzbekistan 16.5%, Iran 8.5%; import sources Iran 35.1%, China 14.4%, UAE 10.1%."
+    },
+    {
+     "slug": "november-prices",
+     "theme": "prices-livelihoods",
+     "kind": "new",
+     "headline": "Prices picked up in November, and diesel has turned",
+     "gist": "WB via Amu: Nov m/m +0.9% (Oct +0.1%), food +1.8% m/m; y/y 6.1%, food 7.4% (WFP Sept 7.8%). Pajhwok 26 Dec: diesel 71->76 AFN/l, petrol 81->85, LPG 65->63/kg, flour 49 kg Kazakh 1,600 wholesale / 1,650 retail, dealer USD buying 67.10->67.50."
+    }
+   ],
+   "visuals": [
+    "weekly cap on personal bank withdrawals Aug 2021-Dec 2026 as a step chart, lapis steps $200/$400/$600 with an ochre dashed arrow off the top for 'limit removed'",
+    "government spending FY2026 to November by sector as a single 100% segmented strip with a ranked key list beneath, security in lapis, health in ochre, others grey",
+    "ordinary loan v murabaha as a two-lane flow diagram (bank, pharmacist, supplier), the bank-owns-the-cabinet box in ochre"
+   ],
+   "watch": [
+    {
+     "text": "Whether deposits return to banks and cash outside banks falls after the limits were lifted; further Islamic licences for the other six banks; any detail of the ordered capital market",
+     "due": "2027-01-31"
+    },
+    {
+     "text": "A third Pakistan-Taliban exchange of strikes, and any spillover toward the Iranian and Central Asian routes carrying ~95% of trade",
+     "due": "2027-01-10"
+    },
+    {
+     "text": "Whether the forecast wet El Nino winter arrives: FEWS NET January seasonal monitor on rain and snow for rain-fed wheat",
+     "due": "2027-01-10"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "bank-limits-lifted",
+     "question": "Do deposits and the cash-to-broad-money ratio move after limits were lifted (396bn of 591bn AFN cash in Aug 2026)? Do the other six banks get Islamic licences, does financing-to-deposit rise from ~10% toward the 30% target, and is anything published about the capital market or the 6bn AFN bank-funded infrastructure contracts?",
+     "next_check": "2027-01-31"
+    },
+    {
+     "slug": "spending-split",
+     "question": "Does the WB November monitor appear on the Bank's site to confirm Amu's figures? Does health spending rise above 2.5% once the ministry takes over 546 clinics and 14 hospitals on 1 Jan, and does security stay near 47%?",
+     "next_check": "2027-01-24"
+    },
+    {
+     "slug": "pakistan-border-strikes",
+     "question": "After the 23 Dec Paktika strikes (second exchange in December), does fighting escalate further, does it touch Iranian or Central Asian routes, and is any condition for reopening Torkham and Chaman named?",
+     "next_check": "2027-01-10"
+    },
+    {
+     "slug": "november-prices",
+     "question": "Does December CPI keep monthly inflation near 0.9% or ease, does Kabul diesel stay above 76 AFN, and does the afghani keep softening past 67.50?",
+     "next_check": "2027-01-24"
+    }
+   ],
+   "threads_closed": [
+    "azizi-energy",
+    "mining-pipeline",
+    "india-trade",
+    "water-security"
+   ],
+   "explainer": {
+    "area": "plumbing",
+    "topic": "How a bank lends without interest: riba ban and conversion of Afghanistan's 12 banks (first six full licences 20 Dec); murabaha as a cost-plus sale worked through a pharmacist's 400,000 AFN cabinet resold at 460,000 in 12 instalments of ~38,300 that cannot grow if late (late fees to charity); ijarah, salam, istisna, musharakah, wakalah; deposits as safekeeping or profit shares; in practice goods are easy to finance and cash hard; the bigger constraint is that banks barely lend at all — financing-to-deposit ~10% Oct 2025 with a 30% target over three years, private credit 32bn AFN (~2% of GDP, our arithmetic), 27% legacy NPLs, no credit bureau or deposit insurance, banks liquid/abroad or lending to the state; and the link to lifting withdrawal limits — 396bn of 591bn AFN broad money is cash, transferable deposits -7.2%, trust is the binding input"
+   },
+   "url": "https://markfaizi.dev/kabulledger/2026-12-27"
   }
  ],
  "threads": [
@@ -1506,10 +1600,11 @@
   {
    "slug": "azizi-energy",
    "question": "Three weeks on, still no contract text, no second source for the 75% state share and 15% royalty, no construction and no commissioned megawatt. Does the $275m appear as capital spending? Note Xinhua and Amu both carried the 4 November signing without the revenue-share figures, and Amu says the ministry summary did not specify the state's share",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-08",
    "last_seen": "2026-11-22",
-   "next_check": "2027-02-07"
+   "next_check": "2027-02-07",
+   "closed": "2026-12-27"
   },
   {
    "slug": "bank-alfalah-exit",
@@ -1519,6 +1614,14 @@
    "last_seen": "2026-11-08",
    "next_check": "2026-12-13",
    "closed": "2026-11-22"
+  },
+  {
+   "slug": "bank-limits-lifted",
+   "question": "Do deposits and the cash-to-broad-money ratio move after limits were lifted (396bn of 591bn AFN cash in Aug 2026)? Do the other six banks get Islamic licences, does financing-to-deposit rise from ~10% toward the 30% target, and is anything published about the capital market or the 6bn AFN bank-funded infrastructure contracts?",
+   "status": "open",
+   "opened": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "next_check": "2027-01-31"
   },
   {
    "slug": "banking-isolation",
@@ -1602,10 +1705,11 @@
   {
    "slug": "india-trade",
    "question": "Does India ease visas for Afghan traders, does Chabahar stay usable given the Iran conflict, and can the $600m export figure be matched to Indian customs data? Can Iran's $5bn v $2.7bn trade figures be reconciled?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-13",
    "last_seen": "2026-12-13",
-   "next_check": "2027-01-24"
+   "next_check": "2027-01-24",
+   "closed": "2026-12-27"
   },
   {
    "slug": "iran-border-traffic",
@@ -1662,10 +1766,19 @@
   {
    "slug": "mining-pipeline",
    "question": "Of about 350 active contracts and 44 large-scale projects, which ones pay? No Delta International Energy field work reported in Herat or Badghis. Minerals earned $32.1m of six-month exports. Baradar invited Russian firms into mining on 12 November without naming a deposit, and the commerce minister was in Tanzania 19-21 November meeting Kenya's mining minister with nothing signed",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-01",
    "last_seen": "2026-11-22",
-   "next_check": "2027-02-15"
+   "next_check": "2027-02-15",
+   "closed": "2026-12-27"
+  },
+  {
+   "slug": "november-prices",
+   "question": "Does December CPI keep monthly inflation near 0.9% or ease, does Kabul diesel stay above 76 AFN, and does the afghani keep softening past 67.50?",
+   "status": "open",
+   "opened": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "next_check": "2027-01-24"
   },
   {
    "slug": "opium-economy",
@@ -1687,11 +1800,11 @@
   },
   {
    "slug": "pakistan-border-strikes",
-   "question": "Does Pakistan-Afghanistan fighting escalate after the Reko Diq attack and Nimroz/Noshki strikes, does traffic through Milak/Zaranj or Islam Qala slow, and is any condition for reopening Torkham and Chaman ever named beyond 'until security improves'?",
+   "question": "After the 23 Dec Paktika strikes (second exchange in December), does fighting escalate further, does it touch Iranian or Central Asian routes, and is any condition for reopening Torkham and Chaman named?",
    "status": "open",
    "opened": "2026-12-13",
-   "last_seen": "2026-12-13",
-   "next_check": "2026-12-27"
+   "last_seen": "2026-12-27",
+   "next_check": "2027-01-10"
   },
   {
    "slug": "pakistan-detentions",
@@ -1763,6 +1876,14 @@
    "closed": "2026-12-13"
   },
   {
+   "slug": "spending-split",
+   "question": "Does the WB November monitor appear on the Bank's site to confirm Amu's figures? Does health spending rise above 2.5% once the ministry takes over 546 clinics and 14 hospitals on 1 Jan, and does security stay near 47%?",
+   "status": "open",
+   "opened": "2026-12-27",
+   "last_seen": "2026-12-27",
+   "next_check": "2027-01-24"
+  },
+  {
    "slug": "state-revenue",
    "question": "Do customs duties keep falling from -16.9%, does total domestic revenue hold its 10.2% growth into the second half of the fiscal year, and is any text published for the foreign investment policy, the fixed-tax-at-customs scheme or the seven special economic zones? The state cannot borrow, so a grant shortfall has to appear as a spending cut within the year",
    "status": "open",
@@ -1807,10 +1928,11 @@
   {
    "slug": "water-security",
    "question": "Does any metering, licensing or managed-recharge scheme start in Kabul, where 120,000-plus unregulated boreholes pump at four times recharge? Does water and sanitation aid recover from $26m, and does the winter snowpack change the 4.9bn cubic metre annual drawdown? Also unresolved from the earlier Kabul water thread: the Panjshir pipeline past survey stage, and whether Shahtoot restarts",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-11-22",
    "last_seen": "2026-11-22",
-   "next_check": "2027-01-10"
+   "next_check": "2027-01-10",
+   "closed": "2026-12-27"
   },
   {
    "slug": "winter-fuel-demand",

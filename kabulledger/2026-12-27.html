@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Kabul Ledger — 27 December</title>
+<meta name="description" content="Last Sunday, five years after the Taliban took Kabul, Afghans were told they could have all their money back. The real test is whether they leave it in the bank.">
+<link rel="canonical" href="https://markfaizi.dev/kabulledger/2026-12-27">
+<link rel="icon" href="/assets/kabulledger/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/kabulledger/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/kabulledger/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EEEAE1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120F" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Kabul Ledger · markfaizi.dev">
+<meta property="og:title" content="Kabul Ledger — 27 December">
+<meta property="og:description" content="Last Sunday, five years after the Taliban took Kabul, Afghans were told they could have all their money back. The real test is whether they leave it in the bank.">
+<meta property="og:url" content="https://markfaizi.dev/kabulledger/2026-12-27">
+<meta property="og:image" content="https://markfaizi.dev/assets/kabulledger/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kabul Ledger: a weekly reading of Afghanistan&#x27;s economy, at markfaizi.dev/kabulledger.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<!-- site-head:end -->
+
+<meta charset="utf-8">
+<title>Kabul Ledger — 27 December</title>
+<meta name="claude:search" content="A weekly editorial digest of Afghanistan's economy laid out like a magazine, with a masthead, a strip of key indicators, news items with sources, an explainer with a diagram and charts, figures explained in plain English and a watch list. This edition covers the end of bank withdrawal limits, government spending, airstrikes with Pakistan and November prices, and explains how a bank lends without interest.">
+<meta name="description" content="The Kabul Ledger for the week to 27 December 2026: Afghanistan lifts its last bank withdrawal limits; the explainer shows how a bank lends without interest.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%A7%AD%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Spectral:ital,wght@0,400;0,600;1,300;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+/* Layout: single measured column on sand paper; full-bleed mono tape under the masthead;
+   figures break the measure inside their own scrollers. This week: withdrawal-cap step chart, spending strip, loan-v-murabaha two-lane diagram. */
+
+/* TimeBurner is not on a permitted font host. Drop its base64 payload in here to
+   switch the display face on; the stack below carries the same mood meanwhile.
+@font-face {
+  font-family: "TimeBurner";
+  src: url("data:font/woff2;base64,PASTE_WOFF2_BASE64_HERE") format("woff2");
+  font-weight: 400 700; font-display: swap;
+}
+*/
+
+:root {
+  --paper: #EEEAE1;
+  --ink: #16130E;
+  --lapis: #1F4E9C;
+  --ochre: #A8701E;
+  --card: #F7F4EE;
+  --rule: #CFC7B7;
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --font-body: "Newsreader",Georgia,"Times New Roman",serif;
+  --font-editorial: "Spectral",Georgia,"Times New Roman",serif;
+  --font-mono: "IBM Plex Mono",ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;
+  --measure: 62ch;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+    --card: #211E19; --rule: #3A342B; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14120F; --ink: #EDE8DE; --lapis: #7EA6ED; --ochre: #D6A45C;
+  --card: #211E19; --rule: #3A342B; color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--paper); color: var(--ink);
+  font-family: var(--font-body); font-size: 1.25rem; line-height: 1.62;
+  font-weight: 400; -webkit-font-smoothing: antialiased;
+  font-variant-numeric: tabular-nums lining-nums;
+}
+.wrap {
+  max-width: 50rem; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+p { margin: 0 0 1.1em; max-width: var(--measure); }
+a { color: var(--lapis); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+a:focus-visible, .hit:focus-visible { outline: 2px solid var(--lapis); outline-offset: 2px; }
+strong { font-weight: 600; }
+
+/* ---------- masthead ---------- */
+.mast { padding-block: 2.6rem 1.1rem; }
+.mast h1 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(2.5rem, 9.4vw, 4.6rem); line-height: 0.94;
+  letter-spacing: -0.022em; margin: 0 0 0.5rem; text-transform: uppercase;
+  text-wrap: balance;
+}
+.mast h1 .of { display: block; font-size: 0.36em; letter-spacing: 0.3em; font-weight: 500; opacity: 0.66; margin-bottom: 0.5rem; }
+.dateline {
+  display: flex; flex-wrap: wrap; gap: 0.4rem 1.2rem; align-items: baseline;
+  font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.07em;
+  text-transform: uppercase; border-top: 1px solid var(--ink); padding-top: 0.6rem;
+}
+.dateline .n { color: var(--lapis); }
+
+/* ---------- tape ---------- */
+.tape-band { border-block: 1px solid var(--rule); background: var(--card); margin-top: 1.4rem; }
+.tape {
+  display: flex; gap: 0; overflow-x: auto; scrollbar-width: thin;
+  padding-block: 0.85rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  max-width: 50rem; margin: 0 auto;
+}
+.tape .t {
+  flex: 0 0 auto; min-width: 0; padding: 0 1.15rem;
+  border-left: 1px solid var(--rule); font-family: var(--font-mono);
+}
+.tape .t:first-child { border-left: 0; padding-left: 0; }
+.tape .k { display: block; font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; white-space: nowrap; }
+.tape .v { display: block; font-size: 1.0625rem; font-weight: 600; white-space: nowrap; margin-top: 0.16rem; }
+.tape .v.dn { color: var(--ochre); }
+.tape .v.up { color: var(--lapis); }
+
+/* ---------- lede ---------- */
+.lede-block { padding-block: 2.4rem 0.6rem; }
+p.lede {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 400;
+  font-size: clamp(1.42rem, 3.1vw, 2rem); line-height: 1.36;
+  max-width: 38ch; margin: 0 0 1.3rem; text-wrap: pretty;
+}
+.standfirst { max-width: var(--measure); }
+.sincebox {
+  border-left: 3px solid var(--ochre); background: var(--card);
+  padding: 1rem 1.1rem 0.4rem; margin: 1.8rem 0 0; max-width: var(--measure);
+}
+.sincebox h3 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; margin: 0 0 0.6rem; color: var(--ochre); font-weight: 600;
+}
+.sincebox p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.75rem; }
+
+/* ---------- sections ---------- */
+section { padding-block: 2.6rem 0.4rem; }
+.sechead { display: flex; align-items: baseline; gap: 0.75rem; border-top: 2px solid var(--ink); padding-top: 0.7rem; margin-bottom: 1.6rem; }
+.sechead .num {
+  font-family: var(--font-editorial); font-style: italic; font-weight: 600;
+  font-size: 1.55rem; line-height: 1; color: var(--ochre);
+}
+.sechead h2 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.015em; font-size: clamp(1.3rem, 3.6vw, 1.65rem); margin: 0; line-height: 1.05;
+}
+.sechead .sub {
+  margin-left: auto; font-family: var(--font-mono); font-size: 0.75rem;
+  letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; white-space: nowrap;
+}
+
+/* ---------- items ---------- */
+article.item { padding-bottom: 2.2rem; }
+article.item + article.item { border-top: 1px solid var(--rule); padding-top: 1.9rem; }
+.kicker {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); font-weight: 600; margin-bottom: 0.45rem;
+}
+.kicker.fu { color: var(--lapis); }
+article.item h3 {
+  font-family: var(--font-display); font-weight: 700; letter-spacing: -0.01em;
+  font-size: clamp(1.56rem, 4.5vw, 2.05rem); line-height: 1.1; margin: 0 0 0.85rem;
+  text-wrap: balance; max-width: 32ch;
+}
+.srcline {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.5;
+  letter-spacing: 0.02em; opacity: 0.82; max-width: var(--measure); margin: 0;
+}
+.srcline b { font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.7; }
+
+/* ---------- figures ---------- */
+figure { margin: 1.7rem 0; }
+.figscroll { overflow-x: auto; scrollbar-width: thin; }
+.fig-svg { display: block; width: 100%; min-width: 30rem; max-width: 100%; height: auto; color: var(--ink); }
+.figcard { background: var(--card); border: 1px solid var(--rule); padding: 1rem 1rem 0.6rem; }
+figcaption {
+  font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.55;
+  margin-top: 0.7rem; opacity: 0.85; max-width: 60ch;
+}
+figcaption b { letter-spacing: 0.09em; text-transform: uppercase; font-weight: 600; opacity: 0.72; }
+.fig-svg .ax { font-family: var(--font-mono); font-size: 13px; opacity: 0.72; }
+.fig-svg .axt { font-family: var(--font-mono); font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.66; }
+.fig-svg .lb { font-family: var(--font-mono); font-size: 13.5px; font-weight: 600; }
+.fig-svg .lbv { font-family: var(--font-mono); font-size: 15px; font-weight: 600; }
+.fig-svg .dgl { font-family: var(--font-mono); font-size: 12.5px; letter-spacing: 0.09em; font-weight: 600; }
+.fig-svg .dgt { font-family: var(--font-mono); font-size: 13px; }
+.fig-svg .dgs { font-family: var(--font-mono); font-size: 14.5px; font-weight: 600; }
+.fig-svg .dgb { font-family: var(--font-display); font-size: 34px; font-weight: 700; }
+.fig-svg .dgb2 { font-family: var(--font-display); font-size: 44px; font-weight: 700; }
+.fig-svg .dgeq { font-family: var(--font-display); font-size: 38px; font-weight: 700; opacity: 0.7; }
+.fig-svg .hit { cursor: crosshair; }
+.legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.05em; margin: 0.2rem 0 0; }
+.legend span { display: inline-flex; align-items: center; gap: 0.4rem; }
+.legend i { width: 1.1rem; height: 0; border-top-width: 3px; border-top-style: solid; display: inline-block; }
+#tip {
+  position: absolute; pointer-events: none; opacity: 0; transition: opacity 0.1s;
+  background: var(--ink); color: var(--paper); font-family: var(--font-mono);
+  font-size: 0.75rem; line-height: 1.5; padding: 0.45rem 0.6rem; border-radius: 3px;
+  z-index: 20; white-space: nowrap;
+}
+details.tbl { margin-top: 0.8rem; }
+details.tbl summary { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; opacity: 0.75; }
+details.tbl .tw { overflow-x: auto; margin-top: 0.7rem; }
+table { border-collapse: collapse; font-family: var(--font-mono); font-size: 0.75rem; }
+th, td { text-align: right; padding: 0.3rem 0.6rem; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+thead th { border-bottom: 1px solid var(--ink); font-weight: 600; }
+
+/* ---------- meter rows & paired bars ---------- */
+.meters, .pairs { display: grid; gap: 0.9rem; font-family: var(--font-mono); }
+.mrow .ml, .prow .pl { font-size: 0.8125rem; line-height: 1.4; margin-bottom: 0.3rem; }
+.mrow .ml b, .prow .pl b { font-weight: 600; }
+.track { height: 14px; background: color-mix(in srgb, var(--rule) 55%, transparent); border-radius: 0 4px 4px 0; position: relative; }
+.fill { height: 100%; border-radius: 0 4px 4px 0; display: block; }
+.fill.o { background: var(--ochre); }
+.fill.l { background: var(--lapis); }
+.pbars { display: grid; gap: 3px; }
+.pbars .row { display: grid; grid-template-columns: minmax(0,1fr) 4.2rem; gap: 0.6rem; align-items: center; }
+.pbars .val { font-size: 0.8125rem; font-weight: 600; }
+.mrow .val { font-size: 0.8125rem; font-weight: 600; margin-left: 0.4rem; }
+.hitrow { cursor: crosshair; outline-offset: 3px; }
+.hitrow:focus-visible { outline: 2px solid var(--lapis); }
+
+/* ---------- explainer ---------- */
+.explainer { background: var(--card); border-block: 1px solid var(--rule); }
+.explainer .inner {
+  max-width: 62rem; margin: 0 auto; padding-block: 2.6rem 1rem;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.explainer h3 {
+  font-family: var(--font-display); font-weight: 700; text-transform: uppercase;
+  font-size: clamp(1.9rem, 6vw, 2.8rem); line-height: 1.02; letter-spacing: -0.015em;
+  margin: 0 0 0.8rem;
+}
+p.standfirst-ex {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.28rem;
+  line-height: 1.44; max-width: 42ch; margin-bottom: 1.8rem;
+}
+.cols { columns: 2; column-gap: 2.6rem; column-rule: 1px solid var(--rule); }
+.cols p { max-width: none; }
+.cols h4 {
+  font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--ochre); margin: 1.4rem 0 0.5rem;
+  break-after: avoid; font-weight: 600;
+}
+.cols h4:first-child { margin-top: 0; }
+.cols figure { column-span: all; break-inside: avoid; margin: 2rem 0 2.2rem; }
+blockquote.pull {
+  font-family: var(--font-editorial); font-style: italic; font-size: 1.3rem;
+  line-height: 1.42; border-left: 3px solid var(--lapis); margin: 1.5rem 0;
+  padding-left: 1rem; color: var(--ink); break-inside: avoid;
+}
+
+/* ---------- numbers ---------- */
+.nums { display: grid; gap: 1.2rem; }
+.numrow { display: grid; grid-template-columns: minmax(0, 13rem) 1fr; gap: 0.4rem 1.6rem; align-items: start; border-top: 1px solid var(--rule); padding-top: 1.1rem; }
+.numrow:first-child { border-top: 0; padding-top: 0; }
+.numrow .big {
+  font-family: var(--font-display); font-weight: 700; line-height: 0.98;
+  font-size: clamp(2.1rem, 7vw, 3rem); letter-spacing: -0.02em; color: var(--lapis);
+}
+.numrow .unit { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; opacity: 0.68; margin-top: 0.35rem; display: block; }
+.numrow .say { font-size: 1.06rem; line-height: 1.58; }
+.numrow .say p { margin-bottom: 0.6em; max-width: 52ch; }
+.numrow .say p:last-child { margin-bottom: 0; }
+
+/* ---------- watch ---------- */
+.watch { display: grid; gap: 1.5rem; }
+.watchitem { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0 1rem; }
+.watchitem .no { font-family: var(--font-editorial); font-style: italic; font-weight: 600; font-size: 1.5rem; color: var(--ochre); line-height: 1.1; }
+.watchitem h4 { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin: 0 0 0.4rem; line-height: 1.16; letter-spacing: 0.005em; }
+.watchitem p { font-size: 1.06rem; line-height: 1.58; margin-bottom: 0.5em; }
+
+/* ---------- colophon ---------- */
+.colophon { border-top: 2px solid var(--ink); margin-top: 2.6rem; padding-block: 1.6rem 3rem; }
+.colophon h4 { font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 0.7rem; color: var(--ochre); font-weight: 600; }
+.colophon p { font-size: 1.06rem; line-height: 1.56; }
+.colophon .fine { font-family: var(--font-mono); font-size: 0.75rem; line-height: 1.6; opacity: 0.8; max-width: 70ch; }
+.colophon .fine a { word-break: break-word; }
+
+@media (max-width: 860px) {
+  .cols { columns: 1; column-rule: none; }
+}
+@media (max-width: 560px) {
+  body { font-size: 1.1875rem; line-height: 1.62; }
+  :root { --measure: 100%; }
+  .tape .k, .legend, figcaption, .srcline, table, th, td,
+  details.tbl summary, .colophon .fine, .kicker, .sechead .sub,
+  .sincebox h3, .cols h4, .numrow .unit, .colophon h4 { font-size: 0.8125rem; }
+  .tape .v { font-size: 1.125rem; }
+  .numrow { grid-template-columns: 1fr; }
+  .watchitem { grid-template-columns: 1.8rem 1fr; }
+  .fig-svg { min-width: 26rem; }
+  .explainer .inner, .mast { padding-block-start: 1.9rem; }
+  p.standfirst-ex { font-size: 1.18rem; }
+  blockquote.pull { font-size: 1.18rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #tip { transition: none; }
+}
+@media (max-width: 560px) {
+  #mechfig .fig-svg { min-width: 720px; }
+  .figscroll { padding-bottom: 6px; }
+  .fig-svg .ax, .fig-svg .dgt { font-size: 14px; }
+}
+
+/* ---------- spending strip ---------- */
+.strip { display: flex; gap: 2px; height: 30px; }
+.strip .seg { display: block; min-width: 3px; height: 100%; cursor: crosshair; }
+.strip .seg:first-child { border-radius: 4px 0 0 4px; }
+.strip .seg:last-child { border-radius: 0 4px 4px 0; }
+.seg.l, .striplist i.l { background: var(--lapis); }
+.seg.o, .striplist i.o { background: var(--ochre); }
+.seg.g, .striplist i.g { background: color-mix(in srgb, var(--ink) 28%, var(--card)); }
+.striplist { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 0.35rem 1.4rem; margin-top: 0.9rem; font-family: var(--font-mono); font-size: 0.8125rem; }
+.striplist .sl { display: grid; grid-template-columns: 0.8rem minmax(0,1fr) auto; gap: 0.5rem; align-items: center; border-bottom: 1px solid var(--rule); padding-bottom: 0.25rem; }
+.striplist i { width: 0.8rem; height: 0.8rem; border-radius: 2px; display: block; }
+.striplist b { font-weight: 600; }
+@media (max-width: 560px) {
+  #capfig .fig-svg { min-width: 600px; }
+  .striplist { font-size: 0.8125rem; }
+}
+</style>
+</head>
+<body>
+
+<div id="tip" role="status" aria-live="polite"></div>
+
+<header class="wrap mast">
+  <h1><span class="of">The</span>Kabul Ledger</h1>
+  <div class="dateline">
+    <span>Sunday 27 December 2026</span>
+    <span class="n">The week to 27 December</span>
+    <span>Afghanistan&rsquo;s economy, weekly</span>
+  </div>
+</header>
+
+<div class="tape-band">
+  <div class="tape">
+    <div class="t"><span class="k">AFN / USD, Kabul dealer, 26 Dec</span><span class="v dn">67.50</span></div>
+    <div class="t"><span class="k">Bank withdrawal limit</span><span class="v up">none</span></div>
+    <div class="t"><span class="k">Inflation, Nov, y/y</span><span class="v">6.1%</span></div>
+    <div class="t"><span class="k">Prices, Nov, m/m</span><span class="v dn">+0.9%</span></div>
+    <div class="t"><span class="k">Diesel, litre</span><span class="v dn">76 &uarr; from 71</span></div>
+    <div class="t"><span class="k">Flour, 49 kg, retail</span><span class="v">1,650</span></div>
+    <div class="t"><span class="k">Trade gap, November</span><span class="v">~$1.0bn</span></div>
+    <div class="t"><span class="k">Bank deposits, Q2</span><span class="v">$2.9bn</span></div>
+  </div>
+</div>
+
+<div class="wrap lede-block">
+  <p class="lede">Last Sunday, five years after the Taliban took Kabul, Afghans were told they could have all their money back. The real test is whether they leave it in the bank.</p>
+  <div class="standfirst">
+    <p>The central bank lifted the last limits on withdrawals and handed six banks full licences to work without interest. Officials called it a vote of confidence in their own system. It is also an appeal. Most Afghan money now sits in tins and safes, not in accounts, and a bank can only lend what people are willing to leave with it.</p>
+    <p>The rest of the week asks where the money that does exist goes. A World Bank tally shows the state spending nearly half its budget on security and two and a half per cent on health, days before donor money for 560 clinics runs out. Pakistan and the Taliban traded airstrikes again. Prices rose faster in November. This week&rsquo;s explainer shows how a bank lends when it may not charge interest, and why that is the smaller of Afghan banking&rsquo;s problems.</p>
+  </div>
+
+  <div class="sincebox">
+    <h3>Since last time</h3>
+    <p>We said Kabul diesel at 71 afghanis a litre was the early signal for pressure on Iran&rsquo;s border. It rose to 76 this week, and petrol to 85. We found no report that American inspections have reached the Iran&ndash;Afghanistan crossings, so the cause is unproven. No new count of returns was published.</p>
+  </div>
+</div>
+
+<section class="wrap" aria-labelledby="s1">
+  <div class="sechead"><span class="num">I</span><h2 id="s1">The Week</h2><span class="sub">Four stories</span></div>
+
+  <article class="item">
+    <div class="kicker">Money &amp; banking</div>
+    <h3>The cash limits are gone. Now the banks have to win the cash back</h3>
+    <p>Afghans can now withdraw as much of their own money as they like. Da Afghanistan Bank, the central bank, announced on 20 December that &ldquo;all remaining restrictions&rdquo; on customers&rsquo; accounts were lifted. The limits had stood in some form for more than five years.</p>
+    <p>They began in the panic of August 2021. Aid stopped, the country&rsquo;s reserves abroad were frozen, and queues formed outside every branch. The new authorities capped personal withdrawals at $200 a week. The cap rose to $400 that November and to $600 in April 2023, when companies moved to a limit of 5 per cent of their deposits a week. Money deposited after November 2021 was never capped, which tells you what the rule was for: protecting old deposits the banks could not pay out all at once.</p>
+    <p>At the same ceremony, governor Noor Ahmad Agha gave six banks full licences to operate under Islamic rules, with no interest charged or paid. Amu TV named them: Bank-e-Millie Afghan, Pashtany Bank, Afghanistan International Bank, Afghan United Bank, Ghazanfar Bank and the Microfinance Bank. The finance minister added that banks&rsquo; spare cash, backed by government guarantees, had paid for infrastructure contracts worth about 6 billion afghanis (roughly $90 million) over two years.</p>
+    <p>None of this brings back the customers who left. The World Bank&rsquo;s November update said the limits had been &ldquo;progressively lifted&rdquo; but trust &ldquo;has not fully recovered.&rdquo; Fewer than one adult in ten has an account. Officials gave no figure for how much was still restricted, so nobody outside the central bank can say how many people this week&rsquo;s change actually freed.</p>
+
+    <figure id="capfig">
+      <div class="figcard">
+        <div class="figscroll">
+          <svg class="fig-svg" viewBox="0 0 640 262" role="img" aria-label="Step chart of the weekly cap on personal bank withdrawals: 200 dollars from August 2021, 400 from November 2021, 600 from April 2023, and no limit from 20 December 2026.">
+            <g stroke="currentColor" stroke-opacity="0.16" stroke-width="1">
+              <line x1="70" y1="168.6" x2="610" y2="168.6"/><line x1="70" y1="117.1" x2="610" y2="117.1"/><line x1="70" y1="65.7" x2="610" y2="65.7"/>
+            </g>
+            <line x1="70" y1="220" x2="610" y2="220" stroke="currentColor" stroke-opacity="0.6"/>
+            <g class="ax" text-anchor="end"><text x="62" y="172.6">$200</text><text x="62" y="121.1">$400</text><text x="62" y="69.7">$600</text><text x="62" y="224">$0</text></g>
+            <g class="ax" text-anchor="middle"><text x="111.4" y="240">2022</text><text x="210.8" y="240">2023</text><text x="310.1" y="240">2024</text><text x="409.5" y="240">2025</text><text x="508.8" y="240">2026</text></g>
+            <g stroke="currentColor" stroke-opacity="0.5"><line x1="111.4" y1="220" x2="111.4" y2="225"/><line x1="210.8" y1="220" x2="210.8" y2="225"/><line x1="310.1" y1="220" x2="310.1" y2="225"/><line x1="409.5" y1="220" x2="409.5" y2="225"/><line x1="508.8" y1="220" x2="508.8" y2="225"/></g>
+            <path d="M70,168.6 H94.8 V117.1 H235.6 V65.7 H600" fill="none" stroke="var(--lapis)" stroke-width="2.5"/>
+            <line x1="600" y1="65.7" x2="600" y2="28" stroke="var(--ochre)" stroke-width="2.5" stroke-dasharray="5 4"/>
+            <polygon points="594,32 600,20 606,32" fill="var(--ochre)"/>
+            <text class="lb" x="590" y="24" text-anchor="end" fill="var(--ochre)">Limit removed, 20 Dec 2026</text>
+            <text class="dgt" x="76" y="160">$200 a week</text>
+            <text class="dgt" x="100" y="109">$400</text>
+            <text class="dgt" x="241" y="57">$600 a week, from April 2023</text>
+            <text class="axt" x="70" y="258">Weekly cap on personal withdrawals, US dollars</text>
+            <rect class="hit" x="70" y="150" width="25" height="36" fill="transparent" tabindex="0" data-tip="Aug 2021: $200 a week per person"/>
+            <rect class="hit" x="95" y="99" width="141" height="36" fill="transparent" tabindex="0" data-tip="Nov 2021 to Apr 2023: $400 a week"/>
+            <rect class="hit" x="236" y="48" width="364" height="36" fill="transparent" tabindex="0" data-tip="Apr 2023 to Dec 2026: $600 a week; companies 5% of deposits a week"/>
+            <rect class="hit" x="585" y="14" width="30" height="52" fill="transparent" tabindex="0" data-tip="20 Dec 2026: all remaining limits lifted"/>
+          </svg>
+        </div>
+      </div>
+      <figcaption><b>Five years of rationing.</b> The weekly cap on personal withdrawals, as reported at each change. Accounts opened after 3 November 2021 were exempt. Companies were held to $40,000 a week before April 2023, then 5 per cent of deposits a week. Dates are announcement dates.</figcaption>
+    </figure>
+
+    <p class="srcline"><b>Sources</b> <a href="https://english.news.cn/20261220/11834bbbf499424e8c72c2867f043e6b/c.html">Xinhua, 20 Dec</a> &middot; <a href="https://amu.tv/259194/">Amu TV, 20 Dec</a> &middot; <a href="https://www.thekabultimes.com/afghanistan-lifts-all-remaining-restrictions-on-bank-accounts-customers-gain-full-access-to-deposits/">Kabul Times, 21 Dec</a> &middot; <a href="https://en.didpress.com/42258/">DID Press, 20 Dec</a> &middot; <a href="https://afintl.com/en/202304033582">Afghanistan International, Apr 2023</a> &middot; <a href="https://thedocs.worldbank.org/en/doc/f2bc573d321cea645142da37660c6d78-0280012026/original/Fall-ADU-November-2026-Full-Final.pdf">World Bank, Nov 2026</a></p>
+  </article>
+
+  <article class="item">
+    <div class="kicker">State budget &amp; aid</div>
+    <h3>Nearly half the budget goes on security. Health gets two and a half per cent</h3>
+    <p>The Afghan state has spent 201 billion afghanis so far this fiscal year, about $3 billion. Forty-seven per cent of it went on security. That is from the World Bank&rsquo;s latest monthly monitor, as reported by Amu TV on 21 December; the document was not yet on the Bank&rsquo;s site when we looked.</p>
+    <p>The rest of the split tells you what the government thinks is its job. Education got 15 per cent. Roads, power and mines got 9. Health got 5.1 billion afghanis, or 2.5 per cent: about $77 million, under $2 for each Afghan. Wages and salaries fell 10 per cent, and subsidies and social benefits fell 20. An earlier UN monitoring report, using the Bank&rsquo;s figures for the first half of the year, had security at 46 per cent, so the pattern is steady rather than a one-month blip.</p>
+    <p>The timing is what makes the number bite. On New Year&rsquo;s Day, international money stops for 546 primary clinics and 14 hospitals, which the health ministry is expected to take over. UNICEF said this month that more than 300 child-nutrition sites have already closed in eight months, while it treated about a million children for acute malnutrition between January and November, the most ever. Its $180 million nutrition appeal was 30 per cent funded at the end of October.</p>
+    <p>Revenue is not the constraint it might seem. The same monitor shows domestic revenue up 12 per cent on the year, to 198 billion afghanis, with non-tax income such as fees and tolls up 35 per cent. The state has money. This is where it chooses to put it.</p>
+
+    <figure id="spendfig">
+      <div class="figcard">
+        <div class="strip" role="img" aria-label="Government spending so far in fiscal 2026 by sector: security 47 per cent, education 15.3, infrastructure and natural resources 9.4, governance 8.4, economic governance 6.6, social protection 6.3, other 3.2, health 2.5, agriculture 1.2."></div>
+        <div class="striplist"></div>
+      </div>
+      <figcaption><b>Where 201 billion afghanis went.</b> Government spending by sector, fiscal year 2026 (from 21 March) to November, per cent. World Bank Afghanistan Economic Monitor, via Amu TV. Shares sum to 99.9 because of rounding.</figcaption>
+    </figure>
+
+    <p class="srcline"><b>Sources</b> <a href="https://amu.tv/259259/">Amu TV on the World Bank monitor, 21 Dec</a> &middot; <a href="https://www.longwarjournal.org/archives/2026/12/taliban-emir-consolidates-power-as-afghanistans-economic-challenges-mount.php">Long War Journal on the UN Monitoring Team, 7 Dec</a> &middot; <a href="https://www.devdiscourse.com/article/other/4023287-afghan-children-face-growing-hunger-as-over-300-nutrition-services-shut-down">Devdiscourse on UNICEF, 19 Dec</a> &middot; <a href="https://www.khaama.com/afghanistan-health-funding-cuts-2027/">Khaama Press, 2 Dec</a></p>
+  </article>
+
+  <article class="item">
+    <div class="kicker fu">Follow-up &middot; Trade &amp; transit</div>
+    <h3>A second round of airstrikes, and still no road to Karachi</h3>
+    <p>Pakistan bombed Barmal district in Paktika province on 23 December, its second exchange of strikes with the Taliban this month. UNAMA, the UN mission, counted at least eight civilians killed and 19 wounded. Pakistan said it killed at least 19 fighters of the Pakistani Taliban. Kabul said it hit back at an intelligence site in North Waziristan; that claim is unverified.</p>
+    <p>We <a href="https://markfaizi.dev/kabulledger/2026-12-13">wrote two weeks ago</a> about the first round, after an attack on the Reko Diq mine in Balochistan. Then, Pakistan&rsquo;s government told its Senate the crossings at Torkham and Chaman would stay shut &ldquo;until security improves.&rdquo; Security has got worse.</p>
+    <p>For trade, the World Bank&rsquo;s November monitor shows how far Afghanistan has already moved on. Central Asian routes carried 41.8 per cent of trade this fiscal year, direct trade with Iran 31.7 per cent and Iranian transit corridors another 21.9. Together that is about 95 per cent. The road through Pakistan to the port of Karachi, once the country&rsquo;s main outlet, has become a footnote. The cost is that every litre of diesel and sack of rice now depends on two neighbours instead of three.</p>
+    <p class="srcline"><b>Sources</b> <a href="https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php">Long War Journal, 24 Dec</a> &middot; <a href="https://amu.tv/259259/">Amu TV on the World Bank monitor, 21 Dec</a> &middot; <a href="https://markfaizi.dev/kabulledger/2026-12-13">Kabul Ledger, 13 Dec</a></p>
+  </article>
+
+  <article class="item">
+    <div class="kicker">Prices &amp; livelihoods</div>
+    <h3>Prices picked up in November, and diesel has turned</h3>
+    <p>Prices rose 0.9 per cent in November, against 0.1 per cent in October. Food rose 1.8 per cent in the month. Those are World Bank figures, again via Amu TV.</p>
+    <p>The surprise is that the yearly rate fell. Annual inflation was 6.1 per cent in November, with food at 7.4. In September the UN&rsquo;s World Food Programme had it at 7.8 per cent, the highest since 2022. A big jump a year ago has dropped out of the comparison, which flatters the annual number. The monthly one is the better guide to what a family in Kabul noticed at the shop.</p>
+    <p>This week&rsquo;s Kabul market survey by Pajhwok points the same way for fuel. Diesel rose from 71 to 76 afghanis a litre and petrol from 81 to 85. Flour held: a 49 kg sack of Kazakh flour still sells for 1,650 afghanis retail. The afghani softened again, to 67.50 to the dollar from 67.10. Because almost everything Afghans eat or burn is imported, a weaker afghani reaches the shop within weeks.</p>
+    <p class="srcline"><b>Sources</b> <a href="https://amu.tv/259259/">Amu TV on the World Bank monitor, 21 Dec</a> &middot; <a href="https://pajhwok.com/2026/12/26/fuel-gold-prices-up-in-kabul/">Pajhwok, 26 Dec</a></p>
+  </article>
+</section>
+
+<div class="explainer" aria-labelledby="s2">
+  <div class="inner">
+    <div class="sechead"><span class="num">II</span><h2 id="s2">How It Works</h2><span class="sub">The plumbing</span></div>
+    <h3>How a bank lends without interest</h3>
+    <p class="standfirst-ex">Afghan law now forbids banks to charge interest. They still lend. The trick is that the bank has to own the thing before you can owe it money.</p>
+
+    <div class="cols">
+      <h4>The rule</h4>
+      <p>Islamic law forbids riba, usually translated as interest: money earning money simply because time has passed. Since 2021 every Afghan bank has been told to convert. By August, the head of the Afghanistan Banks Association said almost all of the country&rsquo;s 12 commercial banks had finished or were close. Last Sunday the first six got full licences.</p>
+      <p>Lending does not stop. It changes shape. On the day of the licences, deputy prime minister Abdul Ghani Baradar listed the tools banks should use instead: murabaha, musharakah, wakalah, salam, ijarah and istisna. Each is a different answer to one question. How does a lender get paid for waiting, without charging for time?</p>
+
+      <h4>A cabinet for a pharmacy</h4>
+      <p>Take a pharmacist in Kabul who needs a refrigerated cabinet costing 400,000 afghanis. The figures here are ours, for illustration. An ordinary bank would lend her 400,000 in cash. She would pay it back with interest, and if she fell behind, the interest would keep running.</p>
+      <p>Under murabaha, a cost-plus sale, the bank buys the cabinet from the supplier itself. For a moment it owns it, with the risk that goes with owning. Then it sells the cabinet to her for 460,000 afghanis, payable in twelve monthly instalments of about 38,300.</p>
+      <p>The 60,000 is the bank&rsquo;s profit on a sale, agreed once. It cannot grow. If she pays late, the price stays 460,000. Banks usually charge a late fee, but under the rules it goes to charity rather than to the bank.</p>
+
+      <figure id="mechfig">
+        <div class="figcard">
+          <div class="figscroll">
+            <svg class="fig-svg" viewBox="0 0 760 350" role="img" aria-label="Diagram comparing an ordinary loan with murabaha. In an ordinary loan the bank lends cash to the pharmacist, who buys the cabinet and repays cash plus interest that grows if she is late. In murabaha the bank pays the supplier and owns the cabinet, then sells it to the pharmacist at a fixed price of 460,000 afghanis paid in twelve instalments that do not grow if she is late.">
+              <defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor"/></marker></defs>
+              <text class="dgl" x="20" y="38">AN ORDINARY LOAN</text>
+              <g fill="none" stroke="currentColor" stroke-width="1.5">
+                <rect x="20" y="56" width="150" height="56" rx="4"/><rect x="305" y="56" width="150" height="56" rx="4"/><rect x="590" y="56" width="150" height="56" rx="4"/>
+              </g>
+              <text class="dgs" x="95" y="81" text-anchor="middle">Bank</text><text class="dgt" x="95" y="100" text-anchor="middle">lends cash</text>
+              <text class="dgs" x="380" y="81" text-anchor="middle">Pharmacist</text><text class="dgt" x="380" y="100" text-anchor="middle">owes money</text>
+              <text class="dgs" x="665" y="81" text-anchor="middle">Supplier</text><text class="dgt" x="665" y="100" text-anchor="middle">sells cabinet</text>
+              <line x1="172" y1="84" x2="301" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah)"/>
+              <text class="dgt" x="237" y="76" text-anchor="middle">400,000 cash</text>
+              <line x1="457" y1="84" x2="586" y2="84" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah)"/>
+              <text class="dgt" x="522" y="76" text-anchor="middle">pays 400,000</text>
+              <path d="M380,114 V140 H95 V116" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah)"/>
+              <text class="dgt" x="237" y="160" text-anchor="middle">repays + interest, which grows if late</text>
+
+              <line x1="20" y1="184" x2="740" y2="184" stroke="currentColor" stroke-opacity="0.2"/>
+
+              <text class="dgl" x="20" y="214" fill="var(--ochre)">MURABAHA: A COST-PLUS SALE</text>
+              <g fill="none" stroke-width="1.5">
+                <rect x="20" y="232" width="150" height="56" rx="4" stroke="currentColor"/>
+                <rect x="305" y="232" width="150" height="56" rx="4" stroke="var(--ochre)" stroke-width="2.5"/>
+                <rect x="590" y="232" width="150" height="56" rx="4" stroke="currentColor"/>
+              </g>
+              <text class="dgs" x="95" y="257" text-anchor="middle">Supplier</text><text class="dgt" x="95" y="276" text-anchor="middle">sells to bank</text>
+              <text class="dgs" x="380" y="257" text-anchor="middle" fill="var(--ochre)">Bank</text><text class="dgt" x="380" y="276" text-anchor="middle">owns the cabinet</text>
+              <text class="dgs" x="665" y="257" text-anchor="middle">Pharmacist</text><text class="dgt" x="665" y="276" text-anchor="middle">pays monthly</text>
+              <line x1="303" y1="248" x2="174" y2="248" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah)"/>
+              <text class="dgt" x="237" y="241" text-anchor="middle">pays 400,000</text>
+              <line x1="172" y1="274" x2="301" y2="274" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah)"/>
+              <text class="dgt" x="237" y="300" text-anchor="middle">cabinet</text>
+              <line x1="457" y1="260" x2="586" y2="260" stroke="var(--ochre)" stroke-width="2" marker-end="url(#ah)"/>
+              <text class="dgt" x="522" y="252" text-anchor="middle">resells: 460,000</text>
+              <path d="M665,290 V316 H380 V292" fill="none" stroke="currentColor" stroke-width="1.5" marker-end="url(#ah)"/>
+              <text class="dgt" x="522" y="336" text-anchor="middle">12 &times; ~38,300, fixed even if late</text>
+            </svg>
+          </div>
+        </div>
+        <figcaption><b>The same cabinet, two contracts.</b> In a loan the bank sells money and charges for time. In murabaha it sells a cabinet and takes a profit on the sale, fixed on the day. The step in ochre is the one that matters: the bank must own the goods. Figures are illustrative.</figcaption>
+      </figure>
+
+      <h4>The other tools</h4>
+      <p>Each instrument fits a different need. Ijarah is a lease: the bank owns a lorry or a generator and rents it out. Salam is payment in advance for goods delivered later, which suits a farmer who needs cash at sowing and can deliver wheat at harvest. Istisna pays a builder or a workshop to make something to order. Musharakah is a partnership in which bank and borrower share profits and losses. Wakalah makes the bank an agent for a fee.</p>
+      <p>Depositors change too. A current account becomes safekeeping, earning nothing. A savings account becomes a share in what the bank earns, so the return is not promised in advance, and in a bad year it can fall.</p>
+
+      <blockquote class="pull">Islamic banking changes the paperwork of a loan. It cannot change who is willing to borrow, or who is willing to deposit.</blockquote>
+
+      <h4>What changes in practice</h4>
+      <p>Critics say murabaha is a loan in a costume, and the bank&rsquo;s markup is usually priced much like interest. But the costume has consequences. Because the bank must buy something, it finds it easy to finance goods: stock for a shop, a machine, seed. It finds it harder to lend plain cash for wages or an emergency. Every deal needs more paperwork and a scholar&rsquo;s sign-off.</p>
+
+      <h4>Why Afghan banks barely lend anyway</h4>
+      <p>The bigger problem is not the contract. It is that Afghan banks lend very little of any kind. In October 2025 they were financing only about 10 per cent of their deposits, and the central bank ordered them to raise that to 30 per cent over three years. Lending to private firms was 32 billion afghanis in August, about $490 million, or roughly 2 per cent of the economy (our arithmetic). The World Bank calls formal lending &ldquo;near-collapsed.&rdquo;</p>
+      <p>The reasons are plain. Old loans worth 27 per cent of the book are not being repaid. There is no working credit bureau to tell a bank who pays, and no deposit insurance to calm savers. So banks keep their money liquid or abroad, and now lend some of it to the state, as the finance minister&rsquo;s 6 billion afghanis of infrastructure deals show.</p>
+      <p>That is where last Sunday&rsquo;s news connects. Lending needs deposits, and deposits need trust. Of 591 billion afghanis of broad money in August, 396 billion was cash held outside the banks. Transferable deposits had fallen 7.2 per cent in a year. A family that could take out only $200 a week in 2021 learned to keep its savings at home. Lifting the limit removes the reason to stay away. It does not, by itself, give anyone a reason to come back.</p>
+    </div>
+    <p class="srcline"><b>Sources</b> <a href="https://thedocs.worldbank.org/en/doc/f2bc573d321cea645142da37660c6d78-0280012026/original/Fall-ADU-November-2026-Full-Final.pdf">World Bank, Afghanistan Development Update, Nov 2026</a> (lending ratios, bad loans, money supply, accounts) &middot; <a href="https://www.islamicfinancenews.com/afghanistans-transition-to-full-compliance-where-is-it-now.html">Islamic Finance News, Aug 2026</a> &middot; <a href="https://www.thekabultimes.com/afghanistan-lifts-all-remaining-restrictions-on-bank-accounts-customers-gain-full-access-to-deposits/">Kabul Times, 21 Dec</a> (instruments) &middot; <a href="https://amu.tv/259194/">Amu TV, 20 Dec</a> (infrastructure deals)</p>
+  </div>
+</div>
+
+<section class="wrap" aria-labelledby="s3">
+  <div class="sechead"><span class="num">III</span><h2 id="s3">By the Numbers</h2><span class="sub">Three figures</span></div>
+  <div class="nums">
+    <div class="numrow">
+      <div><div class="big">$1bn</div><span class="unit">Trade gap, November alone</span></div>
+      <div class="say"><p>Afghanistan imported $1.26 billion of goods in November and exported $257 million. The difference, about a billion dollars in one month, has to be paid in foreign money that the country does not earn by selling things.</p><p>It comes from aid, remittances from Afghans abroad, and the UN&rsquo;s flown-in cash. Every cut to any of them shows up as a squeeze on this gap.</p></div>
+    </div>
+    <div class="numrow">
+      <div><div class="big">27%</div><span class="unit">Bank loans not being repaid</span></div>
+      <div class="say"><p>More than a quarter of the loans on Afghan banks&rsquo; books are old ones that have stopped paying, mostly left over from before 2021.</p><p>A bank carrying that much dead weight lends cautiously, whatever the contract is called. In a healthy system the figure is in single digits.</p></div>
+    </div>
+    <div class="numrow">
+      <div><div class="big">1.9</div><span class="unit">Card terminals per 100,000 adults</span></div>
+      <div class="say"><p>That is the World Bank&rsquo;s count of shop payment machines, about 80 times fewer than in Pakistan. Most of the ones that exist are used to take out cash.</p><p>It means a bank account is hard to use for daily life even when it is open. Lifting the withdrawal limit helps people reach their money; it does not help them spend it without cash.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="s4">
+  <div class="sechead"><span class="num">IV</span><h2 id="s4">What to Watch</h2><span class="sub">Into January</span></div>
+  <div class="watch">
+    <div class="watchitem"><div class="no">1</div><div>
+      <h4>Do deposits come back to the banks?</h4>
+      <p>The first test of lifting the limits is the central bank&rsquo;s own figures for deposits and cash outside banks in the new year. Watch too for the other six banks getting Islamic licences, and for any detail of the &ldquo;capital market&rdquo; the finance minister says the Taliban leader has ordered.</p>
+    </div></div>
+    <div class="watchitem"><div class="no">2</div><div>
+      <h4>A third exchange of fire with Pakistan</h4>
+      <p>Two rounds of strikes in one month make a third more likely. The economic risk is not Torkham, which is already shut, but anything that spills toward the Iranian and Central Asian routes now carrying about 95 per cent of trade.</p>
+    </div></div>
+    <div class="watchitem"><div class="no">3</div><div>
+      <h4>Whether the wet winter arrives</h4>
+      <p>Forecasters expected a strong El Ni&ntilde;o to bring above-average rain and snow from December to February, after an autumn with barely half the usual rain. FEWS NET&rsquo;s January monitor will say whether it came. Rain-fed wheat, and next summer&rsquo;s flour prices, depend on it.</p>
+    </div></div>
+  </div>
+</section>
+
+<footer class="wrap colophon">
+  <h4>On the numbers in this edition</h4>
+  <p>Afghanistan has not held a census since 1979. Nearly every national figure here is an estimate built from thin material: irregular household surveys, phone polls, market visits in a sample of provinces, satellite imagery and customs paperwork. The World Bank&rsquo;s November monitor reached us through a news report, not the document itself, so its spending, trade and inflation figures are as Amu TV published them. The central bank gave no figure for how much money was still under withdrawal limits. Casualty counts from the airstrikes differ by side, and we give UNAMA&rsquo;s. The murabaha example uses our own illustrative numbers. Where sources disagree we give both and say so; we never present an estimate as a measurement.</p>
+  <p class="fine">The Kabul Ledger is written weekly for readers outside Afghanistan. Half of it is news and half of it teaches, on the view that someone who follows it for six months should understand how the country&rsquo;s economy works rather than merely being up to date. Figures as published on 27 December 2026. Exchange rate and Kabul prices: Pajhwok&rsquo;s weekly survey, 26 December. Spending, trade, revenue and inflation: World Bank Afghanistan Economic Monitor, November 2026, via Amu TV. Banking structure: World Bank Afghanistan Development Update, November 2026. This edition is archived at markfaizi.dev/kabulledger/2026-12-27.</p>
+</footer>
+
+<script>
+{
+  const S=[["Security",47,"l"],["Education",15.3,"g"],["Infrastructure & natural resources",9.4,"g"],["Governance",8.4,"g"],["Economic governance & private sector",6.6,"g"],["Social protection",6.3,"g"],["Other",3.2,"g"],["Health",2.5,"o"],["Agriculture",1.2,"g"]];
+  const st=document.querySelector('#spendfig .strip');
+  if(st) st.innerHTML=S.map(([k,v,c])=>`<span class="seg ${c} hitrow" tabindex="0" style="flex:${v} 1 0" data-tip="${k}: ${v}% of spending"></span>`).join('');
+  const sl=document.querySelector('#spendfig .striplist');
+  if(sl) sl.innerHTML=S.map(([k,v,c])=>`<div class="sl"><i class="${c}"></i><span>${k.replace('&','&amp;')}</span><b>${v}%</b></div>`).join('');
+}
+</script>
+<script>
+(function () {
+  var tip = document.getElementById('tip');
+  if (!tip) return;
+  function show(el) {
+    tip.textContent = el.getAttribute('data-tip');
+    tip.style.opacity = '1';
+    var r = el.getBoundingClientRect();
+    var t = tip.getBoundingClientRect();
+    var x = r.left + r.width / 2 + window.scrollX - t.width / 2;
+    x = Math.max(8, Math.min(x, window.innerWidth - t.width - 8));
+    tip.style.left = x + 'px';
+    tip.style.top = (r.top + window.scrollY - t.height - 6) + 'px';
+  }
+  function hide() { tip.style.opacity = '0'; }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-tip]'), function (h) {
+    h.addEventListener('mouseenter', function () { show(h); });
+    h.addEventListener('focus', function () { show(h); });
+    h.addEventListener('mouseleave', hide);
+    h.addEventListener('blur', hide);
+  });
+})();
+</script>
+<script type="application/json" id="edition-memory">{"date": "2026-12-27", "title": "Kabul Ledger — 27 December", "lede": "Last Sunday, five years after the Taliban took Kabul, Afghans were told they could have all their money back. The real test is whether they leave it in the bank.", "lead_theme": "money-banking", "sections": ["The Week", "How It Works", "By the Numbers", "What to Watch"], "items": [{"slug": "bank-limits-lifted", "theme": "money-banking", "kind": "new", "headline": "The cash limits are gone. Now the banks have to win the cash back", "gist": "DAB 20 Dec: all remaining withdrawal restrictions lifted (caps $200/wk Aug 2021, $400 Nov 2021, $600 Apr 2023; companies $40k/wk then 5% of deposits/wk; accounts after 3 Nov 2021 exempt); full Islamic licences to six banks (BMA, Pashtany, AIB, Microfinance Bank, AUB, Ghazanfar), governor Noor Ahmad Agha; finance minister: ~6bn AFN infrastructure contracts over two years funded by banks' surplus with govt guarantees; Taliban leader ordered a capital market. WB: trust not fully recovered, <10% adults have accounts; deposits $2.9bn Q2 2026. No figure for how much was still restricted."}, {"slug": "spending-split", "theme": "state-budget", "kind": "new", "headline": "Nearly half the budget goes on security. Health gets two and a half per cent", "gist": "WB Afghanistan Economic Monitor (Nov data) via Amu 21 Dec, document not yet on WB site: FY2026 spending to Nov 201.3bn AFN (+12.2%); security 94.7bn 47%, education 15.3, infrastructure 9.4, governance 8.4, econ governance 6.6, social protection 6.3, other 3.2, health 5.1bn 2.5%, agriculture 1.2; wages -10%, subsidies/benefits -20%; deficit 3.4bn AFN ~0.2% GDP; revenue 197.9bn +12%, customs cumulative -14%, non-tax +35%. UN Monitoring Team H1: security 46%. UNICEF (19 Dec): 300+ nutrition sites closed in 8 months, ~1m children treated Jan-Nov (record), $180m nutrition appeal 30% funded end-Oct; 546 clinics + 14 hospitals lose donor money 1 Jan."}, {"slug": "pakistan-border-strikes", "theme": "trade-transit", "kind": "followup", "headline": "A second round of airstrikes, and still no road to Karachi", "gist": "23 Dec Pakistan struck Barmal, Paktika; UNAMA at least 8 civilians killed, 19 wounded; Pakistan claims 19+ TTP killed; Taliban claim retaliation on North Waziristan intelligence site (unverified); second exchange of December. Torkham/Chaman still shut. WB monitor FY2026 trade routes: Central Asia 41.8%, direct Iran 31.7%, Iranian transit 21.9% (~95% together). Nov exports $257m, imports $1.26bn; export markets India 36.6%, Uzbekistan 16.5%, Iran 8.5%; import sources Iran 35.1%, China 14.4%, UAE 10.1%."}, {"slug": "november-prices", "theme": "prices-livelihoods", "kind": "new", "headline": "Prices picked up in November, and diesel has turned", "gist": "WB via Amu: Nov m/m +0.9% (Oct +0.1%), food +1.8% m/m; y/y 6.1%, food 7.4% (WFP Sept 7.8%). Pajhwok 26 Dec: diesel 71->76 AFN/l, petrol 81->85, LPG 65->63/kg, flour 49 kg Kazakh 1,600 wholesale / 1,650 retail, dealer USD buying 67.10->67.50."}], "visuals": ["weekly cap on personal bank withdrawals Aug 2021-Dec 2026 as a step chart, lapis steps $200/$400/$600 with an ochre dashed arrow off the top for 'limit removed'", "government spending FY2026 to November by sector as a single 100% segmented strip with a ranked key list beneath, security in lapis, health in ochre, others grey", "ordinary loan v murabaha as a two-lane flow diagram (bank, pharmacist, supplier), the bank-owns-the-cabinet box in ochre"], "watch": [{"text": "Whether deposits return to banks and cash outside banks falls after the limits were lifted; further Islamic licences for the other six banks; any detail of the ordered capital market", "due": "2027-01-31"}, {"text": "A third Pakistan-Taliban exchange of strikes, and any spillover toward the Iranian and Central Asian routes carrying ~95% of trade", "due": "2027-01-10"}, {"text": "Whether the forecast wet El Nino winter arrives: FEWS NET January seasonal monitor on rain and snow for rain-fed wheat", "due": "2027-01-10"}], "threads_open": [{"slug": "bank-limits-lifted", "question": "Do deposits and the cash-to-broad-money ratio move after limits were lifted (396bn of 591bn AFN cash in Aug 2026)? Do the other six banks get Islamic licences, does financing-to-deposit rise from ~10% toward the 30% target, and is anything published about the capital market or the 6bn AFN bank-funded infrastructure contracts?", "next_check": "2027-01-31"}, {"slug": "spending-split", "question": "Does the WB November monitor appear on the Bank's site to confirm Amu's figures? Does health spending rise above 2.5% once the ministry takes over 546 clinics and 14 hospitals on 1 Jan, and does security stay near 47%?", "next_check": "2027-01-24"}, {"slug": "pakistan-border-strikes", "question": "After the 23 Dec Paktika strikes (second exchange in December), does fighting escalate further, does it touch Iranian or Central Asian routes, and is any condition for reopening Torkham and Chaman named?", "next_check": "2027-01-10"}, {"slug": "november-prices", "question": "Does December CPI keep monthly inflation near 0.9% or ease, does Kabul diesel stay above 76 AFN, and does the afghani keep softening past 67.50?", "next_check": "2027-01-24"}], "threads_closed": ["azizi-energy", "mining-pipeline", "india-trade", "water-security"], "explainer": {"area": "plumbing", "topic": "How a bank lends without interest: riba ban and conversion of Afghanistan's 12 banks (first six full licences 20 Dec); murabaha as a cost-plus sale worked through a pharmacist's 400,000 AFN cabinet resold at 460,000 in 12 instalments of ~38,300 that cannot grow if late (late fees to charity); ijarah, salam, istisna, musharakah, wakalah; deposits as safekeeping or profit shares; in practice goods are easy to finance and cash hard; the bigger constraint is that banks barely lend at all — financing-to-deposit ~10% Oct 2025 with a 30% target over three years, private credit 32bn AFN (~2% of GDP, our arithmetic), 27% legacy NPLs, no credit bureau or deposit insurance, banks liquid/abroad or lending to the state; and the link to lifting withdrawal limits — 396bn of 591bn AFN broad money is cash, transferable deposits -7.2%, trust is the binding input"}, "publication": "kabulledger"}</script>
+</body>
+</html>
