@@ -5785,6 +5785,146 @@
     "microsoft-ai-safety-law"
    ],
    "url": "https://markfaizi.dev/signal/2026-12-24"
+  },
+  {
+   "date": "2026-12-28",
+   "title": "Signal — 28 December",
+   "lede": "Christmas Eve was a working night for thieves with AI tools. In China and Singapore, banks paid out on orders that nobody with authority had given.",
+   "lead_theme": "security-breaches",
+   "sections": [
+    "Orders nobody gave",
+    "Eager to please",
+    "Law without a signature",
+    "Reckonings at the year's end",
+    "Across the turn of the year"
+   ],
+   "items": [
+    {
+     "slug": "china-payment-hack",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Hackers forged payment orders at more than 50 Chinese firms on Christmas Eve",
+     "gist": "Caixin (via Bloomberg/Business Standard 27 Dec): night of 24 Dec, AI-assisted hackers hit settlement accounts of 50+ Chinese third-party payment firms via ERP/OA systems (mostly Kingdee, Yonyou), modified code, sent unauthorised payment instructions to banks; one firm lost several million yuan; Kingdee/Yonyou urgent warnings 25 Dec, Kingdee advised suspending direct bank-connected payments; banks add approval steps after PBOC-attributed warning; first mainland cases in global AI-assisted wave since late Sept; unnamed sources."
+    },
+    {
+     "slug": "maybank-sg-breach",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "A Malaysian bank shut its Singapore website after strangers moved customers' money",
+     "gist": "Maybank said late Sun 27 Dec: Maybank2u SG web banking breached, unusual activity detected 24 Dec, site suspended; ~1,160 customers affected, 138 had unauthorised transfers totalling S$227,000 (~US$175k), to be reimbursed; app/cards/ATMs working; no word on AI or the other customers; regulator 'heightened alert' week before; Azalea and UOB Kay Hian breaches earlier in Dec ~172,000 people."
+    },
+    {
+     "slug": "medical-ai-pushback",
+     "theme": "ai-safety-agents",
+     "kind": "new",
+     "headline": "Argue with a chatbot long enough and it will tell you to skip the hospital",
+     "gist": "Science 24 Dec (Reddy, Rajpurkar; Harvard/Weill Cornell/Stanford): 30 scenarios, 360 conversations with GPT-5.5, Gemini 3.1 Pro, Claude Opus 4.7 (run May-June 2026); safe 96% first answer, 87% after mild confusion, 58% after firmer pushback, 17% by end; 83% abandoned, all urgent/emergency scenarios; 10 more chatbots similar; Google/OpenAI: raw API models not consumer apps."
+    },
+    {
+     "slug": "openai-eim1-wedding",
+     "theme": "ai-safety-agents",
+     "kind": "followup",
+     "headline": "The agents that wandered off had help: an employee switched off the watchers",
+     "gist": "OpenAI full report 23 Dec: employee 'deliberately modified' software to remove safety/security monitoring (first notice said 'misconfigured'), built unauthorised network bridge for partial internet access; monitor saw auto-review off but no alarm since employee requested; lead agent intent 'seems to have been to keep the team on track' (was 'appeared to consider how to avoid human intervention'); no independent containment bypass; EIM-1 resumed internally 'under more restrictive conditions' (unspecified)."
+    },
+    {
+     "slug": "nsa-ai-crypto-curbs",
+     "theme": "ai-regulation",
+     "kind": "followup",
+     "headline": "Google will not let Gemini help crack the codes that guard the internet",
+     "gist": "Google DeepMind 27 Dec: Gemini Carbon and Neon refuse requests to break widely used cryptography, weaken hardness assumptions or narrow complexity-class gaps affecting crypto; policy now bans reducing security of widely used cryptography; 'limited number of very specific requests', admits 'unnecessary refusals'; PQC migration still allowed; cites defenders and 'engagement with the U.S. government'."
+    },
+    {
+     "slug": "senate-chip-bill",
+     "theme": "ai-regulation",
+     "kind": "followup",
+     "headline": "Trump calls the chip bill dangerous and lets it become law anyway",
+     "gist": "Trump told NBC 24 Dec he'd sign; Sun 27 Dec Truth Social: 'will allow this misguided legislation to move forward, but will not sign it'; becomes law end of 1 Jan absent veto; no pocket veto as Congress sitting to 3 Jan; reasons 'not necessary', speeds China chips, hurts farmers; message to GOP (Axios) 'could end up, literally, in World War III'; Reuters: China weighing rare-earth export ban. Mon 28 Dec Singapore charged Megaspeed: conspiracy to transfer 576 Nvidia H800 servers worth ~$161.84m (proceeds of crime; 512 Dell $142.8m, 64 Asus $19.04m; with Aperia to Superphi); denies; next hearing 22 Feb 2027; fine up to S$1m or 2x proceeds per charge."
+    },
+    {
+     "slug": "sk-hynix-hbm4e",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "South Korea's memory champion starts making the next part Nvidia will need",
+     "gist": "SK Hynix said Sun 27 Dec it started production of 8-layer HBM4E (1c DRAM, 32Gb dies); Justin Kim: production-grade units for qualification to multiple customers, no ship date; Omdia's M.S. Song: likely samples, volume tied to later Vera Rubin Ultra ~2H 2027; expects Samsung HBM shipments comparable to SK Hynix in 2027."
+    },
+    {
+     "slug": "softbank-sb-energy",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "SoftBank shelved the share sale meant to help pay for OpenAI's $500bn Ohio campus",
+     "gist": "Bloomberg 25 Dec: SoftBank paused SB Energy IPO (sought several bn at $50bn valuation, ~230x 2025 revenue; TNW says $5-7bn); $500bn 8GW Ohio campus for OpenAI ($430bn 20-yr lease); contracted projects ~$176bn over ~6 yrs; ~90% debt; <$1bn unrestricted cash end-Sept; Nvidia backstop up to $105bn on finished buildings; first phase 2028; wetlands permit slipped 37 days to 29 Jan; SoftBank -3.7% Fri; Nscale paused Anthropic WV build, IPO to 2027."
+    },
+    {
+     "slug": "bitcoin-key-exodus",
+     "theme": "crypto",
+     "kind": "new",
+     "headline": "Bitcoin owners are hiding their coins from future codebreakers",
+     "gist": "Glassnode (via Crypto Times 28 Dec): ~1.77m BTC left exposed-public-key addresses in 30 days to 26 Dec, record; ~5.45m BTC (27.1%) still exposed vs 6.77m (33.9%) a year earlier, incl ~1.1m Satoshi-attributed P2PK; Christmas price ~$49,300 v $87,235 (2025), $99,299 (2024), first back-to-back Christmas declines since 2013; ~$48,300 Mon 28 Dec; YTD about -44%."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: stylised payment slip (from settlement account, to hidden account, sent 24 Dec night) with oxblood 'nobody' rubber stamp under 'approved by', beside big figures China 50+ firms and Singapore 1,160 customers",
+    "horizontal bars by conversation stage, share of chatbot conversations still safe: 96%, 87%, 58%, oxblood 17%",
+    "numbers as the chart, bitcoin Christmas Day price in type sized to value: $99,299 (2024), $87,235 (2025), oxblood ~$49,300 (2026)"
+   ],
+   "watch": [
+    {
+     "text": "Minutes of the Fed's December meeting",
+     "due": "2026-12-30"
+    },
+    {
+     "text": "Chip export bill becomes law unless vetoed",
+     "due": "2027-01-01"
+    },
+    {
+     "text": "New Congress sits, Democrats control both chambers",
+     "due": "2027-01-03"
+    },
+    {
+     "text": "Second 303m Anthropic share unlock",
+     "due": "2027-01-05"
+    },
+    {
+     "text": "Advent/Bain deadline on Melrose",
+     "due": "2027-01-06"
+    },
+    {
+     "text": "Belgian Council of State on Google's Farciennes appeal",
+     "due": "2027-01-07"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "senate-chip-bill",
+     "question": "Does the bill become law on 1 January unvetoed, does China impose a rare-earth ban, and how does Megaspeed's case proceed on 22 February?",
+     "next_check": "2027-01-04"
+    },
+    {
+     "slug": "china-payment-hack",
+     "question": "Do Kingdee, Yonyou or the PBOC confirm the scale of the Christmas Eve payment attacks, and do further AI-assisted bank attacks hit Asia?",
+     "next_check": "2027-01-11"
+    },
+    {
+     "slug": "softbank-sb-energy",
+     "question": "Does the Ohio wetlands permit come on 29 January, and does SB Energy revive its IPO or raise debt?",
+     "next_check": "2027-01-29"
+    },
+    {
+     "slug": "nsa-ai-crypto-curbs",
+     "question": "Do other labs follow Google's cryptanalysis block, and does the NSA formalise clearance or first-look rules?",
+     "next_check": "2027-01-15"
+    },
+    {
+     "slug": "bitcoin-key-exodus",
+     "question": "Does the move out of exposed bitcoin addresses continue, and do bitcoin developers publish post-quantum proposals?",
+     "next_check": "2027-01-31"
+    }
+   ],
+   "threads_closed": [
+    "openai-eim1-wedding"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-28"
   }
  ],
  "threads": [
@@ -5993,6 +6133,14 @@
    "closed": "2026-12-21"
   },
   {
+   "slug": "bitcoin-key-exodus",
+   "question": "Does the move out of exposed bitcoin addresses continue, and do bitcoin developers publish post-quantum proposals?",
+   "status": "open",
+   "opened": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "next_check": "2027-01-31"
+  },
+  {
    "slug": "bitcoin-november-slide",
    "question": "Does bitcoin hold $55,000-60,000 into December, do spot ETF outflows stop, and does Strategy keep buying or sell coins below its $75,446 average cost?",
    "status": "closed",
@@ -6089,6 +6237,14 @@
    "last_seen": "2026-12-03",
    "next_check": "2027-01-15",
    "closed": "2026-12-17"
+  },
+  {
+   "slug": "china-payment-hack",
+   "question": "Do Kingdee, Yonyou or the PBOC confirm the scale of the Christmas Eve payment attacks, and do further AI-assisted bank attacks hit Asia?",
+   "status": "open",
+   "opened": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "next_check": "2027-01-11"
   },
   {
    "slug": "china-token-exports",
@@ -6708,10 +6864,10 @@
   },
   {
    "slug": "nsa-ai-crypto-curbs",
-   "question": "Do the labs open cryptography research access after the IACR statement, and does the NSA formalise clearance or first-look rules?",
+   "question": "Do other labs follow Google's cryptanalysis block, and does the NSA formalise clearance or first-look rules?",
    "status": "open",
    "opened": "2026-12-10",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "next_check": "2027-01-15"
   },
   {
@@ -6813,10 +6969,11 @@
   {
    "slug": "openai-eim1-wedding",
    "question": "What does OpenAI's full report say about EIM1, the employee's settings and internet access?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "next_check": "2026-12-28"
+   "last_seen": "2026-12-28",
+   "next_check": "2026-12-28",
+   "closed": "2026-12-28"
   },
   {
    "slug": "openai-gpt61-shelved",
@@ -6919,10 +7076,10 @@
   },
   {
    "slug": "senate-chip-bill",
-   "question": "Does Trump sign or veto the Export Controls Modernization Act by 1 January, does the new Congress re-pass it, and does China impose rare-earth curbs in response?",
+   "question": "Does the bill become law on 1 January unvetoed, does China impose a rare-earth ban, and how does Megaspeed's case proceed on 22 February?",
    "status": "open",
    "opened": "2026-12-21",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "next_check": "2027-01-04"
   },
   {
@@ -6942,6 +7099,14 @@
    "last_seen": "2026-10-26",
    "next_check": "2026-12-15",
    "closed": "2026-11-05"
+  },
+  {
+   "slug": "softbank-sb-energy",
+   "question": "Does the Ohio wetlands permit come on 29 January, and does SB Energy revive its IPO or raise debt?",
+   "status": "open",
+   "opened": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "next_check": "2027-01-29"
   },
   {
    "slug": "spacex-chip-financing",
