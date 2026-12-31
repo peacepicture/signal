@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<!-- site-head:start · written by build.py, edits inside are overwritten -->
+<title>Signal - 31 December</title>
+<meta name="description" content="South Korea&#x27;s stock market beat every other big economy&#x27;s in 2026. It still finished the year 43 per cent below where it stood in June.">
+<link rel="canonical" href="https://markfaizi.dev/signal/2026-12-31">
+<link rel="icon" href="/assets/signal/icon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/signal/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/assets/signal/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#EDEAE7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141110" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Signal · markfaizi.dev">
+<meta property="og:title" content="Signal - 31 December">
+<meta property="og:description" content="South Korea&#x27;s stock market beat every other big economy&#x27;s in 2026. It still finished the year 43 per cent below where it stood in June.">
+<meta property="og:url" content="https://markfaizi.dev/signal/2026-12-31">
+<meta property="og:image" content="https://markfaizi.dev/assets/signal/og.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal: technology, AI and markets. Mondays and Thursdays at markfaizi.dev/signal.">
+<meta property="og:locale" content="en_GB">
+<meta property="article:published_time" content="2026-12-31">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/assets/signal/subscribe.js?v=f60a0b17" defer></script>
+<!-- site-head:end -->
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Signal - 31 December</title>
+<meta name="claude:search" content="Signal, a twice-weekly news digest on technology, AI and finance, edition of 31 December 2026. An editorial magazine page with a masthead, a strip of market figures, a lead chart of the South Korean stock index and nine short news stories in four sections, plus the week ahead. Like a newspaper front page or a newsletter.">
+<link rel="stylesheet" href="https://markfaizi.dev/assets/fonts/fonts.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,650;1,6..72,400&family=IBM+Plex+Mono:wght@400;500;600&family=Chakra+Petch:wght@700&display=swap">
+<style>
+/* Signal house style. Copied byte for byte from memory/signal-design/template.html
+   into every edition; never edit it inside an edition. */
+
+:root {
+  --paper:      #EDEAE7;
+  --paper-2:    #E4E0DC;
+  --ink:        #17110F;
+  --ink-soft:   #4C423E;
+  --ink-faint:  #6B605B;
+  --rule:       #C9C2BC;
+  --accent:     #8E1F2F;
+  --accent-wash:#E3D5D6;
+  --teal:       #1F5A5A;
+
+  --font-display: "TimeBurner","Chakra Petch","Eurostile","Bahnschrift","Trebuchet MS",sans-serif;
+  --page: 64rem;     /* 1,024px: every block aligns to these two edges */
+  --gutter: 2.5rem;
+  --font-body: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-lede: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:      #141110;
+    --paper-2:    #1D1917;
+    --ink:        #EDE7E3;
+    --ink-soft:   #BFB4AE;
+    --ink-faint:  #938782;
+    --rule:       #3A3331;
+    --accent:     #D96076;
+    --accent-wash:#33201F;
+    --teal:       #5AAFAB;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper:      #141110;
+  --paper-2:    #1D1917;
+  --ink:        #EDE7E3;
+  --ink-soft:   #BFB4AE;
+  --ink-faint:  #938782;
+  --rule:       #3A3331;
+  --accent:     #D96076;
+  --accent-wash:#33201F;
+  --teal:       #5AAFAB;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.62;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.wrap {
+  max-width: calc(var(--page) + 32px);
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 0 4rem;
+}
+
+
+/* ---------- market figures ----------
+   Six figures, evenly spread between the page's two edges. Text face only,
+   and the sign shows direction, not colour. On phones the row slides sideways. */
+.tape { border-bottom: 1px solid var(--rule); padding-block: .9rem 1.2rem; }
+.tape dl { display: flex; justify-content: space-between; gap: 1rem; margin: 0; white-space: nowrap; }
+.tape dl > div { display: grid; grid-template-columns: auto auto; column-gap: .5em; align-items: baseline; }
+.tape dt { grid-column: 1 / -1; }
+.tape dt, .tape .d { font-size: 13px; line-height: 1.4; color: var(--ink-faint); }
+.tape dd { margin: 0; font-size: 20px; line-height: 1.35; font-variant-numeric: lining-nums tabular-nums; }
+.tape .d { font-style: italic; }
+@media (max-width: 759px) {
+  .tape { padding-block: .2rem 1.05rem; }
+  .tape dl {
+    justify-content: flex-start;
+    gap: clamp(20px, calc(50vw - 145px), 64px);      /* the third figure is always cut by the edge, so it's clear there is more */
+    margin-inline: -16px; padding-inline: 16px;      /* slides right to the screen edge */
+    /* the sides melt away while there is more that way; the script sets --l and --r as you swipe */
+    --fade: linear-gradient(90deg, transparent, #000 var(--l, 16px), #000 calc(100% - var(--r, 16px)), transparent);
+    -webkit-mask-image: var(--fade); mask-image: var(--fade);
+    overflow-x: auto; scroll-snap-type: x proximity; scroll-padding: 44px; scrollbar-width: none;
+  }
+  .tape dl::-webkit-scrollbar { display: none; }
+  .tape dl > div { flex: none; scroll-snap-align: start; column-gap: .4em; }
+  .tape dd { font-size: 19.5px; }
+  .tape dt, .tape .d { font-size: 13px; }
+}
+
+/* ---------- lede ---------- */
+
+.lede-block { padding-block: 2.4rem 0; }
+
+.lede {
+  font-family: var(--font-body);
+  font-style: normal;
+  font-weight: 400;
+  font-size: clamp(1.55rem, 5.4vw, 2.1rem);
+  line-height: 1.24;
+  letter-spacing: -.01em;
+  font-variation-settings: "opsz" 72;
+  margin: 0;
+  text-wrap: balance;
+}
+
+.figure { margin: 2rem 0 1.6rem; }
+.figure svg { display: block; width: 100%; height: auto; max-width: 100%; }
+/* one short line under each chart, centred on it */
+.cap {
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--ink-faint);
+  margin-top: .8rem;
+}
+
+.standfirst p { margin: 0 0 1.1rem; }
+.standfirst p:last-child { margin-bottom: 0; }
+
+
+/* ---------- sections ---------- */
+
+
+
+.item { margin-bottom: 2.7rem; }
+.item:last-child { margin-bottom: 0; }
+
+
+.hl {
+  font-family: var(--font-body);
+  font-weight: 650;
+  font-size: clamp(1.45rem, 4.9vw, 1.85rem);
+  line-height: 1.16;
+  letter-spacing: -.005em;
+  margin: 0 0 .8rem;
+  text-wrap: balance;
+  font-variation-settings: "opsz" 48;
+}
+
+.item p { margin: 0 0 1rem; }
+.item p:last-of-type { margin-bottom: .9rem; }
+
+.src {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: var(--ink-faint);
+}
+.src a { color: var(--ink-soft); text-decoration: none; border-bottom: 1px solid var(--rule); }
+.src a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.pull {
+  margin: 1.8rem 0;
+  padding: 0 0 0 1.2rem;
+  border-left: 3px solid var(--accent);
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: clamp(1.28rem, 4.4vw, 1.52rem);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.pull cite {
+  display: block;
+  margin-top: .7rem;
+  font-family: var(--font-mono);
+  font-style: normal;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+/* ---------- week ahead ---------- */
+
+.ahead ol { list-style: none; margin: 0; padding: 0; }
+.ahead li {
+  display: grid;
+  grid-template-columns: 5.4rem 1fr;
+  gap: .4rem 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.ahead li:first-child { border-top: 1px solid var(--rule); }
+.ahead .when {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-top: .18rem;
+}
+.ahead .what { font-size: 17.5px; line-height: 1.52; }
+
+/* ---------- colophon ---------- */
+
+.colophon {
+  margin-top: 3.4rem;
+  border-top: 2px solid var(--ink);
+  padding-top: 1.1rem;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--ink-faint);
+}
+.colophon strong { color: var(--ink-soft); font-weight: 600; }
+
+/* ---------- charts ---------- */
+
+.chart { margin: 2.1rem 0; }
+.chart svg { display: block; width: 100%; height: auto; max-width: 100%; }
+
+@media (max-width: 560px) {
+  body { font-size: 18px; line-height: 1.64; }
+  .src, .colophon { font-size: 12.5px; }
+  .ahead .what { font-size: 17.5px; }
+  .ahead .when { font-size: 12.5px; }
+  .ahead li { grid-template-columns: 1fr; gap: .15rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+/* burgundy in a story always means: an earlier Signal story, at the exact line */
+.item p:not(.src) a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+/* ---------- test additions ---------- */
+
+
+/* Source links: at least 24px tall to tap */
+.src a { display: inline-block; padding-block: 4px; line-height: 16px; }
+
+/* "Other sources" button: looks like the source links beside it */
+.src button {
+  font: inherit; letter-spacing: inherit; line-height: 16px; color: var(--ink-soft);
+  background: none; border: 0; border-bottom: 1px solid var(--rule); border-radius: 0;
+  padding: 4px 0; margin: 0; cursor: pointer;
+}
+.src button:hover { color: var(--accent); border-bottom-color: var(--accent); }
+.src button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media print { .src-rest[hidden] { display: inline; } .src button { display: none; } }
+
+/* Edition navigation */
+.ed-nav {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: .6rem 1rem;
+  font-family: var(--font-mono); font-size: 13px; letter-spacing: .06em;
+  text-transform: uppercase; margin-top: 1.4rem;
+}
+.ed-nav a {
+  color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule);
+  padding-block: 6px;
+}
+.ed-nav a:hover { color: var(--accent); border-bottom-color: var(--accent); }
+
+@media (max-width: 560px) {
+
+  .lede-block { padding-block: 1.6rem 0; }
+  .hl { font-size: 1.5rem; }
+}
+
+
+/* ---------- page grid: 1,024px, every block on the same two edges ---------- */
+body { font-size: 19px; }
+
+
+/* One column. Every block runs the full page width, on the same two edges as
+   the masthead: SIGNAL on the left, the edition number on the right. */
+.lede { font-size: clamp(1.55rem, 4.2vw, 3rem); line-height: 1.18; max-width: none; }
+@media (min-width: 561px) { .lede, .hl { text-wrap: pretty; } }   /* headlines run the full width */
+/* below desktop a story's chart follows its text (it comes first in the HTML) */
+.item-cols { display: flex; flex-direction: column; }
+.item-cols .chart { order: 2; }
+@media (min-width: 900px) {
+  body { font-size: 20px; line-height: 1.6; }
+  .lede-block { padding-top: 2.6rem; }
+  .lede { font-size: 2rem; line-height: 1.25; }
+  .hl { font-size: 1.6rem; line-height: 1.2; margin-bottom: .6rem; }
+  .item.lead .hl { font-size: 1.8rem; }
+  .ahead .what { font-size: 1em; line-height: 1.6; }
+  .ahead li { grid-template-columns: 8rem minmax(0, 1fr); }
+
+  /* Charts are small and sit on the right; the text runs beside them, then
+     carries on underneath at full width */
+  .lede-cols, .item-cols { display: block; }
+  .lede-cols .figure, .item-cols .chart {
+    float: right; width: 27.5rem; margin: .5rem 0 .6rem 2.75rem;
+  }
+  .lede-cols .standfirst { margin-top: 1.5rem; }
+  .item-cols { display: flow-root; }
+
+}
+
+
+.tape-credit { margin-top: .8rem; }
+
+
+
+/* ---------- story layout: one story at a time ---------- */
+.items .item + .item { border-top: 1px solid var(--rule); padding-top: 1.6rem; }
+.item { margin-bottom: 2.6rem; }
+
+/* Section names are quiet labels: small, grey, no rule. The space around them
+   does the separating, so keep it generous. */
+.section, .ahead { margin-top: 4.25rem; }
+.section-head { margin-bottom: 2rem; }
+.section-title {
+  font-family: var(--font-body); font-weight: 600; font-size: 1.05rem; line-height: 1.3;
+  color: var(--ink-faint); margin: 0;
+}
+@media (min-width: 900px) {
+  .section, .ahead { margin-top: 5.5rem; }
+  .section-head { margin-bottom: 2.5rem; }
+}
+
+
+@media (max-width: 899px) {
+  /* the opening reads summary, then chart, then updates */
+  .lede-cols { display: flex; flex-direction: column; }
+  .lede-side { display: contents; }
+  .lede-cols .standfirst { order: 1; margin-top: 1.4rem; }
+  .lede-cols .figure { order: 2; margin-top: 1.8rem; }
+}
+
+/* ---------- masthead, 20 December: one clean row ----------
+   SIGNAL, then the date beside it, then the edition number flush right in
+   burgundy, all on one baseline. On scroll the header collapses into a slim
+   bar: SIGNAL shrinks, the date slides in beside it and the row stays on one
+   baseline (script at the bottom of the HTML). */
+.masthead {
+  position: sticky; top: 0; z-index: 20;
+  background: var(--paper);
+  padding-block: 2.5rem 1.1rem;
+}
+.mh-row { display: flex; align-items: baseline; gap: 0 1rem; white-space: nowrap; }
+.mh-row > * { transform-origin: 0 0; will-change: transform; }
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 3rem;
+  line-height: .9;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  color: var(--ink);
+  margin: 0;
+}
+.mh-date, .mh-no {
+  margin: 0;
+  font-family: var(--font-body);
+  font-style: italic;
+  font-size: 16px;
+  line-height: 1.3;
+}
+.mh-date { color: var(--ink-soft); }
+.mh-no { color: var(--accent); margin-left: auto; }
+.bl { display: inline-block; width: 0; height: 0; vertical-align: baseline; }  /* baseline probe for the script */
+
+/* soft fade under the bar once it has collapsed: text scrolling up melts into the paper */
+.masthead::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 3rem;
+  background: linear-gradient(to bottom,
+    var(--paper) 0%, var(--paper) 20%,
+    color-mix(in srgb, var(--paper) 70%, transparent) 55%,
+    color-mix(in srgb, var(--paper) 0%, transparent) 100%);
+  pointer-events: none; opacity: var(--fade, 0);
+}
+
+@media (max-width: 899px) {
+  .mh-date .yr { display: none; }
+}
+@media (max-width: 560px) {
+  .masthead { padding-block: 1.9rem .9rem; }
+  /* SIGNAL shrinks just enough for the date and number to fit beside it */
+  .wordmark { font-size: clamp(1.75rem, calc((100vw - 250px) / 4), 2.4rem); }
+  .mh-row { gap: 0 .7rem; }
+  .mh-date, .mh-no { font-size: 15px; }
+}
+@media (max-width: 359px) {
+  .mh-date .wd { display: none; }   /* very narrow phones drop the weekday */
+}
+
+/* arriving from a later edition: clear the sticky bar, tint the linked line */
+.item[id], .section-title[id] { scroll-margin-top: 6.5rem; }
+::target-text { background: var(--accent-wash); color: inherit; }
+
+/* ---------- neat text ----------
+   Normal word spacing, left-aligned: no justifying, no split words. "pretty"
+   evens out the line ends a little and avoids a single word on the last line. */
+.standfirst p, .item p:not(.src) { text-wrap: pretty; }
+/* A paragraph that starts beside a chart keeps that width to its end */
+@media (min-width: 900px) {
+  .standfirst p, .item-cols .body p { display: flow-root; }
+}
+
+
+/* ---------- charts that speak (guide: designs/chart-guide.md) ----------
+   One burgundy mark shows the point, the rest is ink or grey, and one small
+   centred line underneath (.cap) says it. Everything is scoped to .ch. */
+.ch { display: flex; flex-direction: column; font-size: 16px; line-height: 1.35; }
+.ch button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.ch button:focus-visible, .ch input:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.ch .num { font-family: var(--font-mono); font-size: 13.5px; }
+.ch .read { font-size: 15.5px; line-height: 1.45; color: var(--ink-soft); min-height: 2.9em; text-align: center; text-wrap: balance; margin-top: .7rem; }
+.ch .read b { font-weight: 600; color: var(--ink); }
+.ch .axis { position: relative; height: 1.2rem; margin-top: .5rem; font: 400 12px/1.2 var(--font-mono); color: var(--ink-faint); }
+.ch .axis span { position: absolute; transform: translateX(-50%); }
+.ch .axis span:first-child { transform: none; }
+.ch .axis span:last-child { transform: translateX(-100%); }
+.ch .tl { position:relative }
+.ch .tl .r { padding:0 0 1.05rem }
+.ch .tl .top { display:flex;justify-content:space-between;gap:1rem;margin-bottom:.3rem }
+.ch .tl .end { color:var(--ink-faint);font-size:15px }
+.ch .lane { display:block;position:relative;height:8px }
+.ch .lane i { position:absolute;top:0;height:8px;border-radius:4px;background:var(--ink-soft) }
+.ch .lane i.o { border-radius:0;background:linear-gradient(90deg,var(--ink-soft),transparent) }
+.ch .lane i.o:first-child { border-radius:4px 0 0 4px }
+.ch .lane i:not(:last-child) { border-radius:4px 0 0 4px }
+.ch .lane .gh { position:absolute;inset:0;opacity:.2 }
+.ch .lane .fl { position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--p,100%)) 0 0) }
+.ch .lane .panic { width:8px;left:0;border-radius:50%;background:var(--accent) }
+.ch .tl .first .top span:first-child { color:var(--accent);font-weight:600 }
+.ch input[type=range] { touch-action:pan-y }
+.ch input[type=range] { -webkit-appearance:none;appearance:none;display:block;width:calc(100% + 22px);margin:.2rem -11px 0;height:32px;background:none;cursor:grab }
+.ch input::-webkit-slider-runnable-track { height:1px;background:var(--ink-faint) }
+.ch input::-moz-range-track { height:1px;background:var(--ink-faint) }
+.ch input::-webkit-slider-thumb { -webkit-appearance:none;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent) }
+.ch input::-moz-range-thumb { width:20px;height:20px;border-radius:50%;background:var(--paper);border:1.5px solid var(--accent) }
+.ch .fall { position:relative;height:190px;margin-top:.8rem;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none }
+.ch .fall svg { position:absolute;inset:0;width:100%;height:100%;overflow:visible }
+.ch .fall .ln { fill:none;stroke:var(--ink-soft);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linejoin:round }
+.ch .fall .wash { fill:var(--accent);opacity:.13 }
+.ch .ref { position:absolute;left:0;right:0;border-top:1.5px solid var(--ink-faint) }
+.ch .gap { position:absolute;width:3px;margin-left:-1.5px;background:var(--accent);transition:left .3s,top .3s,height .3s }
+.ch .gl { position:absolute;white-space:nowrap;font-size:15px;line-height:1.1;color:var(--ink);transition:left .3s,top .3s;pointer-events:none }
+.ch .gl b { display:block;font:500 1.5rem/1 Newsreader,serif }
+.ch .days { display:grid;grid-template-columns:repeat(4,1fr);margin-top:.7rem }
+.ch .days button,.ch .days div { text-align:center;padding:.35rem 0;line-height:1.35 }
+.ch .days span { display:block;font-size:15px;color:var(--ink-faint) }
+.ch .days [aria-pressed=true] * { color:var(--ink) }
+.ch .days .num { color:var(--ink-soft) }
+.ch .days b { display:inline-block;border-bottom:2px solid transparent }
+.ch .days [aria-pressed=true] .num { border-color:var(--accent) }
+.ch .days b { font-weight:400 }
+.ch .reft { position:absolute;right:0;transform:translateY(-135%);font-size:14px;font-style:italic;color:var(--ink-faint) }
+.ch .pt { position:absolute;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--ink-soft);box-shadow:0 0 0 2px var(--paper);transition:background-color .25s,transform .25s }
+.ch .pt.sel { background:var(--accent);transform:scale(1.3) }
+.ch .sw { display:flex;gap:1.5rem;margin-bottom:1.1rem }
+.ch .sw button { color:var(--ink-faint);padding:4px 0;border-bottom:2px solid transparent }
+.ch .sw [aria-pressed=true] { color:var(--ink);border-color:var(--accent) }
+.ch .tax { margin-bottom:1.3rem }
+.ch .tax:last-of-type { margin-bottom:.3rem }
+.ch .tax .top { display:flex;align-items:baseline;justify-content:space-between;margin-bottom:.45rem }
+.ch .tax .v { font-size:1.9rem;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums }
+.ch .tax .was { color:var(--ink-faint);font-size:15px;margin-right:.7rem;transition:opacity .4s }
+.ch .tax .b { position:relative;height:14px }
+.ch .tax .b i { position:absolute;left:0;top:0;height:14px;border-radius:0 4px 4px 0 }
+.ch .tax .g { background:var(--ink-faint);opacity:.22 }
+.ch .tax .hi { background:var(--accent);opacity:.4 }
+.ch .tax .lo { background:var(--accent) }
+.ch .tax .b i { transition:width 1.1s cubic-bezier(.5,0,.1,1) }
+.ch.today .was { opacity:0 }
+@media (prefers-reduced-motion: no-preference) {
+  .js .ch .draw { clip-path: inset(-12px 100% -12px -12px); }
+  .js .ch.in .draw { clip-path: inset(-12px); transition: clip-path 1s cubic-bezier(.3,.6,.2,1); }
+  .js .ch .late { opacity: 0; }
+  .js .ch.in .late { opacity: 1; transition: opacity .5s .5s, background-color .25s, transform .25s, left .3s, top .3s, height .3s; }
+}
+@media print { .ch input, .ch .sw { display: none; } }
+
+
+/* ---------- save button ----------
+   Bottom right of every story: copies the link to that story's own page. */
+.foot { display: flex; align-items: flex-end; gap: 1rem; clear: both; }
+.item .foot .src { flex: 1; min-width: 0; margin: 0; padding-bottom: 9px; }
+.save {
+  flex: none; display: grid; place-items: center; width: 44px; height: 44px;
+  margin-right: -11px;                       /* the icon, not its tap area, meets the page edge */
+  color: var(--ink-soft); -webkit-tap-highlight-color: transparent;
+}
+.save svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linejoin: round; }
+.save:hover, .save.saved { color: var(--accent); }
+.save.saved svg { fill: currentColor; }
+.save:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; }
+.save-note { flex: none; align-self: flex-end; line-height: 44px; font-size: 15px; font-style: italic; color: var(--ink-faint); margin-right: -.6rem; }
+.save-note:empty { display: none; }
+@media print { .save { display: none; } }
+
+/* ---------- a story on its own page ---------- */
+.story { padding-top: 2rem; }
+.story .hl { font-size: clamp(1.75rem, 6vw, 2.5rem); line-height: 1.14; margin-bottom: 1.5rem; }
+.story .shot { margin: 0 0 2rem; }
+.story .shot img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 627; object-fit: cover; }
+.story .shot .cap { margin: .8rem 0 0; }
+.story .shot .cap a { color: inherit; text-decoration-color: var(--rule); text-underline-offset: 2px; }
+.wordmark a { color: inherit; text-decoration: none; }
+
+
+/* ---------- chart text inside SVGs ----------
+   SVG charts use these classes for their words. Sizes are in viewBox units and
+   are set for a viewBox about 680 wide, so labels stay at 12px or more when the
+   chart is drawn small beside the text or on a phone. Colours come from
+   var(--ink), var(--ink-soft), var(--rule), var(--accent) and var(--teal). */
+.cx-lab { font-family: var(--font-mono); font-size: 19px; fill: var(--ink-faint); }
+.cx-val { font-family: var(--font-mono); font-size: 20px; font-weight: 600; fill: var(--ink); }
+.cx-key { font-family: var(--font-mono); font-size: 19px; font-weight: 600; fill: var(--ink-soft); }
+.cx-grid { stroke: var(--rule); stroke-width: 1; }
+.cx-axis { stroke: var(--ink-faint); stroke-width: 1; }
+@media (max-width: 560px) {
+  .cx-lab, .cx-key { font-size: 24px; }
+  .cx-val { font-size: 25px; }
+}
+.chart .cap { margin-top: .8rem; }
+
+/* links in the opening paragraphs follow the same rule as in stories */
+.standfirst p:not(.src) a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<main id="main">
+
+  <header class="masthead">
+    <div class="mh-row">
+      <h1 class="wordmark">Signal<span class="bl"></span></h1>
+      <p class="mh-date"><span class="wd">Thursday </span>31 December<span class="yr"> 2026</span></p>
+      <p class="mh-no">No.&nbsp;29</p>
+    </div>
+  </header>
+
+  <section class="tape" aria-label="Key figures for the period">
+    <dl>
+      <div><dt>S&amp;P 500</dt><dd>7,331</dd><dd class="d">&minus;0.8%</dd></div>
+      <div><dt>Nasdaq</dt><dd>24,730</dd><dd class="d">&minus;0.8%</dd></div>
+      <div><dt>Dow</dt><dd>49,963</dd><dd class="d">&minus;1.0%</dd></div>
+      <div><dt>10-year Treasury</dt><dd>5.07%</dd><dd class="d">29 Dec</dd></div>
+      <div><dt>Brent</dt><dd>$87.03</dd><dd class="d">&minus;2.6%</dd></div>
+      <div><dt>Bitcoin</dt><dd>~$51,000</dd><dd class="d">31 Dec</dd></div>
+    </dl>
+  </section>
+
+  <section class="lede-block">
+    <p class="lede">South Korea's stock market beat every other big economy's in 2026. It still finished the year 43 per cent below where it stood in June.</p>
+    <div class="lede-cols">
+    <figure class="figure" aria-label="South Korea's KOSPI index closed 2025 at 4,214. It reached a record close of 9,115 on 22 June 2026 and ended 2026 at 5,178 on 30 December: up 22.9 per cent on the year, but 43 per cent below the peak."><svg viewBox="0 0 680 380" role="img" aria-labelledby="ks"><title id="ks">A stylised path through three closing levels of the KOSPI. End of 2025: 4,214. Record on 22 June 2026: 9,115. 30 December 2026: 5,178, in oxblood. A dashed line marks the starting level. Labels: up 22.9 per cent on the year, down 43 per cent from the peak.</title><line x1="60" y1="319" x2="640" y2="319" class="cx-grid" stroke-dasharray="5 6"/><text x="60" y="352" class="cx-lab">31 Dec 2025</text><text x="640" y="352" class="cx-lab" text-anchor="end">30 Dec 2026</text><polyline points="60,319 325,60 620,268" fill="none" stroke="var(--ink-soft)" stroke-width="3" stroke-linejoin="round"/><line x1="325" y1="60" x2="620" y2="268" stroke="var(--accent)" stroke-width="3"/><circle cx="60" cy="319" r="7" fill="var(--ink-soft)"/><circle cx="325" cy="60" r="7" fill="var(--ink-soft)"/><circle cx="620" cy="268" r="9" fill="var(--accent)"/><text x="72" y="300" class="cx-val">4,214</text><text x="345" y="52" class="cx-val">9,115</text><text x="345" y="78" class="cx-lab">record, 22 Jun</text><text x="670" y="238" class="cx-val" text-anchor="end" style="fill:var(--accent)">5,178</text><text x="670" y="306" class="cx-key" text-anchor="end" style="fill:var(--accent)">&minus;43% from peak</text><text x="150" y="262" class="cx-key">+22.9% on the year</text></svg><figcaption class="cap">Seoul's year: the best of the G20, and a long way down from June</figcaption></figure>
+
+    <div class="lede-side">
+    <div class="standfirst">
+      <p>That round trip is 2026 in small. Money rushed into anything tied to artificial intelligence, then thought again as oil, interest rates and doubt climbed together. Now the bills are arriving. The Fed's minutes show nearly every official expects to raise rates again, partly because the race to build data centres is pushing up prices. Oracle is borrowing almost $16bn from Broadcom to buy chips Broadcom helped design, for OpenAI to rent.</p>
+      <p>The holiday also showed how easy the machinery is to break into. Someone copied code from two of Google's best AI models. Coinbase lost about $86m to a bug on Christmas Day. In China, accountants were called back to their desks to unplug their computers. And two stories asked who checks the checkers: a hidden scan in Anthropic's desktop app, and an Indian ruling that a higher court says a judge let AI write.</p>
+      <p>Tomorrow the chip export bill becomes law, unless the President changes his mind at the last minute.</p>
+      <p class="src">Sources: <a href="https://www.khan.co.kr/en/article/202612301832047/">Kyunghyang Shinmun</a> &middot; <a href="https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when">TheStreet Pro</a> &middot; <a href="https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports">Business Recorder (Reuters)</a></p>
+    </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s1">
+    <div class="section-head"><h2 class="section-title" id="s1">The long way round</h2></div>
+
+    <div class="items">
+    <article id="kospi-round-trip" class="item wide lead">
+      <h3 class="hl">Seoul's share index doubled by June, then handed most of it back</h3>
+      <div class="body">
+      <p>South Korea's main share index, the KOSPI, closed the year on Wednesday at 5,177.80. That is 22.9 per cent higher than a year ago. The newspaper Kyunghyang Shinmun says no other G20 benchmark did better. Japan came next. America's S&amp;P 500 ranked ninth, up about 8 per cent.</p>
+      <p>The yearly figure hides the ride. The KOSPI doubled in the first half, carried by a frenzy for Samsung Electronics and SK Hynix, the two memory makers that supply Nvidia. It closed at a record 9,114.55 on 22 June. Then it fell, and kept falling.</p>
+      <p>Several things went wrong at once. Oil rose during America's war with Iran. Central banks raised rates. Investors began to doubt that the huge spending on AI would pay off. In May Seoul had allowed funds that magnify the daily moves of a single stock, and ordinary savers piled in. The exchange's circuit breakers, which halt all trading after a sharp fall, tripped 11 times this year. In 2025 they never tripped once.</p>
+      <p>Foreign investors sold a net 262.6tn won of Korean shares, about $197bn. Local savers bought 126.3tn won. Samsung ended at 176,100 won, half its June high. SK Hynix finished 61 per cent below its peak, though still 76 per cent up on the year.</p>
+      <p>Tokyo told a gentler version. The Nikkei closed its year on Wednesday at 61,060, up about 21 per cent. It was the first year-end above 60,000, but still well short of June's record of 72,366.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://www.khan.co.kr/en/article/202612301832047/">Kyunghyang Shinmun</a> &middot; <a href="https://www.koreajoongangdaily.com/business/kospi-falls-116-as-chip-export-curbs-and-cuba-strikes-rattle-seoul-stocks/13047626">Korea JoongAng Daily</a> &middot; <a href="https://koreatimes.co.kr/economy/20261227/korean-stocks-see-record-rally-sharp-reversal-in-2026">The Korea Times</a> &middot; <a href="https://english.news.cn/20261230/72653e23ca9348ef8231ed9447bf5f3d/c.html">Xinhua</a> &middot; <a href="https://news.vocofm.com/en/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/236934">VOCO News</a></p>
+      <a class="save" href="/signal/2026-12-31/kospi-round-trip" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+
+    <article id="fed-rates" class="item wide has-chart">
+      <h3 class="hl">Nearly every Fed official wants more rises, and data centres are one reason why</h3>
+      <div class="item-cols">
+      <figure class="chart" aria-label="The 10-year Treasury yield was 4.92 per cent on 9 December, the day of the Fed's rise. It was 5.03 per cent on 23 December, 5.04 per cent on 24 and 28 December, and 5.07 per cent on 29 December."><svg viewBox="0 0 680 260" role="img" aria-labelledby="ty"><title id="ty">On the left, the figure 5.07 per cent in large oxblood type: the 10-year Treasury yield on 29 December. On the right, a small line through five readings: 4.92 per cent on 9 December, 5.03 on 23 December, 5.04 on 24 and 28 December, 5.07 on 29 December.</title><text x="20" y="60" class="cx-key">10-YEAR YIELD</text><text x="20" y="150" style="font-family:var(--font-body);font-size:84px;font-weight:600;fill:var(--accent)">5.07%</text><text x="20" y="194" class="cx-lab">29 December</text><line x1="380" y1="200" x2="650" y2="200" class="cx-axis"/><polyline points="380,186 569,109 582,102 637,102 650,81" fill="none" stroke="var(--ink-soft)" stroke-width="2.5" stroke-linejoin="round"/><circle cx="380" cy="186" r="6" fill="var(--ink-soft)"/><circle cx="569" cy="109" r="4.5" fill="var(--ink-soft)"/><circle cx="582" cy="102" r="4.5" fill="var(--ink-soft)"/><circle cx="637" cy="102" r="4.5" fill="var(--ink-soft)"/><circle cx="650" cy="81" r="7" fill="var(--accent)"/><text x="366" y="192" class="cx-val" text-anchor="end">4.92%</text><text x="380" y="232" class="cx-lab">9 Dec</text><text x="650" y="232" class="cx-lab" text-anchor="end">29 Dec</text><text x="380" y="256" class="cx-lab">Fed raises</text></svg><figcaption class="cap">What America pays to borrow for ten years kept climbing after the rise</figcaption></figure>
+      <div class="body">
+      <p>On 9 December the Fed <a href="https://markfaizi.dev/signal/2026-12-10#s2:~:text=The%20Federal%20Reserve%20raised%20its%20main%20interest%20rate%20by%20a%20quarter%20point%20on%20Wednesday%2C%20to%20a%20range%20of%204%20to%204.25%20per%20cent.">raised its main interest rate</a> to between 4 and 4.25 per cent, with nobody voting against. The minutes of that meeting, published on Wednesday, show how firmly officials mean to go on.</p>
+      <p>"Almost all" of them said further rises would probably be needed. A couple saw some merit in a half-point rise. Most said progress on inflation had stalled. Many worried that high inflation might be settling in.</p>
+      <p>One reason has grown louder. Officials "generally" agreed that demand for the kit that goes into data centres was "driving up prices" for related goods and services. In October only "many" had said so. A couple noted that dearer loans had already made some firms drop marginal AI projects.</p>
+      <p>They paid little heed to November's loss of 6,000 jobs. Markets had got there first. The 10-year Treasury yield rose from 4.92 per cent on the day of the rise to 5.07 per cent on 29 December, the Fed's own figures show. Traders put the odds of another rise on 27 January at 85 per cent. On Wednesday the Dow fell 1 per cent and closed below 50,000, its third losing day in a row.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://pro.thestreet.com/market-commentary/fed-minutes-almost-all-see-more-hikes-but-they-dont-say-when">TheStreet Pro (minutes, CME FedWatch)</a> &middot; <a href="https://www.federalreserve.gov/releases/h15">Federal Reserve H.15</a> &middot; <a href="https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low">CoinDesk</a> &middot; <a href="https://www.stocktitan.net/articles/stock-market-today-live-december-30-2026">StockTitan</a></p>
+      <a class="save" href="/signal/2026-12-31/fed-rates" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s2">
+    <div class="section-head"><h2 class="section-title" id="s2">Lending for the machines</h2></div>
+
+    <div class="items">
+    <article id="oracle-jalapeno" class="item wide lead">
+      <h3 class="hl">Broadcom will lend Oracle nearly $16bn to buy chips Broadcom helped design</h3>
+      <div class="body">
+      <p>Oracle has arranged to borrow up to $15.7bn from Broadcom to buy Jalape&ntilde;o, OpenAI's own AI chip, The Information reported on Tuesday. OpenAI's engineers designed the chip with Broadcom.</p>
+      <p>Follow the money round. Broadcom lends Oracle the cash. Oracle buys the chips, and could own them and lease them to OpenAI. OpenAI pays the rent. Yet OpenAI was on course to lose about $45bn this year, the Financial Times has reported, and it has no credit rating.</p>
+      <p>This is vendor financing: a supplier lends its customer the money to buy its own goods. It lifts sales today. It also leaves the supplier holding the risk if the customer at the end of the chain cannot pay.</p>
+      <p>Reuters could not confirm the report, and Oracle declined to comment. But this month both companies disclosed a loan of exactly $15.7bn, each without naming the other. Lenders are getting warier, according to the FT. Some now want loans on OpenAI-linked hardware repaid within three years, not five.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://www.brecorder.com/news/40456037/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips-reports">Business Recorder (Reuters)</a> &middot; <a href="https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips">The Information</a> &middot; <a href="https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/">AI Affairs (citing the FT)</a></p>
+      <a class="save" href="/signal/2026-12-31/oracle-jalapeno" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+
+    <article id="cxmt-delisted" class="item">
+      <h3 class="hl">America took China's biggest memory maker off its military list, and Micron's shares fell</h3>
+      <div class="body">
+      <p>The Pentagon has removed CXMT, China's largest maker of memory chips, from its list of companies tied to the Chinese military. The notice, dated 23 December, was made public on Monday.</p>
+      <p>It gives one reason: a court ruling. In August an appeals court found the Pentagon had listed Hesai, a Chinese maker of laser sensors for cars, without a fair hearing. CXMT sued ten days later, saying it has no military links. The Pentagon kept the right to list it again on other grounds.</p>
+      <p>Memory is scarce and dear, partly because AI data centres swallow so much of it. CXMT is the world's fourth-largest maker of DRAM, the working memory inside phones and laptops. Apple has been testing its chips, though the commerce secretary, Howard Lutnick, warned it off in August.</p>
+      <p>Rivals felt it at once. Micron opened 4.5 per cent lower in New York on Monday, and SK Hynix's American shares fell 4.1 per cent. The list never stopped private firms buying CXMT chips. A separate law will bar federal agencies from doing so from December 2027.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://public-inspection.federalregister.gov/2026-26493.pdf">Federal Register notice</a> &middot; <a href="https://thenextweb.com/news/us-removes-cxmt-pentagon-chinese-military-list">The Next Web</a> &middot; <a href="https://tribune.com.pk/story/2647855/us-removes-cxmt-from-pentagons-list-of-chinese-military-companies-notice-shows">Express Tribune (Reuters)</a></p>
+      <a class="save" href="/signal/2026-12-31/cxmt-delisted" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s3">
+    <div class="section-head"><h2 class="section-title" id="s3">Break-ins over the holiday</h2></div>
+
+    <div class="items">
+    <article id="gemini-code-theft" class="item wide lead">
+      <h3 class="hl">Someone stole code from two of Google's top AI models over Christmas</h3>
+      <div class="body">
+      <p>An attacker copied code from Gemini 4 Carbon and Gemini 4 Hydrogen on 24 and 25 December, Google said on Tuesday. Carbon is its most capable model. Alphabet also reported the break-in to American regulators.</p>
+      <p>The way in was ordinary. The attacker exploited "a vulnerability involving an employee credential" to reach a stand-alone testing system in Google's cloud. Google says it has seen no sign that customer or training data was touched, that the models were tampered with, or that an insider helped.</p>
+      <p>What it has not said matters more. "Code" could mean the software that runs a model. It could also mean the weights, the billions of numbers that are the model itself. Whoever holds the weights can run the model and strip out its safety rules. Google's own safety report says it cannot rule out that Carbon, without those safeguards, reaches its highest level of hacking ability.</p>
+      <p>The FBI is investigating, the Financial Times reports. Nobody has been named. Alphabet shares fell 1.6 per cent on Tuesday.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/">9to5Google (Google's statement)</a> &middot; <a href="https://www.techtimes.com/articles/333170/20261230/gemini-code-theft-google-has-not-said-whether-christmas-hack-reached-model-weights.htm">Tech Times</a> &middot; <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html">The Hacker News</a></p>
+      <a class="save" href="/signal/2026-12-31/gemini-code-theft" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+
+    <article id="china-payment-hack" class="item">
+      <h3 class="hl">China's police tell firms to unplug after the Christmas Eve payment raids</h3>
+      <div class="body">
+      <p>On Christmas Eve <a href="https://markfaizi.dev/signal/2026-12-28#s1:~:text=Hackers%20broke%20into%20the%20accounting%20systems%20of%20more%20than%2050%20Chinese%20payment%20companies%20on%20the%20night%20of%2024%20December.">hackers sent forged payment orders</a> through the accounting software of more than 50 Chinese payment firms. Now the state has stepped in.</p>
+      <p>On Tuesday the Ministry of Public Security told companies to cut any compromised network links at once. It told them to ask their banks to suspend the digital certificates that approve payments. Over the weekend accountants across the mainland were called back to their offices to take their computers off the internet, the South China Morning Post reported.</p>
+      <p>Banks are adding brakes. Payments to a new recipient now go to the firm's online bank for a second sign-off. Some lenders are curbing overnight transfers and lowering limits on large ones, Bloomberg reports. Bankers call it a temporary fix. Losses so far run to "millions of yuan", and the Post says the attacks have spread to universities.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://www.insurancejournal.com/news/international/2026/12/28/897120.htm">Insurance Journal (Bloomberg)</a> &middot; <a href="https://scmp.com/economy/policy/article/3379536/unplug-internet-chinese-firms-scramble-halt-cyberattacks-bank-payment-links">South China Morning Post</a></p>
+      <a class="save" href="/signal/2026-12-31/china-payment-hack" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+
+    <article id="coinbase-christmas-bug" class="item">
+      <h3 class="hl">A bug at Coinbase let thieves walk off with about $86m on Christmas Day</h3>
+      <div class="body">
+      <p>Coinbase says attackers exploited a flaw in the way it handles deposits on Christmas Day and took "a small amount of our corporate cash". Customers' money was not touched, the crypto exchange says, and the bug is fixed.</p>
+      <p>Blockchain trackers saw more than $86m leave through 40 wallets over several hours. Most of it was USDC, a token pegged to the dollar. The thief swapped most of it for ether and DAI, another dollar token. Coinbase did not confirm a total at first. CoinDesk now reports a figure of $87.5m, tied to deposits on the Solana network.</p>
+      <p>For scale, Coinbase held $8.6bn in cash at the end of September, so the loss is about 1 per cent of it. One researcher thinks the attack was prepared more than two months in advance.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals">BleepingComputer</a> &middot; <a href="https://www.scworld.com/brief/coinbase-addresses-deposit-processing-bug-following-multimillion-dollar-theft">SC Media</a> &middot; <a href="https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low">CoinDesk</a></p>
+      <a class="save" href="/signal/2026-12-31/coinbase-christmas-bug" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="s4">
+    <div class="section-head"><h2 class="section-title" id="s4">Who checks the checkers</h2></div>
+
+    <div class="items">
+    <article id="claude-desktop-scan" class="item wide lead">
+      <h3 class="hl">Anthropic's desktop app quietly inspected some users' computers, until people noticed</h3>
+      <div class="body">
+      <p>Anthropic has switched off a hidden test in its Claude Desktop app that inspected users' computers. A programmer's teardown, posted on GitHub and spread on X over the weekend, found the module. Anthropic had named it Umber Finch.</p>
+      <p>On Windows, the teardown says, it ran 153 checks. It noted the user name, the hardware, the network set-up and whether antivirus software was installed. It also counted key presses and mouse movements in Claude's window for five seconds, without recording what was typed. Anthropic has not confirmed those figures.</p>
+      <p>The aim was to catch "account farms" that resell access to Claude, said Addy Osmani, who works on Anthropic's coding tools. He said it "didn't read your chats", that he had pushed to switch it off, and that the company should "hold a higher bar in the future". Anthropic now says the test ran on fewer than 10 per cent of desktop accounts on personal plans, and that it has deleted the data and removed the code.</p>
+      <p>Its privacy policy mentions device identifiers and fraud prevention. It says nothing about counting key presses. Signal is compiled with Claude, Anthropic's AI.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://digitaltrends.com/computing/anthropic-quietly-spied-on-claude-desktop-accounts-to-hunt-resellers-and-now-its-in-damage-control-mode">Digital Trends</a> &middot; <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Anthropic support note</a> &middot; <a href="https://bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash">BleepingComputer</a></p>
+      <a class="save" href="/signal/2026-12-31/claude-desktop-scan" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+
+    <article id="delhi-ai-judgment" class="item">
+      <h3 class="hl">An Indian court threw out a ruling it says a judge let AI write</h3>
+      <div class="body">
+      <p>The Delhi High Court has cancelled a 10.8m-rupee award against SNV Aviation, which runs the airline Akasa Air. Two judges found that the trial judge had used AI to draft the ruling and had not properly checked it. Their judgment was published on Tuesday.</p>
+      <p>The dispute itself was ordinary. A travel agency had booked 640 seats on flights between Delhi and Goa for the 2023&ndash;24 Christmas season, and Akasa cancelled them. In February a commercial court awarded the agency more than 10m rupees.</p>
+      <p>The airline's lawyers spotted something odd. The ruling cited the same cases again and again, paraphrased differently each time. That, wrote Justices Prathiba M. Singh and Dinesh Bhatt, "clearly leads to the conclusion that AI has been adopted" without proper thought.</p>
+      <p>They did not ban judges from using AI. But a judge has a "bounden duty" to check every detail before signing, they wrote, and must not upload case papers to public chatbots. The case goes back to a different court.</p>
+      <div class="foot">
+      <p class="src">Sources: <a href="https://www.deccanherald.com/india/delhi/delhi-high-court-sets-aside-commercial-court-verdict-against-akasa-air-over-use-of-ai-by-judicial-officer-4271763">Deccan Herald</a> &middot; <a href="https://www.livelawbiz.com/commercial-court-act/delhi-high-court-sets-aside-one-crore-decree-against-akasa-air-operator-suspected-unverified-ai-use-judgment-564388">LiveLaw</a> &middot; <a href="https://business-standard.com/amp/india-news/judges-must-ensure-accuracy-while-using-ai-tools-delhi-high-court-126123000432_1.html">Business Standard</a></p>
+      <a class="save" href="/signal/2026-12-31/delhi-ai-judgment" aria-label="Copy the link to this story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h12v17l-6-5.2-6 5.2z"/></svg></a>
+      </div>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="ahead" aria-labelledby="wa">
+    <div class="section-head"><h2 class="section-title" id="wa">The first days of 2027</h2></div>
+    <ol>
+      <li><span class="when">Fri 1 Jan</span><span class="what">The chip export bill becomes law at the end of the day, unless Trump vetoes it.</span></li>
+      <li><span class="when">Sun 3 Jan</span><span class="what">The new Congress sits, with Democrats in charge of both chambers.</span></li>
+      <li><span class="when">Tue 5 Jan</span><span class="what">A second batch of about 303m Anthropic shares is freed for sale.</span></li>
+      <li><span class="when">Wed 6 Jan</span><span class="what">Deadline for Advent and Bain to bid for Melrose, or walk away.</span></li>
+      <li><span class="when">Thu 7 Jan</span><span class="what">Belgium's Council of State rules on Google's appeal over its Farciennes data centre permit.</span></li>
+      <li><span class="when">Fri 8 Jan</span><span class="what">America's December jobs report, the next test of the Fed's plan to keep raising rates.</span></li>
+    </ol>
+  </section>
+</main>
+  <footer class="colophon">
+    <p><strong>Signal</strong> is compiled twice a week from public reporting and primary releases. Compiled Thursday 31 December 2026, before markets opened in Europe. Figures are as reported by the sources linked beside them; where outlets disagreed, the text says so. Nothing here is investment advice.</p>
+    <p class="tape-credit"><strong>Market figures.</strong> S&amp;P 500, Nasdaq and Dow: closing levels and daily change for Wednesday 30 December (StockTitan, KuCoin market recap). 10-year Treasury: Federal Reserve H.15, 29 December, the latest published. Brent: settlement and daily change on 30 December (Reuters, via The Korea Times). Bitcoin: about 04:00 UTC on 31 December (CoinDesk).</p>
+    <nav class="ed-nav" aria-label="Editions">
+      <a href="/signal/2026-12-28">&larr; 28 December</a>
+      <a href="/signal/archive">All editions</a>
+    </nav>
+  </footer>
+
+
+</div>
+<script>
+/* Sticky masthead. The header sticks with only a slim bar in view. As it
+   collapses, SIGNAL shrinks and the date slides left to stay beside it, while
+   the whole row moves to the middle of the bar on one baseline. Movement is
+   linear in scroll position, so it tracks your finger exactly. */
+(function () {
+  var head = document.querySelector('.masthead');
+  var word = head.querySelector('.wordmark');
+  var date = head.querySelector('.mh-date');
+  var no = head.querySelector('.mh-no');
+  var probe = word.querySelector('.bl');
+  var g = {}, ticking = false;
+  function measure() {
+    word.style.transform = date.style.transform = no.style.transform = '';
+    head.style.position = 'relative'; head.style.top = '0px';
+    var desk = window.matchMedia('(min-width: 561px)').matches;
+    var hr = head.getBoundingClientRect();
+    var W = word.getBoundingClientRect();
+    var base = probe.getBoundingClientRect().top - hr.top;     /* shared baseline */
+    var wfs = parseFloat(getComputedStyle(word).fontSize);
+    var barH = desk ? 54 : 48;                                  /* slim bar height */
+    var target = desk ? 24 : 21;                                /* SIGNAL size in the bar */
+    g.ws = target / wfs;
+    g.collapse = Math.max(0, hr.height - barH);
+    g.start = hr.top + window.scrollY;
+    /* in the bar, the caps of SIGNAL sit centred: baseline = middle + half cap height */
+    var capH = target * 0.7;
+    g.dy = (g.collapse + barH / 2 + capH / 2) - base;
+    g.wy = base - (W.top - hr.top);                             /* scale SIGNAL about its baseline */
+    g.dx = -(W.width * (1 - g.ws));                             /* date follows SIGNAL's right edge */
+    head.style.position = '';
+    head.style.top = (-g.collapse) + 'px';
+    update();
+  }
+  function update() {
+    ticking = false;
+    var p = g.collapse ? (window.scrollY - g.start) / g.collapse : 0;
+    p = Math.min(1, Math.max(0, p));
+    var s = 1 + (g.ws - 1) * p, dy = g.dy * p;
+    word.style.transformOrigin = '0 ' + g.wy + 'px';
+    word.style.transform = 'translate3d(0,' + dy + 'px,0) scale(' + s + ')';
+    date.style.transform = 'translate3d(' + (g.dx * p) + 'px,' + dy + 'px,0)';
+    no.style.transform = 'translate3d(0,' + dy + 'px,0)';
+    head.style.setProperty('--fade', String(Math.min(1, Math.max(0, (p - .7) / .3))));
+    head.classList.toggle('stuck', p >= 1);
+  }
+  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  /* iPhone Safari resizes the viewport whenever its toolbar shows or hides
+     (scrolling up does that), so only re-measure when the width changes */
+  var lastW = window.innerWidth;
+  window.addEventListener('resize', function () {
+    if (window.innerWidth !== lastW) { lastW = window.innerWidth; measure(); }
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+  measure();
+})();
+</script>
+<script>
+/* Sources: show the first, keep the rest behind an "Other sources" button.
+   The HTML lists every source as normal, so without this script (or in print) all of them show. */
+document.querySelectorAll('.src').forEach(function (p) {
+  var links = p.querySelectorAll('a');
+  if (links.length < 2) return;
+  var rest = document.createElement('span'), button = document.createElement('button');
+  while (links[0].nextSibling) rest.appendChild(links[0].nextSibling);
+  rest.className = 'src-rest';
+  rest.hidden = true;
+  button.type = 'button';
+  button.textContent = 'Other sources';
+  button.addEventListener('click', function () {
+    rest.hidden = false;
+    button.previousSibling.remove();
+    button.remove();
+    links[1].focus({ preventScroll: true });
+  });
+  p.append(' \u00b7 ', button, rest);
+});
+</script>
+<script>
+/* Save button: copies the link to that story's own page. It is a normal link,
+   so without this script (or if copying is blocked) it simply opens the page. */
+document.querySelectorAll('.save').forEach(function (a) {
+  var note = document.createElement('span'), timer;
+  note.className = 'save-note';
+  note.setAttribute('role', 'status');
+  a.before(note);
+  a.setAttribute('role', 'button');
+  a.addEventListener('keydown', function (e) { if (e.key === ' ') { e.preventDefault(); a.click(); } });
+  a.addEventListener('click', function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || !navigator.clipboard) return;
+    e.preventDefault();
+    navigator.clipboard.writeText(a.href).then(function () {
+      a.classList.add('saved');
+      note.textContent = 'Link copied';
+      clearTimeout(timer);
+      timer = setTimeout(function () { note.textContent = ''; a.classList.remove('saved'); }, 2500);
+    }, function () { location.href = a.href; });
+  });
+});
+</script>
+<script>
+/* Market figures on phones: fade each side only while there is more to swipe to,
+   so the first and last figures are never dimmed at rest. */
+(function () {
+  var row = document.querySelector('.tape dl');
+  if (!row) return;
+  function fade() {
+    var x = Math.max(0, row.scrollLeft), left = Math.max(0, row.scrollWidth - row.clientWidth - x);
+    row.style.setProperty('--l', Math.min(44, x) + 'px');
+    row.style.setProperty('--r', Math.min(72, left) + 'px');
+  }
+  row.addEventListener('scroll', fade, { passive: true });
+  window.addEventListener('resize', fade);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fade);
+  fade();
+})();
+</script>
+<script type="application/json" id="edition-memory">{"date": "2026-12-31", "title": "Signal — 31 December", "lede": "South Korea's stock market beat every other big economy's in 2026. It still finished the year 43 per cent below where it stood in June.", "lead_theme": "global-economy", "sections": ["The long way round", "Lending for the machines", "Break-ins over the holiday", "Who checks the checkers", "The first days of 2027"], "items": [{"slug": "kospi-round-trip", "theme": "global-economy", "kind": "new", "headline": "Seoul's share index doubled by June, then handed most of it back", "gist": "KOSPI closed 2026 on 30 Dec at 5,177.80 (-1.16% day), +22.9% y/y from 4,214.17, best G20 benchmark (Japan next ~20.7-21.3%, US ninth ~8%); record close 9,114.55 on 22 Jun, ended 43.2% below; first-half +101.4%; circuit breakers 11 times (0 in 2025); foreigners net sold 262.6tn won, retail bought 126.3tn; Samsung 176,100 won (-51% from high, +47% y/y), SK Hynix 1,124,000 (-61% from high, +76% y/y); single-stock leveraged ETFs from May. Nikkei 61,060.46 on 30 Dec, +~21%, first year-end above 60,000, record close 72,366 on 25 Jun."}, {"slug": "fed-rates", "theme": "rates-bonds", "kind": "followup", "headline": "Nearly every Fed official wants more rises, and data centres are one reason why", "gist": "Minutes of 8-9 Dec (released 30 Dec): all supported hike; 'almost all' see further hikes likely; 'a couple' saw merit in 50bp; most say progress stalled, many fear entrenchment; participants 'generally' say data-centre demand 'driving up prices' (Oct: 'many'); couple note firms dropping marginal AI projects; Nov -6k jobs discounted; median long-run rate 3.4%. H.15 10y 4.92 (9 Dec) to 5.07 (29 Dec), 2y 4.85, 30y 5.46, EFFR 4.14. CME Jan hike odds 85%. 30 Dec Dow 49,962.51 (-0.98%, below 50k), S&P 7,331.44 (-0.84%), Nasdaq 24,729.82 (-0.83%). Next: jobs 8 Jan, CPI 13 Jan, FOMC 26-27 Jan."}, {"slug": "oracle-jalapeno", "theme": "ai-money", "kind": "new", "headline": "Broadcom will lend Oracle nearly $16bn to buy chips Broadcom helped design", "gist": "The Information 29 Dec (Reuters unverified): Broadcom loan up to $15.7bn to Oracle to buy OpenAI's Jalapeno inference chip (designed with Broadcom, unveiled June); Oracle could own and lease to OpenAI; both firms disclosed $15.7bn loan earlier in Dec without naming counterparty; FT: OpenAI ~$45bn 2026 loss, ~$130bn cash end-Sept, no rating, $600bn spend plan to 2030; lenders want 3-yr not 5-yr terms on OpenAI-linked hardware."}, {"slug": "cxmt-delisted", "theme": "ai-infrastructure", "kind": "new", "headline": "America took China's biggest memory maker off its military list, and Micron's shares fell", "gist": "Pentagon notice dated 23 Dec, public 28 Dec (Federal Register 2026-26493): CXMT removed from 1260H list citing Hesai appeals ruling (18 Aug, due process); can relist on other grounds; CXMT lawsuit pending; listed Jan 2025, off Feb 2026, back June 2026; world's 4th DRAM maker; Apple tested chips, Lutnick warned Aug; Micron opened -4.5%, SK Hynix ADR -4.1%; federal purchase ban from Dec 2027."}, {"slug": "gemini-code-theft", "theme": "security-breaches", "kind": "new", "headline": "Someone stole code from two of Google's top AI models over Christmas", "gist": "Google 29 Dec blog + 8-K Item 1.05: attacker exploited 'vulnerability involving an employee credential' in standalone cloud testing environment, exfiltrated code of Gemini 4 Carbon and Hydrogen on 24-25 Dec; no sign of customer/training data access, tampering, insider, or other models; silent on weights; Carbon safety report can't rule out cyber CCL unmitigated; FT: FBI investigating; no attribution; GOOGL -1.59% to $285.55. Mistral separately disclosed Vibe sandbox intrusion 27 Dec."}, {"slug": "china-payment-hack", "theme": "security-breaches", "kind": "followup", "headline": "China's police tell firms to unplug after the Christmas Eve payment raids", "gist": "Tue 29 Dec Ministry of Public Security warned firms to disconnect compromised channels and ask banks to suspend certificates; SCMP: accountants called back weekend 26-27 Dec to unplug PCs, attacks spread to universities; Bloomberg: banks route payments to new beneficiaries to online banking for extra authorisation, curb overnight transfers, lower large-payment limits, 'temporary fix'; losses 'millions of yuan'; PBOC/NFRA no comment."}, {"slug": "coinbase-christmas-bug", "theme": "crypto", "kind": "new", "headline": "A bug at Coinbase let thieves walk off with about $86m on Christmas Day", "gist": "25 Dec deposit-processing bug exploited to take corporate cash; CSO Jeff Lunglhofer 'small amount'; customers unaffected, patched; Lookonchain 40 wallets >$86m (mostly USDC + 115.5 cbBTC), swapped to 41,791 ETH and 18.68m DAI; CoinDesk later $87.5m tied to Solana deposit bug; cash $8.6bn end-Sept; ~$604k frozen at Bybit."}, {"slug": "claude-desktop-scan", "theme": "consumer-tech", "kind": "new", "headline": "Anthropic's desktop app quietly inspected some users' computers, until people noticed", "gist": "Teardown (LiteLoaderCC, GitHub) spread on X ~26-27 Dec: hidden 'Umber Finch' module in Claude Desktop, Windows, 153 queries/136 fields (unconfirmed): username, hardware, antivirus, network, key-press and mouse counts for 5s; Addy Osmani: anti-reseller test, 'didn't read your chats', 'hold a higher bar'; Anthropic support note 29 Dec: <10% of personal-plan desktop accounts, data deleted, code removed; privacy policy silent on keypress counts."}, {"slug": "delhi-ai-judgment", "theme": "ai-regulation", "kind": "new", "headline": "An Indian court threw out a ruling it says a judge let AI write", "gist": "Delhi HC (Justices Prathiba M Singh, Dinesh Bhatt), uploaded Tue 29 Dec: set aside Feb 2026 commercial court decree of Rs1.08 crore for ABS Tour and Travels against SNV Aviation (Akasa Air) over 640 cancelled Delhi-Goa seats for 2023-24 season; repeated differently paraphrased citations 'clearly leads to the conclusion that AI has been adopted'; judges' 'bounden duty' to verify, no uploading case papers to public AI; remanded to new court."}], "visuals": ["lede illustration, inline SVG: stylised three-point path of KOSPI closes, 4,214 (end-2025) up to 9,115 (22 Jun) and down to oxblood 5,178 (30 Dec), dashed start line, labels +22.9% on the year and -43% from peak", "big figure with small line, 10-year Treasury yield: oxblood 5.07% (29 Dec) beside a line from 4.92% (9 Dec, Fed raises) through 5.03, 5.04, 5.04"], "watch": [{"text": "Chip export bill becomes law unless vetoed", "due": "2027-01-01"}, {"text": "New Congress sits, Democrats control both chambers", "due": "2027-01-03"}, {"text": "Second 303m Anthropic share unlock", "due": "2027-01-05"}, {"text": "Advent/Bain deadline on Melrose", "due": "2027-01-06"}, {"text": "Belgian Council of State on Google's Farciennes appeal", "due": "2027-01-07"}, {"text": "US December jobs report", "due": "2027-01-08"}], "threads_open": [{"slug": "fed-rates", "question": "Does the Fed raise again on 27 January, and do the December jobs (8 Jan) and CPI (13 Jan) figures back it?", "next_check": "2027-01-27"}, {"slug": "gemini-code-theft", "question": "Does Google say whether weights were taken, and is the attacker identified or linked to a state?", "next_check": "2027-01-14"}, {"slug": "oracle-jalapeno", "question": "Do Oracle, Broadcom or OpenAI confirm the $15.7bn Jalapeno loan, and do lenders shorten OpenAI-linked loan terms?", "next_check": "2027-01-20"}, {"slug": "cxmt-delisted", "question": "Does the Pentagon relist CXMT on other grounds, and does Apple start buying its memory?", "next_check": "2027-02-01"}, {"slug": "china-payment-hack", "question": "Do the Ministry of Public Security, PBOC or Kingdee/Yonyou confirm the scale and make the payment limits permanent?", "next_check": "2027-01-11"}], "threads_closed": ["kakaku-auction", "nsa-crypto-warning", "oil-hormuz"], "publication": "signal"}</script>
+</body>
+</html>

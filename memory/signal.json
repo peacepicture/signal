@@ -5925,6 +5925,147 @@
     "openai-eim1-wedding"
    ],
    "url": "https://markfaizi.dev/signal/2026-12-28"
+  },
+  {
+   "date": "2026-12-31",
+   "title": "Signal — 31 December",
+   "lede": "South Korea's stock market beat every other big economy's in 2026. It still finished the year 43 per cent below where it stood in June.",
+   "lead_theme": "global-economy",
+   "sections": [
+    "The long way round",
+    "Lending for the machines",
+    "Break-ins over the holiday",
+    "Who checks the checkers",
+    "The first days of 2027"
+   ],
+   "items": [
+    {
+     "slug": "kospi-round-trip",
+     "theme": "global-economy",
+     "kind": "new",
+     "headline": "Seoul's share index doubled by June, then handed most of it back",
+     "gist": "KOSPI closed 2026 on 30 Dec at 5,177.80 (-1.16% day), +22.9% y/y from 4,214.17, best G20 benchmark (Japan next ~20.7-21.3%, US ninth ~8%); record close 9,114.55 on 22 Jun, ended 43.2% below; first-half +101.4%; circuit breakers 11 times (0 in 2025); foreigners net sold 262.6tn won, retail bought 126.3tn; Samsung 176,100 won (-51% from high, +47% y/y), SK Hynix 1,124,000 (-61% from high, +76% y/y); single-stock leveraged ETFs from May. Nikkei 61,060.46 on 30 Dec, +~21%, first year-end above 60,000, record close 72,366 on 25 Jun."
+    },
+    {
+     "slug": "fed-rates",
+     "theme": "rates-bonds",
+     "kind": "followup",
+     "headline": "Nearly every Fed official wants more rises, and data centres are one reason why",
+     "gist": "Minutes of 8-9 Dec (released 30 Dec): all supported hike; 'almost all' see further hikes likely; 'a couple' saw merit in 50bp; most say progress stalled, many fear entrenchment; participants 'generally' say data-centre demand 'driving up prices' (Oct: 'many'); couple note firms dropping marginal AI projects; Nov -6k jobs discounted; median long-run rate 3.4%. H.15 10y 4.92 (9 Dec) to 5.07 (29 Dec), 2y 4.85, 30y 5.46, EFFR 4.14. CME Jan hike odds 85%. 30 Dec Dow 49,962.51 (-0.98%, below 50k), S&P 7,331.44 (-0.84%), Nasdaq 24,729.82 (-0.83%). Next: jobs 8 Jan, CPI 13 Jan, FOMC 26-27 Jan."
+    },
+    {
+     "slug": "oracle-jalapeno",
+     "theme": "ai-money",
+     "kind": "new",
+     "headline": "Broadcom will lend Oracle nearly $16bn to buy chips Broadcom helped design",
+     "gist": "The Information 29 Dec (Reuters unverified): Broadcom loan up to $15.7bn to Oracle to buy OpenAI's Jalapeno inference chip (designed with Broadcom, unveiled June); Oracle could own and lease to OpenAI; both firms disclosed $15.7bn loan earlier in Dec without naming counterparty; FT: OpenAI ~$45bn 2026 loss, ~$130bn cash end-Sept, no rating, $600bn spend plan to 2030; lenders want 3-yr not 5-yr terms on OpenAI-linked hardware."
+    },
+    {
+     "slug": "cxmt-delisted",
+     "theme": "ai-infrastructure",
+     "kind": "new",
+     "headline": "America took China's biggest memory maker off its military list, and Micron's shares fell",
+     "gist": "Pentagon notice dated 23 Dec, public 28 Dec (Federal Register 2026-26493): CXMT removed from 1260H list citing Hesai appeals ruling (18 Aug, due process); can relist on other grounds; CXMT lawsuit pending; listed Jan 2025, off Feb 2026, back June 2026; world's 4th DRAM maker; Apple tested chips, Lutnick warned Aug; Micron opened -4.5%, SK Hynix ADR -4.1%; federal purchase ban from Dec 2027."
+    },
+    {
+     "slug": "gemini-code-theft",
+     "theme": "security-breaches",
+     "kind": "new",
+     "headline": "Someone stole code from two of Google's top AI models over Christmas",
+     "gist": "Google 29 Dec blog + 8-K Item 1.05: attacker exploited 'vulnerability involving an employee credential' in standalone cloud testing environment, exfiltrated code of Gemini 4 Carbon and Hydrogen on 24-25 Dec; no sign of customer/training data access, tampering, insider, or other models; silent on weights; Carbon safety report can't rule out cyber CCL unmitigated; FT: FBI investigating; no attribution; GOOGL -1.59% to $285.55. Mistral separately disclosed Vibe sandbox intrusion 27 Dec."
+    },
+    {
+     "slug": "china-payment-hack",
+     "theme": "security-breaches",
+     "kind": "followup",
+     "headline": "China's police tell firms to unplug after the Christmas Eve payment raids",
+     "gist": "Tue 29 Dec Ministry of Public Security warned firms to disconnect compromised channels and ask banks to suspend certificates; SCMP: accountants called back weekend 26-27 Dec to unplug PCs, attacks spread to universities; Bloomberg: banks route payments to new beneficiaries to online banking for extra authorisation, curb overnight transfers, lower large-payment limits, 'temporary fix'; losses 'millions of yuan'; PBOC/NFRA no comment."
+    },
+    {
+     "slug": "coinbase-christmas-bug",
+     "theme": "crypto",
+     "kind": "new",
+     "headline": "A bug at Coinbase let thieves walk off with about $86m on Christmas Day",
+     "gist": "25 Dec deposit-processing bug exploited to take corporate cash; CSO Jeff Lunglhofer 'small amount'; customers unaffected, patched; Lookonchain 40 wallets >$86m (mostly USDC + 115.5 cbBTC), swapped to 41,791 ETH and 18.68m DAI; CoinDesk later $87.5m tied to Solana deposit bug; cash $8.6bn end-Sept; ~$604k frozen at Bybit."
+    },
+    {
+     "slug": "claude-desktop-scan",
+     "theme": "consumer-tech",
+     "kind": "new",
+     "headline": "Anthropic's desktop app quietly inspected some users' computers, until people noticed",
+     "gist": "Teardown (LiteLoaderCC, GitHub) spread on X ~26-27 Dec: hidden 'Umber Finch' module in Claude Desktop, Windows, 153 queries/136 fields (unconfirmed): username, hardware, antivirus, network, key-press and mouse counts for 5s; Addy Osmani: anti-reseller test, 'didn't read your chats', 'hold a higher bar'; Anthropic support note 29 Dec: <10% of personal-plan desktop accounts, data deleted, code removed; privacy policy silent on keypress counts."
+    },
+    {
+     "slug": "delhi-ai-judgment",
+     "theme": "ai-regulation",
+     "kind": "new",
+     "headline": "An Indian court threw out a ruling it says a judge let AI write",
+     "gist": "Delhi HC (Justices Prathiba M Singh, Dinesh Bhatt), uploaded Tue 29 Dec: set aside Feb 2026 commercial court decree of Rs1.08 crore for ABS Tour and Travels against SNV Aviation (Akasa Air) over 640 cancelled Delhi-Goa seats for 2023-24 season; repeated differently paraphrased citations 'clearly leads to the conclusion that AI has been adopted'; judges' 'bounden duty' to verify, no uploading case papers to public AI; remanded to new court."
+    }
+   ],
+   "visuals": [
+    "lede illustration, inline SVG: stylised three-point path of KOSPI closes, 4,214 (end-2025) up to 9,115 (22 Jun) and down to oxblood 5,178 (30 Dec), dashed start line, labels +22.9% on the year and -43% from peak",
+    "big figure with small line, 10-year Treasury yield: oxblood 5.07% (29 Dec) beside a line from 4.92% (9 Dec, Fed raises) through 5.03, 5.04, 5.04"
+   ],
+   "watch": [
+    {
+     "text": "Chip export bill becomes law unless vetoed",
+     "due": "2027-01-01"
+    },
+    {
+     "text": "New Congress sits, Democrats control both chambers",
+     "due": "2027-01-03"
+    },
+    {
+     "text": "Second 303m Anthropic share unlock",
+     "due": "2027-01-05"
+    },
+    {
+     "text": "Advent/Bain deadline on Melrose",
+     "due": "2027-01-06"
+    },
+    {
+     "text": "Belgian Council of State on Google's Farciennes appeal",
+     "due": "2027-01-07"
+    },
+    {
+     "text": "US December jobs report",
+     "due": "2027-01-08"
+    }
+   ],
+   "threads_open": [
+    {
+     "slug": "fed-rates",
+     "question": "Does the Fed raise again on 27 January, and do the December jobs (8 Jan) and CPI (13 Jan) figures back it?",
+     "next_check": "2027-01-27"
+    },
+    {
+     "slug": "gemini-code-theft",
+     "question": "Does Google say whether weights were taken, and is the attacker identified or linked to a state?",
+     "next_check": "2027-01-14"
+    },
+    {
+     "slug": "oracle-jalapeno",
+     "question": "Do Oracle, Broadcom or OpenAI confirm the $15.7bn Jalapeno loan, and do lenders shorten OpenAI-linked loan terms?",
+     "next_check": "2027-01-20"
+    },
+    {
+     "slug": "cxmt-delisted",
+     "question": "Does the Pentagon relist CXMT on other grounds, and does Apple start buying its memory?",
+     "next_check": "2027-02-01"
+    },
+    {
+     "slug": "china-payment-hack",
+     "question": "Do the Ministry of Public Security, PBOC or Kingdee/Yonyou confirm the scale and make the payment limits permanent?",
+     "next_check": "2027-01-11"
+    }
+   ],
+   "threads_closed": [
+    "kakaku-auction",
+    "nsa-crypto-warning",
+    "oil-hormuz"
+   ],
+   "url": "https://markfaizi.dev/signal/2026-12-31"
   }
  ],
  "threads": [
@@ -6240,10 +6381,10 @@
   },
   {
    "slug": "china-payment-hack",
-   "question": "Do Kingdee, Yonyou or the PBOC confirm the scale of the Christmas Eve payment attacks, and do further AI-assisted bank attacks hit Asia?",
+   "question": "Do the Ministry of Public Security, PBOC or Kingdee/Yonyou confirm the scale and make the payment limits permanent?",
    "status": "open",
    "opened": "2026-12-28",
-   "last_seen": "2026-12-28",
+   "last_seen": "2026-12-31",
    "next_check": "2027-01-11"
   },
   {
@@ -6317,6 +6458,14 @@
    "last_seen": "2026-11-16",
    "next_check": "2026-11-30",
    "closed": "2026-11-29"
+  },
+  {
+   "slug": "cxmt-delisted",
+   "question": "Does the Pentagon relist CXMT on other grounds, and does Apple start buying its memory?",
+   "status": "open",
+   "opened": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "next_check": "2027-02-01"
   },
   {
    "slug": "cxmt-dram-kospi",
@@ -6455,10 +6604,10 @@
   },
   {
    "slug": "fed-rates",
-   "question": "Does the Fed raise again in January or pause, and do November and December CPI support two more rises in 2027?",
+   "question": "Does the Fed raise again on 27 January, and do the December jobs (8 Jan) and CPI (13 Jan) figures back it?",
    "status": "open",
    "opened": "2026-10-01",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-31",
    "next_check": "2027-01-27"
   },
   {
@@ -6505,6 +6654,14 @@
    "last_seen": "2026-10-29",
    "next_check": "2026-11-13",
    "closed": "2026-11-02"
+  },
+  {
+   "slug": "gemini-code-theft",
+   "question": "Does Google say whether weights were taken, and is the attacker identified or linked to a state?",
+   "status": "open",
+   "opened": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "next_check": "2027-01-14"
   },
   {
    "slug": "gemini-schools-suit",
@@ -6706,10 +6863,11 @@
   {
    "slug": "kakaku-auction",
    "question": "Does EQT succeed at its extended 28 December deadline, or do Bain and LY return?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-14",
    "last_seen": "2026-12-21",
-   "next_check": "2026-12-28"
+   "next_check": "2026-12-28",
+   "closed": "2026-12-31"
   },
   {
    "slug": "kalshi-press-secretary-trades",
@@ -6873,10 +7031,11 @@
   {
    "slug": "nsa-crypto-warning",
    "question": "Is secp256k1 or P-256 confirmed weakened, does bitcoin hold above $40,000, and do bitcoin developers publish post-quantum proposals by end-January?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-12-10",
    "last_seen": "2026-12-21",
-   "next_check": "2027-01-31"
+   "next_check": "2027-01-31",
+   "closed": "2026-12-31"
   },
   {
    "slug": "nscale-microsoft-power",
@@ -6943,10 +7102,11 @@
   {
    "slug": "oil-hormuz",
    "question": "Do mine strikes spread to Fujairah, does Brent fall below $85 on the surplus, and do US-Iran talks start?",
-   "status": "open",
+   "status": "closed",
    "opened": "2026-10-01",
    "last_seen": "2026-12-14",
-   "next_check": "2027-01-07"
+   "next_check": "2027-01-07",
+   "closed": "2026-12-31"
   },
   {
    "slug": "onepassword-breach",
@@ -7010,6 +7170,14 @@
    "last_seen": "2026-11-23",
    "next_check": "2026-12-10",
    "closed": "2026-11-26"
+  },
+  {
+   "slug": "oracle-jalapeno",
+   "question": "Do Oracle, Broadcom or OpenAI confirm the $15.7bn Jalapeno loan, and do lenders shorten OpenAI-linked loan terms?",
+   "status": "open",
+   "opened": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "next_check": "2027-01-20"
   },
   {
    "slug": "oracle-stargate-jupiter",
